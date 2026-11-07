@@ -14,7 +14,7 @@ raw_path: raw/papers/10.3390_pollutants5030029.pdf
 sha256: 7237323bfa1ce89c4f8c6ff511f43985fd6e02681107c594fc4c6c97bd287be3
 metals: [Pb, Cd, Hg, As]
 ingredients: ["[[ingredients/milk-and-dairy]]"]
-products: ["[[products/dairy-milk-cow]]", "[[products/cheese]]", "[[products/powdered-milk]]", "[[products/yogurt]]"]
+products: ["[[products/dairy-milk-cow]]", "[[products/dairy-cheese]]", "[[products/dairy-milk-powders]]", "[[products/dairy-yogurt-cultured]]"]
 matrices: [milk, dairy-products, cheese, powdered-milk, yogurt, whey, ice-cream]
 jurisdictions: [IT, CN, IR, MX, PE, EG, ZA, BD]
 near_duplicates: []
@@ -147,8 +147,8 @@ Open access under CC BY 4.0. Published in MDPI Pollutants, volume 5, issue 3, ar
 
 - [[ingredients/milk-and-dairy]]
 - [[products/dairy-milk-cow]]
-- [[products/cheese]]
-- [[products/powdered-milk]]
+- [[products/dairy-cheese]]
+- [[products/dairy-milk-powders]]
 - [[metals/lead]]
 - [[metals/cadmium]]
 - [[metals/mercury-total]]
