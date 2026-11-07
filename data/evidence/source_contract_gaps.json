@@ -26076,17 +26076,6 @@
       "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
     },
     {
-      "page": "wiki/sources/ljung2007-manganese-drinking-water-guideline.md",
-      "cite_key": "ljung2007-manganese-drinking-water-guideline",
-      "metadata_complete": false,
-      "ingest_complete": false,
-      "gaps": [
-        "evidence_fitness",
-        "raw_sha256"
-      ],
-      "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
-    },
-    {
       "page": "wiki/sources/llorent-martinez2014-olive-oil-extraction-metals-fate.md",
       "cite_key": "llorent-martinez2014-olive-oil-extraction-metals-fate",
       "metadata_complete": false,
@@ -26401,7 +26390,6 @@
       "metadata_complete": false,
       "ingest_complete": false,
       "gaps": [
-        "license",
         "evidence_fitness"
       ],
       "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
@@ -26610,17 +26598,6 @@
     {
       "page": "wiki/sources/maharjan2024-kathmandu-chocolates-cd-ni-pb.md",
       "cite_key": "maharjan2024-kathmandu-chocolates-cd-ni-pb",
-      "metadata_complete": false,
-      "ingest_complete": false,
-      "gaps": [
-        "evidence_fitness",
-        "raw_sha256"
-      ],
-      "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
-    },
-    {
-      "page": "wiki/sources/mahbub2018-poultry-feed-meat-eggs-metals.md",
-      "cite_key": "mahbub2018-poultry-feed-meat-eggs-metals",
       "metadata_complete": false,
       "ingest_complete": false,
       "gaps": [
@@ -32002,8 +31979,7 @@
       "metadata_complete": false,
       "ingest_complete": false,
       "gaps": [
-        "evidence_fitness",
-        "raw_sha256"
+        "evidence_fitness"
       ],
       "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
     },
@@ -32297,17 +32273,6 @@
     {
       "page": "wiki/sources/prego2020-brine-canned-mackerel-hpp-elements.md",
       "cite_key": "prego2020-brine-canned-mackerel-hpp-elements",
-      "metadata_complete": false,
-      "ingest_complete": false,
-      "gaps": [
-        "evidence_fitness",
-        "raw_sha256"
-      ],
-      "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
-    },
-    {
-      "page": "wiki/sources/prestes2026-stingless-bee-oxidative-stress-review.md",
-      "cite_key": "prestes2026-stingless-bee-oxidative-stress-review",
       "metadata_complete": false,
       "ingest_complete": false,
       "gaps": [
@@ -34222,7 +34187,7 @@
       "ingest_complete": false,
       "gaps": [
         "evidence_fitness",
-        "raw_sha256"
+        "raw_path"
       ],
       "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
     },
@@ -34306,8 +34271,7 @@
       "metadata_complete": false,
       "ingest_complete": false,
       "gaps": [
-        "evidence_fitness",
-        "raw_sha256"
+        "evidence_fitness"
       ],
       "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
     },
@@ -34869,8 +34833,7 @@
       "metadata_complete": false,
       "ingest_complete": false,
       "gaps": [
-        "evidence_fitness",
-        "raw_sha256"
+        "evidence_fitness"
       ],
       "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
     },
@@ -36609,8 +36572,7 @@
       "metadata_complete": false,
       "ingest_complete": false,
       "gaps": [
-        "evidence_fitness",
-        "raw_sha256"
+        "evidence_fitness"
       ],
       "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
     },
@@ -37514,16 +37476,6 @@
       "gaps": [
         "evidence_fitness",
         "raw_path"
-      ],
-      "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
-    },
-    {
-      "page": "wiki/sources/tamagno-freeman-2025-pb-glutamate.md",
-      "cite_key": "tamagno-freeman-2025-pb-glutamate",
-      "metadata_complete": false,
-      "ingest_complete": false,
-      "gaps": [
-        "evidence_fitness"
       ],
       "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
     },
