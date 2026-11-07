@@ -9,43 +9,82 @@ publication: "Jurnal Penelitian Kehutanan Wallacea"
 doi: 10.24259/jpkwallacea.v12i1.26615
 source_type: peer-reviewed
 evidence_tier: B
-license: "open-access PDF"
+license: "cc-by-nc-sa"
 raw_path: "raw/manual-fetch/seasonal-geographic-variance/auto-fetched/ing-vegetables-mixed-ni_2023_10-24259-jpkwallacea-v12i1-26615.pdf"
 metals: ["Ni"]
 ingredients: ["[[ingredients/peanuts]]", "[[ingredients/leafy-greens]]"]
 products: ["[[products/peanuts]]", "[[products/leafy-vegetables-other]]"]
 matrices: ["peanut-shoots", "choy-sum-shoots", "laterite-soil"]
 jurisdictions: ["ID"]
-sample_population: "Peanut and choy sum grown in limonitic laterite soil from nickel-mining context in mono- and mixed-cropping pots"
+sample_n: null
+sample_population: "Peanut (Arachis hypogaea) and choy sum (Brassica rapa var. parachinensis) grown from seed in limonitic laterite overburden soil from the Sorowako nickel-mining region, Sulawesi, Indonesia; pot experiment with 4 replicates per treatment, 16 pot units per cropping set"
 wiki_doi: null
-sampling_locations: []
+sampling_locations: ["Palu, Sulawesi Tengah, Indonesia"]
 sampling_year_range: null
-updated: 2026-06-09
+updated: 2026-11-07
 ---
 
-# Tjoa et al. 2023 - Nickel acquisition affected by root density of mono- and mixed-cropping peanut and choy sum
+# Tjoa et al. 2023 - Nickel acquisition in peanut and choy sum on laterite soil
 
 ## Overview
 
-This experiment measured nickel acquisition in peanut and choy sum shoots grown in limonitic laterite soil under mono- and mixed-cropping conditions.
+Tjoa and colleagues conducted a controlled pot experiment at Tadulako University (Palu, Sulawesi Tengah, Indonesia) to quantify how root volume restriction and cropping arrangement (mono- versus mixed-cropping) affect nickel uptake in two non-hyperaccumulator food crops: peanut (Arachis hypogaea) and choy sum (Brassica rapa var. parachinensis). The growing medium was limonitic laterite overburden soil from the Sorowako nickel-mining region of Sulawesi, with a measured total nickel concentration of 7.884 mg/kg. This is experimental plant-uptake research, not a market-basket or dietary-survey study. The values reported are shoot nickel concentrations in naturally nickel-contaminated soil under controlled conditions and are not representative of commercial peanut or choy sum as sold in markets.
 
-## Key numbers
+## Study design
 
-Source units are mg/kg. Shoot values are on dry-weight basis (shoots washed, dried at 60 °C for 48 h, then analyzed). Table 1 reports the same values as ppm.
+The experiment used a randomized block design with two factorial treatments: (A) pot size, representing soil volume (small 0.5 kg, medium 1.0 kg, large/big 1.5 kg of air-dried soil), and (B) cropping arrangement (monoculture or mixed-culture). Each combination had four replicates; each set contained 16 pot units. All pots were filled to a similar bulk density of approximately 1.15 g/cm3. Peanut seeds were inoculated with Rhizobium sp. (PT. Centra Biotech Indonesia) before sowing; choy sum was transplanted three weeks later. The experiment ran for approximately two months (until the peanut flowering stage). Pots were watered gravimetrically to 60% water-holding capacity (WHC) in early growth and 70% WHC thereafter using deionized water.
 
-- Limonitic laterite soil Ni concentration: 7.884.
-- Monocropped peanut shoots: 20 ± 2, 90 ± 3, and 120 ± 5 in small, medium, and big pots.
-- Monocropped choy sum shoots: 51 ± 7, 67 ± 3, and 95 ± 6 in small, medium, and big pots.
-- Mixed-cropped peanut shoots: 33 ± 3, 50 ± 5, and 51 ± 4 in small, medium, and big pots.
-- Mixed-cropped choy sum shoots: 15 ± 4, 52 ± 4, and 63 ± 5 in small, medium, and big pots.
+## Samples
 
-## Methods
+There were no commercial or market-sourced food samples. All plant material was grown in the greenhouse/pot facility at the Faculty of Agriculture, Tadulako University, in overburden soil supplied by PT. Vale Indonesia Tbk from the Sorowako nickel-mining area. The limonitic laterite type was selected because it had a measured nickel concentration of 7.884 mg/kg; saprolitic laterite was not used. Each pot held two plants per species in both mono- and mixed-cropping groups (four plants per pot in mixed-cropping). Sample n is not applicable in the conventional dietary-survey sense; the study reports means and standard deviations across four replicates per treatment cell.
 
-Pot experiment at Tadulako University (Palu, Sulawesi Tengah, Indonesia) using limonitic laterite overburden soil from the Sorowako Ni-mining region. Peanut (Arachis hypogaea, seeds inoculated with Rhizobium sp.) and choy sum (Brassica rapa var. parachinensis) were grown in pots holding 0.5, 1.0, or 1.5 kg of air-dried soil under mono-cropping (single species per pot) and mixed-cropping (both species sharing one pot) with four replicates per treatment. Shoots and roots were harvested at the end of the peanut flowering stage (two months after planting), washed with deionized water, dried at 60 °C for 48 h, and weighed. Dried shoots were sent to the BALITTAN laboratory in Bogor for Ni concentration analysis; the paper does not name the analytical instrument. Means were compared by one-way ANOVA with Duncan's test (p < 0.05) using SPSS 25.
+## Results
+
+All nickel concentrations are in shoot tissue on a dry-weight basis (mg/kg or ppm). Shoots were washed with deionized water, dried at 60 degrees C for 48 hours, ground, and analyzed. The analytical laboratory was BALITTAN (Balai Penelitian Tanah/Soil Research Institute), Bogor, Indonesia.
+
+**Table 1. Shoot nickel concentration (mg/kg dry weight) by pot size and cropping arrangement**
+
+| Pot size (soil mass) | Monoculture peanut | Monoculture choy sum | Mixed peanut | Mixed choy sum |
+| --- | ---: | ---: | ---: | ---: |
+| Small (0.5 kg) | 20 +/- 2 a | 51 +/- 7 a | 33 +/- 3 a | 15 +/- 4 a |
+| Medium (1.0 kg) | 90 +/- 3 b | 67 +/- 3 b | 50 +/- 5 b | 52 +/- 4 b |
+| Large (1.5 kg) | 120 +/- 5 c | 95 +/- 6 c | 51 +/- 4 b | 63 +/- 5 c |
+
+Values are mean +/- SD; letters indicate Duncan groupings (p < 0.05). Source: Table 1, p. 22.
+
+Nickel concentration in shoot tissue increased with increasing soil volume in both species and both cropping arrangements. Monocultured peanut in the large pot (120 mg/kg) showed the highest single-treatment value. Monocultured choy sum exceeded monocultured peanut at small pot size (51 vs 20 mg/kg) but was surpassed by peanut at large pot size (95 vs 120 mg/kg). In mixed-cropping, both species accumulated less nickel than their monoculture counterparts in most pot sizes, with the effect most pronounced at small and medium volumes.
+
+ANOVA showed significant main effects for species, pot size, and cropping group (all p < 0.001) on nickel concentration. Interactions pot-size x species (AB) and all three-way interactions (ABC) were significant (p < 0.001) for nickel concentration.
+
+## Instrument and analytical method
+
+The paper does not name the analytical instrument used by the BALITTAN laboratory for nickel determination. No LOD/LOQ values are reported for plant tissue analysis. No certified reference material (CRM) recovery data are reported.
+
+## Statistical analysis
+
+One-way ANOVA with post-hoc Duncan test at p < 0.05 significance; SPSS version 25. Means and standard deviations are presented for all data.
+
+## Evidence fitness
+
+This study is classified as evidence tier B. It is a peer-reviewed, published experiment with clearly documented methodology, specified replication, and quantitative results with statistical comparisons. The study limitation is that it is a controlled greenhouse pot experiment in mining-area overburden soil, not a market basket or field-grown occurrence survey. The shoot nickel concentrations reported (up to 120 mg/kg dry weight) are orders of magnitude higher than typical commercially marketed peanut or leafy vegetable concentrations because the soil nickel loading (7.884 mg/kg) is derived from mining overburden, not from normal agricultural soils. These values are not applicable to estimating dietary nickel exposure from commercially available peanuts or choy sum. The study's value to this wiki is for the nickel uptake mechanism and mixed-cropping mitigation context in nickel-contaminated agricultural zones, particularly near lateritic nickel mines in Indonesia.
+
+## Limitations
+
+The paper does not name the analytical instrument used at the BALITTAN laboratory; no LOD/LOQ values and no CRM recovery data are reported. The controlled pot experiment in mining-area overburden is not representative of commercial market conditions or normal-soil agriculture. Soil nickel concentration (7.884 mg/kg) is mining-area overburden; typical agricultural soil nickel is below 0.5 mg/kg, making direct extrapolation to market-basket exposure invalid. No pods were investigated; harvest was at the peanut flowering stage (approximately two months after planting), so values are for shoots, not mature edible peanut seeds. Sample size is 4 replicates per treatment cell, limiting statistical power. The paper's conclusions section refers to "Soybean" in describing the legume species, but peanut (Arachis hypogaea) was used throughout the methods and results; this is an apparent error in the paper's conclusion.
+
+## Regulatory context
+
+No regulatory maximum levels for nickel in peanuts or leafy vegetables are discussed by the authors. The paper does not reference EU, Codex, or Indonesian food safety standards for nickel in plant foods. The European Food Safety Authority published a nickel safety assessment in 2020 establishing a BMDL10 of 1.1 microg/kg body weight per day for contact allergy responses as the critical effect in the general population; however, the experimental conditions in this study (mining-area laterite overburden) are not comparable to commercial food production contexts and no regulatory exceedance inference applies to the values reported here.
 
 ## Implications
 
-This is experimental plant-uptake context rather than market-basket occurrence. It is still useful for nickel-contamination mechanism notes in vegetables grown on ultramafic/lateritic soils.
+Certification: This source is not suitable as a basis for setting nickel maximum levels for commercial peanuts or choy sum. The experimental conditions (mining-area laterite overburden) are not representative of commercial production. The source is relevant only as contextual evidence for nickel uptake mechanisms under contaminated-soil conditions.
+
+Courses: Useful for illustrating how soil nickel speciation and root volume affect plant uptake; demonstrates the rationale for contaminated-land management strategies including mixed-cropping as a risk-reduction approach.
+
+App: Does not contribute to market-basket contamination profiles for peanuts or leafy greens.
+
+Microbiome: No microbiome endpoint measured.
 
 ## Related evidence
 
