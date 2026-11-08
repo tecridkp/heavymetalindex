@@ -21,7 +21,7 @@ This first edition is a cross-corpus report, not a new pooled meta-analysis. It 
 
 ## The evidence base at publication
 
-The repository contained **4,604 source pages**, including **3,934 peer-reviewed source pages**, **204 government source pages**, and **2,730 A-tier records**, spanning **199 jurisdiction labels**. The structured layer contained **10,609 evidence records** and **7,141 source-to-destination audit rows**. Those repository-wide counts provide context; this report itself is limited to **25 promoted synthesis findings** and **126 disclosed anchor-source relationships**.
+The repository contained **4,604 source pages**, including **3,934 peer-reviewed source pages**, **204 government source pages**, and **2,730 A-tier records**, spanning **199 jurisdiction labels**. The structured layer contained **10,609 evidence records** and **7,148 source-to-destination audit rows**. Those repository-wide counts provide context; this report itself is limited to **25 promoted synthesis findings** and **126 disclosed anchor-source relationships**.
 
 Downloads: [machine-readable JSON](/static/data/state-of-heavy-metals-in-food-2026.json) · [finding register CSV](/static/data/state-of-heavy-metals-in-food-2026.csv)
 
