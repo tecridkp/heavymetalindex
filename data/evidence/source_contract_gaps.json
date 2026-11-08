@@ -38395,8 +38395,7 @@
       "metadata_complete": false,
       "ingest_complete": false,
       "gaps": [
-        "evidence_fitness",
-        "raw_sha256"
+        "evidence_fitness"
       ],
       "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
     },
@@ -39496,8 +39495,7 @@
       "metadata_complete": false,
       "ingest_complete": false,
       "gaps": [
-        "evidence_fitness",
-        "raw_sha256"
+        "evidence_fitness"
       ],
       "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
     },
@@ -39743,17 +39741,6 @@
     {
       "page": "wiki/sources/welna2018-brown-rice-inorganic-arsenic.md",
       "cite_key": "welna2018-brown-rice-inorganic-arsenic",
-      "metadata_complete": false,
-      "ingest_complete": false,
-      "gaps": [
-        "evidence_fitness",
-        "raw_sha256"
-      ],
-      "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
-    },
-    {
-      "page": "wiki/sources/wen2022-mercury-water-removal-review.md",
-      "cite_key": "wen2022-mercury-water-removal-review",
       "metadata_complete": false,
       "ingest_complete": false,
       "gaps": [
