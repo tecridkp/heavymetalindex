@@ -3,6 +3,11 @@ title: Heavy Metal Index — Change Log
 noindex: true
 ---
 
+## [2026-11-08] ingest | HMI-FILL-0042: cannabis-topicals product fill
+
+Pages touched: [[products/cannabis-topicals]] (scaffold to stub; all evidence sections written), [[sources/bosco2026-cannabis-reclaimed-water-argentina]] (created).
+Notes: Deposit HMI-FILL-0042. Bosco et al. 2026 (Journal of Cannabis Research, DOI 10.1186/s42238-026-00433-9) evaluated outdoor Cannabis sativa L. cultivation in Patagonia, Argentina, using municipal reclaimed wastewater as sole irrigation. The study measured heavy metals by ICP-AES in dried flowers and medicinal oils for three registered cultivars (Conicet, Mariquita, Pachamama). Lead was detectable in dried flowers (cross-cultivar mean 0.88 mg/kg DW; exceeds California edible limit of 0.5 mg/kg and inhalable limit of 0.012 mg/kg). Total arsenic, cadmium, and nickel were all below the analytical LOQ of 0.20 mg/kg in all flower samples. In medicinal oils, only copper (mean 0.54 mg/L) and zinc (mean 1.80 mg/L) were detected; all panel-metal analytes were below the water-sample LOQ of 0.002 mg/L. Source is B-tier irrigation-context and plant-product data, not a retail market survey. The inconsistency between Table 5 lead values and the narrative mean is documented in the source page. No finished-topical formulation data exist for this row; the contamination_profile stays pending pending topical-specific occurrence studies. Direction: toward the literature.
+
 ## [2026-11-07] ingest | HMI-FILL-0054: cultivated-mushrooms product fill
 
 Pages touched: [[products/cultivated-mushrooms]] (two measurement paragraphs and two source-legend rows added), [[sources/domagalska2026-poland-dried-mushrooms-toxic-elements]] (raw_path updated), [[sources/qin2024-shaanxi-edible-mushrooms-metals]] (raw_path updated).
