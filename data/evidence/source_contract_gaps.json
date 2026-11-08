@@ -39668,8 +39668,7 @@
       "metadata_complete": false,
       "ingest_complete": false,
       "gaps": [
-        "evidence_fitness",
-        "raw_sha256"
+        "evidence_fitness"
       ],
       "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
     },
@@ -40023,14 +40022,23 @@
       "metadata_complete": false,
       "ingest_complete": false,
       "gaps": [
-        "evidence_fitness",
-        "raw_sha256"
+        "evidence_fitness"
       ],
       "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
     },
     {
       "page": "wiki/sources/wu2024-heavy-metals-cereals-vegetables-legumes-jiaozuo.md",
       "cite_key": "wu2024-heavy-metals-cereals-vegetables-legumes-jiaozuo",
+      "metadata_complete": false,
+      "ingest_complete": false,
+      "gaps": [
+        "evidence_fitness"
+      ],
+      "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
+    },
+    {
+      "page": "wiki/sources/wu2025-antimony-copper-gut-microbiota.md",
+      "cite_key": "wu2025-antimony-copper-gut-microbiota",
       "metadata_complete": false,
       "ingest_complete": false,
       "gaps": [
@@ -40421,17 +40429,6 @@
     {
       "page": "wiki/sources/yang2023-nickel-gut-microbiome-uric-acid.md",
       "cite_key": "yang2023-nickel-gut-microbiome-uric-acid",
-      "metadata_complete": false,
-      "ingest_complete": false,
-      "gaps": [
-        "evidence_fitness",
-        "raw_sha256"
-      ],
-      "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
-    },
-    {
-      "page": "wiki/sources/yang2024-libs-cd-panax-notoginseng.md",
-      "cite_key": "yang2024-libs-cd-panax-notoginseng",
       "metadata_complete": false,
       "ingest_complete": false,
       "gaps": [
@@ -41562,17 +41559,6 @@
       "ingest_complete": false,
       "gaps": [
         "evidence_fitness"
-      ],
-      "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
-    },
-    {
-      "page": "wiki/sources/zhu2024-toxic-essential-metals-gut-microbiota-review.md",
-      "cite_key": "zhu2024-toxic-essential-metals-gut-microbiota-review",
-      "metadata_complete": false,
-      "ingest_complete": false,
-      "gaps": [
-        "evidence_fitness",
-        "raw_sha256"
       ],
       "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
     },
