@@ -236,6 +236,7 @@ Lot testing against the applicable limit is the check that can be verified.
 
 <p class="hmi-mitigation-gap" data-mitigation-gap>No measured way to lower metals in this food is in the library yet.</p>
 
+Oñate et al. (2024) tested multicomponent Fe nanoparticles applied during fermentation of cocoa beans from Ecuador and reported cadmium removal of approximately 20% (CCN51) and approximately 75% (Fino de Aroma) compared to controls (Table 2). Evidence from cocoa beans (fermentation-stage nanoparticle treatment), not measured in chocolate nut candy.<sup class="cite">[[sources/burbanorosero2024-nanoparticles-cadmium-cocoa-soils-beans|4]]<span class="cite-card"><span class="cite-card-head"><span class="cite-card-authors">Oñate WE, Burbano-Rosero EM, Vaca-Oyola JA, et al. &middot; 2024</span><a class="cite-card-title" href="../sources/burbanorosero2024-nanoparticles-cadmium-cocoa-soils-beans">Nanoparticles for treatment of cadmium-contaminated cocoa-growing soils and beans: Performance on metal immobilization and removal</a></span><span class="cite-card-body"><span class="cite-card-journal">Heliyon</span><a class="cite-card-review" href="../sources/burbanorosero2024-nanoparticles-cadmium-cocoa-soils-beans">Read source &rarr;</a></span></span></sup>
 
 
 <a id="trade-offs-and-failure-modes"></a>
@@ -331,6 +332,7 @@ Works cited on this page, in citation-number order. See [Sources](#sources) for 
 1. [[sources/who-gemsfood-heavy-metal-contaminants|GEMS/Food Contaminants database heavy-metal exports]]<span class="hmi-ref-meta">World Health Organization · GEMS/Food Contamination Monitoring and Assessment Programme · 2026 · [extranet.who.int](https://extranet.who.int/gemsfood/?DisplayFormat=1)</span><span class="hmi-ref-tag">Dataset</span>
 2. [[sources/fda2022-tds-elements-fy2018-fy2020|FY2018-FY2020 TDS Elements Analytical Results]]<span class="hmi-ref-meta">U.S. Food and Drug Administration · FDA Total Diet Study · 2022 · [www.fda.gov](https://www.fda.gov/food/fda-total-diet-study-tds/fda-total-diet-study-tds-results)</span><span class="hmi-ref-tag">Dataset</span>
 3. [[sources/spungen2024-fda-tds-infant-lead-cadmium|Infants' and young children's dietary exposures to lead and cadmium: FDA total diet study 2018-2020]]<span class="hmi-ref-meta">Spungen JH and et al. · Food Additives & Contaminants: Part A · 2024 · [doi.org/10.1080/19440049.2024.2396910](https://doi.org/10.1080/19440049.2024.2396910)</span><span class="hmi-ref-tag">Peer-reviewed</span>
+4. [[sources/burbanorosero2024-nanoparticles-cadmium-cocoa-soils-beans|Nanoparticles for treatment of cadmium-contaminated cocoa-growing soils and beans]]<span class="hmi-ref-meta">Oñate WE, Burbano-Rosero EM, Vaca-Oyola JA, et al. · Heliyon · 2024 · [doi.org/10.1016/j.heliyon.2024.e40519](https://doi.org/10.1016/j.heliyon.2024.e40519)</span><span class="hmi-ref-tag">Peer-reviewed</span>
 <!-- END: hmi-page-references -->
 
 <!-- BEGIN: hmi-source-legend -->
