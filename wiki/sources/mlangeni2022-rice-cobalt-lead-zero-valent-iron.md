@@ -80,7 +80,7 @@ This study is relevant as upstream mitigation context for rice metal contaminati
 - The study focused on cobalt and lead, which are less commonly studied than arsenic and cadmium in rice systems.
 - Fe0 sourced from Beijing North Yongbang Science and Technology, China (average diameter 3.9 +/- 1.01 mm).
 
-## Wiki pages updated on ingest
+## Related evidence
 
 - [[ingredients/rice]]
 - [[metals/lead]]

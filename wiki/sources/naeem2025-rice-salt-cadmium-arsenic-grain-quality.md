@@ -88,7 +88,7 @@ This study is relevant as context for understanding the downstream grain quality
 - Experiments conducted at NARC and COMSATS University Islamabad, Pakistan.
 - No grain metal concentration data reported; the study measures grain quality endpoints only.
 
-## Wiki pages updated on ingest
+## Related evidence
 
 - [[ingredients/rice]]
 - [[metals/cadmium]]

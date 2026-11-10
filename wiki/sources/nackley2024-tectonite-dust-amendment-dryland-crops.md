@@ -67,6 +67,6 @@ CRM/Recovery: not applicable.
 
 Open access (CC BY 4.0). MDPI journal (Plants). Deposit: HMI-MIT-rice (context paper).
 
-## Wiki pages updated on ingest
+## Related evidence
 
 - [[ingredients/rice]] (context only: mineral amendment screening principle)

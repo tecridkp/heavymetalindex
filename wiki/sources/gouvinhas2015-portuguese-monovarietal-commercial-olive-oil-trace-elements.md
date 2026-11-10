@@ -104,6 +104,6 @@ Calibration with aqueous mixed standards in HNO3 (1.0 M), five dilutions plus bl
 
 Free-to-read on J-STAGE; no licence stated in Unpaywall or Crossref. Deposit: hmi-evidence-deposits commit 9dc97cf. Units throughout are micrograms per gram.
 
-## Wiki pages updated on ingest
+## Related evidence
 
 - [[ingredients/olive-oil]] (Section 1: processing)

@@ -88,7 +88,7 @@ This study is relevant as upstream mitigation context for arsenic in rice. The l
 - Soil collected from paddy field in Saharanpur district, India.
 - Hemp stalk sourced from M/S Gohemp Agroventures Pvt. Ltd., Roorkee, India; plant identified as Cannabis Sativa L. with herbarium voucher.
 
-## Wiki pages updated on ingest
+## Related evidence
 
 - [[ingredients/rice]]
 - [[metals/arsenic]]

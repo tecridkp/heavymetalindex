@@ -73,6 +73,6 @@ CRM/Recovery: not reported in abstract.
 
 Open access (CC BY 4.0). MDPI journal (Toxics). Deposit: HMI-MIT-rice.
 
-## Wiki pages updated on ingest
+## Related evidence
 
 - [[ingredients/rice]]

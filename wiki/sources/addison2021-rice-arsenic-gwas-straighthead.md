@@ -89,7 +89,7 @@ This study is relevant as context for understanding the genetic architecture of 
 - The Rice Minicore Collection is a public USDA-ARS resource.
 - Grain-As measured from Beaumont TX harvests only (2 replications, 2 years).
 
-## Wiki pages updated on ingest
+## Related evidence
 
 - [[ingredients/rice]]
 - [[metals/arsenic]]

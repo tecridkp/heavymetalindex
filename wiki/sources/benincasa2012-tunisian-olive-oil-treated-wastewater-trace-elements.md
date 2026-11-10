@@ -109,6 +109,6 @@ The determination of metal concentrations in edible oils and fats is a challenge
 
 Open access (CC BY). Hindawi journal (The Scientific World Journal). No retraction or update notice found in Crossref (checked 2026-11-10). Deposit: hmi-evidence-deposits commit 9dc97cf. Table 4 values are printed with decimal commas (European convention); this source page transcribes them with decimal points.
 
-## Wiki pages updated on ingest
+## Related evidence
 
 - [[ingredients/olive-oil]] (Section 2: mitigation and inputs)

@@ -81,7 +81,7 @@ This review is relevant as broad background context for the wiki's coverage of s
 - Generative AI (ChatGPT-5.3) used for conceptual figure preparation only; scientific content verified by authors.
 - Rice is mentioned repeatedly as a key crop affected by arsenic contamination in paddy soils, but the review is not rice-specific.
 
-## Wiki pages updated on ingest
+## Related evidence
 
 - [[ingredients/rice]]
 - [[metals/arsenic]]
