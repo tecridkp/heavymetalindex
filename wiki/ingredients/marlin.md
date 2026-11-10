@@ -219,6 +219,8 @@ Among GEMS/Food reporting regions, marlin, as sold had the lowest total mercury 
 
 No processing study for metals in this food is in the library yet.
 
+Makroum et al. (2026) measured arsenic, mercury, lead, and cadmium in three Mediterranean marine fish species (thinlip grey mullet, sardines, sand smelt) from the Damietta Coast, Egypt, and found that frying and grilling significantly reduced metal concentrations in cooked muscle compared to raw (Table 3). The study notes that risk assessments based on raw fish may overstate exposure for consumers of cooked fish. Evidence from marine fish muscle (cooking effects on arsenic, mercury, lead, and cadmium), not measured in marlin.<sup class="cite">[[sources/makroum2026-marine-fish-damietta-cooking-effects|7]]<span class="cite-card"><span class="cite-card-head"><span class="cite-card-authors">Makroum AH, Zakaria AI, Elshebrawy HA, Sallam KI &middot; 2026</span><a class="cite-card-title" href="../sources/makroum2026-marine-fish-damietta-cooking-effects">Health hazard assessment and cooking effects on toxic metals in marine fish from the mediterranean sea at the Damietta Coast, Egypt</a></span><span class="cite-card-body"><span class="cite-card-journal">Scientific Reports</span><a class="cite-card-review" href="../sources/makroum2026-marine-fish-damietta-cooking-effects">Read source &rarr;</a></span></span></sup>
+
 
 
 <a id="mitigation-options"></a>
@@ -343,6 +345,7 @@ Works cited on this page, in citation-number order. See [Sources](#sources) for 
 4. [[sources/cot2004-mercury-fish-shellfish|Updated COT statement on a survey of mercury in fish and shellfish]]<span class="hmi-ref-meta">Committee on Toxicity of Chemicals in Food and Consumer Products and the Environment · Advice on fish consumption, Annex 3 · 2004</span><span class="hmi-ref-tag">Government</span>
 5. [[sources/ralston2014-selenium-hbv-methylmercury-seafood|Selenium Health Benefit Values: Updated Criteria for Mercury Risk Assessments]]<span class="hmi-ref-meta">Ralston NVC, Ralston CR, and Raymond LJ · Archives of Environmental Contamination and Toxicology · 2014 · [doi.org/10.1007/s12011-015-0516-z](https://doi.org/10.1007/s12011-015-0516-z)</span><span class="hmi-ref-tag">Peer-reviewed</span>
 6. [[sources/bhoyroo2015-scombrids-heavy-metals-mauritius|Detection of heavy metals bio-accumulation in scombrids for the determination of possible health hazard]]<span class="hmi-ref-meta">Bhoyroo V, Soobratty N, and Lalljee B · African Journal of Food Science and Technology 6(4):098-107 · 2015 · [doi.org/10.14303/ajfst.2015.041](https://doi.org/10.14303/ajfst.2015.041)</span><span class="hmi-ref-tag">Peer-reviewed</span>
+7. [[sources/makroum2026-marine-fish-damietta-cooking-effects|Health hazard assessment and cooking effects on toxic metals in marine fish from the mediterranean sea at the Damietta Coast, Egypt]]<span class="hmi-ref-meta">Makroum AH, Zakaria AI, Elshebrawy HA, Sallam KI · Scientific Reports · 2026 · [doi.org/10.1038/s41598-025-33257-3](https://doi.org/10.1038/s41598-025-33257-3)</span><span class="hmi-ref-tag">Peer-reviewed</span>
 <!-- END: hmi-page-references -->
 
 <!-- BEGIN: hmi-source-legend -->

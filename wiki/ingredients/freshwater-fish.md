@@ -235,6 +235,8 @@ Processed or prepared forms were compared only with unprocessed freshwater Fish 
 
 Forms differ in water content, so a per-kilogram difference is not by itself a measured removal or gain of metal.
 
+Makroum et al. (2026) measured arsenic, mercury, lead, and cadmium in three Mediterranean marine fish species (thinlip grey mullet, sardines, sand smelt) from the Damietta Coast, Egypt, and found that frying and grilling significantly reduced metal concentrations in cooked muscle compared to raw (Table 3). The study notes that risk assessments based on raw fish may overstate exposure for consumers of cooked fish. Evidence from marine fish muscle (cooking effects on arsenic, mercury, lead, and cadmium), not measured in freshwater fish.<sup class="cite">[[sources/makroum2026-marine-fish-damietta-cooking-effects|29]]<span class="cite-card"><span class="cite-card-head"><span class="cite-card-authors">Makroum AH, Zakaria AI, Elshebrawy HA, Sallam KI &middot; 2026</span><a class="cite-card-title" href="../sources/makroum2026-marine-fish-damietta-cooking-effects">Health hazard assessment and cooking effects on toxic metals in marine fish from the mediterranean sea at the Damietta Coast, Egypt</a></span><span class="cite-card-body"><span class="cite-card-journal">Scientific Reports</span><a class="cite-card-review" href="../sources/makroum2026-marine-fish-damietta-cooking-effects">Read source &rarr;</a></span></span></sup>
+
 
 
 <a id="mitigation-options"></a>
@@ -409,6 +411,7 @@ Works cited on this page, in citation-number order. See [Sources](#sources) for 
 26. [[sources/cfs2012-hktds-inorganic-arsenic|The First Hong Kong Total Diet Study: Inorganic Arsenic]]<span class="hmi-ref-meta">Centre for Food Safety FEHD HKSAR · Centre for Food Safety, Food and Environmental Hygiene Department, Government of the Hong Kong Special Administrative Region · 2012 · [www.cfs.gov.hk](https://www.cfs.gov.hk/english/programme/programme_rdss/programme_rdss_tds_report.html)</span><span class="hmi-ref-tag">Government</span>
 27. [[sources/efsa2014-dietary-exposure-iAs|Dietary exposure to inorganic arsenic in the European population]]<span class="hmi-ref-meta">European Food Safety Authority (EFSA) · EFSA Journal 2014;12(3):3597 · 2014 · [doi.org/10.2903/j.efsa.2014.3597](https://doi.org/10.2903/j.efsa.2014.3597)</span><span class="hmi-ref-tag">Government</span>
 28. [[sources/authors2019-total-arsenic-and-arsenic-species-determination-in|Total Arsenic and Arsenic Species Determination in]]<span class="hmi-ref-meta">Unknown authors · Peer-reviewed article · 2019 · [doi.org/10.3390/molecules24030607](https://doi.org/10.3390/molecules24030607)</span><span class="hmi-ref-tag">Peer-reviewed</span>
+29. [[sources/makroum2026-marine-fish-damietta-cooking-effects|Health hazard assessment and cooking effects on toxic metals in marine fish from the mediterranean sea at the Damietta Coast, Egypt]]<span class="hmi-ref-meta">Makroum AH, Zakaria AI, Elshebrawy HA, Sallam KI · Scientific Reports · 2026 · [doi.org/10.1038/s41598-025-33257-3](https://doi.org/10.1038/s41598-025-33257-3)</span><span class="hmi-ref-tag">Peer-reviewed</span>
 <!-- END: hmi-page-references -->
 
 <!-- BEGIN: hmi-source-legend -->
