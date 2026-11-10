@@ -139,7 +139,7 @@ used_in_products:
   - plant-milks-rice-based
 audience: ["regulator", "educator", "consumer", "app"]
 literature_scope: cited
-sources: 9
+sources: 10
 wiki_doi: null
 updated: 2026-11-04
 last_full_resynthesis: 2026-11-04
@@ -226,6 +226,10 @@ Three of the deposit papers used arsenic speciation by LC-ICP-MS or AEC-ICP-MS/M
 
 Certified reference material (CRM) use: D'Amato et al. 2026 reported CRM validation and recovery data. Da Rosa et al. 2019 reported CRM and recovery. For Ruzik and Jakubowska 2022, Marques et al. 2022, and Good et al. 2026, CRM and recovery data are not reported in the source text available to this deposit.
 
+## Mitigation options
+
+Karimi and Goli (2021) found that simultaneous soaking and cooking of rice grain with potassium tartrate (200 ppm) reduced lead by 99.43% and cadmium by 95.13% compared to untreated controls in a laboratory experiment with six Iranian market rice varieties (Table 3). Potassium citrate at the same concentration produced comparable reductions (lead 98.96%, cadmium 92.77%). Sensory evaluation showed no significant difference between treated and untreated rice. Evidence from rice grain (soaking and cooking with chelating agents), not measured in rice milk.<sup class="cite">[[sources/goli2021-the-effect-of-chelating-agents-including-potassium-tartrate|10]]<span class="cite-card"><span class="cite-card-head"><span class="cite-card-authors">Karimi Z and Goli M &middot; 2021</span><a class="cite-card-title" href="../sources/goli2021-the-effect-of-chelating-agents-including-potassium-tartrate">The effect of chelating agents including potassium tartrate and citrate on the maximum reduction of lead and cadmium during soaking and cooking from some different varieties of rice available in Iran</a></span><span class="cite-card-body"><span class="cite-card-journal">Food Science &amp; Nutrition</span><a class="cite-card-review" href="../sources/goli2021-the-effect-of-chelating-agents-including-potassium-tartrate">Read source &rarr;</a></span></span></sup>
+
 ## What remains uncertain
 
 Measurements for nickel, aluminum, tin, and methylmercury in rice drink have not been identified in the deposit literature. The dataset for lead and cadmium is limited to two studies with small sample sets. Total chromium is measured but Cr(VI) speciation is not available. No data on rice drink manufactured from Thai, Indian, or other Asian-origin rice cultivars were identified in the deposit literature; the Brazilian and Italian surveys use European or South American market rice. Brown-versus-polished comparisons rest on a single Brazilian study with four samples; the effect size is consistent with grain-level data but has not been confirmed in a larger rice drink survey.
@@ -305,6 +309,7 @@ Works cited in this page's text, in first-appearance order. See [Sources](#sourc
 7. [[sources/zhao2024-toxic-metals-metalloids-food-review|Toxic Metals and Metalloids in Food: Current Status, Health Risks, and Mitigation Strategies]]<span class="hmi-ref-meta">Zhao D, Wang P, Zhao FJ · Current Environmental Health Reports · 2024 · [doi.org/10.1007/s40572-024-00462-7](https://doi.org/10.1007/s40572-024-00462-7)</span><span class="hmi-ref-tag">Peer-reviewed</span>
 8. [[sources/efsa2024-organoarsenic-species|Risk assessment of small organoarsenic species in food]]<span class="hmi-ref-meta">EFSA CONTAM Panel · EFSA Journal · 2024 · [doi.org/10.2903/j.efsa.2024.8844](https://doi.org/10.2903/j.efsa.2024.8844)</span><span class="hmi-ref-tag">Regulatory body</span>
 9. [[sources/khan2022-arsenic-dietary-intake-middle-east|Arsenic Exposure through Dietary Intake and Associated Health Hazards in the Middle East]]<span class="hmi-ref-meta">Khan MI, Ahmad MF, Ahmad I, Ashfaq F, Wahab S, Alsayegh AA, Kumar S, Hakeem KR · Nutrients · 2022 · [doi.org/10.3390/nu14102136](https://doi.org/10.3390/nu14102136)</span><span class="hmi-ref-tag">Peer-reviewed</span>
+10. [[sources/goli2021-the-effect-of-chelating-agents-including-potassium-tartrate|The effect of chelating agents including potassium tartrate and citrate on the maximum reduction of lead and cadmium during soaking and cooking from some different varieties of rice available in Iran]]<span class="hmi-ref-meta">Karimi Z and Goli M · Food Science & Nutrition · 2021 · [doi.org/10.1002/fsn3.2473](https://doi.org/10.1002/fsn3.2473)</span><span class="hmi-ref-tag">Peer-reviewed</span>
 <!-- END: hmi-page-references -->
 
 <!-- BEGIN: hmi-source-legend -->
@@ -323,6 +328,7 @@ Works cited in this page's text, in first-appearance order. See [Sources](#sourc
 | 7 | [[sources/zhao2024-toxic-metals-metalloids-food-review\|Zhao et al. 2024]]. *Toxic Metals and Metalloids in Food: Current Status, Health Risks, and Mitigation Strategies*, Current Environmental Health Reports | 2024 | Peer-reviewed | Rice grain arsenic review context; iAs pathway context; not a rice drink measurement |
 | 8 | [[sources/efsa2024-organoarsenic-species\|EFSA CONTAM Panel 2024]]. *Risk assessment of small organoarsenic species in food*, EFSA Journal | 2024 | Regulatory body | DMA occurrence data for rice (Table 9); dietary exposure assessment for DMA in rice consumers; MOE analysis for toddlers and children |
 | 9 | [[sources/khan2022-arsenic-dietary-intake-middle-east\|Khan et al. 2022]]. *Arsenic Exposure through Dietary Intake and Associated Health Hazards in the Middle East*, Nutrients | 2022 | Peer-reviewed | Rice grain arsenic levels across countries; regulatory limits; Middle East dietary context; not a rice drink measurement |
+| 10 | [[sources/goli2021-the-effect-of-chelating-agents-including-potassium-tartrate\|Karimi and Goli 2021]]. *The effect of chelating agents including potassium tartrate and citrate on the maximum reduction of lead and cadmium during soaking and cooking from some different varieties of rice available in Iran*, Food Science & Nutrition | 2021 | Peer-reviewed | Parent-matrix evidence: Pb, Cd reduction by chelating agents during soaking and cooking of rice grain (not measured in rice milk) |
 <!-- END: hmi-source-legend -->
 
 ## Page history

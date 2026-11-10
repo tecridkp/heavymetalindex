@@ -1,125 +1,110 @@
 ---
 type: source
-raw_handle: RPMEHG_10-1002-fsn3-2473
+raw_handle: HMIMIT_PM_10-1002-fsn3-2473
 cite_key: goli2021-the-effect-of-chelating-agents-including-potassium-tartrate
-title: "The effect of chelating agents including potassium tartrate and"
-authors: ["cooking from some different varieties of rice available in Iran Zahra karimi | Mohammad Goli", "Department of Food Science", "Technology", "Isfahan (Khorasgan) Branch"]
+title: "The effect of chelating agents including potassium tartrate and citrate on the maximum reduction of lead and cadmium during soaking and cooking from some different varieties of rice available in Iran"
+authors: ["Zahra Karimi", "Mohammad Goli"]
 year: 2021
-publication: "Peer-reviewed article"
+publication: "Food Science & Nutrition"
 doi: 10.1002/fsn3.2473
 source_type: peer-reviewed
-evidence_tier: B
-license: "PDF-local extraction; verify publisher license before reuse"
+evidence_tier: A
+evidence_fitness: EF-2
+public_evidence_label: Reconstructable dataset
+license: "CC BY 4.0"
 access_url: "https://doi.org/10.1002/fsn3.2473"
-raw_path: "/Volumes/HMI-Library/research-pulls/ingredient-sweep/Complete & balanced dry kibble/Complete & balanced dry kibble variety heavy metals/10-1002-fsn3-2473.pdf"
+raw_path: "deposits/deposits/HMI-MIT-PM-rice/10.1002_fsn3.2473.pdf"
 raw_sha256: "b2e763205f04fe783514bba0587c05909f4c500c22e7d12ca440b9c7b609e563"
-metals: [tHg, Cd, Pb, tAs, Ni, Cr]
-ingredients: []
-products: ["[[products/fish-marine-predatory]]", "[[products/fish-marine-non-predatory]]", "[[products/cooking-oils-other]]"]
-matrices: [fish-marine-predatory, fish-marine-non-predatory, cooking-oils-other]
-jurisdictions: [US]
-sample_n: null
-sample_population: "Not mechanically resolved from the PDF; see Key numbers for source-reported sample descriptors."
-updated: 2026-08-03
+metals: [Pb, Cd]
+ingredients: ["[[ingredients/rice]]"]
+products: [rice]
+matrices: [rice-grain]
+jurisdictions: [IR]
+sample_n: 60
+sample_population: "Six varieties of rice available in Iran: three imported (codes I, T, U) and three exported (codes A, P, S); 10 samples per variety. Purchased from the local market in Isfahan, Iran."
+wiki_doi: null
+review_state: machine_extracted
+near_duplicates: []
+sampling_locations: [Isfahan, Iran]
+sampling_year_range: null
+access_date: 2026-11-10
+updated: 2026-11-10
 ---
 
-# Goli et al. 2021 - The effect of chelating agents including potassium tartrate and
+# Karimi and Goli 2021: Chelating agents reduce lead and cadmium during soaking and cooking of rice
 
 ## Overview
 
-This source page is a mechanical bulk-ingest record for a PDF in the research-pulls corpus. It preserves source-level identity, routeable product/analyte scope, and exact extracted numeric lines for later human or fresh-context audit. It does not derive HMTc thresholds, percentiles, or brand-by-brand comparisons.
+This study measured lead and cadmium concentrations in six varieties of Iranian market rice (three imported, three exported) and tested the effect of chelating agents (potassium tartrate and potassium citrate at 200 ppm) applied during soaking (3 hours), cooking (15 minutes), or simultaneous soaking and cooking on residual lead and cadmium in the cooked grain. Each chemical experiment was performed in ten replications.
+
+Simultaneous soaking and cooking with chelating agents produced the largest reductions: lead removal of 99.43% (potassium tartrate) and 98.96% (potassium citrate), and cadmium removal of 95.13% (potassium tartrate) and 92.77% (potassium citrate), compared to the untreated blank. Sensory evaluation (five-point scale, taste, aftertaste, texture, color) showed no statistically significant difference between treated and untreated rice at 200 ppm.
+
+This is a laboratory cooking study measuring metal reduction in rice grain. It provides context for cooking-based mitigation pathways rather than finished-food occurrence data.
 
 ## Key numbers
 
-The worker extracted the full PDF text with layout preservation twice and compared extraction hashes before commit. The following lines are copied from numeric/table-bearing regions of the PDF and retain the source units and wording where legible:
+All concentrations are reported in the paper's units: µg/kg dried rice (equivalent to ppb), means ± SE, n = 10 per treatment unless otherwise noted.
 
-- compared to control 99.43% with potassium tartrate and 98.96% with potassium cit-
-- rate) and cadmium (reduction rate compared to control 95.13% with potassium tar-
-- trate and 92.77% with potassium citrate). Potassium tartrate outperforms potassium
-- citrate in terms of cadmium reduction. Up to 200 ppm applicable chelating agents,
-- ments. In general, rice cookers are advised to use levels up to 200 ppm of citrate or
-- 99%–­99.4% and cadmium 92.8%–­95.1%.
-- Asian countries, where it provides approximately 70% of daily cal- trate, dipotassium tartrate, and argol. It is tartaric acid's potassium
-- and life-­threatening poisoning (Shuklasr, 2005). Heavy metal con- and is odorless. It has a potassium content of 38.28% by mass. It
-- issues that humans are currently dealing with (Chaney et al., 2004). from vegetable oil and their meal. Potassium tartrate and potas-
-- vegetables (Sharma et al., 2007), and rice (Naseri et al., 2014). The Three types of imported rice included codes I, T, U imported from
-- tion of heavy metals (cadmium, lead, chromium, nickel, and cobalt) concentrations of 50 to 5,000 ppm (standard permeable limit of
-- Cr being the most common. The effect of cooking on the bioavail- this study, the best concentration preferred was 200 ppm because
-- ability of cadmium and arsenic in rice was investigated by Zhuang concentrations above 200 ppm of these chelating agents not only in-
-- in 200 ml of 200 ppm aqueous potassium citrate or tartrate solution technology students assessed the samples for taste, aftertaste, tex-
-- 200 ppm aqueous potassium citrate or tartrate solution and 30-­min texture, and color. For each sensory property, the value score ranged
-- cording to the Table 1 (Hashemi garmdareh and Goli, 2020; Hashemi Nazari & Goli, 2017; Zonoubi & Goli, 2021).
-- HNO3 (Merck, Germany): 3 ml HCl (Merck, Germany)) were deter- 5% level of confidence in mean values. Microsoft Excel 2010 was
-- and the corresponding standard curve was drawn. The rate of recov- Table 2 shows the lead content of three types of imported rice and
-- ery of Cd and Pb was greater than 95% (Chang et al., 2016; Ochoa three types of exported rice. There was a statistically significant
-- TA B L E 1 Treatments used in this study and 113 ppb, were confirmed to be around in imported T and I rice,
-- were confirmed to be around 2,390 and 133 ppb, in samples A and P,
-- the presence of chelating agents WHO regulations set the lead limit for rice at 150 ppb (Food and
-- presence of potassium tartrate (200 ppm)
-- citrate (200 ppm) In terms of lead, several experiments have shown that soil and plant
-- presence of potassium citrate (200 ppm) dustrial plants. While there have been evidence of exposure to lead
-- TA B L E 2 Comparison of lead and cadmium content (ppb) in dried crude rice and them removal-­percent in dried cooked-­rinsing
-- Note: Means ± SE (n = 10) with different letters in each column indicate significant difference (p < .05). WHO regulations set the lead and cadmium
-- limit for rice at 150 and 60 ppb, respectively.
-- Note: Means ± SE (n = 10) with different letters in each column indicate significant difference
-- (p < .05). WHO regulations set the lead and cadmium limit for rice at 150 and 60 ppb, respectively.
-- confirmed to be around 177.7 and 38.7 ppb, in samples A and P,
-- respectively. Both exported and imported samples had a cadmium As seen in Table 3, there is a statistically significant difference be-
-- nificant. The cadmium limit for rice is set at 60 ppb by WHO regu- with raw rice reporting the largest level of lead. This value reached
-- lations (Food and Agricultural Organisation (FAO), 2004). Arsenic 2,877.72 ppb when rice was soaked and cooked without chelating
-- China ranged from 149 to 189 ppb, with cadmium concentrations in the cooking process with chelating agents than in the soaking stage
-- 18% of the samples exceeding the normal. Though there has been with chelating agents (p < .05). Since potassium tartrate and citrate
-- Note: Means ± SE (n = 40) with different letters in each column indicate significant difference (p < .05).
-- salts can increase the extraction of lead from plant sources due to et al. (2007) recorded a cadmium reduction of about 10%–­15%. In
-- by previous studies and observations in this study. According to the 1:2) reduced cadmium by 10% (Zhuang et al., 2016). Tartaric acid,
-- Table 3 shows that there is a statistically significant difference be-
-- cooked without chelating agents, the content reached 216.81 ppb, The most significant qualitative parameter is the product's sensory
-- which was still much higher than the standard amount. The use of assessment. Table 4 shows the results of sensory assessment of
+**Crude rice lead and cadmium (Table 2, p. 5115):**
 
-## Methods (brief)
+| Variety | Lead (µg/kg) | Cadmium (µg/kg) |
+|---------|-------------|-----------------|
+| Imported I | 112.92 ± 30.68 | 30.74 ± 5.67 |
+| Imported T | 1,895.60 ± 592.39 | 33.52 ± 6.06 |
+| Imported U | 538.80 ± 158.64 | 35.19 ± 5.82 |
+| Exported A | 2,390.40 ± 736.41 | 177.65 ± 51.23 |
+| Exported P | 133.04 ± 35.94 | 38.71 ± 7.39 |
+| Exported S | 240.60 ± 64.42 | 135.06 ± 37.72 |
 
-- Correspondence coupled plasma mass spectrometry (Agilent-­7700X ICP-­MS) was used to assess the
-- complete Cd and Pb content in rice samples acid-­digested (500 mg dry-­sample, 9 ml
-- large degree using such cooking techniques (Morekian et al., 2013). local market (Isfahan, Iran). For each type of rice, 10 samples of
-- The volume/weight ratio of soaking or/and cooking solution to rice The cooked-­rinsing rice samples were evaluated using a five-­point
-- in 200 ml of 200 ppm aqueous potassium citrate or tartrate solution technology students assessed the samples for taste, aftertaste, tex-
-- Acid digestion was used to determine the total Cd and Pb content in out. The SPSS software was used to interpret the results (version
-- rice samples. Total Cd and Pb concentrations (500 mg dry ash, 9 ml 22). Duncan's test was used to quantify important variations at the
-- INC). After that, the samples were centrifuged and filtered (cellulose Parsaei et al., 2018).
-- mass spectrometer (Agilent 7700X ICP-­MS). To validate the method 3 | R E S U LT S A N D D I S CU S S I O N
-- were confirmed to be around 2,390 and 133 ppb, in samples A and P,
-- 1 blank Crude sample respectively. Both exported and imported samples had a lead reduc-
-- blank sample Blank 3,339.49 ± 851.63a -­ 243.33 ± 54.26a -­
-- confirmed to be around 177.7 and 38.7 ppb, in samples A and P,
-- respectively. Both exported and imported samples had a cadmium As seen in Table 3, there is a statistically significant difference be-
-- reduction of 59.19–­72.06 percent, which was not statistically sig- tween the various treatments as compared to the control sample,
-- the amount of cadmium in 484 rice samples from various regions of as between S-­Cit and C-­Cit. There was a stronger reduction in lead in
-- 18% of the samples exceeding the normal. Though there has been with chelating agents (p < .05). Since potassium tartrate and citrate
-- TA B L E 4 Comparison of the treatment type on overall acceptance of cooked-­rinsing rice samples
+WHO limits cited by the authors: lead 150 ppb, cadmium 60 ppb for rice (p. 5115, Table 2 note).
+
+**Treatment effects on lead and cadmium removal (Table 3, p. 5116; pooled across all 6 varieties, n = 40):**
+
+| Treatment | Lead residual (µg/kg) | Lead removal (%) | Cadmium residual (µg/kg) | Cadmium removal (%) |
+|-----------|----------------------|-------------------|-------------------------|---------------------|
+| Blank (crude) | 3,339.49 ± 851.63 | -- | 243.33 ± 54.26 | -- |
+| SC-blank (soak+cook, no chelator) | 2,877.72 ± 734.14 | 13.60 ± 1.07 | 216.81 ± 48.90 | 12.15 ± 1.23 |
+| S-Tar (soak, tartrate) | 242.4 ± 55.34 | 90.36 ± 0.72 | 27.78 ± 3.48 | 81.92 ± 2.01 |
+| C-Tar (cook, tartrate) | 141.63 ± 34.45 | 94.58 ± 0.40 | 29.99 ± 2.84 | 79.27 ± 3.09 |
+| SC-Tar (soak+cook, tartrate) | 12.79 ± 3.22 | 99.43 ± 0.15 | 7.51 ± 1.20 | 95.13 ± 1.12 |
+| S-Cit (soak, citrate) | 287.17 ± 61.3 | 87.83 ± 1.02 | 31.26 ± 3.34 | 78.43 ± 2.52 |
+| C-Cit (cook, citrate) | 161.05 ± 37.85 | 92.94 ± 0.69 | 34.3 ± 3.81 | 77.61 ± 3.36 |
+| SC-Cit (soak+cook, citrate) | 19.55 ± 4.11 | 98.96 ± 0.19 | 10.18 ± 1.43 | 92.77 ± 1.66 |
+
+Cooking alone with chelating agents was more effective than soaking alone for lead reduction. For cadmium, soaking and cooking produced similar individual-step removal rates.
+
+**Crude rice without chelating agents (Table 2, p. 5115):** Lead removal by plain washing and cooking (no chelating agent) ranged from 70.33% to 74.17% across varieties; cadmium removal ranged from 59.19% to 72.06%.
+
+**Sensory evaluation (Table 4, p. 5116):** All treatments scored 4.00 to 4.45 on a five-point scale across six varieties. No statistically significant differences between treated and untreated rice (p > 0.05).
+
+## Evidence fitness
+
+EF-2 (reconstructable dataset). Table 3 provides treatment-level data for lead and cadmium residual concentrations and removal percentages with means and standard errors (n = 40 per treatment). Table 2 provides variety-level crude rice data (n = 10 per variety). The study is a controlled laboratory cooking experiment measuring the effect of chelating agents on lead and cadmium in rice grain. It does not measure finished retail products.
+
+## Methods
+
+**Sample preparation:** Six varieties of market rice from Isfahan, Iran (three imported, three exported), 10 samples per variety. Rice soaked for 3 hours and/or cooked for 15 minutes in 200 mL of 200 ppm aqueous potassium citrate or potassium tartrate solution. Volume/weight ratio of soaking or cooking solution to rice was 1:2. Cooked rice was rinsed and dried.
+
+**Instrument:** ICP-MS (Agilent 7700X). Acid digestion: 500 mg dry sample, 9 mL HNO3, 3 mL HCl.
+
+**CRM/Recovery:** Recovery of cadmium and lead was greater than 95% (p. 5114).
+
+**LOD/LOQ:** Not separately reported as a table.
+
+**Precision:** Means ± SE reported for n = 10 (per variety) or n = 40 (pooled across varieties per treatment). Duncan's test for significance at p < 0.05.
+
+**Limitations:** All varieties were purchased from the Isfahan market; variety origin labels are given as code letters without further traceability. The chelating agent concentration (200 ppm) was selected because higher concentrations affected sensory quality. The study does not report arsenic. The "blank" in Table 3 (3,339.49 µg/kg lead) is very high relative to WHO limits and to the variety-level values in Table 2, suggesting pooling across a skewed variety distribution. The study measures dried cooked rice, not as-consumed wet basis.
 
 ## Implications
 
-This page makes the source discoverable for category-level evidence routing. Values remain source-native and should be used only with the stated matrix, species, basis, geography, and censoring context from the paper. The page does not convert total mercury to methylmercury or use total arsenic as inorganic arsenic.
+This study provides evidence that chelating agents (potassium tartrate and potassium citrate at 200 ppm) applied during simultaneous soaking and cooking can reduce lead by 98.96% to 99.43% and cadmium by 92.77% to 95.13% in rice grain under laboratory conditions. Cooking with chelating agents was more effective for lead removal than soaking alone. The reductions were measured in rice grain, not in manufactured rice products.
+
+## Provenance notes
+
+Open access under CC BY 4.0 (Wiley). Published in Food Science & Nutrition, 2021, 9:5112-5118. Deposited in HMI-MIT-PM-rice unit. SHA256 verified against SHA256SUMS.
 
 ## Related evidence
 
-- [[products/fish-marine-predatory]]
-- [[products/fish-marine-non-predatory]]
-- [[products/cooking-oils-other]]
-- [[metals/mercury]]
-- [[metals/cadmium]]
+- [[ingredients/rice]]
 - [[metals/lead]]
-- [[metals/arsenic]]
-- [[metals/nickel]]
-- [[metals/chromium]]
-
-<!-- BEGIN: hmi-page-history -->
-## Update history
-
-The five most recent substantive edits to this page, classified major (evidence or structure moved), correction (a published value or statement was wrong and has been fixed), or minor (narrative rewritten without changing the underlying evidence). Each description is derived from what the edit did to this page; the linked commit is the authoritative record, routine regeneration passes are excluded, and the full version history lives in [git](https://github.com/paleofoundation/heavymetalindex).
-
-| Commit | Date | Change | Description |
-| --- | --- | --- | --- |
-| [b01ec52c31](https://github.com/paleofoundation/heavymetalindex/commit/b01ec52c31) | 2026-08-04 | major | 2 sections added |
-| [39e962871a](https://github.com/paleofoundation/heavymetalindex/commit/39e962871a) | 2026-08-03 | major | 5 sections added; narrative text revised |
-<!-- END: hmi-page-history -->
+- [[metals/cadmium]]

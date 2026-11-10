@@ -239,7 +239,7 @@ Lot testing against the applicable limit is the check that can be verified.
 
 <p class="hmi-mitigation-gap" data-mitigation-gap>No measured way to lower metals in this food is in the library yet.</p>
 
-
+Karimi and Goli (2021) found that simultaneous soaking and cooking of rice grain with potassium tartrate (200 ppm) reduced lead by 99.43% and cadmium by 95.13% compared to untreated controls in a laboratory experiment with six Iranian market rice varieties (Table 3). Potassium citrate at the same concentration produced comparable reductions (lead 98.96%, cadmium 92.77%). Sensory evaluation showed no significant difference between treated and untreated rice. Evidence from rice grain (soaking and cooking with chelating agents), not measured in crisped rice cereal.<sup class="cite">[[sources/goli2021-the-effect-of-chelating-agents-including-potassium-tartrate|5]]<span class="cite-card"><span class="cite-card-head"><span class="cite-card-authors">Karimi Z and Goli M &middot; 2021</span><a class="cite-card-title" href="../sources/goli2021-the-effect-of-chelating-agents-including-potassium-tartrate">The effect of chelating agents including potassium tartrate and citrate on the maximum reduction of lead and cadmium during soaking and cooking from some different varieties of rice available in Iran</a></span><span class="cite-card-body"><span class="cite-card-journal">Food Science &amp; Nutrition</span><a class="cite-card-review" href="../sources/goli2021-the-effect-of-chelating-agents-including-potassium-tartrate">Read source &rarr;</a></span></span></sup>
 
 <a id="trade-offs-and-failure-modes"></a>
 ## Trade-offs and limits of controls
@@ -346,6 +346,7 @@ Works cited on this page, in citation-number order. See [Sources](#sources) for 
 2. [[sources/fda2022-tds-elements-fy2018-fy2020|FY2018-FY2020 TDS Elements Analytical Results]]<span class="hmi-ref-meta">U.S. Food and Drug Administration · FDA Total Diet Study · 2022 · [www.fda.gov](https://www.fda.gov/food/fda-total-diet-study-tds/fda-total-diet-study-tds-results)</span><span class="hmi-ref-tag">Dataset</span>
 3. [[sources/spungen2024-fda-tds-infant-lead-cadmium|Infants' and young children's dietary exposures to lead and cadmium: FDA total diet study 2018-2020]]<span class="hmi-ref-meta">Spungen JH and et al. · Food Additives & Contaminants: Part A · 2024 · [doi.org/10.1080/19440049.2024.2396910](https://doi.org/10.1080/19440049.2024.2396910)</span><span class="hmi-ref-tag">Peer-reviewed</span>
 4. [[sources/fda-tds-elements-2018-2020|Total Diet Study Report: Fiscal Years 2018-2020 Elements Data]]<span class="hmi-ref-meta">U.S. Food and Drug Administration · 2022 · [www.fda.gov](https://www.fda.gov/food/fda-total-diet-study-tds/fda-total-diet-study-tds-results)</span><span class="hmi-ref-tag">Government</span>
+5. [[sources/goli2021-the-effect-of-chelating-agents-including-potassium-tartrate|The effect of chelating agents including potassium tartrate and citrate on the maximum reduction of lead and cadmium during soaking and cooking from some different varieties of rice available in Iran]]<span class="hmi-ref-meta">Karimi Z and Goli M · Food Science & Nutrition · 2021 · [doi.org/10.1002/fsn3.2473](https://doi.org/10.1002/fsn3.2473)</span><span class="hmi-ref-tag">Peer-reviewed</span>
 <!-- END: hmi-page-references -->
 
 <!-- BEGIN: hmi-source-legend -->

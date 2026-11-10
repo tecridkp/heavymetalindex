@@ -89,7 +89,7 @@ used_in_products: []
 audience: [regulator, educator, consumer, app]
 wiki_doi: null
 updated: 2026-10-14
-sources: 4
+sources: 5
 hero_image: /static/heroes/rice-grain-flour-noodles-cakes.webp
 quick_read:
   summary: "Rice cakes retain arsenic from their source grain, while the cited finished-product measurements describe rice crackers rather than every rice-cake format."
@@ -180,6 +180,8 @@ Aerobic or alternate wetting-and-drying rice cultivation methods have been docum
 
 No processing step in rice cake manufacture removes iAs once it is in the grain. The only effective processing lever is at the raw-grain level: milling white rice (bran removal) before puffing reduces iAs relative to whole-grain input. This comes at the cost of removing fiber and some nutrients, and is a trade-off that product developers and the relevant population context must weigh. Rinsing of raw rice before puffing has limited effect on endogenous grain arsenic.
 
+Karimi and Goli (2021) found that simultaneous soaking and cooking of rice grain with potassium tartrate (200 ppm) reduced lead by 99.43% and cadmium by 95.13% compared to untreated controls in a laboratory experiment with six Iranian market rice varieties (Table 3). Potassium citrate at the same concentration produced comparable reductions (lead 98.96%, cadmium 92.77%). Sensory evaluation showed no significant difference between treated and untreated rice. Evidence from rice grain (soaking and cooking with chelating agents), not measured in rice cakes.<sup class="cite">[[sources/goli2021-the-effect-of-chelating-agents-including-potassium-tartrate|4]]<span class="cite-card"><span class="cite-card-head"><span class="cite-card-authors">Karimi Z and Goli M &middot; 2021</span><a class="cite-card-title" href="../sources/goli2021-the-effect-of-chelating-agents-including-potassium-tartrate">The effect of chelating agents including potassium tartrate and citrate on the maximum reduction of lead and cadmium during soaking and cooking from some different varieties of rice available in Iran</a></span><span class="cite-card-body"><span class="cite-card-journal">Food Science &amp; Nutrition</span><a class="cite-card-review" href="../sources/goli2021-the-effect-of-chelating-agents-including-potassium-tartrate">Read source &rarr;</a></span></span></sup>
+
 ### Formulation levers
 
 Blending rice with lower-iAs grains (for example, corn, oat, or millet) in multi-grain puffed formats dilutes the per-gram iAs load of the finished product. For infant-targeted products, multi-grain formulations that reduce the rice fraction are a documented reformulation approach. Substituting rice with alternative grains entirely produces the greatest reduction but changes the product identity.
@@ -205,6 +207,7 @@ Works cited in this page's text, in first-appearance order. This is not the full
 
 1. [[sources/fsa2016-infant-food-formula-metals-survey|Survey of metals in commercial infant foods, infant formula and non-infant specific foods]]<span class="hmi-ref-meta">Food Standards Agency / Fera Science Ltd · UK Food Standards Agency report FS102048 · 2016 · [www.food.gov.uk](https://www.food.gov.uk/research/chemical-hazards-in-food-and-feed/infant-metals-survey)</span><span class="hmi-ref-tag">Government</span>
 2. [[sources/signes-pastor2016-inorganic-arsenic-rice-products-infants|Inorganic arsenic in rice-based products for infants and young children]]<span class="hmi-ref-meta">Signes-Pastor AJ, Carey M, and Meharg AA · Food Chemistry 191:128-134 · 2016 · [doi.org/10.1016/j.foodchem.2014.11.078](https://doi.org/10.1016/j.foodchem.2014.11.078)</span><span class="hmi-ref-tag">Peer-reviewed</span>
+4. [[sources/goli2021-the-effect-of-chelating-agents-including-potassium-tartrate|The effect of chelating agents including potassium tartrate and citrate on the maximum reduction of lead and cadmium during soaking and cooking from some different varieties of rice available in Iran]]<span class="hmi-ref-meta">Karimi Z and Goli M · Food Science & Nutrition · 2021 · [doi.org/10.1002/fsn3.2473](https://doi.org/10.1002/fsn3.2473)</span><span class="hmi-ref-tag">Peer-reviewed</span>
 <!-- END: hmi-page-references -->
 
 <!-- BEGIN: hmi-source-legend -->
@@ -218,6 +221,7 @@ Works cited in this page's text, in first-appearance order. This is not the full
 | 2 | [[sources/signes-pastor2017-infant-arsenic-rice-weaning\|Signes-Pastor et al. 2017]]. *Levels of infants' urinary arsenic metabolites related to formula feeding and weaning with rice products exceeding the EU inorganic arsenic standard*, PLOS ONE | 2017 | Peer-reviewed | GB/EU iAs occurrence in 79 Belfast infants with pre-weaning urine samples (20 breastfed, 27 mixed fed, 32 formula fed), an 11-infant paired... (n=79) |
 | 3 | [[sources/signes-pastor2016-inorganic-arsenic-rice-products-infants\|Signes-Pastor et al. 2016]]. *Inorganic arsenic in rice-based products for infants and young children*, Food Chemistry 191:128-134 | 2016 | Peer-reviewed | iAs in rice cakes sold in UK and Spain by HPLC-ICP-MS; rice cakes are a high-iAs infant snack category (EU limit 0.1 mg/kg applies); key primary data for rice-cake iAs profile |
 | 4 | [[sources/meharg2008-rice-arsenic-literature-review\|Meharg et al. 2008]]. *Levels of arsenic in rice - literature review*, Food Standards Agency contract C101045 | 2008 | Government report | UK tAs, iAs occurrence in Food Standards Agency-commissioned literature review and secondary tabulation of published, FSA, and University of Aberdeen rice arsenic data,... |
+| 5 | [[sources/goli2021-the-effect-of-chelating-agents-including-potassium-tartrate\|Karimi and Goli 2021]]. *The effect of chelating agents including potassium tartrate and citrate on the maximum reduction of lead and cadmium during soaking and cooking from some different varieties of rice available in Iran*, Food Science & Nutrition | 2021 | Peer-reviewed | Parent-matrix evidence: Pb, Cd reduction by chelating agents during soaking and cooking of rice grain (not measured in rice cakes) |
 <!-- END: hmi-source-legend -->
 
 <!-- BEGIN: hmi-page-history -->
