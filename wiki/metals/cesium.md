@@ -20,7 +20,7 @@ rail_highlights:
     source: "sources/koizumi2012-fukushima-cesium-dietary-exposure"
     source_label: "Koizumi 2012"
   - label: "Wildlife accumulation"
-    text: "Wild boar muscle in the Fukushima DRZ: mean 15,028 Bq/kg FM in 2016, all 221 samples exceeding the 100 Bq/kg standard"
+    text: "Wild boar muscle in the Fukushima DRZ: mean 15,028 Bq/kg FM in 2016; 221 samples ranged from 42 to 132,210 Bq/kg FM"
     source: "sources/saito2022-wild-boar-cesium-fukushima-drz"
     source_label: "Saito 2022"
   - label: "Transfer factor"
@@ -70,7 +70,7 @@ Cow's milk sampled from Fukushima Prefecture had a median total activity of 4.1 
 
 For whole-day dietary meal sets, 36 of 55 (65.5%) from Fukushima Prefecture exceeded the method detection limit for either 134Cs or 137Cs. The median estimated ingestion dose was 3.0 µSv/year (range: not detectable to 83.1 µSv/year), with the highest mean dose in Souma (17.4 plus or minus 25.3 µSv/year) ([[sources/koizumi2012-fukushima-cesium-dietary-exposure|Koizumi et al. 2012]], Table 1).
 
-For game meat, wild boar muscle from the Fukushima difficult-to-return zone exceeded the 100 Bq/kg fresh mass standard in all 221 samples measured between 2016 and 2020. Annual mean concentrations ranged from 3,030 Bq/kg fresh mass in 2017 to 15,028 Bq/kg fresh mass in 2016, with individual maxima reaching 132,210 Bq/kg fresh mass in 2016 ([[sources/saito2022-wild-boar-cesium-fukushima-drz|Saito et al. 2022]], Table 1). These levels are orders of magnitude above the consumption standard.
+For game meat, 137Cs in 221 wild boar muscle samples from the Fukushima difficult-to-return zone, measured between 2016 and 2020, ranged from 42 to 132,210 Bq/kg fresh mass; the paper does not report how many exceeded the 100 Bq/kg standard, and the 42 Bq/kg minimum shows that not all did. Annual mean concentrations ranged from 3,030 Bq/kg fresh mass in 2017 to 15,028 Bq/kg fresh mass in 2016, with individual maxima reaching 132,210 Bq/kg fresh mass in 2016 ([[sources/saito2022-wild-boar-cesium-fukushima-drz|Saito et al. 2022]], Table 1). These levels are orders of magnitude above the consumption standard.
 
 The stable cesium concentrations in shiitake fruiting bodies under non-accident cultivation conditions (Tochigi Prefecture) were 591 plus or minus 319.3 µg/kg dry weight (range across logs: 258 to 1255 µg/kg dry weight) ([[sources/obrien2019-shiitake-cesium-log-transfer|O'Brien et al. 2019]], Table 1). These values reflect ambient geochemical stable cesium and do not represent a food safety concern under non-accident conditions; they are cited here as context for the transfer factor findings.
 
@@ -80,7 +80,7 @@ The stable cesium concentrations in shiitake fruiting bodies under non-accident 
 | Shiitake (Minamisouma, Fukushima, 2011) | Total radioactive cesium | 281.8 Bq/kg fresh weight | [[sources/koizumi2012-fukushima-cesium-dietary-exposure\|Koizumi 2012]] |
 | Cow's milk (Fukushima, 2011) | Median total radioactive cesium | 4.1 Bq/kg | [[sources/koizumi2012-fukushima-cesium-dietary-exposure\|Koizumi 2012]] |
 | Wild boar muscle (Fukushima DRZ, 2016) | Annual mean 137Cs | 15,028 Bq/kg fresh mass | [[sources/saito2022-wild-boar-cesium-fukushima-drz\|Saito 2022]] |
-| Wild boar muscle (Fukushima DRZ, 2020) | Annual mean 137Cs | 3,568 Bq/kg fresh mass | [[sources/saito2022-wild-boar-cesium-fukushima-drz\|Saito 2022]] |
+| Wild boar muscle (Fukushima DRZ, 2020) | Annual mean 137Cs | 3,508 Bq/kg fresh mass | [[sources/saito2022-wild-boar-cesium-fukushima-drz\|Saito 2022]] |
 | Shiitake fruiting bodies (Tochigi, 2018) | Stable 133Cs, mean | 591 µg/kg dry weight | [[sources/obrien2019-shiitake-cesium-log-transfer\|O'Brien 2019]] |
 
 ## Regulatory limits
@@ -111,7 +111,7 @@ No evidence on cesium effects on the gut microbiome was identified in the source
 
 The sources on this page do not characterize differential sensitivity to cesium by age or population group. The general principle that children receive a larger dose per unit body weight for a given ingested activity applies to radioactive cesium as it does to other radionuclides, but no pediatric-specific dose estimates appear in the sources reviewed here.
 
-Residents in heavily contaminated zones, including hunters and foragers who consume locally sourced game meat or wild mushrooms from restricted areas, receive higher exposures than the general population. [[sources/saito2022-wild-boar-cesium-fukushima-drz|Saito et al. 2022]] document that 137Cs concentrations in wild boar from the Fukushima difficult-to-return zone exceeded the 100 Bq/kg consumption standard by factors of tens to thousands in all 221 animals sampled across five years, indicating that consumption of this matrix from restricted zones would result in substantially higher cesium intake than from commercially available sources.
+Residents in heavily contaminated zones, including hunters and foragers who consume locally sourced game meat or wild mushrooms from restricted areas, receive higher exposures than the general population. [[sources/saito2022-wild-boar-cesium-fukushima-drz|Saito et al. 2022]] document that annual mean 137Cs concentrations in wild boar from the Fukushima difficult-to-return zone ranged from 3,030 to 15,028 Bq/kg fresh mass across five years, far above the 100 Bq/kg consumption standard, with individual animals ranging from 42 to 132,210 Bq/kg fresh mass, indicating that consumption of this matrix from restricted zones would result in substantially higher cesium intake than from commercially available sources.
 
 ## Mitigation
 <!-- audience: regulator, educator -->
@@ -144,7 +144,7 @@ Shiitake mushrooms concentrate cesium because they grow on wood substrate, and c
 
 ### Does wild boar from Japan remain contaminated with cesium?
 
-[[sources/saito2022-wild-boar-cesium-fukushima-drz|Saito et al. 2022]] found that wild boar captured inside the Fukushima difficult-to-return zone exceeded the 100 Bq/kg fresh mass standard in all 221 animals sampled between 2016 and 2020, with no clear decline over the monitoring period. Annual mean concentrations inside the difficult-to-return zone ranged from 3,030 to 15,028 Bq/kg fresh mass. Wild boar in areas outside the difficult-to-return zone, and in regions without nuclear accident contamination, are not addressed by the sources on this page.
+[[sources/saito2022-wild-boar-cesium-fukushima-drz|Saito et al. 2022]] found that 137Cs in 221 wild boar captured inside the Fukushima difficult-to-return zone between 2016 and 2020 ranged from 42 to 132,210 Bq/kg fresh mass, with no clear decline over the monitoring period; the paper does not report how many animals exceeded the 100 Bq/kg standard. Annual mean concentrations inside the difficult-to-return zone ranged from 3,030 to 15,028 Bq/kg fresh mass. Wild boar in areas outside the difficult-to-return zone, and in regions without nuclear accident contamination, are not addressed by the sources on this page.
 
 ### What were the cesium limits in Japan after the Fukushima accident?
 

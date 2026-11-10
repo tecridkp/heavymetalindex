@@ -32,26 +32,26 @@ ingest: HMI-METAL-CESIUM-1
 
 # Saito et al. 2022: Radioactive cesium in wild boar muscle from the Fukushima difficult-to-return zone, 2016-2020
 
-This study reports the first long-term monitoring survey of cesium-137 (137Cs) activity concentrations in wild boar (Sus scrofa) muscle samples collected inside the Fukushima difficult-to-return zone (DRZ) over a 5-year period following the 2011 Fukushima Daiichi nuclear power plant accident. All 221 boar captured inside the DRZ exceeded the 100 Bq/kg fresh mass (FM) consumption standard, with annual means in the thousands to tens of thousands of Bq/kg FM.
+This study reports the first long-term monitoring survey of cesium-137 (137Cs) activity concentrations in wild boar (Sus scrofa) muscle samples collected inside the Fukushima difficult-to-return zone (DRZ) over a 5-year period following the 2011 Fukushima Daiichi nuclear power plant accident. All 221 muscle samples from boar captured inside the DRZ were above the detection limit, with individual values from 42 to 132,210 Bq/kg fresh mass (FM) and annual means in the thousands to tens of thousands of Bq/kg FM. The paper does not report how many samples exceeded the 100 Bq/kg standard; the 42 Bq/kg FM minimum shows that not all did.
 
 ## Key numbers
 
-137Cs activity in wild boar muscle inside the DRZ (Table 1, p. 3; Table 2, p. 5):
+137Cs activity in wild boar muscle inside the DRZ (Table 1, p. 4; Table 2, p. 5):
 
 By year (Bq/kg FM):
 - 2016: mean 15,028; max 132,210; min 608; n = 56.
 - 2017: mean 3,030; max 26,110; min 542; n = 29.
 - 2018: mean 8,303; max 38,385; min 427; n = 30.
 - 2019: mean 5,180; max 42,018; min 42; n = 52.
-- 2020: mean 3,568; max 20,010; min 213; n = 54.
+- 2020: mean 3,508; max 20,010; min 213; n = 54.
 
 By month inside DRZ (Table 2, p. 5): monthly means ranged from 1,463 Bq/kg FM (March, n = 5) to 17,289 Bq/kg FM (February, n = 44).
 
 Seasonal pattern: 137Cs activity was higher in the high-activity-concentration season (December to March; winter) and lower in the low-activity-concentration season (July to September; summer). Significant differences between February and August (Kruskal-Wallis test, df = 11, P < 0.001; Steel-Dwass test P < 0.01).
 
-Comparison with outside-DRZ regions: 137Cs concentrations inside the DRZ were significantly higher than in all three external regions (Hamadori excluding DRZ, Nakadori, Aizu) in all time periods examined (Figure 2, p. 3).
+Comparison with outside-DRZ regions: 137Cs concentrations inside the DRZ were significantly higher than in all three external regions (Hamadori excluding DRZ, Nakadori, Aizu) in all time periods examined (Figure 2, p. 4).
 
-The 100 Bq/kg FM standard was exceeded by all 221 DRZ samples; levels ranged from 42 to 132,210 Bq/kg FM (Results, p. 2-3).
+All 221 DRZ samples exceeded detection limits; 137Cs levels ranged from 42 to 132,210 Bq/kg FM, with three 2016 samples above 100,000 Bq/kg FM (Results, p. 2). The paper does not state how many samples exceeded the 100 Bq/kg limit, which it describes as applying to total radiocesium (134Cs and 137Cs) (Introduction, p. 2). The annual minima in Table 1 (p. 4) are 608 (2016), 542 (2017), 427 (2018), 42 (2019) and 213 (2020) Bq/kg FM, so at least one DRZ sample (2019) was below 100 Bq/kg FM and any others below it can only be from 2019.
 
 Effective ecological half-life: T_eff range 3.0-5.5 years (Results/Discussion, p. 4). The 5-year trend in 137Cs activity concentration in DRZ boar muscles showed little to no decline and in some cases a slight increase.
 
@@ -63,7 +63,7 @@ Muscle tissue samples were collected from 221 wild boar culled under "The habita
 
 ## Evidence fitness
 
-This paper provides the highest-quality long-term monitoring data available for 137Cs in wild boar in the Fukushima DRZ, characterizing both the magnitude and temporal trend of contamination. It documents that contamination persists at levels orders of magnitude above the 100 Bq/kg FM standard for at least five years post-accident and shows seasonal variation within that trend. It does not address stable cesium, does not characterize human health risk from consumption, and is specific to animals captured in the highest-contamination restricted zones in Japan.
+This paper provides the highest-quality long-term monitoring data available for 137Cs in wild boar in the Fukushima DRZ, characterizing both the magnitude and temporal trend of contamination. It documents that annual mean contamination persists at levels well above the 100 Bq/kg FM standard for at least five years post-accident (individual samples ranged down to 42 Bq/kg FM) and shows seasonal variation within that trend. It does not address stable cesium, does not characterize human health risk from consumption, and is specific to animals captured in the highest-contamination restricted zones in Japan.
 
 ## Limitations
 
