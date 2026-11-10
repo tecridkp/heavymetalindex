@@ -59,7 +59,7 @@ Values below are reported from the review's synthesis of the cited literature, n
 **Conventional remediation limitations:**
 - Excavation: cost-intensive, destroys soil biota, merely transfers contamination
 - Soil washing: may increase metal mobility beyond treatment zone, generates secondary wastewater
-- Vitrification: extremely high temperatures (1400 to 2000 degrees C), highly energy-intensive
+- Vitrification: extremely high temperatures (1400 to 2000 °C), highly energy-intensive
 
 ## Evidence fitness
 

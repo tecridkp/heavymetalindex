@@ -46,7 +46,7 @@ FAO standard: cadmium concentrations exceeding 0.2 mg/kg in rice could pose a ri
 
 Chinese agricultural land: approximately 33.2 to 33.5% affected by cadmium pollution; soil cadmium 0.01 to 1 mg/kg, with severely polluted areas reaching 5.5 mg/kg (p. 2, refs 18, 19).
 
-Daily cadmium intake: 20 to 40 micrograms per day for Chinese populations whose main staple is rice (p. 2, ref 17).
+Daily cadmium intake: 20 to 40 µg/d for Chinese populations whose main staple is rice (p. 2, ref 17).
 
 Chinese paddy soils: average cadmium 0.01 to 5.50 mg/kg (median 0.23 mg/kg) (p. 3, ref 18); Pakistan soils 1.6 to 2.3 mg/kg, Bangladesh 0.83 to 4.08 mg/kg (p. 3, refs 55, 56).
 

@@ -42,18 +42,18 @@ This is a review; it reports no new analytical data. Values cited in this review
 
 ## Key numbers
 
-**Compiled concentration ranges (Figure 3, p. 6; Section 2.1, pp. 6-7; micrograms per kilogram):**
+**Compiled concentration ranges (Figure 3, p. 6; Section 2.1, pp. 6-7; µg/kg):**
 
 Elements classified into three concentration categories:
-1. Low (well below 1 micrograms per kilogram median): Rb, Pb.
-2. Medium (medians between 10 and 100 micrograms per kilogram): As, Ba, Mn, Ni, Sr.
-3. High (100 to 10,000 micrograms per kilogram): Ca, Cr, Fe.
+1. Low (well below 1 µg/kg median): Rb, Pb.
+2. Medium (medians between 10 and 100 µg/kg): As, Ba, Mn, Ni, Sr.
+3. High (100 to 10,000 µg/kg): Ca, Cr, Fe.
 
-"They can be classified into three categories, with (1) Rb and Pb well below 1 micrograms per kilogram; (2) elements such as As, B, Mn, Ni, and Sr ranging on average between 10 and 100 micrograms per kilogram; and (3) elements including Cr, Fe, and Ca ranging between 100 to 10,000 micrograms per kilogram" (p. 1 abstract).
+"They can be classified into three categories, with (1) Rb and Pb well below 1 µg/kg; (2) elements such as As, B, Mn, Ni, and Sr ranging on average between 10 and 100 µg/kg; and (3) elements including Cr, Fe, and Ca ranging between 100 to 10,000 µg/kg" (p. 1 abstract).
 
 **Literature ranges cited for specific elements (Section 2.1, pp. 6-7):**
 
-Co: 1.0 to 5450 micrograms per kilogram [ref 48]. Mg: 56 to 1030 micrograms per kilogram [ref 36]. Mn: 3.5 to 150 micrograms per kilogram [ref 51]. Cr: 12 to 1830 micrograms per kilogram [ref 52].
+Co: 1.0 to 5450 µg/kg [ref 48]. Mg: 56 to 1030 µg/kg [ref 36]. Mn: 3.5 to 150 µg/kg [ref 51]. Cr: 12 to 1830 µg/kg [ref 52].
 
 **Analytical methods compilation (Table 1, pp. 10-11):**
 

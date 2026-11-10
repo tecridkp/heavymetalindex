@@ -36,27 +36,27 @@ This is a soil amendment/pot study measuring metal uptake into grain. It provide
 
 ## Key numbers
 
-All values are reported in the paper's own units (micrograms per kilogram dry weight unless otherwise noted). Four replicates per treatment.
+All values are reported in the paper's own units (μg/kg dry weight unless otherwise noted). Four replicates per treatment.
 
 **Grain cobalt (Faya cultivar):**
-- Control: 93 +/- 26 ug/kg
-- 6.20 g Fe0/kg soil: 62 +/- 34 ug/kg (33% reduction)
-- 12.40 g Fe0/kg soil: 48 +/- 11 ug/kg (48% reduction)
+- Control: 93 ± 26 μg/kg
+- 6.20 g Fe0/kg soil: 62 ± 34 μg/kg (33% reduction)
+- 12.40 g Fe0/kg soil: 48 ± 11 μg/kg (48% reduction)
 
 **Grain cobalt (Kilombero cultivar):**
 - Inconsistent and non-significant variations across Fe0 dosages.
 
 **Grain lead (Faya cultivar):**
-- Control: 128 +/- 25 ug/kg (mean across treatments)
+- Control: 128 ± 25 μg/kg (mean across treatments)
 - Faya accumulated 70% less grain-Pb than Kilombero overall.
 
 **Grain lead (Kilombero cultivar):**
-- Control: 423 +/- 22 ug/kg
-- Both cultivars showed Fe0-driven reduction: Fe0 dosages reduced grain-Pb from 279 +/- 12 ug/kg (control mean) to 152 +/- 90 ug/kg (49% reduction at 6.20 g/kg) and 86 +/- 65 ug/kg (71% reduction at 12.40 g/kg).
+- Control: 423 ± 22 μg/kg
+- Both cultivars showed Fe0-driven reduction: Fe0 dosages reduced grain-Pb from 279 ± 12 μg/kg (control mean) to 152 ± 90 μg/kg (49% reduction at 6.20 g/kg) and 86 ± 65 μg/kg (71% reduction at 12.40 g/kg).
 
-**Regulatory comparison:** Control grain-Pb concentrations for both cultivars exceeded the WHO/EC maximum permissible limit of 200 ug/kg for lead in rice. Fe0-amended rice fell below this limit.
+**Regulatory comparison:** Control grain-Pb concentrations for both cultivars exceeded the WHO/EC maximum permissible limit of 200 μg/kg for lead in rice. Fe0-amended rice fell below this limit.
 
-**Porewater cobalt reduction:** Fe0 reduced available cobalt in porewater by 38% (6.20 g/kg) and 53% (12.40 g/kg) compared to control (15,900 ug/kg).
+**Porewater cobalt reduction:** Fe0 reduced available cobalt in porewater by 38% (6.20 g/kg) and 53% (12.40 g/kg) compared to control (15,900 μg/kg).
 
 **CRM recovery:** Cobalt 84% to 106% (mean 95.0%); lead 76% to 100% (mean 87.5%) using NIST1568a rice flour and DC73319.
 
@@ -70,7 +70,7 @@ Greenhouse pot experiment in Aberdeenshire, Scotland. Sand-loam soils (0 to 12 c
 
 ## Implications
 
-This study is relevant as upstream mitigation context for rice metal contamination rather than as finished-food survey data. The key finding that Fe0 soil amendments at 6.20 g/kg or above reduced grain lead below the 200 ug/kg WHO/EC limit in both cultivars, and reduced grain cobalt by up to 48% in Faya, suggests that zero valent iron amendments are a potential agronomic tool for reducing lead and cobalt accumulation in rice. The cultivar-dependent response (Faya more responsive for cobalt, Kilombero more responsive for lead) underscores that amendment efficacy varies by genotype, consistent with findings for arsenic and cadmium in the same experimental system (Mlangeni et al. 2020, 2021).
+This study is relevant as upstream mitigation context for rice metal contamination rather than as finished-food survey data. The key finding that Fe0 soil amendments at 6.20 g/kg or above reduced grain lead below the 200 μg/kg WHO/EC limit in both cultivars, and reduced grain cobalt by up to 48% in Faya, suggests that zero valent iron amendments are a potential agronomic tool for reducing lead and cobalt accumulation in rice. The cultivar-dependent response (Faya more responsive for cobalt, Kilombero more responsive for lead) underscores that amendment efficacy varies by genotype, consistent with findings for arsenic and cadmium in the same experimental system (Mlangeni et al. 2020, 2021).
 
 ## Provenance notes
 
@@ -78,7 +78,7 @@ This study is relevant as upstream mitigation context for rice metal contaminati
 - Received 28 March 2022, accepted 17 November 2022.
 - Soils were not pre-contaminated with cobalt or lead; background levels apply.
 - The study focused on cobalt and lead, which are less commonly studied than arsenic and cadmium in rice systems.
-- Fe0 sourced from Beijing North Yongbang Science and Technology, China (average diameter 3.9 +/- 1.01 mm).
+- Fe0 sourced from Beijing North Yongbang Science and Technology, China (average diameter 3.9 ± 1.01 mm).
 
 ## Related evidence
 
