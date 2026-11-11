@@ -75,11 +75,14 @@ test("citations outside the mitigation section do not count", () => {
   assert.equal(cited.title, "Mitigation options")
 })
 
-test("this repository still queues olive oil first", () => {
+test("the live queue starts with algae once olive oil has citations", () => {
   const [first] = selectPages(root, { limit: 1 })
-  assert.equal(first.page, "ingredients/olive-oil")
+  assert.equal(first.page, "ingredients/algae")
   assert.equal(first.citations, 0)
-  assert.ok(searchNames(first).includes("olive oil"))
+  assert.ok(searchNames(first).includes("algae"))
+  const olive = selectPages(root, { limit: 10000 }).find((item) => item.page === "ingredients/olive-oil")
+  assert.ok(olive)
+  assert.ok(olive.citations > 0)
 })
 
 test("class-level, closed, and mechanism-only papers are dropped", () => {
