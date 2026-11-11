@@ -118,7 +118,7 @@ EF-2 (reconstructable dataset). Table 4 provides median and full range for 17 el
 
 ## Provenance notes
 
-Open access (CC BY 4.0). MDPI journal (Foods), DOAJ listed. Two authors (Nasr and Donard) overlap with Nasr et al. 2022. Deposit: hmi-evidence-deposits commit 9dc97cf. Units in this paper are µg/kg throughout.
+Open access (CC BY 4.0). MDPI journal (Foods), DOAJ listed. Two authors (Nasr and Donard) overlap with Nasr et al. 2022. Deposit: HMI-MIT-olive-oil. Units in this paper are µg/kg throughout.
 
 ## Related evidence
 

@@ -91,7 +91,7 @@ Not applicable (review article). The review surveys studies published through ea
 
 ## Provenance notes
 
-Open access (CC BY 4.0). MDPI journal (Molecules), DOAJ listed. Two authors (Nasr and Donard) overlap with Nasr et al. 2021. Deposit: hmi-evidence-deposits commit 9dc97cf. No conflicts of interest declared. Funded by European Project TunTwin (Horizon 2020, Grant No. 952306).
+Open access (CC BY 4.0). MDPI journal (Molecules), DOAJ listed. Two authors (Nasr and Donard) overlap with Nasr et al. 2021. Deposit: HMI-MIT-olive-oil. No conflicts of interest declared. Funded by European Project TunTwin (Horizon 2020, Grant No. 952306).
 
 ## Related evidence
 

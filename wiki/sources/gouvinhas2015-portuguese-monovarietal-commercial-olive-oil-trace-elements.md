@@ -102,7 +102,7 @@ Calibration with aqueous mixed standards in HNO3 (1.0 M), five dilutions plus bl
 
 ## Provenance notes
 
-Free-to-read on J-STAGE; no licence stated in Unpaywall or Crossref. Deposit: hmi-evidence-deposits commit 9dc97cf. Units throughout are μg/g.
+Free-to-read on J-STAGE; no licence stated in Unpaywall or Crossref. Deposit: HMI-MIT-olive-oil. Units throughout are μg/g.
 
 ## Related evidence
 
