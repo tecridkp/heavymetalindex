@@ -16,6 +16,11 @@ rail_highlights:
     source: sources/saraiva2021-chromium-speciation-bread-cereals-ssid-hplcicp
     source_label: Chromium speciation study
 type: "ingredient"
+evidence_coverage: partial
+hmtc_standard: []
+hmtc_standard_source: category-default:35
+hmtc_panel: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
+evidence_coverage_missing: [Pb, tAs, Cd, tHg, Ni, Sn, Al]
 commodity: "granola"
 label: "Granola"
 category: "prepared-food"

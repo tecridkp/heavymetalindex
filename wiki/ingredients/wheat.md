@@ -28,7 +28,11 @@ updated: '2026-10-22'
 page_contract_version: 1.0.0
 question_record: data/evidence/questions/ingredient/wheat.json
 synthesis_record: data/evidence/syntheses/ingredient-wheat-v1.json
-evidence_coverage: partial
+evidence_coverage: complete
+hmtc_standard: [flour-non-rice]
+hmtc_standard_source: curated
+hmtc_panel: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
+evidence_coverage_missing: []
 ingredient_presentation: rice-shared-v1
 description: >-
   Cadmium, lead, arsenic and other metals in wheat grain: monitoring results,

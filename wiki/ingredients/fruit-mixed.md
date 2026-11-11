@@ -109,6 +109,11 @@ contamination_profile:
 literature_scope: thin-with-evidence
 sources: 4
 wiki_doi: null
+evidence_coverage: partial
+hmtc_standard: []
+hmtc_standard_source: category-default:4
+hmtc_panel: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
+evidence_coverage_missing: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
 updated: 2026-11-04
 hero_image: /static/heroes/melons-watermelon-cantaloupe-mixed-fruit.webp
 hero_image_alt: "Cantaloupe, honeydew, watermelon and a bowl of mixed fruit illustrating fruit Mixed ingredient context."

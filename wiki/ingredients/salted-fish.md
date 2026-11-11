@@ -14,6 +14,10 @@ audience:
 sources: 7
 updated: '2026-11-04'
 evidence_coverage: partial
+hmtc_standard: []
+hmtc_standard_source: category-default:6
+hmtc_panel: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
+evidence_coverage_missing: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
 literature_scope: regional
 description: >-
   Lead, cadmium and total arsenic in salt-cured fish: species differences, Egyptian

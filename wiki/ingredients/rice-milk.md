@@ -141,6 +141,11 @@ audience: ["regulator", "educator", "consumer", "app"]
 literature_scope: cited
 sources: 10
 wiki_doi: null
+evidence_coverage: partial
+hmtc_standard: []
+hmtc_standard_source: category-default:5
+hmtc_panel: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr, iAs]
+evidence_coverage_missing: [tHg, Ni, Sn]
 updated: 2026-11-04
 last_full_resynthesis: 2026-11-04
 hero_image: /static/heroes/rice-plant-beverage.webp

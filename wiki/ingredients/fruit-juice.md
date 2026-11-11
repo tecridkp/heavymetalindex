@@ -36,6 +36,11 @@ used_in_products: ["[[products/fruit-juice-not-canned]]"]
 audience: [regulator, educator, consumer, app]
 sources: 32
 wiki_doi: null
+evidence_coverage: partial
+hmtc_standard: [fruit-juice]
+hmtc_standard_source: exact-slug
+hmtc_panel: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr, iAs]
+evidence_coverage_missing: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr, iAs]
 updated: 2026-05-16
 hero_image: /static/heroes/citrus-oranges-tangerines-grapefruit-juice.webp
 quick_read:

@@ -88,6 +88,11 @@ higher_risk_variants: []
 used_in_products: [non-root-vegetable-purees, vegetable-juices-non-root]
 audience: [regulator, educator, consumer, app]
 wiki_doi: null
+evidence_coverage: partial
+hmtc_standard: [non-root-vegetables]
+hmtc_standard_source: exact-slug
+hmtc_panel: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr, iAs]
+evidence_coverage_missing: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr, iAs]
 updated: 2026-05-13
 sources: 24
 hero_image: /static/heroes/garden-vegetables-tomato-cucumber-asparagus.webp

@@ -26,6 +26,10 @@ page_contract_version: 1.0.0
 question_record: data/evidence/questions/ingredient/cassava.json
 synthesis_record: data/evidence/syntheses/ingredient-cassava-v1.json
 evidence_coverage: partial
+hmtc_standard: []
+hmtc_standard_source: category-default:4
+hmtc_panel: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
+evidence_coverage_missing: [Al]
 ingredient_presentation: rice-shared-v1
 description: >-
   Lead, cadmium, arsenic and other metals in cassava root, flour, gari and

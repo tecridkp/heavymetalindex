@@ -22,6 +22,10 @@ question_record: >-
   data/evidence/engine/ingredient/cereal-based-infant-formula/question-record.json
 synthesis_record: data/evidence/engine/ingredient/cereal-based-infant-formula/synthesis.json
 evidence_coverage: partial
+hmtc_standard: []
+hmtc_standard_source: default-claim-panel
+hmtc_panel: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
+evidence_coverage_missing: [tAs, Cd, tHg, Ni, Sn, Al, Cr]
 ingredient_presentation: rice-shared-v1
 description: >-
   Lead in cereal Based Infant Formula: monitoring results, studies, references

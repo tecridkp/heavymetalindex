@@ -15,6 +15,11 @@ rail_highlights:
     source: sources/shaheen2024-bangladesh-soybean-palm-oil-metals
     source_label: Oil study
 type: ingredient
+evidence_coverage: partial
+hmtc_standard: []
+hmtc_standard_source: category-default:30
+hmtc_panel: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
+evidence_coverage_missing: [Sn]
 commodity: palm-oil
 aliases: []
 category: oil

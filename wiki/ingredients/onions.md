@@ -95,6 +95,11 @@ higher_risk_variants: []
 used_in_products: []
 audience: [regulator, educator, consumer, app]
 wiki_doi: null
+evidence_coverage: partial
+hmtc_standard: []
+hmtc_standard_source: category-default:4
+hmtc_panel: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
+evidence_coverage_missing: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
 updated: 2026-05-16
 sources: 22
 hero_image: /static/heroes/alliums-garlic-onion.webp

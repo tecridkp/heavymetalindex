@@ -22,6 +22,10 @@ page_contract_version: 1.0.0
 question_record: data/evidence/engine/ingredient/non-root-vegetable-purees/question-record.json
 synthesis_record: data/evidence/engine/ingredient/non-root-vegetable-purees/synthesis.json
 evidence_coverage: partial
+hmtc_standard: [non-root-vegetable-purees]
+hmtc_standard_source: exact-slug
+hmtc_panel: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr, iAs]
+evidence_coverage_missing: [Sn, Al, iAs]
 ingredient_presentation: rice-shared-v1
 description: >-
   Lead, cadmium, total arsenic and total mercury in non-root vegetable purees:

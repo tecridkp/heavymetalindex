@@ -20,7 +20,11 @@ sources: 27
 page_contract_version: 1.0.0
 question_record: data/evidence/questions/ingredient/honey.json
 synthesis_record: data/evidence/syntheses/ingredient-honey-v1.json
-evidence_coverage: partial
+evidence_coverage: complete
+hmtc_standard: [honey]
+hmtc_standard_source: exact-slug
+hmtc_panel: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
+evidence_coverage_missing: []
 ingredient_presentation: rice-shared-v1
 description: >-
   Lead, cadmium, mercury and other metals in honey: monitoring results, apiary

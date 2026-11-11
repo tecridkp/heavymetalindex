@@ -26,7 +26,11 @@ dek: >-
 page_contract_version: 1.0.0
 question_record: data/evidence/questions/ingredient/black-pepper.json
 synthesis_record: data/evidence/syntheses/ingredient-black-pepper-v1.json
-evidence_coverage: partial
+evidence_coverage: complete
+hmtc_standard: []
+hmtc_standard_source: category-default:34
+hmtc_panel: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
+evidence_coverage_missing: []
 sources: 19
 section_headings:
   summary: Black pepper overview

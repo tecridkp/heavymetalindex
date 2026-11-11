@@ -16,6 +16,11 @@ rail_highlights:
     source: sources/bora2022-heavy-metals-fruits-vegetables-romania-vinegar-washing
     source_label: Romanian study
 type: "ingredient"
+evidence_coverage: partial
+hmtc_standard: []
+hmtc_standard_source: category-default:35
+hmtc_panel: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
+evidence_coverage_missing: [tHg, Ni, Sn, Al, Cr]
 commodity: "white-beans"
 label: "White beans"
 category: "prepared-food"

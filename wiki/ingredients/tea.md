@@ -22,7 +22,11 @@ sources: 36
 page_contract_version: 1.0.0
 question_record: data/evidence/engine/ingredient/tea/question-record.json
 synthesis_record: data/evidence/engine/ingredient/tea/synthesis.json
-evidence_coverage: partial
+evidence_coverage: complete
+hmtc_standard: [true-tea-camellia-sinensis]
+hmtc_standard_source: curated
+hmtc_panel: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
+evidence_coverage_missing: []
 ingredient_presentation: rice-shared-v1
 description: >-
   Lead, cadmium, total arsenic, inorganic arsenic and total mercury in tea:

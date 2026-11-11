@@ -1,0 +1,192 @@
+slug,title,hmtc_standard,hmtc_standard_source,hmtc_category,panel_analytes,covered_analytes,missing_analytes,n_missing,evidence_coverage
+asparagus,Asparagus,,category-default:4,4,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Co+Cr+Cu+Fe+I+Mn+Mo+Ni+Pb+Se+Sn+Sr+U+Zn+iAs+tAs+tHg,Al,1,partial
+baked-beans,Baked beans,,category-default:27,27,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Co+Cr+Cu+Fe+Ni+Pb+Sn+Zn+tAs+tHg,Al,1,partial
+beet,Beet,,default-claim-panel,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Al+Cd+Co+Cr+Cu+Fe+Mn+Ni+Pb+Sr+Ti+V+Zn+iAs+tAs+tHg,Sn,1,partial
+blueberries,Blueberries,,category-default:4,4,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Al+B+Ba+Ca+Cd+Co+Cr+Cu+Fe+K+Mg+Mn+MnO+Mo+Na+Ni+P+Pb+S+Sb+Se+Si+Sr+U+V+Zn+iAs+tAs+tHg,Sn,1,partial
+brassica,Brassica vegetables,,default-claim-panel,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Al+Cd+Co+Cr+Cu+Fe+I+MeHg+Mo+Ni+Pb+Se+Sr+U+Zn+iAs+tAs+tHg,Sn,1,partial
+brownie,Brownie,,category-default:35,35,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Al+Cd+Cr+Ni+Pb+U+tAs+tHg,Sn,1,partial
+camellia-sinensis,Camellia sinensis,,category-default:34,34,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Al+As+Cd+Co+Cr+Cu+Mn+Ni+Pb+Se+Zn+tAs+tHg,Sn,1,partial
+canned-corn,Canned corn,,category-default:3,3,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Al+B+Ba+Ca+Cd+Co+Cr+Cu+Fe+I+Mg+Mn+Mo+Ni+Pb+Se+Sr+U+V+Zn+tAs+tHg,Sn,1,partial
+canned-fruit-cocktail,Canned fruit cocktail,,category-default:4,4,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Cr+Cu+Fe+Mn+Ni+Pb+Sn+U+Zn+iAs+tAs+tHg,Al,1,partial
+canned-green-beans,Canned green beans,,category-default:4,4,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Cr+Cu+Fe+Ni+Pb+Sn+U+Zn+tAs+tHg,Al,1,partial
+cassava,Cassava,,category-default:4,4,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Cr+Ni+Pb+Sn+iAs+tAs+tHg,Al,1,partial
+catfish,Catfish,,category-default:35,35,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Al+Cd+Cr+Cu+Fe+MeHg+Ni+Pb+Se+U+Zn+iAs+tAs+tHg,Sn,1,partial
+chickpeas,Chickpeas,,category-default:35,35,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Co+Cr+Cu+Fe+Mn+Mo+Ni+Pb+Se+Sn+U+Zn+iAs+tAs+tHg,Al,1,partial
+chocolate-reduced-fat-milk,Chocolate reduced-fat milk,,category-default:24,24,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Al+Ca+Cd+Co+Cr+Cu+F+K+Mn+Ni+Pb+Se+U+Zn+tAs+tHg,Sn,1,partial
+corn-oil,Corn Oil,,category-default:30,30,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,As+Ba+Cd+Co+Cr+Cu+Fe+Mn+Ni+Pb+Sn+V+Zn+iAs+tAs+tHg,Al,1,partial
+cottage-cheese,Cottage cheese,,category-default:35,35,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Al+Ba+Cd+Co+Cr+Cu+Fe+Hg+Mn+Ni+Pb+Sr+Ti+U+V+Zn+tAs+tHg,Sn,1,partial
+edible-insects,Edible insects,,default-claim-panel,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Ag+Al+B+Ba+Be+Bi+Ca+Cd+Co+Cr+Cu+Fe+K+Li+Mg+Mn+Mo+Na+Ni+P+Pb+Pt+Sb+Se+Sr+Tl+U+W+Zn+tAs+tHg,Sn,1,partial
+egg-noodles,Egg noodles,,category-default:3,3,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Al+Cd+Cr+Ni+Pb+U+tAs+tHg,Sn,1,partial
+flaxseeds,Flaxseeds,,default-claim-panel,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Al+B+Ba+Ca+Cd+Co+Cr+Cu+Fe+K+Li+Mg+Mn+Mo+Na+Ni+Pb+Sr+V+Zn+iAs+tAs+tHg,Sn,1,partial
+frozen-peas,Frozen peas,,category-default:27,27,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Al+B+Ba+Ca+Cd+Co+Cr+Cu+Fe+Mg+Mn+Mo+Ni+Pb+U+V+Zn+tAs+tHg,Sn,1,partial
+fruit-purees,Fruit Purees,fruit-purees-general,curated,1,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr+iAs,Ag+Al+Ba+Be+Cd+Cr+Cu+Fe+Mn+Mo+Ni+Pb+Sb+Se+Sr+Tl+U+V+Zn+iAs+tAs+tHg,Sn,1,partial
+grapefruit-juice,Grapefruit juice,,category-default:5,5,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Al+Cd+Cr+Ni+Pb+U+iAs+tAs+tHg,Sn,1,partial
+guava,Guava,,category-default:4,4,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Co+Cr+Cu+Ni+Pb+Sn+Zn+iAs+tAs+tHg,Al,1,partial
+hemp,Hemp,,default-claim-panel,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Al+Ba+Ca+Cd+Co+Cr+Cu+Fe+K+Mg+Mn+Mo+Ni+Pb+Se+Zn+iAs+tAs+tHg,Sn,1,partial
+herbs-and-spices,Herbs And Spices,,category-default:34,34,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Al+Cd+Co+Cr+Cu+DMA+Fe+Mn+Ni+Pb+Zn+iAs+tAs+tHg,Sn,1,partial
+jujube-fruit,Jujube Fruit,,default-claim-panel,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Al+Ca+Cd+Cr+Cu+Fe+Mg+Mn+Ni+Pb+tAs+tHg,Sn,1,partial
+kidney-beans,Kidney beans,,category-default:35,35,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Co+Cr+Cu+Fe+Mn+Mo+Ni+Pb+Sn+U+Zn+tAs+tHg,Al,1,partial
+mango-juice,Mango Juice,,category-default:5,5,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Al+Cd+Co+Cr+Cu+Fe+Mn+Ni+Pb+Sn+Zn+iAs+tAs,tHg,1,partial
+nectarine,Nectarine,,category-default:4,4,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Al+Cd+Cr+Cu+Fe+Mn+Ni+Pb+Zn+iAs+tAs+tHg,Sn,1,partial
+oat,Oat,,category-default:3,3,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Ca+Cd+Co+Cr+Cu+DMA+Fe+Hg+Mg+Mn+Na+Ni+P+Pb+Sn+U+V+Zn+iAs+tAs+tHg,Al,1,partial
+okra,Okra,,default-claim-panel,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Al+B+Ba+Ca+Cd+Co+Cr+Cu+DMA+Fe+MMA+Mg+Mn+Mo+Ni+Pb+Sr+Ti+V+Zn+iAs+tAs+tHg,Sn,1,partial
+olive-oil,Olive Oil,olive-oil,exact-slug,30,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr+Cr-VI,Al+As+As(III)+Ba+Cd+Co+Cr+Cu+Fe+MeHg+Mn+Ni+Pb+Se+Sn+U+V+Zn+iAs+tAs+tHg,Cr-VI,1,partial
+palm-oil,Palm oil,,category-default:30,30,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Al+As+Cd+Cr+Hg+Ni+Pb+Zn+iAs+tAs+tHg,Sn,1,partial
+pancakes,Pancakes,,category-default:35,35,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Al+Cd+Cr+Ni+Pb+U+tAs+tHg,Sn,1,partial
+parsley,Parsley,,category-default:34,34,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Al+Ba+Ca+Cd+Co+Cr+Cu+Fe+Hg+K+Mg+Mn+Ni+P+Pb+Sr+Ti+V+Zn+iAs+tAs+tHg,Sn,1,partial
+pea-protein,Pea protein,,default-claim-panel,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Cr+Ni+Pb+Sn+tAs+tHg,Al,1,partial
+pear-juice,Pear juice,,category-default:5,5,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Co+Cr+Cu+DMA+Mn+Ni+Pb+Sn+U+Zn+iAs+tAs+tHg,Al,1,partial
+quinoa,Quinoa,,category-default:3,3,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Cr+Cu+Fe+Mn+Ni+Pb+Sn+U+Zn+iAs+tAs+tHg,Al,1,partial
+raisins,Raisins,,category-default:4,4,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Co+Cr+Cu+DMA+Fe+MMA+Mn+Mo+Ni+Pb+Se+Sn+U+Zn+iAs+tAs+tHg,Al,1,partial
+rice-cereal,Rice Cereal,,default-claim-panel,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr+iAs,Al+AsIII+AsV+Cd+Co+Cr+DMA+MMA+Ni+Pb+Zn+iAs+tAs+tHg,Sn,1,partial
+sage,Sage,,category-default:34,34,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Al+Cd+Cr+Cu+Fe+Pb+Sn+Zn+tAs+tHg,Ni,1,partial
+salt,Salt,salt,exact-slug,34,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr+iAs,Al+B+Ba+Ca+Cd+Co+Cr+Cu+Fe+Hg+Mn+Mo+Ni+Pb+Se+V+Zn+iAs+tAs+tHg,Sn,1,partial
+sea-salt,Sea salt,,category-default:35,35,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Al+Ca+Cd+Co+Cr+Cu+Fe+Mn+Ni+Pb+Se+U+Zn+iAs+tAs+tHg,Sn,1,partial
+seaweed,Seaweed,,category-default:6,6,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Al+Cd+Cr+DMA+MeHg+Ni+Pb+U+iAs+tAs+tHg,Sn,1,partial
+shellfish,Shellfish,shellfish,exact-slug,6,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr+iAs+MeHg+Cr-VI,Al+Ba+Cd+Co+Cr+Cu+DBT+DMA+DOT+DPT+Fe+MBT+MMA+MPT+MeHg+Mn+NP-Hg+Ni+Pb+Sb+Se+Sn+TBT+TMA+TPT+TPhT+Tl+Zn+iAs+sumOTC+tAs+tHg,Cr-VI,1,partial
+soy-sauce,Soy sauce,,category-default:35,35,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Cr+Ni+Pb+Sn+U+iAs+tAs+tHg,Al,1,partial
+squash,Squash,,default-claim-panel,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Al+Cd+Co+Cr+Cu+DMA+Fe+Mn+Ni+Pb+Sr+Ti+V+Zn+iAs+tAs+tHg,Sn,1,partial
+tomato-paste,Tomato Paste,,category-default:4,4,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Al+B+Ba+Ca+Cd+Co+Cr+Cu+DMA+Fe+Mg+Mn+Mo+Ni+Pb+Sn+V+Zn+iAs+tAs,tHg,1,partial
+turmeric,Turmeric,,category-default:34,34,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Al+Ba+Ca+Cd+Cr+Cu+Fe+K+Mn+Ni+Pb+Rb+Sr+Zn+iAs+tAs+tHg,Sn,1,partial
+vinegar,Vinegar,vinegar,exact-slug,32,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Al+B+Ba+Cd+Co+Cr+CrVI+Cs+Cu+Fe+Hg+Mg+Mn+Ni+Pb+Rb+Sr+V+Zn+iAs+tAs+tHg,Sn,1,partial
+whey,Whey,,category-default:24,24,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Al+Ba+Cd+Co+Cr+Cu+Fe+Li+Mn+Mo+Ni+Pb+Sb+Se+Sr+Zn+tAs+tHg,Sn,1,partial
+wine-vinegar,Wine Vinegar,,category-default:32,32,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Al+Ba+Cd+Co+Cr+Cu+Fe+Mn+Ni+Pb+Sr+V+Zn+tAs+tHg,Sn,1,partial
+algae,Algae,,default-claim-panel,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Al+As(III)+As(V)+AsB+Cd+Cr+DMA+I+MMA+MeHg+Pb+TETRA+TMAO+iAs+tAs+tHg,Ni+Sn,2,partial
+apple-pie,Apple pie,,category-default:35,35,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Co+Cr+Ni+Pb+U+tAs+tHg,Sn+Al,2,partial
+baby-cereals-dry,Baby Cereals Dry,baby-cereals-dry-rice-based+baby-cereals-dry-non-rice,curated,1,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr+iAs,Cd+Cr+DMA+Pb+Sn+iAs+tAs+tHg,Ni+Al,2,partial
+bagel,Bagel,,category-default:35,35,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Cr+Ni+Pb+U+tAs+tHg,Sn+Al,2,partial
+baked-potato-with-peel,Baked potato with peel,,category-default:4,4,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Co+Cr+Ni+Pb+U+tAs+tHg,Sn+Al,2,partial
+baking-powder,Baking powder,,category-default:35,35,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Cr+Ni+Pb+U+tAs+tHg,Sn+Al,2,partial
+barbecue-sauce,Barbecue sauce,,category-default:35,35,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Cr+Ni+Pb+U+tAs+tHg,Sn+Al,2,partial
+bee-pollen,Bee Pollen,,category-default:16,16,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Ag+Al+Ba+Be+Bi+Ca+Cd+Co+Cr+Cu+Fe+Ga+Ge+K+Li+Mg+Mn+Mo+Na+Nb+Ni+P+Pb+S+Sb+Se+Si+Ta+Tl+V+Zn+tAs,tHg+Sn,2,partial
+blueberry-muffin,Blueberry muffin,,category-default:3,3,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Cr+Ni+Pb+U+tAs+tHg,Sn+Al,2,partial
+bran-cereal-with-raisins,Bran cereal with raisins,,category-default:3,3,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Cr+Ni+Pb+U+tAs+tHg,Sn+Al,2,partial
+breadcrumbs,Breadcrumbs,,category-default:35,35,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Cr+Ni+Pb+U+tAs+tHg,Sn+Al,2,partial
+brussels-sprouts,Brussels sprouts,,category-default:35,35,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Cr+Ni+Pb+U+iAs+tAs+tHg,Sn+Al,2,partial
+butter-crackers,Butter crackers,,category-default:35,35,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Cr+Ni+Pb+U+tAs+tHg,Sn+Al,2,partial
+cantaloupe,Cantaloupe,,category-default:4,4,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Cr+Ni+Pb+U+tAs+tHg,Sn+Al,2,partial
+cereal-bars,Cereal Bars,,default-claim-panel,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Cr+Ni+Pb+U+iAs+tAs+tHg,Sn+Al,2,partial
+cheese-crackers,Cheese crackers,,category-default:35,35,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Cr+Ni+Pb+U+tAs+tHg,Sn+Al,2,partial
+cheese-pizza,Cheese pizza,,category-default:35,35,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Cr+Ni+Pb+U+tAs+tHg,Sn+Al,2,partial
+chicken-nuggets,Chicken nuggets,,category-default:35,35,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Cr+Ni+Pb+U+tAs+tHg,Sn+Al,2,partial
+chicken-potpie,Chicken potpie,,category-default:35,35,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Cr+Ni+Pb+U+tAs+tHg,Sn+Al,2,partial
+chili-con-carne-with-beans,Chili con carne with beans,,category-default:35,35,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Cr+Ni+Pb+U+tAs+tHg,Sn+Al,2,partial
+chocolate-cake,Chocolate cake with chocolate icing,,category-default:35,35,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Cr+Ni+Pb+U+tAs+tHg,Sn+Al,2,partial
+chocolate-chip-cookies,Chocolate chip cookies,,category-default:35,35,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Cr+Ni+Pb+U+tAs+tHg,Sn+Al,2,partial
+chocolate-nut-candy,Chocolate nut candy,,category-default:35,35,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Cr+Ni+Pb+U+tAs+tHg,Sn+Al,2,partial
+chocolate-syrup,Chocolate syrup,,category-default:35,35,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Cr+Ni+Pb+U+tAs+tHg,Sn+Al,2,partial
+cinnamon-roll,Cinnamon roll,,category-default:35,35,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Cr+Ni+Pb+U+tAs+tHg,Sn+Al,2,partial
+coconut-water,Coconut water,,category-default:35,35,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Cr+Cu+Ni+Pb+U+tAs+tHg,Sn+Al,2,partial
+collard-greens,Collard greens,,category-default:4,4,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Cr+Ni+Pb+U+tAs+tHg,Sn+Al,2,partial
+corn-tortilla,Corn tortilla,,category-default:35,35,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Cr+Ni+Pb+U+tAs+tHg,Sn+Al,2,partial
+cornbread,Cornbread,,category-default:3,3,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Cr+Ni+Pb+U+tAs+tHg,Sn+Al,2,partial
+cranberry-juice-cocktail,Cranberry juice cocktail,,category-default:35,35,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Cr+Ni+Pb+U+tAs+tHg,Sn+Al,2,partial
+cream-of-wheat,Cream of wheat,,category-default:3,3,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Co+Cr+Ni+Pb+U+tAs+tHg,Sn+Al,2,partial
+crisped-rice-cereal,Crisped rice cereal,,category-default:3,3,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr+iAs,Cd+Cr+Ni+Pb+U+iAs+tAs+tHg,Sn+Al,2,partial
+dill-pickles,Dill pickles,,category-default:4,4,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Cr+Ni+Pb+U+tAs+tHg,Sn+Al,2,partial
+doughnut,Doughnut,,category-default:35,35,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Cr+Ni+Pb+U+tAs+tHg,Sn+Al,2,partial
+english-muffin,English muffin,,category-default:35,35,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Cr+Ni+Pb+U+tAs+tHg,Sn+Al,2,partial
+fish-fingers,Fish fingers,,default-claim-panel,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Cr+MeHg+Ni+Pb+U+iAs+tAs+tHg,Sn+Al,2,partial
+flour-tortilla,Flour tortilla,,category-default:3,3,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Cr+Ni+Pb+U+tAs+tHg,Sn+Al,2,partial
+french-fries,French fries,,category-default:35,35,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Co+Cr+Ni+Pb+U+tAs+tHg,Sn+Al,2,partial
+graham-crackers,Graham crackers,,category-default:35,35,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Cr+Ni+Pb+U+tAs+tHg,Sn+Al,2,partial
+green-bell-pepper,Green bell pepper,,category-default:4,4,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Cr+Ni+Pb+U+tAs+tHg,Sn+Al,2,partial
+ground-beef,Ground beef,,category-default:11,11,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Co+Cr+Ni+Pb+U+tAs+tHg,Sn+Al,2,partial
+hard-candy,Hard candy,,category-default:35,35,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Cr+Ni+Pb+U+tAs+tHg,Sn+Al,2,partial
+hazelnuts,Hazelnuts,,category-default:28,28,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Co+Cr+Cu+Fe+Mn+Mo+Ni+Pb+Se+Zn+iAs+tAs+tHg,Sn+Al,2,partial
+infant-mixed-grain-cereal,Infant Mixed Grain Cereal,,default-claim-panel,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Cr+DMA+Ni+Pb+U+iAs+tAs+tHg,Sn+Al,2,partial
+infant-oat-cereal,Infant Oat Cereal,,default-claim-panel,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Cr+Ni+Pb+U+tAs+tHg,Sn+Al,2,partial
+infant-rice-cereal,Infant Rice Cereal,,default-claim-panel,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr+iAs,Cd+Cr+Ni+Pb+U+iAs+tAs+tHg,Sn+Al,2,partial
+iodized-salt,Iodized salt,,category-default:35,35,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Cr+Cu+Ni+Pb+U+tAs+tHg,Sn+Al,2,partial
+lemon-juice,Lemon juice,,category-default:35,35,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Cr+Ni+Pb+U+iAs+tAs+tHg,Sn+Al,2,partial
+meat-and-poultry-purees,Meat And Poultry Purees,,default-claim-panel,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Cr+Ni+Pb+U+tAs+tHg,Sn+Al,2,partial
+milkshake,Milkshake,,category-default:35,35,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Cr+Ni+Pb+U+tAs+tHg,Sn+Al,2,partial
+monterey-jack-cheese,Monterey jack cheese,,category-default:35,35,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Cr+Ni+Pb+U+tAs+tHg,Sn+Al,2,partial
+oat-ring-cereal,Oat ring cereal,,category-default:3,3,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Cr+DMA+MMA+Ni+Pb+U+iAs+tAs+tHg,Sn+Al,2,partial
+parsnips,Parsnips,,category-default:4,4,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Ca+Cd+Cr+K+Mg+Ni+P+Pb+iAs+tAs+tHg,Sn+Al,2,partial
+peanut-oil,Peanut Oil,,category-default:30,30,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,As+Ba+Cd+Co+Cu+Fe+Mn+Ni+Pb+Sn+V+Zn+iAs+tAs+tHg,Al+Cr,2,partial
+pinto-beans,Pinto beans,,category-default:35,35,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Cr+Fe+Ni+Pb+U+tAs+tHg,Sn+Al,2,partial
+plant-milk,Plant milk base,,category-default:5,5,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Cr+Cu+Ni+Pb+U+Zn+iAs+tAs+tHg,Sn+Al,2,partial
+plantain,Plantain,,category-default:4,4,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Cr+Ni+Pb+iAs+tAs+tHg,Sn+Al,2,partial
+pretzels,Pretzels,,category-default:35,35,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Cr+Ni+Pb+U+tAs+tHg,Sn+Al,2,partial
+pumpkin-pie,Pumpkin pie,,category-default:35,35,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Cr+Ni+Pb+U+tAs+tHg,Sn+Al,2,partial
+ramen-soup,Ramen soup,,category-default:35,35,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Cr+Ni+Pb+U+tAs+tHg,Sn+Al,2,partial
+ranch-dressing,Ranch dressing,,category-default:35,35,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Cr+Ni+Pb+U+tAs+tHg,Sn+Al,2,partial
+refried-beans,Refried beans,,category-default:35,35,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Cr+Ni+Pb+U+tAs+tHg,Sn+Al,2,partial
+rice-protein,Rice protein,,default-claim-panel,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr+iAs,Cd+Cr+Ni+Pb+iAs+tAs+tHg,Sn+Al,2,partial
+salami,Salami,,category-default:35,35,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Cr+Cu+Ni+Pb+U+Zn+tAs+tHg,Sn+Al,2,partial
+salsa,Salsa,,category-default:35,35,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Cr+Ni+Pb+U+tAs+tHg,Sn+Al,2,partial
+saltine-crackers,Saltine crackers,,category-default:3,3,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Cr+Ni+Pb+U+tAs+tHg,Sn+Al,2,partial
+sandwich-cookies,Sandwich cookies,,category-default:35,35,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Cr+Ni+Pb+U+tAs+tHg,Sn+Al,2,partial
+sesame-oil,Sesame Oil,,category-default:30,30,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,As+Ba+Cd+Co+Cr+Cu+Fe+Mn+Ni+Pb+V+Zn+tAs+tHg,Sn+Al,2,partial
+soy-based-infant-formula,Soy-based infant formula,,category-default:1,1,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Cr+Ni+Pb+U+tAs+tHg,Sn+Al,2,partial
+soy-milk,Soy Milk,,default-claim-panel,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Cr+Cu+Fe+Mn+Ni+Pb+U+Zn+iAs+tAs+tHg,Sn+Al,2,partial
+sunflower-oil,Sunflower Oil,,category-default:30,30,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,As+Ba+Cd+Co+Cr+Cu+Fe+Mn+Ni+Pb+V+Zn+iAs+tAs+tHg,Sn+Al,2,partial
+swordfish,Swordfish,,category-default:6,6,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Cr+Cu+DMA+MeHg+Pb+Se+Se(IV)+Se(VI)+SeCys+SeMet+Sn+iAs+tAs+tHg+tSe,Ni+Al,2,partial
+tahini,Tahini,,default-claim-panel,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Cr+Cu+Ni+Pb+Zn+tAs+tHg,Sn+Al,2,partial
+teething-and-snacks,Teething And Snacks,teething-and-snacks-rice-based+teething-and-snacks-non-rice,curated,1,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr+iAs,Cd+Cr+Ni+Pb+U+iAs+tAs+tHg,Sn+Al,2,partial
+tilapia,Tilapia,,category-default:35,35,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Ba+Cd+Cr+Cu+Fe+Hg+MeHg+Mg+Mn+Ni+Pb+Se+U+Zn+iAs+tAs+tHg,Sn+Al,2,partial
+toaster-pastry,Toaster pastry,,category-default:35,35,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Cr+Ni+Pb+U+tAs+tHg,Sn+Al,2,partial
+tortilla-chips,Tortilla chips,,category-default:3,3,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Cr+Ni+Pb+U+iAs+tAs+tHg,Sn+Al,2,partial
+vegetable-purees,Vegetable Purees,,default-claim-panel,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Cr+Ni+Pb+U+iAs+tAs+tHg,Sn+Al,2,partial
+vegetables-mixed,Vegetables Mixed,,default-claim-panel,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Cr+Ni+Pb+U+tAs+tHg,Sn+Al,2,partial
+veggie-burger,Veggie burger,,category-default:35,35,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Cr+Ni+Pb+U+tAs+tHg,Sn+Al,2,partial
+vodka,Vodka,,category-default:35,35,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Cr+Ni+Pb+U+tAs+tHg,Sn+Al,2,partial
+white-cake,White cake,,category-default:35,35,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Cr+Ni+Pb+U+tAs+tHg,Sn+Al,2,partial
+white-wine,White wine,,category-default:35,35,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Cr+Ni+Pb+U+iAs+tAs+tHg,Sn+Al,2,partial
+whole-wheat-bread,Whole wheat bread,,category-default:3,3,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Cr+CrVI+Ni+Pb+U+iAs+tAs+tHg,Sn+Al,2,partial
+yam,Yam,,category-default:4,4,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Co+Cr+Cu+Fe+Mn+Ni+Pb+Zn+tAs+tHg,Sn+Al,2,partial
+apple-cider-vinegar,Apple Cider Vinegar,,category-default:32,32,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Ni+Pb+tAs+tHg,Sn+Al+Cr,3,partial
+canned-tomatoes,Canned tomatoes,,category-default:4,4,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Co+Ni+Pb+tAs+tHg,Sn+Al+Cr,3,partial
+custard,Custard,,category-default:24,24,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Cr+Pb+iAs+tAs+tHg,Ni+Sn+Al,3,partial
+flavoring,Flavoring,fish-sauce,alias,32,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr+iAs,Cd+Co+Cr+Cu+Fe+Mn+Ni+Pb+Sb+V+Zn+tAs+tHg,Sn+Al+iAs,3,partial
+non-root-vegetable-purees,Non-root vegetable purees,non-root-vegetable-purees,exact-slug,1,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr+iAs,Cd+Cr+Ni+Pb+U+tAs+tHg,Sn+Al+iAs,3,partial
+raspberries,Raspberries,,category-default:4,4,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Cu+Fe+Mn+Pb+Sn+Zn+iAs+tAs+tHg,Ni+Al+Cr,3,partial
+rice-flour,Rice Flour,,default-claim-panel,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr+iAs,AsIII+AsV+Ca+Cd+CrVI+Cu+DMA+Fe+MMA+Mg+Mn+Na+Ni+P+Pb+Zn+iAs+tAs+tHg,Sn+Al+Cr,3,partial
+rice-milk,Rice milk,,category-default:5,5,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr+iAs,Al+As+Cd+Cr+Pb+V+iAs+tAs,tHg+Ni+Sn,3,partial
+root-vegetable-purees,Root Vegetable Purees,root-vegetable-purees-single-ingredient,curated,1,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr+iAs,Cd+Cr+Ni+Pb+U+tAs+tHg,Sn+Al+iAs,3,partial
+butternut-squash,Butternut squash,,category-default:4,4,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Pb+tAs+tHg,Ni+Sn+Al+Cr,4,partial
+cosmetic-clay,Cosmetic clay,,default-claim-panel,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cr+Fe+Mn+Ni+Pb+Ti+V+Y+Zn+Zr+tHg,tAs+Cd+Sn+Al,4,partial
+marlin,Marlin,,category-default:6,6,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Cr+MeHg+Pb+Se+tHg,tAs+Ni+Sn+Al,4,partial
+rhodiola-rosea,Rhodiola rosea,,default-claim-panel,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Co+Pb+tAs+tHg,Ni+Sn+Al+Cr,4,partial
+sheep-casings,Sheep casings,,default-claim-panel,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Pb+tAs+tHg,Ni+Sn+Al+Cr,4,partial
+infant-cereal-ingredients,Infant Cereal Ingredients,,category-default:3,3,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Cu+Pb+Zn+iAs,tAs+tHg+Ni+Sn+Al+Cr,6,partial
+tofu,Tofu,,category-default:35,35,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Al+Cd,Pb+tAs+tHg+Ni+Sn+Cr,6,partial
+cereal-based-infant-formula,Cereal Based Infant Formula,,default-claim-panel,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Pb,tAs+Cd+tHg+Ni+Sn+Al+Cr,7,partial
+high-fructose-corn-syrup,High-fructose corn syrup,,category-default:31,31,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,tHg,Pb+tAs+Cd+Ni+Sn+Al+Cr,7,partial
+applesauce,Applesauce,,category-default:4,4,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,8,partial
+avocado,Avocado,,category-default:4,4,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,8,partial
+balsamic-vinegar,Balsamic vinegar,,category-default:32,32,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,8,partial
+banana,Banana,,category-default:4,4,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,8,partial
+casein,Casein,,category-default:24,24,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,8,partial
+cashews,Cashews,cashews,exact-slug,28,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,8,partial
+cereals,Cereals,,category-default:3,3,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,8,partial
+chocolate,Chocolate,chocolate,exact-slug,33,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,8,partial
+clay-geophagy,Clay and geophagy,,default-claim-panel,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,8,partial
+cod,Cod,,category-default:6,6,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,8,partial
+flavored-carbonated-bottled-waters,Flavored carbonated bottled waters,,category-default:5,5,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,8,partial
+food-additives,Food additives,,category-default:32,32,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,8,partial
+fromage-frais,Fromage frais,,category-default:24,24,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,8,partial
+fruit-mixed,Mixed fruit,,category-default:4,4,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,8,partial
+lentils,Lentils,,category-default:27,27,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,8,partial
+lettuce,Lettuce,,category-default:4,4,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,8,partial
+mango,Mango,,category-default:4,4,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,8,partial
+meat-and-poultry,Meat and Poultry,,category-default:11,11,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,8,partial
+molluscs,Molluscs,,category-default:6,6,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,8,partial
+non-apple-fruit,Non-apple fruit,,category-default:4,4,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,8,partial
+onions,Onions,,category-default:4,4,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,8,partial
+organ-meats,Organ Meats (Kidney and Liver),,category-default:11,11,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,8,partial
+root-vegetables,Root vegetables,,category-default:4,4,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,8,partial
+salted-fish,Salted fish,,category-default:6,6,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,8,partial
+seafood,Seafood,,default-claim-panel,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,8,partial
+shark,Shark,,category-default:6,6,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,8,partial
+soft-drink-bases,Soft drink bases,,category-default:5,5,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,8,partial
+soy-protein-isolate,Soy protein isolate,,default-claim-panel,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,8,partial
+tinned-fish,Tinned fish,,default-claim-panel,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,8,partial
+vegetables,Vegetables,,category-default:4,4,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,8,partial
+water,Water,,category-default:8,8,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,8,partial
+water-lentils,Water lentils,,category-default:4,4,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,8,partial
+whole-milk,Whole milk,,category-default:24,24,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,8,partial
+fruit,Fruit,dried-fruit,alias,4,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr+iAs,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr+iAs,9,partial
+fruit-juice,Fruit juice,fruit-juice,exact-slug,1,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr+iAs,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr+iAs,9,partial
+rice-cakes,Rice cakes,,category-default:3,3,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr+iAs,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr+iAs,9,partial

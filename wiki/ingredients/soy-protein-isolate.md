@@ -88,6 +88,11 @@ higher_risk_variants: []
 used_in_products: [infant-formula-concentrated-liquid-soy-based, infant-formula-powder-soy-based, infant-formula-rtf-liquid-soy-based]
 audience: [regulator, educator, consumer, app]
 wiki_doi: null
+evidence_coverage: partial
+hmtc_standard: []
+hmtc_standard_source: default-claim-panel
+hmtc_panel: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
+evidence_coverage_missing: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
 updated: 2026-05-16
 sources: 2
 hero_image: /static/heroes/soybeans-tofu-powder-sauce.webp

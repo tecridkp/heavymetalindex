@@ -200,3 +200,34 @@ test("a printed number the page itself calls a placeholder fails", () => {
   assert.equal(row.pass, false)
   assert.ok(row.reasons.some((r) => r.startsWith("placeholder_or_unverified:")))
 })
+
+test("analytes outside the HMTc panel do not block a pass when every panel analyte has a cited numeric", () => {
+  const mapping = { panel: ["Pb", "Cd"], standard_slugs: ["fixture-oil"], mapping: "curated" }
+  const markdown = explorerPage.replace(
+    "</div>",
+    `<select data-filter-analyte><option value="Pb">Lead</option><option value="Cd">Cadmium</option><option value="Sb">Antimony</option></select></div>`,
+  )
+  const row = evaluateIngredientPage({
+    fm: { title: "Fixture Oil", commodity: "fixture-oil", evidence_coverage: "complete" },
+    markdown,
+    slug: "ingredients/fixture-oil",
+    live: liveOk,
+    mapping,
+  })
+  assert.equal(row.pass, true, row.reasons.join("|"))
+  assert.deepEqual(row.panel_analytes, ["Pb", "Cd"])
+  assert.deepEqual(row.missing_analytes, [])
+})
+
+test("a retired page fails even when the panel is complete", () => {
+  const mapping = { panel: ["Pb", "Cd"], standard_slugs: ["fixture-oil"], mapping: "exact-slug" }
+  const row = evaluateIngredientPage({
+    fm: { title: "Fixture Oil", commodity: "fixture-oil", evidence_coverage: "complete", retired: true },
+    markdown: explorerPage,
+    slug: "ingredients/fixture-oil",
+    live: liveOk,
+    mapping,
+  })
+  assert.equal(row.pass, false)
+  assert.ok(row.reasons.includes("retired_page"))
+})

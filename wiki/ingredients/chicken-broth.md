@@ -6,6 +6,11 @@ retirement_date: 2026-10-28
 retirement_authority: "Index organization: product filed under products, not ingredients"
 title: "Chicken broth"
 type: ingredient
+evidence_coverage: partial
+hmtc_standard: []
+hmtc_standard_source: default-claim-panel
+hmtc_panel: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
+evidence_coverage_missing: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
 sources: 2
 ---
 

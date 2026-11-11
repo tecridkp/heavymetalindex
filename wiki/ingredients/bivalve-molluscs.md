@@ -93,6 +93,11 @@ used_in_products: ["[[products/clam-chowder]]", "[[products/frozen-shellfish-mix
 audience: [regulator, educator, consumer, app]
 sources: 64
 wiki_doi: null
+evidence_coverage: partial
+hmtc_standard: []
+hmtc_standard_source: category-default:6
+hmtc_panel: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
+evidence_coverage_missing: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
 updated: 2026-05-16
 hero_image: /static/heroes/organotins-shellfish-marine-context.webp
 quick_read:

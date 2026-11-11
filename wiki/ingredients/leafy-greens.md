@@ -21,7 +21,11 @@ sources: 45
 page_contract_version: 1.0.0
 question_record: data/evidence/questions/ingredient/leafy-greens.json
 synthesis_record: data/evidence/syntheses/ingredient-leafy-greens-v1.json
-evidence_coverage: partial
+evidence_coverage: complete
+hmtc_standard: [leafy-vegetables-other]
+hmtc_standard_source: curated
+hmtc_panel: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr, iAs]
+evidence_coverage_missing: []
 ingredient_presentation: rice-shared-v1
 section_headings:
   summary: Leafy greens overview

@@ -25,6 +25,10 @@ page_contract_version: 1.0.0
 question_record: data/evidence/engine/ingredient/cosmetic-clay/question-record.json
 synthesis_record: data/evidence/engine/ingredient/cosmetic-clay/synthesis.json
 evidence_coverage: partial
+hmtc_standard: []
+hmtc_standard_source: default-claim-panel
+hmtc_panel: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
+evidence_coverage_missing: [tAs, Cd, Sn, Al]
 ingredient_presentation: rice-shared-v1
 description: >-
   Lead, cadmium and total mercury in cosmetic clay: monitoring results, studies,

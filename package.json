@@ -146,7 +146,8 @@
     "sources:index:check": "node tools/sources/build-source-index.mjs --check",
     "sources:index:test": "node --test tools/sources/source-index.test.mjs tools/sources/source-index-controls.test.mjs",
     "build:rice-release": "node tools/release/build-rice.mjs",
-    "mint-prep:ingredients": "node tools/ingredient-mint-prep.mjs"
+    "mint-prep:ingredients": "node tools/ingredient-mint-prep.mjs",
+    "evidence-coverage:ingredients": "node tools/derive-ingredient-evidence-coverage.mjs"
   },
   "engines": {
     "npm": ">=10.9.2",

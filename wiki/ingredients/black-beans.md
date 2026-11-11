@@ -16,6 +16,11 @@ rail_highlights:
     source: sources/jaudenes-marrero2024-soybeans-toxic-elements
     source_label: Bean study
 type: "ingredient"
+evidence_coverage: partial
+hmtc_standard: []
+hmtc_standard_source: category-default:35
+hmtc_panel: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
+evidence_coverage_missing: [tAs, Cd, tHg, Ni, Sn, Al, Cr]
 commodity: "black-beans"
 label: "Black beans"
 category: "prepared-food"

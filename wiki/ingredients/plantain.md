@@ -23,6 +23,10 @@ page_contract_version: 1.0.0
 question_record: data/evidence/questions/ingredient/plantain.json
 synthesis_record: data/evidence/syntheses/ingredient-plantain-v1.json
 evidence_coverage: partial
+hmtc_standard: []
+hmtc_standard_source: category-default:4
+hmtc_panel: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
+evidence_coverage_missing: [Sn, Al]
 ingredient_presentation: rice-shared-v1
 updated: '2026-10-22'
 sources: 11

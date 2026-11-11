@@ -24,7 +24,11 @@ page_contract_version: 1.0.0
 question_record: data/evidence/questions/ingredient/cinnamon.json
 synthesis_record: data/evidence/syntheses/ingredient-cinnamon-v1.json
 ingredient_presentation: rice-shared-v1
-evidence_coverage: partial
+evidence_coverage: complete
+hmtc_standard: []
+hmtc_standard_source: category-default:34
+hmtc_panel: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
+evidence_coverage_missing: []
 description: >-
   Lead, chromium, cadmium and other metals in cinnamon: monitoring results,
   cassia and Ceylon, sticks and ground, origins, limits, adulteration, testing

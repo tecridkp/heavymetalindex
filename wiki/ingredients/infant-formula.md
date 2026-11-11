@@ -107,6 +107,11 @@ contamination_profile:
 literature_scope: thin
 sources: 3
 wiki_doi: null
+evidence_coverage: partial
+hmtc_standard: [infant-formula-powder, infant-formula-rtf-liquid]
+hmtc_standard_source: curated
+hmtc_panel: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr, iAs]
+evidence_coverage_missing: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr, iAs]
 updated: 2026-05-19
 hero_image: /static/heroes/infant-formula-powder-unmarked-container.webp
 hero_image_alt: "An unmarked formula powder container, scoop and closed bottle of prepared formula illustrating infant formula ingredient context."

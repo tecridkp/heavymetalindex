@@ -1,15 +1,15 @@
 {
   "total": 391,
-  "pass": 0,
-  "fail": 391,
+  "pass": 115,
+  "fail": 276,
   "top_fail_reasons": [
     [
       "evidence_coverage_not_complete",
-      391
+      273
     ],
     [
       "missing_cited_numeric",
-      153
+      273
     ],
     [
       "retired_page",
@@ -18,16 +18,11 @@
     [
       "placeholder_or_unverified",
       62
-    ],
-    [
-      "no_analytes_named",
-      25
     ]
   ],
   "out": "data/mint/ingredient-mint-prep.csv",
   "slugs": "data/mint/ingredient-mint-prep.passing-slugs.txt",
   "live": true,
   "landing_status_200": 391,
-  "all_named_analytes_covered": 213,
-  "fail_only_evidence_coverage": 211
+  "retired_excluded_from_pass": 82
 }

@@ -17,6 +17,10 @@ page_contract_version: 1.0.0
 question_record: data/evidence/engine/ingredient/salt/question-record.json
 synthesis_record: data/evidence/engine/ingredient/salt/synthesis.json
 evidence_coverage: partial
+hmtc_standard: [salt]
+hmtc_standard_source: exact-slug
+hmtc_panel: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr, iAs]
+evidence_coverage_missing: [Sn]
 ingredient_presentation: rice-shared-v1
 description: >-
   Lead, cadmium, total arsenic, inorganic arsenic and total mercury in salt:

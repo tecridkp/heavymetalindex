@@ -2,10 +2,11 @@
 // HMI ingredient mint-prep gate.
 //
 // Equivalent, for ingredient pages, to HMTc's claim-surface plus PREP-PASS:
-// a page may proceed toward a DOI mint only when every analyte it names has
-// at least one cited source with a numeric value, evidence_coverage is
-// complete, there are no placeholder or unverified numbers, and the live
-// landing URL returns HTTP 200.
+// a page may proceed toward a DOI mint only when every analyte in the
+// applicable HMTc test panel has at least one cited source with a numeric
+// value, evidence_coverage is complete, the page is not retired, there are
+// no placeholder or unverified numbers, and the live landing URL returns
+// HTTP 200. Analytes outside the panel do not block a pass.
 //
 // This tool never mints. It writes a pass/fail CSV with machine-readable
 // reasons. Default output: data/mint/ingredient-mint-prep.csv
@@ -15,6 +16,7 @@ import path from "node:path"
 import { pathToFileURL } from "node:url"
 import matter from "gray-matter"
 import { generateSuffix, wikiSlug } from "./lib/doi-suffix.mjs"
+import { panelForIngredient, analyteCovered } from "./lib/hmtc-ingredient-panel.mjs"
 
 export const CITED_BEGIN = "<!-- BEGIN: hmi-cited-measurements -->"
 export const CITED_END = "<!-- END: hmi-cited-measurements -->"
@@ -206,7 +208,7 @@ export function placeholderHits(fm, markdown) {
   return [...hits]
 }
 
-export function evaluateIngredientPage({ fm, markdown, slug, live }) {
+export function evaluateIngredientPage({ fm, markdown, slug, live, mapping, repoRoot }) {
   const reasons = []
   const coverage = fm?.evidence_coverage == null || fm?.evidence_coverage === ""
     ? "missing"
@@ -215,13 +217,21 @@ export function evaluateIngredientPage({ fm, markdown, slug, live }) {
     reasons.push(`evidence_coverage_not_complete:${coverage}`)
   }
 
-  const named = namedAnalytes(fm, markdown)
+  const mapped = mapping || (repoRoot
+    ? panelForIngredient({
+      slug: String(slug || "").split("/").pop(),
+      category: fm?.category,
+      aliases: Array.isArray(fm?.aliases) ? fm.aliases : [],
+    }, repoRoot)
+    : { panel: namedAnalytes(fm, markdown), standard_slugs: [], mapping: "named-analytes-fallback" })
+  const panel = Array.isArray(mapped.panel) ? mapped.panel : []
   const covered = coveredAnalytes(fm, markdown)
   const coveredSet = new Set(covered)
-  if (named.length === 0) {
-    reasons.push("no_analytes_named")
+  const named = namedAnalytes(fm, markdown)
+  if (panel.length === 0) {
+    reasons.push("no_panel_analytes")
   } else {
-    const missing = named.filter((key) => !coveredSet.has(key))
+    const missing = panel.filter((key) => !analyteCovered(key, coveredSet))
     if (missing.length) reasons.push(`missing_cited_numeric:${missing.join("+")}`)
   }
 
@@ -255,8 +265,11 @@ export function evaluateIngredientPage({ fm, markdown, slug, live }) {
     reasons,
     evidence_coverage: coverage,
     named_analytes: named,
+    panel_analytes: panel,
+    hmtc_standard: mapped.standard_slugs || [],
+    hmtc_standard_source: mapped.mapping || "",
     covered_analytes: covered,
-    missing_analytes: named.filter((key) => !coveredSet.has(key)),
+    missing_analytes: panel.filter((key) => !analyteCovered(key, coveredSet)),
     landing_url: url,
     landing_status: landingStatus,
     landing_final_url: landingFinalUrl,
@@ -308,6 +321,8 @@ export function toCsvRow(row) {
     row.pass ? "PASS" : "FAIL",
     row.reasons.join("|"),
     row.evidence_coverage,
+    (row.hmtc_standard || []).join("+"),
+    (row.panel_analytes || []).join("+"),
     row.named_analytes.join("+"),
     row.covered_analytes.join("+"),
     row.missing_analytes.join("+"),
@@ -328,6 +343,8 @@ export const CSV_HEADER = [
   "result",
   "reasons",
   "evidence_coverage",
+  "hmtc_standard",
+  "panel_analytes",
   "named_analytes",
   "covered_analytes",
   "missing_analytes",
@@ -403,6 +420,7 @@ export async function runMintPrep(repoRoot, { live = true, concurrency = 8, live
       markdown: p.markdown,
       slug: p.slug,
       live: live || liveMap ? liveResult : null,
+      repoRoot,
     })
     if (live === false && !liveMap) {
       evaluated.reasons = evaluated.reasons.filter((r) => r !== "landing_not_checked")

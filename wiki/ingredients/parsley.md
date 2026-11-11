@@ -19,6 +19,10 @@ page_contract_version: 1.0.0
 question_record: data/evidence/engine/ingredient/parsley/question-record.json
 synthesis_record: data/evidence/engine/ingredient/parsley/synthesis.json
 evidence_coverage: partial
+hmtc_standard: []
+hmtc_standard_source: category-default:34
+hmtc_panel: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
+evidence_coverage_missing: [Sn]
 ingredient_presentation: rice-shared-v1
 description: >-
   Lead, cadmium, total arsenic, inorganic arsenic and total mercury in parsley:

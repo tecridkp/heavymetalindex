@@ -140,7 +140,11 @@ updated: '2026-10-19'
 page_contract_version: 1.0.0
 question_record: data/evidence/questions/ingredient/rice.json
 synthesis_record: data/evidence/syntheses/pilot-rice-v1.json
-evidence_coverage: partial
+evidence_coverage: complete
+hmtc_standard: [rice-bulk-grain]
+hmtc_standard_source: curated
+hmtc_panel: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr, iAs]
+evidence_coverage_missing: []
 presentation_lock: rice-2026-10-19
 section_headings:
   summary: Rice overview
