@@ -236,6 +236,7 @@ Lot testing against the applicable limit is the check that can be verified.
 
 <p class="hmi-mitigation-gap" data-mitigation-gap>No measured way to lower metals in this food is in the library yet.</p>
 
+Oñate et al. (2024) tested multicomponent Fe nanoparticles applied during fermentation of cocoa beans from Ecuador and reported cadmium removal of approximately 20% (CCN51) and approximately 75% (Fino de Aroma) compared to controls (Table 2). Evidence from cocoa beans (fermentation-stage nanoparticle treatment), not measured in brownie.<sup class="cite">[[sources/burbanorosero2024-nanoparticles-cadmium-cocoa-soils-beans|7]]<span class="cite-card"><span class="cite-card-head"><span class="cite-card-authors">Oñate WE, Burbano-Rosero EM, Vaca-Oyola JA, et al. &middot; 2024</span><a class="cite-card-title" href="../sources/burbanorosero2024-nanoparticles-cadmium-cocoa-soils-beans">Nanoparticles for treatment of cadmium-contaminated cocoa-growing soils and beans: Performance on metal immobilization and removal</a></span><span class="cite-card-body"><span class="cite-card-journal">Heliyon</span><a class="cite-card-review" href="../sources/burbanorosero2024-nanoparticles-cadmium-cocoa-soils-beans">Read source &rarr;</a></span></span></sup>
 
 
 <a id="trade-offs-and-failure-modes"></a>
@@ -343,6 +344,7 @@ Works cited on this page, in citation-number order. See [Sources](#sources) for 
 4. [[sources/spungen2024-fda-tds-infant-lead-cadmium|Infants' and young children's dietary exposures to lead and cadmium: FDA total diet study 2018-2020]]<span class="hmi-ref-meta">Spungen JH and et al. · Food Additives & Contaminants: Part A · 2024 · [doi.org/10.1080/19440049.2024.2396910](https://doi.org/10.1080/19440049.2024.2396910)</span><span class="hmi-ref-tag">Peer-reviewed</span>
 5. [[sources/spungen2019-fda-tds-children-lead-cadmium-2014-2016|Children's exposures to lead and cadmium: FDA total diet study 2014-16]]<span class="hmi-ref-meta">Judith H. Spungen · Food Additives & Contaminants: Part A · 2019 · [doi.org/10.1080/19440049.2019.1595170](https://doi.org/10.1080/19440049.2019.1595170)</span><span class="hmi-ref-tag">Peer-reviewed</span>
 6. [[sources/takanashi2018-aluminium-baking-powder-japan|Survey of Aluminium Content of Processed Food Using Baking Powder (2015–2016)]]<span class="hmi-ref-meta">Takanashi M, Ogimoto M, Suzuki K, Haneishi N, Shiozawa Y, Tomioka N, et al. · Shokuhin Eiseigaku Zasshi (Food Hygiene and Safety Science) · 2018 · [doi.org/10.3358/shokueishi.59.275](https://doi.org/10.3358/shokueishi.59.275)</span><span class="hmi-ref-tag">Peer-reviewed</span>
+7. [[sources/burbanorosero2024-nanoparticles-cadmium-cocoa-soils-beans|Nanoparticles for treatment of cadmium-contaminated cocoa-growing soils and beans]]<span class="hmi-ref-meta">Oñate WE, Burbano-Rosero EM, Vaca-Oyola JA, et al. · Heliyon · 2024 · [doi.org/10.1016/j.heliyon.2024.e40519](https://doi.org/10.1016/j.heliyon.2024.e40519)</span><span class="hmi-ref-tag">Peer-reviewed</span>
 <!-- END: hmi-page-references -->
 
 <!-- BEGIN: hmi-source-legend -->

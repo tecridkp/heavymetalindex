@@ -226,6 +226,8 @@ Targeted salmon, as sold samples in EURO had total arsenic lower at 520 µg/kg, 
 
 No processing study for metals in this food is in the library yet.
 
+Makroum et al. (2026) measured arsenic, mercury, lead, and cadmium in three Mediterranean marine fish species (thinlip grey mullet, sardines, sand smelt) from the Damietta Coast, Egypt, and found that frying and grilling significantly reduced metal concentrations in cooked muscle compared to raw (Table 3). The study notes that risk assessments based on raw fish may overstate exposure for consumers of cooked fish. Evidence from marine fish muscle (cooking effects on arsenic, mercury, lead, and cadmium), not measured in salmon.<sup class="cite">[[sources/makroum2026-marine-fish-damietta-cooking-effects|13]]<span class="cite-card"><span class="cite-card-head"><span class="cite-card-authors">Makroum AH, Zakaria AI, Elshebrawy HA, Sallam KI &middot; 2026</span><a class="cite-card-title" href="../sources/makroum2026-marine-fish-damietta-cooking-effects">Health hazard assessment and cooking effects on toxic metals in marine fish from the mediterranean sea at the Damietta Coast, Egypt</a></span><span class="cite-card-body"><span class="cite-card-journal">Scientific Reports</span><a class="cite-card-review" href="../sources/makroum2026-marine-fish-damietta-cooking-effects">Read source &rarr;</a></span></span></sup>
+
 
 
 <a id="mitigation-options"></a>
@@ -382,6 +384,7 @@ Works cited on this page, in citation-number order. See [Sources](#sources) for 
 10. [[sources/zmudzinska2022-rte-baby-foods-poland|Health Safety Assessment of Ready-to-Eat Products Consumed by Children Aged 0.5–3 Years on the Polish Market]]<span class="hmi-ref-meta">Zmudzinska A, Puscion-Jakubik A, Bielecka J, Grabia M, Soroczynska J, Mielcarek K, et al. · Nutrients 14(11):2325 · 2022 · [doi.org/10.3390/nu14112325](https://doi.org/10.3390/nu14112325)</span><span class="hmi-ref-tag">Peer-reviewed</span>
 11. [[sources/luvonga2021-seafood-arsenic-speciation|Determination of total arsenic and hydrophilic arsenic species in seafood]]<span class="hmi-ref-meta">Luvonga C, Rimmer CA, Yu LL, and Lee SB · Journal of Food Composition and Analysis · 2021 · [doi.org/10.1016/j.jfca.2020.103729](https://doi.org/10.1016/j.jfca.2020.103729)</span><span class="hmi-ref-tag">Peer-reviewed</span>
 12. [[sources/cfs2012-hktds-inorganic-arsenic|The First Hong Kong Total Diet Study: Inorganic Arsenic]]<span class="hmi-ref-meta">Centre for Food Safety FEHD HKSAR · Centre for Food Safety, Food and Environmental Hygiene Department, Government of the Hong Kong Special Administrative Region · 2012 · [www.cfs.gov.hk](https://www.cfs.gov.hk/english/programme/programme_rdss/programme_rdss_tds_report.html)</span><span class="hmi-ref-tag">Government</span>
+13. [[sources/makroum2026-marine-fish-damietta-cooking-effects|Health hazard assessment and cooking effects on toxic metals in marine fish from the mediterranean sea at the Damietta Coast, Egypt]]<span class="hmi-ref-meta">Makroum AH, Zakaria AI, Elshebrawy HA, Sallam KI · Scientific Reports · 2026 · [doi.org/10.1038/s41598-025-33257-3](https://doi.org/10.1038/s41598-025-33257-3)</span><span class="hmi-ref-tag">Peer-reviewed</span>
 <!-- END: hmi-page-references -->
 
 <!-- BEGIN: hmi-source-legend -->

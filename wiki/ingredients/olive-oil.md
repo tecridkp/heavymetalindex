@@ -16,8 +16,8 @@ audience:
   - consumer
   - app
 wiki_doi: null
-updated: '2026-10-22'
-sources: 26
+updated: '2026-11-10'
+sources: 31
 page_contract_version: 1.0.0
 question_record: data/evidence/engine/ingredient/olive-oil/question-record.json
 synthesis_record: data/evidence/engine/ingredient/olive-oil/synthesis.json
@@ -66,8 +66,8 @@ ingredient_chrome:
     Lead, cadmium, total arsenic, inorganic arsenic and total mercury in olive
     Oil: monitoring results, studies, references by form and basis, limits,
     testing and controls.
-  updated: '2026-10-22'
-  reference_count: 26
+  updated: '2026-11-10'
+  reference_count: 31
   snapshot:
     - label: Research sources referenced
       count: 21
@@ -225,7 +225,11 @@ In one study, lead across 15 groups of olive Oil ranged from 150 µg/kg (harvest
 <a id="hmi-ing-018"></a>
 <a id="do-changes-reflect-removal-redistribution-moisture-or-yield-change-dilution-or-altered-species-or-availability"></a>
 
-No processing study for metals in this food is in the library yet.
+Gouvinhas et al. (2015) compared 11 small-scale cold-extracted monovarietal Portuguese olive oils with 12 commercial mechanically extracted blends and found that commercial oils had higher aluminium and lead and lower cadmium than the monovarietal oils. Lead in commercial samples ranged from 0.141 to 0.327 μg/g, while monovarietal samples ranged from 0.030 to 0.116 μg/g, with no overlap between the two groups (Table 3). The difference could not be attributed to a single processing step because cultivar, origin, and blending also differed between the groups.<sup class="cite">[[sources/gouvinhas2015-portuguese-monovarietal-commercial-olive-oil-trace-elements|19]]<span class="cite-card"><span class="cite-card-head"><span class="cite-card-authors">Gouvinhas I, Machado N, Cunha M, et al. &middot; 2015</span><a class="cite-card-title" href="../sources/gouvinhas2015-portuguese-monovarietal-commercial-olive-oil-trace-elements">Trace Element Content of Monovarietal and Commercial Portuguese Olive Oils</a></span><span class="cite-card-body"><span class="cite-card-journal">Journal of Oleo Science</span><a class="cite-card-review" href="../sources/gouvinhas2015-portuguese-monovarietal-commercial-olive-oil-trace-elements">Read source &rarr;</a></span></span></sup>
+
+A review by Nasr et al. (2022) summarized how the extraction process, centrifugation, filtration, and storage containers can alter trace element concentrations in olive oil. Olives in direct contact with metallic surfaces during extraction can generate contamination in the final product; non-centrifuged-to-centrifuged ratios showed discrepancies of up to three orders of magnitude for some elements. Filtration to remove pomace residues and leftover water "can significantly alter the trace element content." The review notes that no certified reference material for trace elements in olive oil exists, which limits inter-study comparability.<sup class="cite">[[sources/nasr2022-olive-oil-traceability-inorganic-isotopic-review|20]]<span class="cite-card"><span class="cite-card-head"><span class="cite-card-authors">Nasr EG, Epova EN, Sebilo M, et al. &middot; 2022</span><a class="cite-card-title" href="../sources/nasr2022-olive-oil-traceability-inorganic-isotopic-review">Olive Oil Traceability Studies Using Inorganic and Isotopic Signatures: A Review</a></span><span class="cite-card-body"><span class="cite-card-journal">Molecules</span><a class="cite-card-review" href="../sources/nasr2022-olive-oil-traceability-inorganic-isotopic-review">Read source &rarr;</a></span></span></sup>
+
+Kheirati Rounizi et al. (2021) measured arsenic, lead, cadmium, zinc, and copper in sesame oil prepared by three methods (traditional Ardeh, cold-pressed virgin, and refined). This study was conducted in sesame oil, not olive oil; findings may not transfer directly to olive oil processing.<sup class="cite">[[sources/kheirati-rounizi2021-sesame-oil-heavy-metals|21]]<span class="cite-card"><span class="cite-card-head"><span class="cite-card-authors">Kheirati Rounizi S, Akrami Mohajeri F, Moshtaghi Broujeni H, et al. &middot; 2021</span><a class="cite-card-title" href="../sources/kheirati-rounizi2021-sesame-oil-heavy-metals">The chemical composition and heavy metal content of sesame oil produced by different methods: A risk assessment study</a></span><span class="cite-card-body"><span class="cite-card-journal">Food Science &amp; Nutrition</span><a class="cite-card-review" href="../sources/kheirati-rounizi2021-sesame-oil-heavy-metals">Read source &rarr;</a></span></span></sup>
 
 
 
@@ -241,7 +245,13 @@ No processing study for metals in this food is in the library yet.
 
 Lot testing against the applicable limit is the check that can be verified.
 
-<p class="hmi-mitigation-gap" data-mitigation-gap>No measured way to lower metals in this food is in the library yet.</p>
+No study in the library reports a deliberate intervention that reduced metals in olive oil. Three studies document associations between growing conditions and the trace element profile of the oil, without measuring a controlled reduction treatment.
+
+Benincasa et al. (2012) compared olive oils from trees irrigated with treated wastewater (TWW, continuous and alternate regimes), conventional water, and non-irrigated controls in Sfax, Tunisia. Oils from non-irrigated control trees had a lower concentration of trace elements and minerals than oils from TWW-irrigated trees. Oils from olives that fell and contacted TWW-irrigated soil had higher Na, K, Ni, La, Sr, B, and Mo than oils from tree-picked olives. Cadmium and lead were not reported in the oil samples (Table 4 reports 19 elements; Cd and Pb appear in the method validation table but not in the results).<sup class="cite">[[sources/benincasa2012-tunisian-olive-oil-treated-wastewater-trace-elements|22]]<span class="cite-card"><span class="cite-card-head"><span class="cite-card-authors">Benincasa C, Gharsallaoui M, Perri E, et al. &middot; 2012</span><a class="cite-card-title" href="../sources/benincasa2012-tunisian-olive-oil-treated-wastewater-trace-elements">Quality and Trace Element Profile of Tunisian Olive Oils Obtained from Plants Irrigated with Treated Wastewater</a></span><span class="cite-card-body"><span class="cite-card-journal">The Scientific World Journal</span><a class="cite-card-review" href="../sources/benincasa2012-tunisian-olive-oil-treated-wastewater-trace-elements">Read source &rarr;</a></span></span></sup>
+
+Nasr et al. (2021) measured 17 elements in 42 EVOOs from Tunisia, Spain, and France with paired soil analysis. Four elements (Mn, Sr, Mg, Ni) showed significant Pearson correlations between the bioavailable soil fraction and the oil. Lead in Tunisian oils ranged from 0.57 to 2.16 µg/kg, with the highest value from oil sampled near a lead-zinc mining deposit in Jendouba. European oils did not exceed 1.35 µg/kg for lead. Cadmium was below the limit of detection in all 42 oil samples. The study supports orchard soil and nearby mining as sources of some elements in oil but does not report a reduction intervention.<sup class="cite">[[sources/nasr2021-tunisian-european-evoo-trace-elements-soil|23]]<span class="cite-card"><span class="cite-card-head"><span class="cite-card-authors">Nasr EG, Epova EN, de Diego A, et al. &middot; 2021</span><a class="cite-card-title" href="../sources/nasr2021-tunisian-european-evoo-trace-elements-soil">Trace Elements Analysis of Tunisian and European Extra Virgin Olive Oils by ICP-MS and Chemometrics for Geographical Discrimination</a></span><span class="cite-card-body"><span class="cite-card-journal">Foods</span><a class="cite-card-review" href="../sources/nasr2021-tunisian-european-evoo-trace-elements-soil">Read source &rarr;</a></span></span></sup>
+
+A review by Nasr et al. (2022) summarized that cultivar, irrigation, fertilizer use, fluctuations in annual climatic parameters, and the extraction process can each modify the elemental profile of olive oil. Agricultural amendments such as the Bordo Mix (copper sulfate and quicklime) can add Cd, Cu, and K. Elements such as As, Pb, Cu, Cr, and Ni can be sourced from discharges of industrial activities. None of the reviewed studies demonstrated a deliberate reduction treatment for any metal in olive oil.<sup class="cite">[[sources/nasr2022-olive-oil-traceability-inorganic-isotopic-review|20]]<span class="cite-card"><span class="cite-card-head"><span class="cite-card-authors">Nasr EG, Epova EN, Sebilo M, et al. &middot; 2022</span><a class="cite-card-title" href="../sources/nasr2022-olive-oil-traceability-inorganic-isotopic-review">Olive Oil Traceability Studies Using Inorganic and Isotopic Signatures: A Review</a></span><span class="cite-card-body"><span class="cite-card-journal">Molecules</span><a class="cite-card-review" href="../sources/nasr2022-olive-oil-traceability-inorganic-isotopic-review">Read source &rarr;</a></span></span></sup>
 
 
 
@@ -299,7 +309,13 @@ No maximum level for metals in olive Oil was verified from primary text for this
 <a id="hmi-ing-033"></a>
 <a id="what-conclusions-require-finished-product-measurements-or-a-separate-exposure-assessment"></a>
 
-No source in the library converted olive Oil concentrations into a verified estimate of intake for a defined population. Concentrations describe the food, not individual risk.
+Two studies converted olive oil metal concentrations into dietary exposure estimates for defined populations in Iran.
+
+Tayeb and Movassaghghazani (2025) assessed lead and cadmium exposure through olive and corn oil consumption in Gonbad-Kavus, northern Iran (n = 30 olive oil samples: 12 commercial, 18 traditional). Hazard Index values for lead plus cadmium combined were below 1 for all oils, indicating no non-carcinogenic risk at the assumed daily intake (0.328 g olive oil/day for a 70 kg adult). The Margin of Exposure (MOE) for lead in traditional olive oil was 7,875, below the 10,000 threshold, signaling a concern for potential carcinogenic risk in that product type; all other oils had MOE above 10,000. EFSA BMDL10 values used: lead 0.63 µg/kg bw/day, cadmium 0.36 µg/kg bw/day. The paper's Table 2 caption states a daily consumption of 40.2 g, which conflicts with the methods text (0.328 g); the source page preserves this inconsistency.<sup class="cite">[[sources/tayeb2025-olive-corn-oil-iran-pb-cd|24]]<span class="cite-card"><span class="cite-card-head"><span class="cite-card-authors">Tayeb J, Movassaghghazani M &middot; 2025</span><a class="cite-card-title" href="../sources/tayeb2025-olive-corn-oil-iran-pb-cd">Assessment of lead and cadmium exposure through olive and corn oil consumption in Gonbad-Kavus, north of Iran: A public health risk analysis</a></span><span class="cite-card-body"><span class="cite-card-journal">Toxicology Reports</span><a class="cite-card-review" href="../sources/tayeb2025-olive-corn-oil-iran-pb-cd">Read source &rarr;</a></span></span></sup>
+
+Mehri et al. (2024) measured five potentially toxic elements (total arsenic, cadmium, lead, iron, zinc) in traditional and industrial edible vegetable oils from Hamadan, western Iran (n = 40, including olive oil), using a probabilistic Monte Carlo health risk assessment (50,000 iterations). Non-carcinogenic TTHQ values were below 1 for both adults and children across traditional (0.201 / 0.133) and industrial (0.408 / 0.285) oils. The cancer risk estimate for inorganic arsenic exceeded 1 x 10⁻⁶ for both traditional and industrial oils, but the calculation applies the inorganic arsenic cancer slope factor to total arsenic concentrations without speciation, which may overstate the risk if organic arsenic fractions are substantial. Assumed oil ingestion: 100 g/day adults, 20 g/day children.<sup class="cite">[[sources/mehri2024-vegetable-oils-iran-hamadan-ptes|25]]<span class="cite-card"><span class="cite-card-head"><span class="cite-card-authors">Mehri F, Heshmati A, Talebi Ghane E, et al. &middot; 2024</span><a class="cite-card-title" href="../sources/mehri2024-vegetable-oils-iran-hamadan-ptes">A probabilistic health risk assessment of potentially toxic elements in edible vegetable oils consumed in Hamadan, Iran</a></span><span class="cite-card-body"><span class="cite-card-journal">BMC Public Health</span><a class="cite-card-review" href="../sources/mehri2024-vegetable-oils-iran-hamadan-ptes">Read source &rarr;</a></span></span></sup>
+
+Both studies are from Iran and use regional consumption assumptions that differ substantially from Mediterranean or North American olive oil intake patterns. Neither study measures inorganic arsenic directly.
 
 
 <a id="why-this-commodity-accumulates-heavy-metals"></a>
@@ -381,6 +397,13 @@ Works cited on this page, in citation-number order. See [Sources](#sources) for 
 16. [[sources/bodur2023-olive-oil-inorganic-arsenic-speciation|Spray assisted preconcentration method combined with HPLC - Continuous flow hydride generation - FAAS for inorganic arsenic speciation in olive oil samples]]<span class="hmi-ref-meta">Suleyman Bodur, Sezin Erarpat, Omer Faruk Tutar, and Sezgin Bakirdere · Journal of Food Composition and Analysis · 2023 · [doi.org/10.1016/j.jfca.2023.105531](https://doi.org/10.1016/j.jfca.2023.105531)</span><span class="hmi-ref-tag">Peer-reviewed</span>
 17. [[sources/marin2018-valencia-foodstuffs-metals|Assessment of metal levels in foodstuffs from the Region of Valencia (Spain)]]<span class="hmi-ref-meta">Marín S, Pardo O, Sánchez A, Sanchis Y, Vélez D, Devesa V, et al. · Toxicology Reports 5 (2018) 654-670 · 2018 · [doi.org/10.1016/j.toxrep.2018.05.005](https://doi.org/10.1016/j.toxrep.2018.05.005)</span><span class="hmi-ref-tag">Peer-reviewed</span>
 18. [[sources/efsa2014-dietary-exposure-iAs|Dietary exposure to inorganic arsenic in the European population]]<span class="hmi-ref-meta">European Food Safety Authority (EFSA) · EFSA Journal 2014;12(3):3597 · 2014 · [doi.org/10.2903/j.efsa.2014.3597](https://doi.org/10.2903/j.efsa.2014.3597)</span><span class="hmi-ref-tag">Government</span>
+19. [[sources/gouvinhas2015-portuguese-monovarietal-commercial-olive-oil-trace-elements|Trace Element Content of Monovarietal and Commercial Portuguese Olive Oils]]<span class="hmi-ref-meta">Gouvinhas I, Machado N, Cunha M, et al. · Journal of Oleo Science · 2015 · [doi.org/10.5650/jos.ess15101](https://doi.org/10.5650/jos.ess15101)</span><span class="hmi-ref-tag">Peer-reviewed</span>
+20. [[sources/nasr2022-olive-oil-traceability-inorganic-isotopic-review|Olive Oil Traceability Studies Using Inorganic and Isotopic Signatures: A Review]]<span class="hmi-ref-meta">Nasr EG, Epova EN, Sebilo M, et al. · Molecules · 2022 · [doi.org/10.3390/molecules27062014](https://doi.org/10.3390/molecules27062014)</span><span class="hmi-ref-tag">Peer-reviewed</span>
+21. [[sources/kheirati-rounizi2021-sesame-oil-heavy-metals|The chemical composition and heavy metal content of sesame oil produced by different methods: A risk assessment study]]<span class="hmi-ref-meta">Kheirati Rounizi S, Akrami Mohajeri F, et al. · Food Science & Nutrition · 2021 · [doi.org/10.1002/fsn3.2245](https://doi.org/10.1002/fsn3.2245)</span><span class="hmi-ref-tag">Peer-reviewed (parent matrix: sesame oil)</span>
+22. [[sources/benincasa2012-tunisian-olive-oil-treated-wastewater-trace-elements|Quality and Trace Element Profile of Tunisian Olive Oils Obtained from Plants Irrigated with Treated Wastewater]]<span class="hmi-ref-meta">Benincasa C, Gharsallaoui M, Perri E, et al. · The Scientific World Journal · 2012 · [doi.org/10.1100/2012/535781](https://doi.org/10.1100/2012/535781)</span><span class="hmi-ref-tag">Peer-reviewed</span>
+23. [[sources/nasr2021-tunisian-european-evoo-trace-elements-soil|Trace Elements Analysis of Tunisian and European Extra Virgin Olive Oils by ICP-MS and Chemometrics for Geographical Discrimination]]<span class="hmi-ref-meta">Nasr EG, Epova EN, de Diego A, et al. · Foods · 2021 · [doi.org/10.3390/foods11010082](https://doi.org/10.3390/foods11010082)</span><span class="hmi-ref-tag">Peer-reviewed</span>
+24. [[sources/tayeb2025-olive-corn-oil-iran-pb-cd|Assessment of lead and cadmium exposure through olive and corn oil consumption in Gonbad-Kavus, north of Iran: A public health risk analysis]]<span class="hmi-ref-meta">Tayeb J, Movassaghghazani M · Toxicology Reports · 2025 · [doi.org/10.1016/j.toxrep.2025.101922](https://doi.org/10.1016/j.toxrep.2025.101922)</span><span class="hmi-ref-tag">Peer-reviewed</span>
+25. [[sources/mehri2024-vegetable-oils-iran-hamadan-ptes|A probabilistic health risk assessment of potentially toxic elements in edible vegetable oils consumed in Hamadan, Iran]]<span class="hmi-ref-meta">Mehri F, Heshmati A, Talebi Ghane E, et al. · BMC Public Health · 2024 · [doi.org/10.1186/s12889-023-17624-1](https://doi.org/10.1186/s12889-023-17624-1)</span><span class="hmi-ref-tag">Peer-reviewed</span>
 <!-- END: hmi-page-references -->
 
 <!-- BEGIN: hmi-source-legend -->
@@ -391,6 +414,8 @@ Browse [Olive Oil Sources](../sources/index?topic=ingredients%2Folive-oil) for s
 
 <!-- BEGIN: hmi-page-history -->
 ## Update history
+
+10 November 2026: Added 4 new source pages (Benincasa 2012, Nasr 2021, Gouvinhas 2015, Nasr 2022 review) and 1 parent-matrix citation (Kheirati Rounizi 2021, sesame oil). Processing and mitigation sections populated. Authorization: card t4132s15499, 10 Nov 2026.
 
 22 October 2026: Rebuilt from every olive oil record in the library: 26 occurrence sources, references by form and basis, same-study contrasts.
 <!-- END: hmi-page-history -->

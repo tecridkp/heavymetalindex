@@ -226,6 +226,8 @@ In one study, lead across 5 groups of tilapia ranged from 580 µg/kg (landing si
 
 No processing study for metals in this food is in the library yet.
 
+Makroum et al. (2026) measured arsenic, mercury, lead, and cadmium in three Mediterranean marine fish species (thinlip grey mullet, sardines, sand smelt) from the Damietta Coast, Egypt, and found that frying and grilling significantly reduced metal concentrations in cooked muscle compared to raw (Table 3). The study notes that risk assessments based on raw fish may overstate exposure for consumers of cooked fish. Evidence from marine fish muscle (cooking effects on arsenic, mercury, lead, and cadmium), not measured in tilapia.<sup class="cite">[[sources/makroum2026-marine-fish-damietta-cooking-effects|16]]<span class="cite-card"><span class="cite-card-head"><span class="cite-card-authors">Makroum AH, Zakaria AI, Elshebrawy HA, Sallam KI &middot; 2026</span><a class="cite-card-title" href="../sources/makroum2026-marine-fish-damietta-cooking-effects">Health hazard assessment and cooking effects on toxic metals in marine fish from the mediterranean sea at the Damietta Coast, Egypt</a></span><span class="cite-card-body"><span class="cite-card-journal">Scientific Reports</span><a class="cite-card-review" href="../sources/makroum2026-marine-fish-damietta-cooking-effects">Read source &rarr;</a></span></span></sup>
+
 
 
 <a id="mitigation-options"></a>
@@ -376,6 +378,7 @@ Works cited on this page, in citation-number order. See [Sources](#sources) for 
 13. [[sources/shaalan2024-nile-tilapia-heavy-metals-egypt|Hazardous effects of heavy metal pollution on Nile tilapia in the aquatic ecosystem of the Eastern Delta in Egypt]]<span class="hmi-ref-meta">Shaalan WM · BMC Veterinary Research · 2024 · [doi.org/10.1186/s12917-024-04367-3](https://doi.org/10.1186/s12917-024-04367-3)</span><span class="hmi-ref-tag">Peer-reviewed</span>
 14. [[sources/paez-osuna2024-fish-mercury-selenium-mexico|Mercury and selenium in three fish species from a dam 20 months after a mine-tailing spill in the SE Gulf of California ecoregion, Mexico]]<span class="hmi-ref-meta">Páez-Osuna F, Bergés-Tiznado ME, Valencia-Castañeda G, Fregoso-López MG, León-Cañedo JA, Fierro-Sañudo JF, et al. · 2024 · [doi.org/10.1007/s11356-023-31487-4](https://doi.org/10.1007/s11356-023-31487-4)</span><span class="hmi-ref-tag">Peer-reviewed</span>
 15. [[sources/sawe2023-fish-metals-lake-manyara-tanzania|Assessment of Potentially Toxic Metals in Fish from Lake Manyara, Northern Tanzania]]<span class="hmi-ref-meta">Sawe S, Amasi A, and Wynants M · Bulletin of Environmental Contamination and Toxicology · 2023 · [doi.org/10.1007/s00128-023-03794-6](https://doi.org/10.1007/s00128-023-03794-6)</span><span class="hmi-ref-tag">Peer-reviewed</span>
+16. [[sources/makroum2026-marine-fish-damietta-cooking-effects|Health hazard assessment and cooking effects on toxic metals in marine fish from the mediterranean sea at the Damietta Coast, Egypt]]<span class="hmi-ref-meta">Makroum AH, Zakaria AI, Elshebrawy HA, Sallam KI · Scientific Reports · 2026 · [doi.org/10.1038/s41598-025-33257-3](https://doi.org/10.1038/s41598-025-33257-3)</span><span class="hmi-ref-tag">Peer-reviewed</span>
 <!-- END: hmi-page-references -->
 
 <!-- BEGIN: hmi-source-legend -->

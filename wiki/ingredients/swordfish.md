@@ -224,6 +224,8 @@ Targeted swordfish, as sold samples in EURO had cadmium lower at 30 µg/kg, agai
 
 No processing study for metals in this food is in the library yet.
 
+Makroum et al. (2026) measured arsenic, mercury, lead, and cadmium in three Mediterranean marine fish species (thinlip grey mullet, sardines, sand smelt) from the Damietta Coast, Egypt, and found that frying and grilling significantly reduced metal concentrations in cooked muscle compared to raw (Table 3). The study notes that risk assessments based on raw fish may overstate exposure for consumers of cooked fish. Evidence from marine fish muscle (cooking effects on arsenic, mercury, lead, and cadmium), not measured in swordfish.<sup class="cite">[[sources/makroum2026-marine-fish-damietta-cooking-effects|12]]<span class="cite-card"><span class="cite-card-head"><span class="cite-card-authors">Makroum AH, Zakaria AI, Elshebrawy HA, Sallam KI &middot; 2026</span><a class="cite-card-title" href="../sources/makroum2026-marine-fish-damietta-cooking-effects">Health hazard assessment and cooking effects on toxic metals in marine fish from the mediterranean sea at the Damietta Coast, Egypt</a></span><span class="cite-card-body"><span class="cite-card-journal">Scientific Reports</span><a class="cite-card-review" href="../sources/makroum2026-marine-fish-damietta-cooking-effects">Read source &rarr;</a></span></span></sup>
+
 
 
 <a id="mitigation-options"></a>
@@ -362,6 +364,7 @@ Works cited on this page, in citation-number order. See [Sources](#sources) for 
 9. [[sources/mehouel2019-sardine-swordfish-algeria-mercury|Risk assessment of mercury and methyl mercury intake via sardine and swordfish consumption in Algeria]]<span class="hmi-ref-meta">Mehouel F, Bouayad L, Berber A, Van Hauteghem I, and Van de Wiele M · Journal of the Hellenic Veterinary Medical Society · 2019 · [doi.org/10.12681/jhvms.21792](https://doi.org/10.12681/jhvms.21792)</span><span class="hmi-ref-tag">Peer-reviewed</span>
 10. [[sources/smolikova2016-heavy-metals-fish-czech|Determination of heavy metals in fish products]]<span class="hmi-ref-meta">Smolikova V, Ridoskova A, and Pelcova P · MendelNet 2016: Proceedings of International PhD Students Conference, pp. 651-656 · 2016 · [mendelnet.cz](https://mendelnet.cz/artkey/mnt-201601-0116_DETERMINATION_OF_HEAVY_METALS_IN_FISH_PRODUCTS.php)</span><span class="hmi-ref-tag">Conference</span>
 11. [[sources/efsa-cadmium-contam-2009|Scientific Opinion of the Panel on Contaminants in the Food Chain on a request from the European Commission on cadmium in food]]<span class="hmi-ref-meta">EFSA Panel on Contaminants in the Food Chain (CONTAM) · The EFSA Journal · 2009 · [doi.org/10.2903/j.efsa.2009.980](https://doi.org/10.2903/j.efsa.2009.980)</span><span class="hmi-ref-tag">Government</span>
+12. [[sources/makroum2026-marine-fish-damietta-cooking-effects|Health hazard assessment and cooking effects on toxic metals in marine fish from the mediterranean sea at the Damietta Coast, Egypt]]<span class="hmi-ref-meta">Makroum AH, Zakaria AI, Elshebrawy HA, Sallam KI · Scientific Reports · 2026 · [doi.org/10.1038/s41598-025-33257-3](https://doi.org/10.1038/s41598-025-33257-3)</span><span class="hmi-ref-tag">Peer-reviewed</span>
 <!-- END: hmi-page-references -->
 
 <!-- BEGIN: hmi-source-legend -->

@@ -16,7 +16,7 @@ audience:
   - app
 wiki_doi: null
 updated: '2026-10-22'
-sources: 27
+sources: 28
 page_contract_version: 1.0.0
 question_record: data/evidence/engine/ingredient/peanuts/question-record.json
 synthesis_record: data/evidence/engine/ingredient/peanuts/synthesis.json
@@ -242,7 +242,7 @@ No processing study for metals in this food is in the library yet.
 
 Lot testing against the applicable limit is the check that can be verified.
 
-<p class="hmi-mitigation-gap" data-mitigation-gap>No measured way to lower metals in this food is in the library yet.</p>
+Shao et al. (2022) tested foliar selenium spraying combined with biochar in a greenhouse pot experiment using two peanut cultivars (Huayu 23, Huayu 20) grown in cadmium-spiked soil (5 and 20 mg/kg). This is an intervention study under artificial cadmium contamination; grain cadmium values are not representative of market conditions. Cadmium was the only metal measured.<sup class="cite">[[sources/shao2022-selenium-biochar-cadmium-peanut-grains|14]]<span class="cite-card"><span class="cite-card-head"><span class="cite-card-authors">Shao S, Ma B, Ai L, Tian X, Zhang L &middot; 2022</span><a class="cite-card-title" href="../sources/shao2022-selenium-biochar-cadmium-peanut-grains">Foliar Spraying of Selenium Combined with Biochar Alleviates Cadmium Toxicity in Peanuts and Enriches Selenium in Peanut Grains</a></span><span class="cite-card-body"><span class="cite-card-journal">International Journal of Environmental Research and Public Health</span><a class="cite-card-review" href="../sources/shao2022-selenium-biochar-cadmium-peanut-grains">Read source &rarr;</a></span></span></sup>
 
 
 
@@ -370,6 +370,7 @@ Works cited on this page, in citation-number order. See [Sources](#sources) for 
 11. [[sources/hovanec2004-peanut-butter-arsenic-speciation|Arsenic speciation in commercially available peanut butter spread by IC-ICP-MS]]<span class="hmi-ref-meta">Hovanec BM · Journal of Analytical Atomic Spectrometry · 2004 · [doi.org/10.1039/b402561j](https://doi.org/10.1039/b402561j)</span><span class="hmi-ref-tag">Peer-reviewed</span>
 12. [[sources/cfs2012-hktds-inorganic-arsenic|The First Hong Kong Total Diet Study: Inorganic Arsenic]]<span class="hmi-ref-meta">Centre for Food Safety FEHD HKSAR · Centre for Food Safety, Food and Environmental Hygiene Department, Government of the Hong Kong Special Administrative Region · 2012 · [www.cfs.gov.hk](https://www.cfs.gov.hk/english/programme/programme_rdss/programme_rdss_tds_report.html)</span><span class="hmi-ref-tag">Government</span>
 13. [[sources/efsa2014-dietary-exposure-iAs|Dietary exposure to inorganic arsenic in the European population]]<span class="hmi-ref-meta">European Food Safety Authority (EFSA) · EFSA Journal 2014;12(3):3597 · 2014 · [doi.org/10.2903/j.efsa.2014.3597](https://doi.org/10.2903/j.efsa.2014.3597)</span><span class="hmi-ref-tag">Government</span>
+14. [[sources/shao2022-selenium-biochar-cadmium-peanut-grains|Foliar Spraying of Selenium Combined with Biochar Alleviates Cadmium Toxicity in Peanuts and Enriches Selenium in Peanut Grains]]<span class="hmi-ref-meta">Shao S, Ma B, Ai L, Tian X, and Zhang L · International Journal of Environmental Research and Public Health · 2022 · [doi.org/10.3390/ijerph19063542](https://doi.org/10.3390/ijerph19063542)</span><span class="hmi-ref-tag">Peer-reviewed</span>
 <!-- END: hmi-page-references -->
 
 <!-- BEGIN: hmi-source-legend -->
