@@ -5,6 +5,7 @@ import { googleFontHref, googleFontSubsetHref } from "../util/theme"
 import { QuartzComponent, QuartzComponentConstructor, QuartzComponentProps } from "./types"
 import { CustomOgImagesEmitterName } from "../plugins/emitters/ogImage"
 import { hasScholarlyPdf } from "./scholarlyPdf"
+import { INGREDIENT_SCHOLARLY_PDF_SLUGS } from "./ingredientScholarlyPdfSlugs"
 import { auditSearchTitle, sourceSearchTitle, capHtmlTitle, citationDoi, explicitSearchTitle, isMetalArticle, isRegulationArticle, metalSearchFields, normalizeTitle } from "../../tools/lib/search-snippet.mjs"
 import { foodHeading, foodSearchTitle } from "../util/foodSearchTitle"
 import { isAdoptedScientificPage, scientificPageJsonLd, serializeJsonLd } from "./scientificPageMetadata"
@@ -93,6 +94,17 @@ function isArticlePage(frontmatter: Record<string, unknown> | undefined, slug: s
   return OG_ARTICLE_PREFIXES.some((p) => slug.startsWith(p))
 }
 
+
+// Mint-eligible ingredient profiles only. Placeholder or incomplete ingredient
+// pages must not emit Highwire tags or a citation_doi.
+function isMintEligibleIngredient(slugStr: string, frontmatter: Record<string, unknown> | undefined): boolean {
+  const isIngredient = frontmatter?.type === "ingredient" || slugStr.startsWith("ingredients/")
+  if (!isIngredient) return false
+  if (slugStr === "ingredients/index" || slugStr === "ingredients") return false
+  const name = slugStr.split("/").pop() ?? ""
+  return INGREDIENT_SCHOLARLY_PDF_SLUGS.has(name)
+}
+
 function CitationMetadata({
   frontmatter,
   slug,
@@ -148,17 +160,19 @@ function CitationMetadata({
     )
   }
 
-  // The wiki's own analytical work — synthesis pages, metal reviews, and
-  // regulation pages — emitted as Highwire / Google Scholar citation metadata
-  // so Scholar can index them as original technical reports from the Index.
-  // Framed honestly as an institutional report (not a journal article); the
-  // page-level DOI flows in automatically once wiki_doi (or an instrument DOI)
-  // is present. Category pages and stubs are intentionally excluded to avoid
-  // overclaiming. citation_title stays the full page title; the HTML <title>
-  // is capped separately for search snippets.
+  // The wiki's own analytical work — synthesis pages, metal reviews,
+  // mint-eligible ingredient profiles, and regulation pages — emitted as
+  // Highwire / Google Scholar citation metadata so Scholar can index them as
+  // original technical reports from the Index. Framed honestly as an
+  // institutional report (not a journal article). Category pages, stubs, and
+  // incomplete ingredient pages are excluded to avoid overclaiming.
+  // citation_title stays the full page title; the HTML <title> is capped
+  // separately for search snippets.
+  const ingredientScholarly = isMintEligibleIngredient(slugStr, frontmatter)
   const isWikiScholarly =
     frontmatter.type === "synthesis" ||
     frontmatter.type === "metal" ||
+    ingredientScholarly ||
     isRegulationArticle(slugStr, frontmatter.type) ||
     slugStr.startsWith("synthesis/") ||
     slugStr.startsWith("metals/")
@@ -168,14 +182,20 @@ function CitationMetadata({
       frontmatterString(frontmatter.established) ??
       frontmatterString(frontmatter.updated) ??
       frontmatterString(frontmatter.created)
-    const wikiDoi = citationDoi(frontmatter)
+    // Ingredient citation_doi is gated on a minted wiki_doi so a failed mint
+    // cannot leave dead 10.83376/hmi.ingredient.<slug> tags on live HTML.
+    // After the DOIs are registered, a follow-up that writes wiki_doi will
+    // turn the tag on. Synthesis already carries wiki_doi today.
+    const wikiDoi = ingredientScholarly
+      ? citationDoi({ wiki_doi: frontmatter.wiki_doi })
+      : citationDoi(frontmatter)
     // hasPdf is computed by the caller via hasScholarlyPdf(fileData) — the same
     // rule the generator applies — so citation_pdf_url, the Download PDF button
     // and the rendered file can never disagree.
     return (
       <>
         <meta name="citation_title" content={citationTitle} />
-        <meta name="citation_author" content={isAdoptedScientificPage(frontmatter) ? "Heavy Metal Index" : "Pendergrass, Karen"} />
+        <meta name="citation_author" content={!ingredientScholarly && isAdoptedScientificPage(frontmatter) ? "Heavy Metal Index" : "Pendergrass, Karen"} />
         <meta
           name="citation_author_institution"
           content="Heavy Metal Index, Institute of Contaminant Standards"
@@ -190,8 +210,9 @@ function CitationMetadata({
         )}
         <meta name="citation_abstract_html_url" content={socialUrl} />
         <meta name="citation_fulltext_html_url" content={socialUrl} />
-        {/* Google Scholar strongly prefers a PDF; synthesis + developed metal
-            reviews ship one at <url>.pdf (postbuild-synthesis-pdf.mjs). */}
+        {/* Google Scholar strongly prefers a PDF; synthesis, developed metal
+            reviews, and mint-eligible ingredient profiles ship one at
+            <url>.pdf (postbuild-synthesis-pdf.mjs). */}
         {hasPdf && <meta name="citation_pdf_url" content={`${socialUrl}.pdf`} />}
         {wikiDoi && <meta name="citation_doi" content={wikiDoi} />}
       </>

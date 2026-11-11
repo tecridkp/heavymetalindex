@@ -32,6 +32,7 @@ import {
   renderToFile,
 } from "@react-pdf/renderer"
 import { registerFonts } from "./fonts.mjs"
+import { generateSuffix } from "../lib/doi-suffix.mjs"
 
 registerFonts()
 
@@ -158,10 +159,45 @@ function inlineRuns(s, cite) {
 
   // Attach a superscript to the word before it (journal style): drop a single
   // trailing space from the text segment that immediately precedes a citation.
+  // Also merge adjacent citation segments ("[[a]][[b]]" or "[[a]] [[b]]") so
+  // they typeset as ¹,² rather than ¹².
   for (let i = 0; i < segs.length - 1; i++) {
     if (!segs[i + 1].cite) continue
     if (segs[i].raw != null) segs[i].raw = segs[i].raw.replace(/[ \t]$/, "")
     else if (segs[i].plain != null) segs[i].plain = segs[i].plain.replace(/[ \t]$/, "")
+  }
+  const merged = []
+  for (const seg of segs) {
+    const prev = merged[merged.length - 1]
+    if (seg.cite && prev && prev.cite) {
+      prev.cite.push(...seg.cite)
+      continue
+    }
+    if (seg.cite && prev && prev.raw != null && /^[ \t]*$/.test(prev.raw)) {
+      merged.pop()
+      const earlier = merged[merged.length - 1]
+      if (earlier && earlier.cite) {
+        earlier.cite.push(...seg.cite)
+        continue
+      }
+      merged.push(seg)
+      continue
+    }
+    merged.push(seg)
+  }
+  segs.length = 0
+  segs.push(...merged)
+
+  // Drop parentheses that only wrap a citation cluster, a web-authoring habit
+  // ("([[sources/a]] [[sources/b]])") that is redundant next to superscripts.
+  for (let i = 0; i < segs.length; i++) {
+    if (!segs[i].cite) continue
+    const prev = segs[i - 1]
+    const next = segs[i + 1]
+    if (prev && prev.raw != null && /\($/.test(prev.raw) && next && next.raw != null && /^\)/.test(next.raw)) {
+      prev.raw = prev.raw.replace(/\($/, "").replace(/[ \t]$/, "")
+      next.raw = next.raw.replace(/^\)/, "")
+    }
   }
 
   const runs = []
@@ -193,6 +229,21 @@ export function parse(md) {
     }
   }
   return { fm, body }
+}
+
+
+// Drop the compiled occurrence explorer (often tens of megabytes of HTML) so
+// ingredient pages can use the same scholarly renderer without blowing memory
+// or build time. Cite cards are reduced to the underlying wikilink so the PDF
+// keeps the citation and not the card chrome.
+export function stripCompiledOccurrence(body) {
+  return String(body || "")
+    .replace(/<!-- BEGIN: hmi-fda-tds-occurrence -->[\s\S]*?<!-- END: hmi-fda-tds-occurrence -->/g, "\n")
+    .replace(/<section\b[^>]*\bhmi-quick-read\b[^>]*>[\s\S]*?<\/section>/gi, "\n")
+    .replace(/<nav\b[^>]*\bhmi-reader-questions\b[^>]*>[\s\S]*?<\/nav>/gi, "\n")
+    .replace(/<(div|section)\b[^>]*\bhmi-(analyte|mitigation)-explorer\b[^>]*>[\s\S]*?<\/\1>/gi, "\n")
+    .replace(/<sup class="cite">(\[\[sources\/[^\]]+\]\])[\s\S]*?<\/sup>/gi, "$1")
+    .replace(/<a id="[^"]*"><\/a>/g, "")
 }
 
 const isApparatus = (heading) =>
@@ -405,6 +456,26 @@ function monthYear(d) {
   return `${MONTHS[Number(m[2]) - 1]} ${m[1]}`
 }
 
+function authoredDek(fm) {
+  const raw = String(fm?.dek ?? "").trim()
+  if (!raw || /^[>|][-+]?$/.test(raw)) return ""
+  return raw
+}
+
+// The abstract box is a single Text run, not the cite-aware inline renderer, so
+// drop in-text citations rather than leaving aliases ("123456") or source keys
+// in the boxed prose.
+function abstractText(s) {
+  return clean(
+    String(s || "")
+      .replace(/\[\[sources\/[^\]|#]+(?:#[^\]|]*)?(?:\|[^\]]+)?\]\]/g, "")
+      .replace(/\[\d+(?:\s*,\s*\d+)*\](?!\()/g, "")
+      .replace(/\(\s*\)/g, "")
+      .replace(/\s{2,}/g, " ")
+      .replace(/\s+([.,;:])/g, "$1"),
+  )
+}
+
 function buildModel(fm, body, cfg) {
   const slug = cfg.slug
   const title = clean(fm.title || slug)
@@ -412,7 +483,10 @@ function buildModel(fm, body, cfg) {
   const updated = fm.updated || established || ""
   const year = (established || updated || "").slice(0, 4)
   const url = `${BASE}/${cfg.pathSeg}/${slug}`
-  const doi = fm.wiki_doi && fm.wiki_doi.toLowerCase() !== "null" ? fm.wiki_doi : null
+  const authoredDoi = fm.wiki_doi && fm.wiki_doi.toLowerCase() !== "null" ? fm.wiki_doi : null
+  const doi = authoredDoi || (cfg.pathSeg === "ingredients"
+    ? `10.83376/${generateSuffix(`ingredients/${slug}`)}`
+    : null)
   const grade = String(fm.grade || "").toUpperCase()
   const GRADE_LABEL = { A: "Established", B: "Well supported", C: "Provisional", D: "Contested" }
 
@@ -420,8 +494,10 @@ function buildModel(fm, body, cfg) {
   const kwMetals = metalList ? metalList.split(",").map((x) => x.trim().replace(/^["']|["']$/g, "")).filter(Boolean) : []
   const keywords = [...new Set([...kwMetals, "heavy metals", "food safety", "dietary exposure"])]
 
-  const { sections, preamble } = sectionize(body)
-  const overview = sections.find((s) => /^overview$/i.test(s.heading))
+  const prepared = cfg.pathSeg === "ingredients" ? stripCompiledOccurrence(body) : body
+  const { sections, preamble: rawPreamble } = sectionize(prepared)
+  const preamble = rawPreamble.filter((l) => !/^#\s+/.test(l))
+  const overview = sections.find((s) => /^(?:.*\s)?overview$/i.test(s.heading))
   const abstractSec = sections.find((s) => /^abstract$/i.test(s.heading))
   const ledeFirst = firstProsePara(preamble)
   const overviewFirst = overview && firstProsePara(overview.lines)
@@ -430,8 +506,9 @@ function buildModel(fm, body, cfg) {
   // lead with a lede paragraph or `## Overview`. Feed the abstract box from
   // whichever exists (frontmatter dek wins), and skip that source paragraph in
   // its home section so it is not printed twice.
-  const abstract = clean(fm.dek || abstractSecFirst || ledeFirst || overviewFirst || "")
-  const skipLine = fm.dek || abstractSec ? null : ledeFirst || overviewFirst
+  const dek = authoredDek(fm)
+  const abstract = abstractText(dek || abstractSecFirst || ledeFirst || overviewFirst || "")
+  const skipLine = dek || abstractSec ? null : ledeFirst || overviewFirst
 
   // Figure/equation embedding context (shared across every parseBlocks call so
   // display equations are numbered eq1, eq2, … in document order). Assets and
@@ -467,7 +544,7 @@ function buildModel(fm, body, cfg) {
     .filter((s) => !isApparatus(s.heading) && !/^abstract$/i.test(s.heading))
     .map((s) => ({
       heading: s.heading,
-      blocks: parseBlocks(s.lines, s === overview && !fm.dek ? skipLine : null, figCtx),
+      blocks: parseBlocks(s.lines, s === overview && !dek ? skipLine : null, figCtx),
     }))
     .filter((s) => s.blocks.length)
 
@@ -506,7 +583,7 @@ function buildModel(fm, body, cfg) {
   const keyToNum = Object.create(null)
   if (!numbered) for (const r of references) if (r.key) keyToNum[r.key] = r.n
   const cite =
-    cfg.pathSeg === "synthesis"
+    cfg.pathSeg === "synthesis" || cfg.pathSeg === "ingredients"
       ? {
           mode: numbered ? "numbered" : "wikilink",
           keyToNum,
@@ -601,9 +678,9 @@ const s = StyleSheet.create({
   mastheadDate: { fontFamily: "IBMPlexMono", fontSize: 7.5, color: MUTE, letterSpacing: 0.5 },
   ruleBurgundy: { borderTopWidth: 1.4, borderTopColor: BURGUNDY, marginTop: 5, marginBottom: 16 },
   ruleFaint: { borderTopWidth: 0.75, borderTopColor: RULE_MED, marginTop: 16, marginBottom: 14 },
-  title: { fontFamily: "Lora", fontSize: 20, color: INK_TITLE, lineHeight: 1.2, letterSpacing: -0.2, marginBottom: 10 },
+  title: { fontFamily: "Lora", fontSize: 20, color: INK_TITLE, lineHeight: 1.2, letterSpacing: -0.2, marginBottom: 6 },
   authorLine: { fontFamily: "IBMPlexMono", fontSize: 7.6, color: MUTE, letterSpacing: 0.3, marginBottom: 4 },
-  authorRow: { flexDirection: "row", alignItems: "center", marginBottom: 4 },
+  authorRow: { flexDirection: "row", alignItems: "center", marginBottom: 8 },
   authorText: { fontFamily: "IBMPlexMono", fontSize: 7.6, color: MUTE, letterSpacing: 0.3 },
   orcidBadge: { marginHorizontal: 3 },
   gradeLine: { fontFamily: "IBMPlexMono", fontSize: 7.6, color: BURGUNDY, letterSpacing: 0.3, marginBottom: 12 },
@@ -827,7 +904,7 @@ function FrontMatter(m) {
 }
 
 function BackMatter(m) {
-  const finding = m.pathSeg === "synthesis" ? "finding" : "reference"
+  const finding = m.pathSeg === "synthesis" ? "finding" : m.pathSeg === "ingredients" ? "ingredient profile" : "reference"
   const blocks = [
     ["Status and licence", `Editorially reviewed in-house; no external peer review has been completed on this ${finding}. Published as an institutional technical report with its review state tracked on the article page. ${m.licenceStatement}`],
     ["Competing interests", m.competingInterests],
@@ -882,12 +959,10 @@ function OrcidBadge(orcid, key) {
 function ScholarlyDocument(m) {
   const children = [
     // Title leads page 1 (Google Scholar's PDF title extraction wants the
-    // largest element at the very top); the masthead line follows beneath it.
+    // largest element at the very top). The author line sits immediately
+    // under the title, which is the Scholar inclusion rule. Series masthead,
+    // date, and DOI follow the byline.
     h(Text, { key: "t", style: s.title }, m.title),
-    h(View, { key: "mr", style: s.mastheadRow }, [
-      h(Text, { key: "m", style: s.masthead }, m.masthead),
-      m.dateLabel ? h(Text, { key: "d", style: s.mastheadDate }, m.dateLabel) : null,
-    ]),
     h(View, { key: "a", style: s.authorRow }, [
       // Byline: "Name  [ORCID iD glyph]  · Affiliation". The iD is a vector glyph
       // with no text layer, so the separators must NOT flank it — otherwise text
@@ -901,6 +976,10 @@ function ScholarlyDocument(m) {
       h(Text, { key: "n", style: s.authorText }, m.authorLine.name),
       OrcidBadge(m.authorLine.orcid, "orcid"),
       h(Text, { key: "aff", style: s.authorText }, ` · ${m.authorLine.affil}`),
+    ]),
+    h(View, { key: "mr", style: s.mastheadRow }, [
+      h(Text, { key: "m", style: s.masthead }, m.masthead),
+      m.dateLabel ? h(Text, { key: "d", style: s.mastheadDate }, m.dateLabel) : null,
     ]),
     m.doi
       ? h(

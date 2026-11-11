@@ -19,6 +19,7 @@ const FIELD_BLOCK = [
   "hmtc_standard_source",
   "hmtc_panel",
   "evidence_coverage_missing",
+  "evidence_coverage_documented_gap",
 ]
 
 function yamlScalar(value) {
@@ -40,6 +41,11 @@ function fieldBlock(derived) {
   lines.push(`hmtc_standard_source: ${yamlScalar(derived.mapping)}`)
   lines.push(`hmtc_panel: ${yamlFlowList(derived.panel)}`)
   lines.push(`evidence_coverage_missing: ${yamlFlowList(derived.missing_analytes)}`)
+  const gaps = Array.isArray(derived.documented_gaps) ? derived.documented_gaps : []
+  if (gaps.length) {
+    const items = gaps.map((g) => `{analyte: ${yamlScalar(g.analyte)}, source: ${yamlScalar(g.source)}}`)
+    lines.push(`evidence_coverage_documented_gap: [${items.join(", ")}]`)
+  }
   return lines.join("\n")
 }
 

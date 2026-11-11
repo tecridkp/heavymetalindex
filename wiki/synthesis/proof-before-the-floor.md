@@ -315,9 +315,9 @@ The main chain runs from authenticated, lot-linked evidence to changed upstream 
 
 ## Declarations
 
-**Competing interests:** The author is founder of Heavy Metal Index (HMI), TECRID, Verified Lot Exchange (VLE), and Heavy Metal Tested & Certified (HMTc), and co-founder of the Paleo Foundation. The Institute of Contaminant Standards (ICS) is a DBA of Paleo Certified, Inc., the commercial operator of related certification and standards activity. The author has ownership and operator interests in this ecosystem. Remuneration, if any, may arise from certification, licensing, or related commercial services. No external research grant funded this working paper. Affiliation and ownership are not evidence of independent validation of the proposed architecture.
+**Competing interests:** The author is founder of Heavy Metal Index (HMI), TECRID, Verified Lot Exchange (VLE), and Heavy Metal Tested & Certified (HMTc), and co-founder of the Paleo Foundation. The Institute of Contaminant Standards (ICS) is the commercial operator of related certification and standards activity. The author has ownership and operator interests in this ecosystem. Remuneration, if any, may arise from certification, licensing, or related commercial services. No external research grant funded this working paper. Affiliation and ownership are not evidence of independent validation of the proposed architecture.
 
-**Operator and diligence:** The commercial operator, Paleo Certified, Inc. (of which ICS is a DBA), reports a certification-program history since 2010. That history is organizational context only; it is not evidence of the performance of the architecture assessed here [9].
+**Operator and diligence:** The commercial operator, the Institute of Contaminant Standards (ICS), reports a certification-program history since 2010. That history is organizational context only; it is not evidence of the performance of the architecture assessed here [9].
 
 **Data availability:** No original empirical dataset or numerical exposure-effect estimate is reported. Public sources underlying the conceptual analysis are listed below. Proposed pilot data requirements are specified in Section 8.
 

@@ -11,7 +11,7 @@ hero_image_alt: "Unmarked glass laboratory vessels, a closed notebook, sampling 
 
 ## Biography
 
-Karen Pendergrass is founder and scientific editor of the Heavy Metal Index and standards architect for Heavy Metal Tested and Certified. She is the architect of [TECRID](https://tecrid.com/) and of [VLE](https://vle.exchange/). She is founder of the Institute of Contaminant Standards (a DBA of Paleo Certified, Inc.), [The Paleo Foundation](https://paleofoundation.com/), [Microbiome Medicine](https://microbiomemedicine.com/), and [WikiBiome](https://www.wikibiome.com/). The [WikiBiome about page](https://www.wikibiome.com/about) names her founder and scientific editor.
+Karen Pendergrass is founder and scientific editor of the Heavy Metal Index and standards architect for Heavy Metal Tested and Certified. She is the architect of [TECRID](https://tecrid.com/) and of [VLE](https://vle.exchange/). She is founder of the Institute of Contaminant Standards (ICS), [The Paleo Foundation](https://paleofoundation.com/), [Microbiome Medicine](https://microbiomemedicine.com/), and [WikiBiome](https://www.wikibiome.com/). The [WikiBiome about page](https://www.wikibiome.com/about) names her founder and scientific editor.
 
 Her public ORCID iD is [0000-0002-2348-7259](https://orcid.org/0000-0002-2348-7259). The employment, education, and website notes below follow that public record, retrieved on November 3, 2026. The record lists 319 works. This page selects ten major works. The full work list is on the ORCID record.
 

@@ -14,7 +14,7 @@ hero_image_alt: "Unmarked glass laboratory vessels, a closed notebook, sampling 
 
 This page is the public license posture for everything published at heavymetalindex.com. It is one of three pages a sophisticated reader is expected to consult before relying on the Index: [[methodology]] for how evidence is selected and graded, [[editorial-standards]] for the wiki/HMTc firewall and editorial governance, and this page for what may be done with the content downstream.
 
-The Heavy Metal Index is operated by the Institute of Contaminant Standards, a trade name of Paleo Certified, Inc. The European Union's `sui generis` database-rights regime under Directive 96/9/EC and its implementations in Cyprus law applies to the curated database the Index publishes. This is the legal frame the rest of this page derives from.
+The Heavy Metal Index is operated by the Institute of Contaminant Standards (ICS). The European Union's `sui generis` database-rights regime under Directive 96/9/EC and its implementations in Cyprus law applies to the curated database the Index publishes. This is the legal frame the rest of this page derives from.
 
 ## Three layers, three license postures
 
@@ -38,7 +38,7 @@ When a `wiki_doi:` is populated for the cited page, the attribution should refer
 
 ### Layer 2: Structured evidence database (EU database rights reserved)
 
-The curated, structured evidence database underlying the Index — the source-routing register, the structured value records under `data/evidence/`, the `contamination_profile` blocks on ingredient pages, the `limit_value` and jurisdiction matrix on regulation pages, the synthesis-claim contributing-source lists, and any composite views derived from these — is the substantial-investment work of Paleo Certified, Inc. and is protected as a `sui generis` database under Directive 96/9/EC.
+The curated, structured evidence database underlying the Index — the source-routing register, the structured value records under `data/evidence/`, the `contamination_profile` blocks on ingredient pages, the `limit_value` and jurisdiction matrix on regulation pages, the synthesis-claim contributing-source lists, and any composite views derived from these — is the substantial-investment work of the Institute of Contaminant Standards (ICS) and is protected as a `sui generis` database under Directive 96/9/EC.
 
 The database rights are **reserved**. Permitted uses:
 
@@ -52,7 +52,7 @@ Reserved (requires a commercial licence):
 - Republishing the structured database, in whole or in substantial part, on a different surface, regardless of whether the republisher is non-profit or commercial.
 - Training a commercial AI product on the structured database (as distinct from the prose, which is CC BY).
 
-The commercial licence path: contact karen@paleofoundation.com with a description of the intended use. Paleo Certified, Inc. publishes standard commercial-licence terms for the common integration patterns; bespoke arrangements are available for higher-volume or higher-touch use cases. Commercial licences are issued by Paleo Certified, Inc.
+The commercial licence path: contact karen@paleofoundation.com with a description of the intended use. The Institute of Contaminant Standards (ICS) publishes standard commercial-licence terms for the common integration patterns; bespoke arrangements are available for higher-volume or higher-touch use cases. Commercial licences are issued by the Institute of Contaminant Standards.
 
 ### Layer 3: Source documents (governed by their own licences)
 
@@ -73,7 +73,7 @@ This deserves its own subsection because the question is asked often.
 ## What this page does not license
 
 - **Heavy Metal Tested & Certified (HMT&C) certification marks, certified-brand lists, and HMT&C threshold derivations.** These live at heavymetalcertified.com and are governed separately by the HMT&C program's terms. See [[heavy-metal-tested-certified]].
-- **The trade names, logos, and trademarks of Paleo Certified, Inc., including the Institute of Contaminant Standards and Paleo Foundation names.** These are not licensed under any open-source or open-data licence.
+- **The trade names, logos, and trademarks of the Institute of Contaminant Standards (ICS), including the Paleo Foundation name.** These are not licensed under any open-source or open-data licence.
 - **Brand-identifying contamination data.** None of this is published on the Heavy Metal Index by design (see [[editorial-standards]] § Brand-level data: hard firewall).
 
 ## Why this posture, in two sentences

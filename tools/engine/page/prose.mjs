@@ -5,6 +5,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import matter from 'gray-matter';
 import { root, GEMS, FDA, fmt, exists, json, sourceMeta, analyteWord, capital, listJoin, plural, ANALYTE_ORDER, DECISION_ANALYTES } from './common.mjs';
+import { sentenceFoodName } from './display-name.mjs';
 import { isExternal, rowTarget, scopeOf } from './model.mjs';
 import { SITE_LABELS } from './classify.mjs';
 import { metalStatus, MATCH_LABEL } from './product-match.mjs';
@@ -20,9 +21,9 @@ export function P(...sentences) {
   const spans = uniq.filter(([, k]) => k.length).map(([s, k]) => ({ after: s, source_keys: k }));
   return keys.length ? { text, source_keys: keys, citation_spans: spans } : { text, source_keys: [] };
 }
-const lower = s => s ? s[0].toLowerCase() + s.slice(1) : s;
+const lower = s => sentenceFoodName(s);
 const v = x => `${fmt(x)} µg/kg`;
-const bounds = t => !t ? null : t.exact ? v(t.lower) : t.lower === 0 ? `below ${v(t.upper)}` : `${fmt(t.lower)}–${v(t.upper)}`;
+const bounds = t => !t ? null : t.exact ? v(t.lower) : t.lower === 0 ? `below ${v(t.upper)}` : `${fmt(t.lower)}-${v(t.upper)}`;
 const cap = (xs, n) => xs.slice(0, n);
 
 // ---------------------------------------------------------------- facts

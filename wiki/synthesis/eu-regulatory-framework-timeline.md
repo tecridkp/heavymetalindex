@@ -60,14 +60,14 @@ The historical EU caps from pre-recast frameworks (EC 1881/2006, EC 466/2001) ar
 These findings are also recorded on [[regulations/eu-466-2001-contaminants-superseded]], [[regulations/eu-1881-2006-contaminants-superseded]], [[regulations/eu-reg-2022-617-mercury-fishery]], [[regulations/eu-2021-1317-lead-cereals-superseded]], [[regulations/eu-2021-1323-cadmium-cereals-superseded]], and [[regulations/eu2023-contaminants-maximum-levels]].
 
 
-## Anchor sources (regulation pages)
+## References
 
-- [[regulations/eu-466-2001-contaminants-superseded]] — 2001 original framework.
-- [[regulations/eu-1881-2006-contaminants-superseded]] — 2006 successor; 16-year operative framework with multiple amendments.
-- [[regulations/eu-2021-1317-lead-cereals-superseded]] — 2021 Pb amendment.
-- [[regulations/eu-2021-1323-cadmium-cereals-superseded]] — 2021 Cd amendment.
-- [[regulations/eu-reg-2022-617-mercury-fishery]] — 2022 Hg-fish amendment (current).
-- [[regulations/eu2023-contaminants-maximum-levels]] — 2023 full recast (current).
+1. [[regulations/eu-466-2001-contaminants-superseded]] 2001 original framework.
+2. [[regulations/eu-1881-2006-contaminants-superseded]] 2006 successor; 16-year operative framework with multiple amendments.
+3. [[regulations/eu-2021-1317-lead-cereals-superseded]] 2021 Pb amendment.
+4. [[regulations/eu-2021-1323-cadmium-cereals-superseded]] 2021 Cd amendment.
+5. [[regulations/eu-reg-2022-617-mercury-fishery]] 2022 Hg-fish amendment (current).
+6. [[regulations/eu2023-contaminants-maximum-levels]] 2023 full recast (current).
 
 
 <!-- BEGIN: hmi-peer-review -->

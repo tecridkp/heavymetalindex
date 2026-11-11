@@ -60,6 +60,7 @@ ingredients/non-rice-grains
 ingredients/noodles
 ingredients/oatmeal
 ingredients/oilseeds
+ingredients/olive-oil
 ingredients/olives
 ingredients/orange-juice
 ingredients/oranges

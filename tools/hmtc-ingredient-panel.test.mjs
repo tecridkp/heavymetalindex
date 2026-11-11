@@ -108,3 +108,64 @@ evidence_coverage: partial
   assert.equal(partial.evidence_coverage, "partial")
   assert.deepEqual(partial.missing_analytes, ["tAs"])
 })
+
+
+test("olive-oil Cr-VI documented gap is complete only with a cited agency opinion", () => {
+  const fm = {
+    title: "Olive Oil",
+    category: "oil",
+    evidence_coverage_documented_gap: [{ analyte: "Cr-VI", source: "efsa-chromium-contam-2014" }],
+  }
+  const mapping = {
+    panel: ["Pb", "tAs", "Cd", "tHg", "Ni", "Sn", "Al", "Cr", "Cr-VI"],
+    standard_slugs: ["olive-oil"],
+    standard_names: ["Olive oil"],
+    mapping: "exact-slug",
+    category: 30,
+    category_name: "Oils",
+  }
+  const numerics = `<!-- BEGIN: hmi-cited-measurements -->
+<select data-filter-analyte>
+<option value="Pb">Lead</option>
+</select>
+<tbody data-analyte-group="Pb"><tr><td>12 µg/kg</td><td>[[sources/fda2022-tds-elements-fy2018-fy2020]]</td></tr></tbody>
+<tbody data-analyte-group="tAs"><tr><td>4 µg/kg</td><td>[[sources/fda2022-tds-elements-fy2018-fy2020]]</td></tr></tbody>
+<tbody data-analyte-group="Cd"><tr><td>3 µg/kg</td><td>[[sources/fda2022-tds-elements-fy2018-fy2020]]</td></tr></tbody>
+<tbody data-analyte-group="tHg"><tr><td>1 µg/kg</td><td>[[sources/fda2022-tds-elements-fy2018-fy2020]]</td></tr></tbody>
+<tbody data-analyte-group="Ni"><tr><td>8 µg/kg</td><td>[[sources/fda2022-tds-elements-fy2018-fy2020]]</td></tr></tbody>
+<tbody data-analyte-group="Sn"><tr><td>2 µg/kg</td><td>[[sources/fda2022-tds-elements-fy2018-fy2020]]</td></tr></tbody>
+<tbody data-analyte-group="Al"><tr><td>20 µg/kg</td><td>[[sources/fda2022-tds-elements-fy2018-fy2020]]</td></tr></tbody>
+<tbody data-analyte-group="Cr"><tr><td>5 µg/kg</td><td>[[sources/fda2022-tds-elements-fy2018-fy2020]]</td></tr></tbody>
+`
+  const withCite = numerics + `The Panel found no occurrence data on Cr(VI) in food. [[sources/efsa-chromium-contam-2014|26]]\n`
+  const complete = deriveIngredientCoverage({
+    fm,
+    markdown: withCite,
+    slug: "olive-oil",
+    repoRoot,
+    mapping,
+  })
+  assert.equal(complete.evidence_coverage, "complete")
+  assert.deepEqual(complete.missing_analytes, [])
+  assert.deepEqual(complete.documented_gaps, [{ analyte: "Cr-VI", source: "efsa-chromium-contam-2014" }])
+
+  const noCite = deriveIngredientCoverage({
+    fm,
+    markdown: numerics,
+    slug: "olive-oil",
+    repoRoot,
+    mapping,
+  })
+  assert.equal(noCite.evidence_coverage, "partial")
+  assert.deepEqual(noCite.missing_analytes, ["Cr-VI"])
+
+  const otherFood = deriveIngredientCoverage({
+    fm,
+    markdown: withCite,
+    slug: "sunflower-oil",
+    repoRoot,
+    mapping,
+  })
+  assert.equal(otherFood.evidence_coverage, "partial")
+  assert.deepEqual(otherFood.missing_analytes, ["Cr-VI"])
+})

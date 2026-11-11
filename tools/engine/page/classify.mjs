@@ -1,8 +1,8 @@
 // One generic classification of a finding's material, basis, site and statistic.
 // The reference scope is form × state × basis; nothing here names a food.
 
-export const BASIS_LABELS = { fw: 'As sold, as eaten or fresh weight', dw: 'Dry weight', unstated: 'Basis not stated by the source', per_litre: 'Per litre' };
-export const BASIS_SHORT = { fw: 'As sold / fresh', dw: 'Dry weight', unstated: 'Basis not stated', per_litre: 'Per litre' };
+export const BASIS_LABELS = { fw: 'As sold, as eaten or fresh weight', dw: 'Dry weight', unstated: 'Basis not stated by the source', per_litre: 'Per liter' };
+export const BASIS_SHORT = { fw: 'As sold / fresh', dw: 'Dry weight', unstated: 'Basis not stated', per_litre: 'Per liter' };
 export function classifyBasis(text) {
   const b = String(text ?? '').toLowerCase();
   if (!b.trim() || /^unstated|not stated|unreported|unknown/.test(b)) return 'unstated';
@@ -36,8 +36,8 @@ export function classifyForm(text) {
 // Mining, industrial, wastewater, experimental, fertiliser and manufacturer settings are
 // compared but never set an ordinary-occurrence reference.
 export const EXTERNAL_SITES = new Set(['mining', 'industrial', 'wastewater', 'experimental', 'fertiliser', 'manufacturer']);
-export const SITE_LABELS = { ordinary: 'Ordinary farms', market: 'Market or retail', monitoring: 'Monitoring programme', mining: 'Mining-affected area', industrial: 'Industrial-affected area',
-  wastewater: 'Wastewater-irrigated fields', experimental: 'Experiment', fertiliser: 'Fertiliser treatment', manufacturer: 'Manufacturer test', mixed: 'Mixed settings' };
+export const SITE_LABELS = { ordinary: 'Ordinary farms', market: 'Market or retail', monitoring: 'Monitoring program', mining: 'Mining-affected area', industrial: 'Industrial-affected area',
+  wastewater: 'Wastewater-irrigated fields', experimental: 'Experiment', fertiliser: 'Fertilizer treatment', manufacturer: 'Manufacturer test', mixed: 'Mixed settings' };
 export function siteContext(value, design, group) {
   const v = String(value ?? '').toLowerCase(), d = String(design ?? '').toLowerCase(), g = String(group ?? '').toLowerCase();
   if (/mining|mine|smelt|tailing/.test(v)) return 'mining';

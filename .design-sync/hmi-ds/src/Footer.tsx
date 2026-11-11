@@ -79,7 +79,7 @@ export function Footer({
   askHref = "#/ask",
   sections = DEFAULT_SECTIONS,
   operator = "Operated by the Institute of Contaminant Standards.",
-  copyright = "© 2026 Paleo Certified, Inc. Heavy Metal Index is a public reference project.",
+  copyright = "© 2026 Institute of Contaminant Standards (ICS). Heavy Metal Index is a public reference project.",
   disclaimer = "Reference only. Not medical, legal, regulatory, or product-certification advice.",
 }: FooterProps) {
   return (

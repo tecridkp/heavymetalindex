@@ -625,12 +625,12 @@ for (const p of PAGES) {
     // case-insensitively; the entity NAMES are what matter, not their casing.
     const b = res.footer.bottom
     const ok =
-      /Paleo Certified, Inc\./i.test(b) &&
       /Institute of Contaminant Standards/i.test(b) &&
+      !/Paleo Certified,\s*Inc\.?/i.test(b) &&
       !/Contamination Standards/i.test(b)
     record("chrome", ok, {
       page: p.url, kind: "content", sel: ".site-footer-bottom", prop: "repo legal line (not v3 typo)",
-      want: "Paleo Certified, Inc. + Institute of Contaminant Standards, no 'Contamination'",
+      want: "Institute of Contaminant Standards, no Paleo Certified, Inc., no 'Contamination'",
       got: b.slice(0, 90) || "(empty)",
     })
   }

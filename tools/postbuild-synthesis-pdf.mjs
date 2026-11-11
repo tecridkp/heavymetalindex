@@ -3,8 +3,9 @@
 // public/<type>/<slug>.pdf, in the "Content Page PDF v2" design, and let
 // Head.tsx / the page chrome point at them.
 //
-//   wiki/synthesis/*  — article-length original analytical work (all pages)
-//   wiki/metals/*     — the comprehensive metal reviews (developed pages only;
+//   wiki/synthesis/*   — article-length original analytical work (all pages)
+//   wiki/ingredients/* — mint-eligible profiles in data/mint/ingredient-mint-prep.passing-slugs.txt
+//   wiki/metals/*      — the comprehensive metal reviews (developed pages only;
 //                       thin stubs/scaffolds are excluded so a placeholder is
 //                       never dressed up as a citable technical report — the
 //                       same rule quartz/components/scholarlyPdf.ts applies to
@@ -19,10 +20,27 @@ import { join } from "node:path"
 import {
   renderScholarlyPdf,
   parse,
+  stripCompiledOccurrence,
   substantiveSectionCount,
   THIN_STATUS,
   MIN_BODY_SECTIONS,
 } from "./pdf/scholarly-pdf.mjs"
+
+
+let ingredientPdfSlugs = null
+function loadIngredientPdfSlugs() {
+  if (ingredientPdfSlugs) return ingredientPdfSlugs
+  const file = join(process.cwd(), "data/mint/ingredient-mint-prep.passing-slugs.txt")
+  ingredientPdfSlugs = existsSync(file)
+    ? new Set(
+        readFileSync(file, "utf8")
+          .split("\n")
+          .map((s) => s.trim().split("/").pop())
+          .filter((s) => s && !s.startsWith("#")),
+      )
+    : new Set()
+  return ingredientPdfSlugs
+}
 
 const CONFIGS = [
   {
@@ -42,6 +60,13 @@ const CONFIGS = [
       !THIN_STATUS.has(String(fm.status ?? "").trim().toLowerCase()) &&
       substantiveSectionCount(body) >= MIN_BODY_SECTIONS,
   },
+  {
+    pathSeg: "ingredients",
+    src: "wiki/ingredients",
+    out: "public/ingredients",
+    masthead: "Heavy Metal Index  ·  Ingredient profile",
+    include: (fm, body, slug) => loadIngredientPdfSlugs().has(slug),
+  },
 ]
 
 async function main() {
@@ -54,12 +79,15 @@ async function main() {
     const files = readdirSync(cfg.src).filter((f) => f.endsWith(".md") && f !== "index.md")
     let n = 0
     let eligible = 0
+    if (cfg.pathSeg === "ingredients") loadIngredientPdfSlugs()
     for (const f of files) {
       try {
-        const { fm, body } = parse(readFileSync(join(cfg.src, f), "utf8"))
-        if (!cfg.include(fm, body)) continue
-        eligible++
+        const parsed = parse(readFileSync(join(cfg.src, f), "utf8"))
+        const fm = parsed.fm
+        const body = cfg.pathSeg === "ingredients" ? stripCompiledOccurrence(parsed.body) : parsed.body
         const slug = f.replace(/\.md$/, "")
+        if (!cfg.include(fm, body, slug)) continue
+        eligible++
         await renderScholarlyPdf({
           fm,
           body,

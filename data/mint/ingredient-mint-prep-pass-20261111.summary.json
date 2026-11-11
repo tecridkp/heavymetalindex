@@ -1,0 +1,26 @@
+{
+  "total": 391,
+  "pass": 116,
+  "fail": 275,
+  "top_fail_reasons": [
+    [
+      "evidence_coverage_not_complete",
+      272
+    ],
+    [
+      "missing_cited_numeric",
+      272
+    ],
+    [
+      "retired_page",
+      82
+    ],
+    [
+      "placeholder_or_unverified",
+      62
+    ]
+  ],
+  "out": "/workspace/hmi-mit-wt/data/mint/ingredient-mint-prep-pass-20261111.csv",
+  "slugs": "/workspace/hmi-mit-wt/data/mint/ingredient-mint-prep-pass-20261111.passing-slugs.txt",
+  "live": true
+}

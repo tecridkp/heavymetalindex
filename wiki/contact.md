@@ -9,7 +9,7 @@ hero_image_alt: "Unmarked glass laboratory vessels, a closed notebook, sampling 
 
 ## Overview
 
-The Heavy Metal Index is operated by the Institute of Contaminant Standards (ICS), a trade name of Paleo Certified, Inc. Correspondence is currently handled through the [ICS contact channels](https://paleofoundation.com), which Paleo Certified, Inc. also operates. Institute-branded contact routes will be published with contaminantstandards.com; until then the addresses below are the working channels.
+The Heavy Metal Index is operated by the Institute of Contaminant Standards (ICS). Correspondence is currently handled through the [ICS contact channels](https://paleofoundation.com). Institute-branded contact routes will be published with contaminantstandards.com; until then the addresses below are the working channels.
 
 ## Corrections and editorial
 
@@ -66,4 +66,4 @@ For press inquiries and interview requests, correspondence goes to the media add
 
 ## Regulatory and legal
 
-For regulatory inquiries, legal process, and matters affecting Paleo Certified, Inc.'s programs, correspondence goes through the Institute of Contaminant Standards (ICS)'s published regulatory and legal contact channels. Legal process should name Paleo Certified, Inc.
+For regulatory inquiries, legal process, and matters affecting the Institute of Contaminant Standards' programs, correspondence goes through the Institute of Contaminant Standards (ICS)'s published regulatory and legal contact channels. Legal process should name the Institute of Contaminant Standards (ICS).

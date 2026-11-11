@@ -1,5 +1,4 @@
 slug,title,hmtc_standard,hmtc_standard_source,hmtc_category,panel_analytes,covered_analytes,missing_analytes,n_missing,evidence_coverage
-olive-oil,Olive Oil,olive-oil,exact-slug,30,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr+Cr-VI,Al+As+As(III)+Ba+Cd+Co+Cr+Cu+Fe+MeHg+Mn+Ni+Pb+Se+Sn+U+V+Zn+iAs+tAs+tHg,Cr-VI,1,partial
 asparagus,Asparagus,,category-default:4,4,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Co+Cr+Cu+Fe+I+Mn+Mo+Ni+Pb+Se+Sn+Sr+U+Zn+iAs+tAs+tHg,Al,1,partial
 baked-beans,Baked beans,,category-default:27,27,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Co+Cr+Cu+Fe+Ni+Pb+Sn+Zn+tAs+tHg,Al,1,partial
 beet,Beet,,default-claim-panel,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Al+Cd+Co+Cr+Cu+Fe+Mn+Ni+Pb+Sr+Ti+V+Zn+iAs+tAs+tHg,Sn,1,partial

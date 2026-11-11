@@ -1,3 +1,4 @@
+import { INGREDIENT_SCHOLARLY_PDF_SLUGS } from "./ingredientScholarlyPdfSlugs"
 import { QuartzPluginData } from "../plugins/vfile"
 
 // Which pages ship a downloadable PDF of themselves.
@@ -12,9 +13,11 @@ import { QuartzPluginData } from "../plugins/vfile"
 //
 // The eligibility rule is mirrored from the generator:
 //
-//   synthesis/*  every finding — they are article-length by construction
-//   metals/*     type: metal, not a declared stub or scaffold, and carrying at
-//                least MIN_BODY_SECTIONS non-apparatus headings
+//   synthesis/*    every finding — they are article-length by construction
+//   ingredients/*  the mint-eligible ingredient profiles listed in
+//                  ingredientScholarlyPdfSlugs (the mint-prep PASS set)
+//   metals/*       type: metal, not a declared stub or scaffold, and carrying at
+//                  least MIN_BODY_SECTIONS non-apparatus headings
 //
 // The heading count is what does the real work, because most metal pages
 // declare no status at all. A page whose only headings are Sources, References
@@ -62,6 +65,13 @@ export function hasScholarlyPdf(fileData: QuartzPluginData): boolean {
 
   const isSynthesis = frontmatter?.type === "synthesis" || slug.startsWith("synthesis/")
   if (isSynthesis) return slug !== "synthesis/index" && slug !== "synthesis"
+
+  const isIngredient = frontmatter?.type === "ingredient" || slug.startsWith("ingredients/")
+  if (isIngredient) {
+    if (slug === "ingredients/index" || slug === "ingredients") return false
+    const name = slug.split("/").pop() ?? ""
+    return INGREDIENT_SCHOLARLY_PDF_SLUGS.has(name)
+  }
 
   const isMetal = frontmatter?.type === "metal" || slug.startsWith("metals/")
   if (!isMetal) return false

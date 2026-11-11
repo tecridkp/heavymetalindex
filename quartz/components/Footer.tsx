@@ -18,6 +18,7 @@ const footerSections = [
       ["Regulations", "/regulations"],
       ["Sources", "/sources"],
       ["Synthesis findings", "/synthesis"],
+      ["Publications", "/publications"],
     ],
   },
   {
@@ -134,7 +135,7 @@ export default (() => {
           <p class="site-footer-operator">
             Operated by the Institute of Contaminant Standards.
           </p>
-          <p>© {year} Paleo Certified, Inc. Heavy Metal Index is a public reference project.</p>
+          <p>© {year} Institute of Contaminant Standards (ICS). Heavy Metal Index is a public reference project.</p>
           <p>Reference only. Not medical, legal, regulatory, or product-certification advice.</p>
         </div>
       </footer>

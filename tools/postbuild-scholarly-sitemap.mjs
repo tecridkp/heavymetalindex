@@ -40,6 +40,7 @@ const SCHOLARLY_DIRS = [
 
 const SPECIAL = [
   { slug: "", priority: "1.0", changefreq: "weekly" }, // home
+  { slug: "publications", priority: "1.0", changefreq: "weekly" },
   { slug: "coverage", priority: "0.9", changefreq: "weekly" },
   { slug: "methodology", priority: "0.9", changefreq: "monthly" },
   { slug: "methodology/search-strategy", priority: "0.9", changefreq: "yearly" },

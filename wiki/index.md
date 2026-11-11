@@ -74,6 +74,11 @@ hero_image_alt: "Unmarked glass laboratory vessels, a closed notebook, sampling 
     <span class="hmi-v3-start-d">Where the corpus supports a conclusion across studies, graded, with the dissenting evidence named.</span>
     <span class="hmi-v3-start-n">Synthesis</span>
   </a>
+  <a class="hmi-v3-start-row" href="publications/">
+    <span class="hmi-v3-start-t">Publications</span>
+    <span class="hmi-v3-start-d">Every Heavy Metal Index scholarly work, with the author, the date, a DOI when one has been minted, and a direct PDF link. No login required.</span>
+    <span class="hmi-v3-start-n">Publications</span>
+  </a>
   <a class="hmi-v3-start-row" href="sources/">
     <span class="hmi-v3-start-t">The source archive</span>
     <span class="hmi-v3-start-d">Every document behind the Index, with extracted values, reported methods, and a file hash.</span>

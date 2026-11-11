@@ -4,7 +4,7 @@ This report covers the group 5 slice of the 2026-09-26 Karen manual-resourcing b
 
 Direction of the edit: toward the literature. The pages report what these sources state. They do not set or adjust a certification threshold.
 
-© 2026 Paleo Certified, Inc. All rights reserved.
+© 2026 Institute of Contaminant Standards (ICS) All rights reserved.
 Operated by the Institute of Contaminant Standards.
 
 ## Papers ingested and skipped

@@ -234,7 +234,7 @@ ingredients/oat,false,partial,,category-default:3,3,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Ca
 ingredients/oatmeal,false,complete,,category-default:3,3,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Al+Cd+Co+Cr+Ni+Pb+Sb+Sn+U+V+iAs+tAs+tHg,
 ingredients/oilseeds,false,complete,,default-claim-panel,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Al+Cd+Cr+Cu+Fe+Mn+Ni+Pb+Sn+Zn+iAs+tAs+tHg,
 ingredients/okra,false,partial,,default-claim-panel,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Al+B+Ba+Ca+Cd+Co+Cr+Cu+DMA+Fe+MMA+Mg+Mn+Mo+Ni+Pb+Sr+Ti+V+Zn+iAs+tAs+tHg,Sn
-ingredients/olive-oil,false,partial,olive-oil,exact-slug,30,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr+Cr-VI,Al+As+As(III)+Ba+Cd+Co+Cr+Cu+Fe+MeHg+Mn+Ni+Pb+Se+Sn+U+V+Zn+iAs+tAs+tHg,Cr-VI
+ingredients/olive-oil,false,complete,olive-oil,exact-slug,30,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr+Cr-VI,Al+As+As(III)+Ba+Cd+Co+Cr+Cu+Fe+MeHg+Mn+Ni+Pb+Se+Sn+U+V+Zn+iAs+tAs+tHg,
 ingredients/olives,false,complete,,category-default:4,4,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Al+Ba+Cd+Co+Cr+Cu+Fe+I+Mn+Mo+Ni+Pb+Sb+Se+Sn+Sr+U+V+Zn+tAs+tHg,
 ingredients/onions,false,partial,,category-default:4,4,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
 ingredients/orange-juice,false,complete,,category-default:5,5,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Al+Cd+Co+Cr+CrVI+Cu+Fe+Mn+Ni+Pb+Sn+U+Zn+iAs+tAs+tHg,

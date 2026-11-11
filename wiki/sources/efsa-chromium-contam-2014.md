@@ -16,7 +16,7 @@ access_url: https://www.efsa.europa.eu/en/efsajournal/pub/3595
 license: public-reference-only
 metals: [Cr, Cr-VI]
 species: [Cr(III), Cr(VI)]
-ingredients: ["[[ingredients/water]]", "[[ingredients/bread]]", "[[ingredients/cereals]]", "[[ingredients/milk-and-dairy]]", "[[ingredients/chocolate]]", "[[ingredients/cocoa]]", "[[ingredients/cinnamon]]", "[[ingredients/herbs-and-spices]]", "[[ingredients/sunflower-oil]]", "[[ingredients/rapeseed-oil]]", "[[ingredients/vegetables]]", "[[ingredients/tea]]", "[[ingredients/coffee]]"]
+ingredients: ["[[ingredients/olive-oil]]", "[[ingredients/water]]", "[[ingredients/bread]]", "[[ingredients/cereals]]", "[[ingredients/milk-and-dairy]]", "[[ingredients/chocolate]]", "[[ingredients/cocoa]]", "[[ingredients/cinnamon]]", "[[ingredients/herbs-and-spices]]", "[[ingredients/sunflower-oil]]", "[[ingredients/rapeseed-oil]]", "[[ingredients/vegetables]]", "[[ingredients/tea]]", "[[ingredients/coffee]]"]
 products: []
 matrices: [food, drinking-water, bottled-water, dietary-intake]
 jurisdictions: [EU]

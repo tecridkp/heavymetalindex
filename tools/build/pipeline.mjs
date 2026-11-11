@@ -27,6 +27,7 @@ export const steps = [
   { phase: "prebuild", audit: false, run: ["node", "tools/build-corpus-counter.mjs"] },
   { phase: "prebuild", audit: false, run: ["node", "tools/publication/build-state-of-food-report.mjs"] },
   { phase: "prebuild", audit: false, run: ["node", "tools/build-recently-updated.mjs"] },
+  { phase: "prebuild", audit: false, run: ["node", "tools/build-publications-page.mjs"] },
   { phase: "prebuild", audit: true, run: ["node", "tools/audit-homepage-layout.mjs"] },
   { phase: "prebuild", audit: true, run: ["node", "tools/audit-public-batch-prose.mjs"] },
   { phase: "prebuild", audit: false, run: ["node", "tools/build-regulation-cross-cuts.mjs"] },

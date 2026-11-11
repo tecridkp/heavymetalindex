@@ -125,6 +125,6 @@ Not written to `audit-queue.csv`.
 
 ## Copyright
 
-© 2026 Paleo Certified, Inc. All rights reserved.
+© 2026 Institute of Contaminant Standards (ICS) All rights reserved.
 
 Operated by the Institute of Contaminant Standards.

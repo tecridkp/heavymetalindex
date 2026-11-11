@@ -4,6 +4,7 @@
 import { applyHmiBaselines } from '../../contracts/pilot/hmi-baseline.mjs';
 import { buildDescriptiveReference } from '../../evidence/build-hmtc-aggregate-distributions.mjs';
 import { GEMS, FDA, sha, fmt, sourceMeta, ANALYTE_ORDER, analyteWord, capital } from './common.mjs';
+import { composeFoodLabel } from './display-name.mjs';
 import { BASIS_LABELS, BASIS_SHORT, EXTERNAL_SITES, SITE_LABELS, classifyForm, statisticLabel } from './classify.mjs';
 
 const hash12 = v => sha(JSON.stringify(v)).slice(0, 12);
@@ -23,7 +24,7 @@ export function groupLabel(group, kind) {
   const coded = g.match(/^([A-Za-z]{0,3}\d{0,3}[A-Za-z]?)\s+[—–-]\s+(.+)$/);
   const fit = t => shortLabel(t.length > 64 ? t.replace(/\s*\([^)]*\)\s*$/, '') : t, 64);
   if (coded && coded[1].length <= 5) return fit(coded[2]);
-  if (/^[A-Z]{1,3}\d{0,3}$|^[A-Z]?\d{1,3}[A-Z]?$/.test(g)) return `${KIND_WORD[kind] ?? 'group'} ${g}, as labelled in the study`;
+  if (/^[A-Z]{1,3}\d{0,3}$|^[A-Z]?\d{1,3}[A-Z]?$/.test(g)) return `${KIND_WORD[kind] ?? 'group'} ${g}, as labeled in the study`;
   return fit(g);
 }
 const regionLabel = f => f.source_id === GEMS
@@ -53,8 +54,8 @@ function findingText(f) {
   const c = censoredBound(f);
   if (c) return `<${fmt(c.upper)} µg/kg${f.statistic === 'mean' ? ' (mean below the reporting limit)' : ''}`;
   if (['below_LOD', 'not_detected'].includes(f.statistic)) return 'Not detected (no numerical limit reported)';
-  if (f.statistic === 'median' && f.median_bounds) { const [a, b] = f.median_bounds; return a === b ? `${fmt(a)} µg/kg (median)` : a === 0 ? `median <${fmt(b)} µg/kg (below reporting limits)` : `median ${fmt(a)}–${fmt(b)} µg/kg (bounds)`; }
-  if (f.statistic === 'range' && Number.isFinite(f.max)) return Number.isFinite(f.min) ? `${fmt(f.min)}–${fmt(f.max)} µg/kg (range)` : `up to ${fmt(f.max)} µg/kg (range; lowest below the limit)`;
+  if (f.statistic === 'median' && f.median_bounds) { const [a, b] = f.median_bounds; return a === b ? `${fmt(a)} µg/kg (median)` : a === 0 ? `median <${fmt(b)} µg/kg (below reporting limits)` : `median ${fmt(a)}-${fmt(b)} µg/kg (bounds)`; }
+  if (f.statistic === 'range' && Number.isFinite(f.max)) return Number.isFinite(f.min) ? `${fmt(f.min)}-${fmt(f.max)} µg/kg (range)` : `up to ${fmt(f.max)} µg/kg (range; lowest below the limit)`;
   if (f.statistic === 'min' && Number.isFinite(f.value ?? f.min)) return `${fmt(f.value ?? f.min)} µg/kg (minimum)`;
   if (f.statistic === 'max' && Number.isFinite(f.value ?? f.max)) return `${fmt(f.value ?? f.max)} µg/kg (maximum)`;
   if (Number.isFinite(f.value)) return `${fmt(f.value)} µg/kg (${statisticLabel(f.statistic)}${Number.isFinite(f.sd) ? ` ± ${fmt(f.sd)} SD` : ''})`;
@@ -261,7 +262,7 @@ function contrast(r, rows) {
   const detail = `${r.region}: ${r.finding_text}; comparison ${ref.region}${ref.material_key !== r.material_key ? ` (${ref.food.toLowerCase()})` : ''}: ${ref.finding_text}. ${r.locator}; comparison ${ref.locator}.`;
   if (!t.exact || !rt.exact) {
     const overlap = !(t.upper < rt.lower || t.lower > rt.upper);
-    return { direction: overlap ? 'bounded' : (t.upper < rt.lower ? 'lower' : 'higher'), label: overlap ? 'Limits overlap' : `${fmt(t.lower)}–${fmt(t.upper)} versus ${fmt(rt.lower)}–${fmt(rt.upper)} µg/kg`,
+    return { direction: overlap ? 'bounded' : (t.upper < rt.lower ? 'lower' : 'higher'), label: overlap ? 'Limits overlap' : `${fmt(t.lower)}-${fmt(t.upper)} versus ${fmt(rt.lower)}-${fmt(rt.upper)} µg/kg`,
       kind: 'site_or_form', target: t, reference: rt, reference_form: `${ref.food}: ${ref.region}`, detail, context: `${ctx} Reporting-limit bounds retained.`, ref_id: ref.id, contrast_kind: hit.kind };
   }
   const direction = t.lower < rt.lower ? 'lower' : t.lower > rt.lower ? 'higher' : 'same';

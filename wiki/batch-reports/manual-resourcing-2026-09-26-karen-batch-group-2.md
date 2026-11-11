@@ -2,7 +2,7 @@
 
 Evidence-only ingest of the Karen manual-resourcing slice assigned as group 2. Direction of the wiki edits is toward the literature: source pages report what each paper prints, including disagreements inside a paper, and they do not set or soften a certification threshold. No synthesis was run. `ingest_status` is not set to complete, because routing regeneration, index, and log updates were intentionally left for a later compiled-wiki pass.
 
-© 2026 Paleo Certified, Inc. All rights reserved.
+© 2026 Institute of Contaminant Standards (ICS) All rights reserved.
 
 ## Counts
 

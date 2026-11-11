@@ -1,5 +1,5 @@
 ---
-schema_version: 1.3.0
+schema_version: 1.3.1
 last_updated: 2026-11-11
 applies_to: wiki/ingredients/*.md
 ---
@@ -54,11 +54,12 @@ The applicable panel is the required claim surface of the matching HMTc standard
 
 | Field | Type | Required | Description |
 | --- | --- | :---: | --- |
-| `evidence_coverage` | `"complete"` \| `"partial"` | yes (derived) | `complete` only when every analyte in `hmtc_panel` has at least one cited source with a numeric value on this page |
+| `evidence_coverage` | `"complete"` \| `"partial"` | yes (derived) | `complete` only when every analyte in `hmtc_panel` has at least one cited source with a numeric value on this page, or (narrow exception) a cited agency opinion listed in `evidence_coverage_documented_gap` |
 | `hmtc_standard` | array of slug | yes (derived) | HMTc compiled standard slug(s) this ingredient page backs. Empty when only a category default or the eight-total fallback applies |
 | `hmtc_standard_source` | string | yes (derived) | How the mapping was chosen (`exact-slug`, `curated`, `product-suffix`, `category-default:<n>`, `default-claim-panel`) |
 | `hmtc_panel` | array of analyte key | yes (derived) | The HMTc test-panel analytes that must be cited for completeness |
-| `evidence_coverage_missing` | array of analyte key | yes (derived) | Panel analytes that still lack a cited numeric value. Empty when coverage is complete |
+| `evidence_coverage_missing` | array of analyte key | yes (derived) | Panel analytes that still lack a cited numeric value or an accepted documented gap. Empty when coverage is complete |
+| `evidence_coverage_documented_gap` | array of `{analyte, source}` | no (authored, then re-checked) | Narrow exception. A listed panel analyte may be treated as substantiated without a cited numeric only when this field names it, the page cites the named agency source, and that source documents the absence of occurrence data. Currently allowed only for olive-oil Cr-VI citing `efsa-chromium-contam-2014`. The derivation tool drops the field if the checks fail. |
 
 ### Editorial
 
@@ -73,6 +74,7 @@ The ordered list is the ingredient list in [[../page-structure.md]]. This schema
 
 ## Version history
 
+- **1.3.1 (2026-11-11)** — added `evidence_coverage_documented_gap`, a narrow exception so an agency opinion that documents the absence of occurrence data can substantiate one listed panel analyte (currently only olive-oil Cr-VI via EFSA CONTAM 2014). Completeness still never invents numbers.
 - **1.3.0 (2026-11-11)** — documented `evidence_coverage` as a derived HMTc-panel backing field, with the mapping and missing-analyte list. Completeness requires a cited numeric source for every panel analyte and never invents numbers.
 - **1.2.0 (2026-10-16)** — audience drops `consumer` and `app`. Body order moved to [[../page-structure.md]] so this file cannot disagree with the template.
 - **1.1.0 (2026-05-28)** — added `wiki_doi` (additive).
