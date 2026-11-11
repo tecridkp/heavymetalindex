@@ -1,4 +1,5 @@
 slug,title,hmtc_standard,hmtc_standard_source,hmtc_category,panel_analytes,covered_analytes,missing_analytes,n_missing,evidence_coverage
+olive-oil,Olive Oil,olive-oil,exact-slug,30,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr+Cr-VI,Al+As+As(III)+Ba+Cd+Co+Cr+Cu+Fe+MeHg+Mn+Ni+Pb+Se+Sn+U+V+Zn+iAs+tAs+tHg,Cr-VI,1,partial
 asparagus,Asparagus,,category-default:4,4,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Co+Cr+Cu+Fe+I+Mn+Mo+Ni+Pb+Se+Sn+Sr+U+Zn+iAs+tAs+tHg,Al,1,partial
 baked-beans,Baked beans,,category-default:27,27,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Cd+Co+Cr+Cu+Fe+Ni+Pb+Sn+Zn+tAs+tHg,Al,1,partial
 beet,Beet,,default-claim-panel,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Al+Cd+Co+Cr+Cu+Fe+Mn+Ni+Pb+Sr+Ti+V+Zn+iAs+tAs+tHg,Sn,1,partial
@@ -30,7 +31,6 @@ mango-juice,Mango Juice,,category-default:5,5,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Al+Cd+Co
 nectarine,Nectarine,,category-default:4,4,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Al+Cd+Cr+Cu+Fe+Mn+Ni+Pb+Zn+iAs+tAs+tHg,Sn,1,partial
 oat,Oat,,category-default:3,3,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Ca+Cd+Co+Cr+Cu+DMA+Fe+Hg+Mg+Mn+Na+Ni+P+Pb+Sn+U+V+Zn+iAs+tAs+tHg,Al,1,partial
 okra,Okra,,default-claim-panel,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Al+B+Ba+Ca+Cd+Co+Cr+Cu+DMA+Fe+MMA+Mg+Mn+Mo+Ni+Pb+Sr+Ti+V+Zn+iAs+tAs+tHg,Sn,1,partial
-olive-oil,Olive Oil,olive-oil,exact-slug,30,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr+Cr-VI,Al+As+As(III)+Ba+Cd+Co+Cr+Cu+Fe+MeHg+Mn+Ni+Pb+Se+Sn+U+V+Zn+iAs+tAs+tHg,Cr-VI,1,partial
 palm-oil,Palm oil,,category-default:30,30,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Al+As+Cd+Cr+Hg+Ni+Pb+Zn+iAs+tAs+tHg,Sn,1,partial
 pancakes,Pancakes,,category-default:35,35,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Al+Cd+Cr+Ni+Pb+U+tAs+tHg,Sn,1,partial
 parsley,Parsley,,category-default:34,34,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr,Al+Ba+Ca+Cd+Co+Cr+Cu+Fe+Hg+K+Mg+Mn+Ni+P+Pb+Sr+Ti+V+Zn+iAs+tAs+tHg,Sn,1,partial
