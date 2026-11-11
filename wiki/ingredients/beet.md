@@ -19,6 +19,10 @@ page_contract_version: 1.0.0
 question_record: data/evidence/engine/ingredient/beet/question-record.json
 synthesis_record: data/evidence/engine/ingredient/beet/synthesis.json
 evidence_coverage: partial
+hmtc_standard: []
+hmtc_standard_source: default-claim-panel
+hmtc_panel: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
+evidence_coverage_missing: [Sn]
 ingredient_presentation: rice-shared-v1
 description: >-
   Lead, cadmium, total arsenic, inorganic arsenic and total mercury in beet:

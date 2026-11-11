@@ -97,6 +97,11 @@ higher_risk_variants: ["[[ingredients/spinach]]", "[[ingredients/kale]]"]
 used_in_products: []
 audience: [regulator, educator, consumer, app]
 wiki_doi: null
+evidence_coverage: partial
+hmtc_standard: [leafy-vegetables-other]
+hmtc_standard_source: curated
+hmtc_panel: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr, iAs]
+evidence_coverage_missing: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr, iAs]
 updated: 2026-05-15
 sources: 103
 created_by: autonomy_v0

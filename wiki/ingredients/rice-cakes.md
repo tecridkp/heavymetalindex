@@ -88,6 +88,11 @@ higher_risk_variants: []
 used_in_products: []
 audience: [regulator, educator, consumer, app]
 wiki_doi: null
+evidence_coverage: partial
+hmtc_standard: []
+hmtc_standard_source: category-default:3
+hmtc_panel: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr, iAs]
+evidence_coverage_missing: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr, iAs]
 updated: 2026-10-14
 sources: 5
 hero_image: /static/heroes/rice-grain-flour-noodles-cakes.webp

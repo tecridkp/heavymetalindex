@@ -1,0 +1,19 @@
+mint-dois: DRY-RUN (mode=test)
+  candidates total:  784
+  this run will:     784
+
+  (no DataCite env vars set; this is a planning report)
+
+  By page type (priority order):
+    wiki/synthesis: 1
+    wiki/metals: 49
+    wiki/ingredients: 237
+    wiki/regulations: 72
+    wiki/products: 425
+
+  Sample (first 5):
+    wiki/synthesis/contaminants-in-baby-wipes-beyond-metals.md (priority 1)
+    wiki/metals/aluminum.md (priority 2)
+    wiki/metals/antimony.md (priority 2)
+    wiki/metals/arsenic-inorganic.md (priority 2)
+    wiki/metals/arsenic-total.md (priority 2)

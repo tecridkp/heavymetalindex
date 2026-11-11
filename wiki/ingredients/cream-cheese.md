@@ -16,6 +16,11 @@ rail_highlights:
     source: sources/pankiewicz2012-thg-dairy-products-poland
     source_label: Dairy study
 type: "ingredient"
+evidence_coverage: partial
+hmtc_standard: []
+hmtc_standard_source: category-default:35
+hmtc_panel: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
+evidence_coverage_missing: [Pb, Cd, tHg, Ni, Sn, Al, Cr]
 commodity: "cream-cheese"
 label: "Cream cheese"
 category: "prepared-food"

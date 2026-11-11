@@ -6,6 +6,11 @@ retirement_date: 2026-10-25
 retirement_authority: "HMI-HELD-TRIAGE-1 (Elon PASS 25 Oct 2026 21:01): 301 to parent; findings stay in the store"
 title: "Rice koji"
 type: ingredient
+evidence_coverage: partial
+hmtc_standard: []
+hmtc_standard_source: default-claim-panel
+hmtc_panel: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr, iAs]
+evidence_coverage_missing: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr, iAs]
 commodity: rice-koji
 aliases: []
 category: unclassified

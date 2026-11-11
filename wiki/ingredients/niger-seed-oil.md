@@ -12,6 +12,11 @@ rail_highlights:
     source: sources/tesfaye2016-edible-oils-essential-metals-ethiopia
     source_label: Oil study
 type: ingredient
+evidence_coverage: partial
+hmtc_standard: []
+hmtc_standard_source: category-default:30
+hmtc_panel: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
+evidence_coverage_missing: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
 commodity: niger-seed-oil
 aliases: []
 category: oil

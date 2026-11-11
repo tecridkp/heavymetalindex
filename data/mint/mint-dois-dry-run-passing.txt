@@ -1,0 +1,11 @@
+mint-dois: --types filter kept 237 of 784 candidates
+mint-dois: --slugs-file kept 0 of 237 candidates
+mint-dois: DRY-RUN (mode=test)
+  candidates total:  0
+  this run will:     0
+
+  (no DataCite env vars set; this is a planning report)
+
+  By page type (priority order):
+
+  Sample (first 5):

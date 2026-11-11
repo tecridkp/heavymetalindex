@@ -31,7 +31,9 @@
 // Per-page priority order (mint first when batch-limited):
 //   1. Synthesis pages — highest scholarly citation surface
 //   2. Metal pages — most-referenced reference pages
-//   3. Ingredient pages — second most-referenced
+//   3. Ingredient pages — second most-referenced; suffix is
+//     hmi.ingredient.<slug> so ingredient and product basenames cannot collide.
+//     Existing synthesis DOIs keep the frozen hmi.<basename> shape.
 //   4. Regulation pages — frequently cited in policy work
 //   5. Product pages — high volume; mint after the others
 //   6. Source pages — lowest priority; many already carry the paper's own DOI
@@ -40,6 +42,7 @@ import fs from "node:fs"
 import path from "node:path"
 import crypto from "node:crypto"
 import { pdfUrlFor, headIsPdf, registerPdfMedia, ensurePdfFormat, ensureContentUrl } from "./datacite-media.mjs"
+import { generateSuffix, wikiSlug } from "./lib/doi-suffix.mjs"
 
 const repoRoot = process.cwd()
 const today = new Date().toISOString().slice(0, 10)
@@ -73,6 +76,25 @@ const priorityArg = args.find((a) => a.startsWith("--priority="))
 // paper's own DOI (NOT the org-as-creator shape below). Until that lands, sources stay off.
 const includeSources = args.includes("--include-sources")
 const maxPriority = priorityArg ? Number(priorityArg.split("=")[1]) : (includeSources ? 6 : 5)
+const typesArg = args.find((a) => a.startsWith("--types="))
+const allowedTypes = typesArg
+  ? new Set(typesArg.split("=")[1].split(",").map((s) => s.trim()).filter(Boolean))
+  : null
+const slugsFileArg = args.find((a) => a.startsWith("--slugs-file="))
+function loadSlugAllow(file) {
+  if (!file) return null
+  const raw = fs.readFileSync(file, "utf8")
+  const allow = new Set()
+  for (const line of raw.split("\n")) {
+    const trimmed = line.replace(/#.*/, "").trim()
+    if (!trimmed) continue
+    const slug = trimmed.replace(/^wiki\//, "").replace(/\.md$/i, "")
+    allow.add(slug)
+    allow.add(slug.split("/").pop())
+  }
+  return allow
+}
+const slugAllow = slugsFileArg ? loadSlugAllow(slugsFileArg.split("=")[1]) : null
 
 const DATACITE_USER = process.env.DATACITE_USER
 const DATACITE_PASSWORD = process.env.DATACITE_PASSWORD
@@ -171,7 +193,7 @@ fs.mkdirSync(auditDir, { recursive: true })
 const auditPath = path.join(auditDir, `dois-minted-${today}.csv`)
 const auditRows = ["page_path,wiki_doi,sha256_at_mint,mode,timestamp"]
 
-const candidates = []
+let candidates = []
 for (const { dir, priority } of PRIORITY_DIRS) {
   if (priority > maxPriority) continue
   const absDir = path.join(repoRoot, dir)
@@ -196,14 +218,32 @@ for (const { dir, priority } of PRIORITY_DIRS) {
 }
 
 candidates.sort((a, b) => a.priority - b.priority || a.filePath.localeCompare(b.filePath))
+const slugOf = (c) => wikiSlug(c.filePath, repoRoot)
+if (allowedTypes) {
+  const before = candidates.length
+  candidates = candidates.filter((c) => {
+    const family = slugOf(c).split("/")[0]
+    return allowedTypes.has(family) || allowedTypes.has(c.dir.replace(/^wiki\//, ""))
+  })
+  if (before !== candidates.length) {
+    console.log(`mint-dois: --types filter kept ${candidates.length} of ${before} candidates`)
+  }
+}
+if (slugAllow) {
+  const before = candidates.length
+  candidates = candidates.filter((c) => {
+    const slug = slugOf(c)
+    return slugAllow.has(slug) || slugAllow.has(slug.split("/").pop())
+  })
+  console.log(`mint-dois: --slugs-file kept ${candidates.length} of ${before} candidates`)
+}
 
-// Collision guard: the basename-only suffix scheme (hmi.<basename>) can map two
-// pages in different directories to one DOI. That would mint both pages to the
-// same identifier, silently. Check the WHOLE mintable set (not just this batch,
-// which --limit may truncate). A dry-run reports collisions as warnings so the
-// planning report still renders; an EXECUTE run refuses before any network call.
+// Collision guard: two pages must never share a suffix. Ingredient pages use
+// hmi.ingredient.<slug>; other families keep hmi.<basename>. Check the WHOLE
+// mintable set (not just this batch, which --limit may truncate). A dry-run
+// reports collisions as warnings so the planning report still renders; an
+// EXECUTE run refuses before any network call.
 {
-  const slugOf = (c) => path.relative(path.join(repoRoot, "wiki"), c.filePath).replace(/\.md$/, "")
   const bySuffix = new Map()
   const collisions = []
   for (const c of candidates) {
@@ -406,15 +446,6 @@ function pageTypeToDataCite(dir) {
   return { resourceTypeGeneral: "Text" }
 }
 
-function generateSuffix(slug) {
-  // Suffix shape: hmi.<page-basename> (lowercased) — the scheme the DOIs already
-  // registered under prefix 10.83376 actually use (verified against the live
-  // DataCite registry 2026-08-31; e.g. synthesis/aquaculture-vs-wild-… →
-  // 10.83376/hmi.aquaculture-vs-wild-…). The earlier hmi.<category>.<slug>.<hash>
-  // shape DIVERGED from what was minted, so the tool would have minted a second,
-  // differently-shaped DOI for a page that already had one. A page's DOI must be
-  // reproducible from its slug so a re-run can recognise and skip an existing
-  // mint. Basename-only can collide across directories; the collision guard in
-  // the batch loop fails loudly rather than mint two pages to one DOI.
-  return `hmi.${slug.split("/").pop().toLowerCase()}`
-}
+// generateSuffix lives in ./lib/doi-suffix.mjs. Ingredient pages use
+// hmi.ingredient.<slug>. Every other family, including the 31 already-minted
+// synthesis records, keeps the frozen basename-only shape hmi.<basename>.

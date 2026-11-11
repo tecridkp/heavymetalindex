@@ -27,6 +27,10 @@ page_contract_version: 1.0.0
 question_record: data/evidence/engine/ingredient/flavoring/question-record.json
 synthesis_record: data/evidence/engine/ingredient/flavoring/synthesis.json
 evidence_coverage: partial
+hmtc_standard: [fish-sauce]
+hmtc_standard_source: alias
+hmtc_panel: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr, iAs]
+evidence_coverage_missing: [Sn, Al, iAs]
 ingredient_presentation: rice-shared-v1
 description: >-
   Lead, cadmium, total arsenic and total mercury in flavoring: monitoring

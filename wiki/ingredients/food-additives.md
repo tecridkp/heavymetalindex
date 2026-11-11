@@ -3,6 +3,11 @@ hero_image: /static/heroes/food-additives.webp
 hero_image_alt: "Small glass bowls of white crystals, white powder, red and yellow colouring powders and a clear liquid, with metal measuring spoons."
 title: Food additives
 type: ingredient
+evidence_coverage: partial
+hmtc_standard: []
+hmtc_standard_source: category-default:32
+hmtc_panel: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
+evidence_coverage_missing: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
 commodity: food-additives
 label: Food additives
 aliases: []

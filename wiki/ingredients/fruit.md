@@ -28,6 +28,11 @@ used_in_products: ["[[products/fruit-purees]]", "[[products/fruit-juice-not-cann
 audience: [regulator, educator, consumer, app]
 sources: 110
 wiki_doi: null
+evidence_coverage: partial
+hmtc_standard: [dried-fruit]
+hmtc_standard_source: alias
+hmtc_panel: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr, iAs]
+evidence_coverage_missing: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr, iAs]
 updated: 2026-05-16
 hero_image: /static/heroes/melons-watermelon-cantaloupe-mixed-fruit.webp
 quick_read:

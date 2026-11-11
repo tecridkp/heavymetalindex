@@ -3,6 +3,11 @@ hero_image: /static/heroes/water-lentils-duckweed.webp
 hero_image_alt: "Small green water lentil fronds floating in a glass dish of water illustrating water lentils ingredient context."
 title: Water lentils
 type: ingredient
+evidence_coverage: partial
+hmtc_standard: []
+hmtc_standard_source: category-default:4
+hmtc_panel: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
+evidence_coverage_missing: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
 commodity: water-lentils
 aliases: [duckweed, water lentil, Wolffia globosa, Wolffia arrhiza, Lemna minor]
 category: vegetable

@@ -16,6 +16,11 @@ rail_highlights:
     source: sources/bezrodnykh2023-crayfish-chitosan-residual-metals
     source_label: Chitosan study
 type: ingredient
+evidence_coverage: partial
+hmtc_standard: []
+hmtc_standard_source: default-claim-panel
+hmtc_panel: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
+evidence_coverage_missing: [Pb, Cd, tHg, Ni, Sn, Al, Cr]
 commodity: chitosan
 aliases: []
 category: shellfish-derived-additive

@@ -1,6 +1,6 @@
 ---
-schema_version: 1.2.0
-last_updated: 2026-10-16
+schema_version: 1.3.0
+last_updated: 2026-11-11
 applies_to: wiki/ingredients/*.md
 ---
 
@@ -46,6 +46,20 @@ The block is the machine-readable profile, the API surface, and the source of tr
 | `used_in_products` | array of wikilink | optional | Product-category pages this ingredient appears in |
 | `sources` | integer | yes | Auto-maintained by `tools/sync-source-counts.mjs` — count of source pages referencing this ingredient |
 
+### Evidence coverage (HMTc test-panel backing)
+
+`evidence_coverage` is derived from the citations already on the page. It is never inferred from an uncited number, and it is never marked complete without a cited source and a numeric value for every analyte in the applicable HMTc test panel. Analytes outside that panel may appear on the page and do not block completeness. The compiler historically stamped `partial` on every rebuilt page; the derivation tool (`tools/derive-ingredient-evidence-coverage.mjs`) is the source of the published value.
+
+The applicable panel is the required claim surface of the matching HMTc standard or, if no standard maps, the default eight totals (Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr), plus inorganic arsenic on rice and infant-cereal rows. The mapping and the missing-analyte list are stored next to the field so a later mint-prep gate can check them.
+
+| Field | Type | Required | Description |
+| --- | --- | :---: | --- |
+| `evidence_coverage` | `"complete"` \| `"partial"` | yes (derived) | `complete` only when every analyte in `hmtc_panel` has at least one cited source with a numeric value on this page |
+| `hmtc_standard` | array of slug | yes (derived) | HMTc compiled standard slug(s) this ingredient page backs. Empty when only a category default or the eight-total fallback applies |
+| `hmtc_standard_source` | string | yes (derived) | How the mapping was chosen (`exact-slug`, `curated`, `product-suffix`, `category-default:<n>`, `default-claim-panel`) |
+| `hmtc_panel` | array of analyte key | yes (derived) | The HMTc test-panel analytes that must be cited for completeness |
+| `evidence_coverage_missing` | array of analyte key | yes (derived) | Panel analytes that still lack a cited numeric value. Empty when coverage is complete |
+
 ### Editorial
 
 | Field | Type | Required | Description |
@@ -59,6 +73,7 @@ The ordered list is the ingredient list in [[../page-structure.md]]. This schema
 
 ## Version history
 
+- **1.3.0 (2026-11-11)** — documented `evidence_coverage` as a derived HMTc-panel backing field, with the mapping and missing-analyte list. Completeness requires a cited numeric source for every panel analyte and never invents numbers.
 - **1.2.0 (2026-10-16)** — audience drops `consumer` and `app`. Body order moved to [[../page-structure.md]] so this file cannot disagree with the template.
 - **1.1.0 (2026-05-28)** — added `wiki_doi` (additive).
 - **1.0.0 (2026-04-25)** — initial schema.

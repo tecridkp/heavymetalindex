@@ -27,7 +27,11 @@ updated: '2026-10-22'
 page_contract_version: 1.0.0
 question_record: data/evidence/questions/ingredient/spinach.json
 synthesis_record: data/evidence/syntheses/ingredient-spinach-v1.json
-evidence_coverage: partial
+evidence_coverage: complete
+hmtc_standard: [spinach]
+hmtc_standard_source: exact-slug
+hmtc_panel: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr, iAs]
+evidence_coverage_missing: []
 ingredient_presentation: rice-shared-v1
 description: >-
   Cadmium, lead, arsenic, nickel and other metals in spinach: monitoring data by

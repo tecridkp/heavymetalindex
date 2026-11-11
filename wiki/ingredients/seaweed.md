@@ -24,6 +24,10 @@ page_contract_version: 1.0.0
 question_record: data/evidence/questions/ingredient/seaweed.json
 synthesis_record: data/evidence/syntheses/ingredient-seaweed-v1.json
 evidence_coverage: partial
+hmtc_standard: []
+hmtc_standard_source: category-default:6
+hmtc_panel: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
+evidence_coverage_missing: [Sn]
 description: >-
   Arsenic, cadmium, lead and mercury in edible seaweeds: hijiki, kelp, nori and
   wakame compared, preparation effects, limits, testing and controls.

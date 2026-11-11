@@ -1,0 +1,116 @@
+slug,title,hmtc_standard,hmtc_standard_source,hmtc_category,panel_analytes
+almond,Almond,,category-default:28,28,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+apple-juice,Apple juice,,category-default:5,5,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+beer,Beer,,category-default:35,35,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+black-pepper,Black Pepper,,category-default:34,34,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+bread,Bread,,category-default:35,35,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+breastmilk,Breastmilk,,default-claim-panel,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+broccoli,Broccoli,,category-default:4,4,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+cabbage,Cabbage,,category-default:4,4,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+camel-milk,Camel milk,dairy-milk-camel,curated,24,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+canned-mushrooms,Canned mushrooms,,category-default:29,29,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+canned-tuna,Canned Tuna,,category-default:6,6,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+carrot,Carrot,,category-default:4,4,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+cauliflower,Cauliflower,,category-default:4,4,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+celery,Celery,,category-default:4,4,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+chicken,Chicken,poultry-product,curated,11,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+cinnamon,Cinnamon,,category-default:34,34,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+clementines-tangerines,Clementines and tangerines,,category-default:4,4,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+cocoa,Cocoa,chocolate+cocoa-beverage-mixes,curated,33,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+coconut,Coconut,,category-default:4,4,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+coffee,Coffee,coffee,exact-slug,5,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+coriander,Coriander,,default-claim-panel,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+corn,Corn,,category-default:3,3,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+corn-flakes,Corn flakes cereal,,category-default:3,3,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+cucumber,Cucumber,,category-default:4,4,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+cumin,Cumin,,category-default:34,34,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+dried-herbs,Dried Herbs,,category-default:34,34,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+eggplant,Eggplant,,category-default:35,35,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+eggs,Eggs,eggs-product,curated,11,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+fish,Fish,,category-default:6,6,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+frankfurter,Frankfurter,,category-default:11,11,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+fresh-herbs,Fresh Herbs,,category-default:34,34,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+freshwater-fish,Freshwater Fish,,category-default:6,6,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+garlic,Garlic,,category-default:35,35,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+grape-juice,Grape Juice,,default-claim-panel,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+grapefruit,Grapefruit,,category-default:4,4,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+grapes,Grapes,,category-default:4,4,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+green-beans,Green beans,,category-default:4,4,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+ham,Ham,,category-default:11,11,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+herbal-botanicals,Herbal botanicals,,category-default:34,34,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+honey,Honey,honey,exact-slug,31,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+ice-cream,Ice cream,,category-default:35,35,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+iceberg-lettuce,Iceberg lettuce,,category-default:4,4,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+infant-formula-powder,Infant Formula Powder,infant-formula-powder,exact-slug,1,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr+iAs
+kale,Kale,,category-default:35,35,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+ketchup,Ketchup,,category-default:32,32,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+lamb-chop,Lamb chop,,category-default:11,11,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+leafy-greens,Leafy greens,leafy-vegetables-other,curated,4,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr+iAs
+leeks,Leeks,,default-claim-panel,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+legumes,Legumes,,category-default:27,27,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+matcha-powder,Matcha powder,,category-default:34,34,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+mayonnaise,Mayonnaise,,category-default:32,32,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+meat,Meat and poultry,,category-default:11,11,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+melon,Melon,,category-default:4,4,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+milk-and-dairy,Milk and Dairy,,category-default:24,24,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+mixed-meals,Mixed Meals,mixed-meals-rice-containing+mixed-meals-non-rice,curated,1,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr+iAs
+mozzarella,Mozzarella,,category-default:35,35,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+mushrooms,Mushrooms,,default-claim-panel,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+mustard,Mustard,,category-default:35,35,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+non-rice-grains,Non Rice Grains,,default-claim-panel,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+noodles,Noodles,,category-default:3,3,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+oatmeal,Oatmeal,,category-default:3,3,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+oilseeds,Oilseeds,,default-claim-panel,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+olives,Olives,,category-default:4,4,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+orange-juice,Orange juice,,category-default:5,5,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+oranges,Oranges,,category-default:4,4,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+oyster,Oysters,,default-claim-panel,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+pasta,Pasta,,category-default:3,3,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+peach,Peach,,default-claim-panel,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+peanut-butter,Peanut butter,peanut-butter,exact-slug,27,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr+iAs
+peanuts,Peanuts,peanuts,exact-slug,27,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr+iAs
+pear,Pear,,default-claim-panel,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+peppers,Peppers,,default-claim-panel,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+pineapple,Pineapple,,category-default:4,4,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+pineapple-juice,Pineapple juice,,category-default:35,35,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+plums,Plums,,category-default:4,4,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+popcorn,Popcorn,,category-default:35,35,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+pork-bacon,Pork bacon,,category-default:11,11,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+potato-chips,Potato chips,,category-default:35,35,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+potatoes,Potatoes,,category-default:4,4,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+poultry,Poultry,poultry-product,curated,11,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+processed-american-cheese,Processed American cheese,,category-default:24,24,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+protein-powder,Protein powder,,category-default:35,35,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+rapeseed-oil,Rapeseed Oil,,category-default:30,30,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+red-wine,Red wine,,category-default:35,35,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+rice,Rice,rice-bulk-grain,curated,3,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr+iAs
+rice-noodles,Rice noodles,rice-noodles,exact-slug,3,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr+iAs
+salmon,Salmon,,category-default:35,35,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+semi-skimmed-milk,Semi-skimmed milk,,category-default:24,24,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+sesame,Sesame seeds,,default-claim-panel,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+shrimp,Shrimp,,category-default:35,35,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+soy,Soy,,category-default:27,27,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+soybean-oil,Soybean Oil,,category-default:30,30,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+spices,Spices,spices,exact-slug,34,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+spinach,Spinach,spinach,exact-slug,4,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr+iAs
+strawberries,Strawberries,,category-default:4,4,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+sunflower-seeds,Sunflower Seeds,sunflower-seeds,exact-slug,28,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+sweet-potato,Sweet potato,,category-default:4,4,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+tea,Tea,true-tea-camellia-sinensis,curated,5,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+tomato,Tomato,,category-default:4,4,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+tomato-sauce,Tomato sauce,,category-default:35,35,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+turkey,Turkey,poultry-product,curated,11,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+vegetable-juice,Vegetable juice,,category-default:5,5,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+vegetable-oils,Vegetable Oils,,category-default:30,30,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+vegetable-soup,Vegetable soup,,category-default:35,35,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+walnuts,Walnuts,,category-default:28,28,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+watermelon,Watermelon,,category-default:4,4,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+wheat,Wheat,flour-non-rice,curated,3,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+wheat-flour,Wheat flour,,category-default:35,35,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+white-bread,White bread,,category-default:3,3,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+white-sugar,White sugar,,category-default:31,31,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+wholemeal-bread,Wholemeal bread,,category-default:3,3,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+wine,Wine,,default-claim-panel,,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+winter-squash,Winter squash,,category-default:4,4,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+yogurt,Yogurt,dairy-yogurt-cultured,curated,24,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr
+zucchini,Zucchini,,category-default:35,35,Pb+tAs+Cd+tHg+Ni+Sn+Al+Cr

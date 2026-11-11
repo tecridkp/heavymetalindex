@@ -96,6 +96,11 @@ used_in_products: ["[[products/chocolate-bars]]", "[[products/chocolate-confecti
 audience: [regulator, educator, consumer, app]
 sources: 42
 wiki_doi: null
+evidence_coverage: partial
+hmtc_standard: [chocolate]
+hmtc_standard_source: exact-slug
+hmtc_panel: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
+evidence_coverage_missing: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
 updated: 2026-10-14
 hero_image: /static/heroes/cadmium-cocoa-grains-crops.webp
 quick_read:

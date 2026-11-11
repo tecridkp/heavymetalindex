@@ -20,6 +20,10 @@ page_contract_version: 1.0.0
 question_record: data/evidence/engine/ingredient/sage/question-record.json
 synthesis_record: data/evidence/engine/ingredient/sage/synthesis.json
 evidence_coverage: partial
+hmtc_standard: []
+hmtc_standard_source: category-default:34
+hmtc_panel: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
+evidence_coverage_missing: [Ni]
 ingredient_presentation: rice-shared-v1
 description: >-
   Lead, cadmium, total arsenic and total mercury in sage: monitoring results,

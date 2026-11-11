@@ -11,6 +11,10 @@ audience:
 sources: 5
 updated: '2026-11-04'
 evidence_coverage: partial
+hmtc_standard: []
+hmtc_standard_source: category-default:24
+hmtc_panel: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
+evidence_coverage_missing: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
 literature_scope: thin
 description: >-
   Lead, cadmium and arsenic in casein protein: below-detection results in a European

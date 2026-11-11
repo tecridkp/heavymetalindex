@@ -37,6 +37,11 @@ used_in_products: ["[[products/infant-formula-powder-non-soy]]", "[[products/inf
 audience: [regulator, educator, consumer, app]
 sources: 18
 wiki_doi: null
+evidence_coverage: partial
+hmtc_standard: []
+hmtc_standard_source: default-claim-panel
+hmtc_panel: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
+evidence_coverage_missing: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
 updated: 2026-05-16
 hero_image: /static/heroes/infant-formula-powder-unmarked-container.webp
 quick_read:
