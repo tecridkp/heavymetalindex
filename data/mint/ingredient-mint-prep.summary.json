@@ -1,0 +1,33 @@
+{
+  "total": 391,
+  "pass": 0,
+  "fail": 391,
+  "top_fail_reasons": [
+    [
+      "evidence_coverage_not_complete",
+      391
+    ],
+    [
+      "missing_cited_numeric",
+      153
+    ],
+    [
+      "retired_page",
+      82
+    ],
+    [
+      "placeholder_or_unverified",
+      62
+    ],
+    [
+      "no_analytes_named",
+      25
+    ]
+  ],
+  "out": "data/mint/ingredient-mint-prep.csv",
+  "slugs": "data/mint/ingredient-mint-prep.passing-slugs.txt",
+  "live": true,
+  "landing_status_200": 391,
+  "all_named_analytes_covered": 213,
+  "fail_only_evidence_coverage": 211
+}
