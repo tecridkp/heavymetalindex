@@ -20,7 +20,7 @@ access_date: 2026-11-10
 license: cc-by
 metals: [Cd]
 ingredients: ["[[ingredients/rice]]"]
-products: [rice]
+products: []
 matrices: [rice-grain, paddy-soil]
 jurisdictions: [CN, PK, BD]
 near_duplicates: []

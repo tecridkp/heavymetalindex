@@ -17,7 +17,7 @@ raw_path: "deposits/deposits/HMI-MIT-PM-rice/10.1002_fsn3.2473.pdf"
 raw_sha256: "b2e763205f04fe783514bba0587c05909f4c500c22e7d12ca440b9c7b609e563"
 metals: [Pb, Cd]
 ingredients: ["[[ingredients/rice]]"]
-products: [rice]
+products: []
 matrices: [rice-grain]
 jurisdictions: [IR]
 sample_n: 60

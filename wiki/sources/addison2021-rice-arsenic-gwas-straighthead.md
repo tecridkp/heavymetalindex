@@ -16,7 +16,7 @@ raw_path: "deposits/deposits/HMI-MIT-rice/10.3389_fgene.2021.787767.pdf"
 raw_sha256: "52e4594b8254a7a5435f0f5fed8eafa76a81a6dddd08f6cfc9820384eb59b338"
 metals: [tAs]
 ingredients: ["[[ingredients/rice]]"]
-products: [rice]
+products: []
 matrices: [rice-grain, rice-hull]
 jurisdictions: [US]
 sample_n: 168

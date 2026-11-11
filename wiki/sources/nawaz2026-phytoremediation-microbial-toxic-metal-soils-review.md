@@ -16,7 +16,7 @@ raw_path: "deposits/deposits/HMI-MIT-rice/10.3390_biology15191732.pdf"
 raw_sha256: "70ec8b0b9abc326db3bc368ad28bbff7bdaa68dac501bd2b2795af70fb3029b6"
 metals: [Cd, Pb, tAs, Cr, Ni, tHg]
 ingredients: ["[[ingredients/rice]]"]
-products: [rice]
+products: []
 matrices: [soil]
 jurisdictions: [global]
 sample_n: null

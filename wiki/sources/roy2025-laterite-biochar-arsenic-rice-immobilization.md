@@ -16,7 +16,7 @@ raw_path: "deposits/deposits/HMI-MIT-rice/10.1038_s41598-025-02063-2.pdf"
 raw_sha256: "9996f6f231af0ba8fa09f099bde0d6978e1745c7d68167d271ec3d6a152146dd"
 metals: [tAs]
 ingredients: ["[[ingredients/rice]]"]
-products: [rice]
+products: []
 matrices: [rice-grain, rice-root, rice-leaves, soil, iron-plaque]
 jurisdictions: [IN]
 sample_n: null

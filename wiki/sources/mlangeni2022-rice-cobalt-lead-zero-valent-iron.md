@@ -16,7 +16,7 @@ raw_path: "deposits/deposits/HMI-MIT-rice/10.1016_j.heliyon.2022.e11928.pdf"
 raw_sha256: "25bc0eaff8e5cbaead93442af2a6b5e45c71db2933313cb2c43885b43ed47e1f"
 metals: [Pb, Co]
 ingredients: ["[[ingredients/rice]]"]
-products: [rice]
+products: []
 matrices: [rice-grain, rice-shoots, porewater]
 jurisdictions: [UK, Malawi]
 sample_n: 24
