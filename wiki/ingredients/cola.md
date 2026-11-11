@@ -98,8 +98,8 @@ lower_risk_variants: []
 higher_risk_variants: []
 used_in_products: []
 audience: ["regulator","educator","consumer","app"]
-updated: "2026-09-10"
-sources: 1
+updated: '2026-11-11'
+sources: 2
 last_full_resynthesis: null
 hero_image: /static/heroes/cola-dark-carbonated-drink.webp
 hero_image_alt: "An unmarked bottle and glass of dark carbonated drink illustrating cola ingredient context."
@@ -144,6 +144,7 @@ Works cited in this page's text, in first-appearance order. See [Sources](#sourc
 | # | Citation | Year | Type | Used on this page for |
 | --- | --- | ---: | --- | --- |
 | 1 | [[sources/fda2022-tds-elements-fy2018-fy2020\|FDA 2022]]. *FY2018-FY2020 TDS Elements Analytical Results*, FDA Total Diet Study | 2022 | Government dataset | US-FDA Pb, Cd, tAs, iAs, tHg, Ni, Cr, U, Sb occurrence in 3276 prepared food, beverage and water composites across 307 TDS foods, FY2018-FY2020 US collections (n=3276) |
+| 2 | [[sources/babeker2025-heavy-metals-microbial-sudanese-soft-drinks\|Babeker et al. 2025]]. *Heavy metals and microbial quality of Sudanese soft drinks*, International Journal of Applied Chemistry | 2025 | Peer-reviewed | Lead in cola-type carbonated soft drinks in that survey composite; other flavours in the paper are not treated as cola |
 <!-- END: hmi-source-legend -->
 
 <!-- BEGIN: hmi-fda-tds-occurrence -->
@@ -161,6 +162,9 @@ FDA measured the prepared foods named below. Each row describes that food and pr
 | 191: Carbonated beverage, cola, regular | Ni | 3 | 0 | ND in all composites | 20 |
 | 191: Carbonated beverage, cola, regular | U | 3 | 0 | ND in all composites | 1 |
 <!-- END: hmi-fda-tds-occurrence -->
+
+A published survey of Sudanese carbonated soft drinks reported lead in named cola-type soft drinks included in that survey. Other flavoured soft drinks in the same paper are not treated as cola here, and brand names from the paper are not repeated on this page. [[sources/babeker2025-heavy-metals-microbial-sudanese-soft-drinks]]
+
 
 <!-- BEGIN: hmi-page-history -->
 ## Update history

@@ -124,8 +124,8 @@ hmtc_standard: []
 hmtc_standard_source: category-default:31
 hmtc_panel: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
 evidence_coverage_missing: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
-updated: 2026-05-13
-sources: 1
+updated: '2026-11-11'
+sources: 2
 hero_image: /static/heroes/pancakes-amber-syrup.webp
 quick_read:
   summary: "Tested pancake syrup composites mostly had metals below reporting limits, with a trace uranium detection and refining central to the product profile."
@@ -208,6 +208,9 @@ FDA measured the prepared foods named below. Each row describes that food and pr
 | 170: Syrup, pancake | U | 3 | 1 | 1.4 | 1 |
 <!-- END: hmi-fda-tds-occurrence -->
 
+The Health Canada Total Diet Study trace-element results for 1993 to 2018 include Table Syrups, which is the closest official Canadian TDS matrix for pancake syrup; the food is not labelled pancake syrup. [[sources/health-canada-tds-trace-elements-1993-2018]]
+
+
 ## Ranges by source, region, and variety
 
 Commercial pancake syrup does not exhibit meaningful geographic or variety-based variation in metal content because the product is manufactured from highly refined corn syrup rather than from a primary agricultural commodity that tracks soil conditions. The principal source of any trace metal variability would be the water used in manufacturing (which may contribute trace U and other metals at very low levels depending on source water quality) and equipment used in production. The FDA TDS FY2018-FY2020 data [[sources/fda2022-tds-elements-fy2018-fy2020]] represent the only quantitative occurrence dataset for this product in the current corpus (n=3 composites) and confirm a uniformly low-metal profile across all analytes tested. Brand-to-brand variation is expected to be minimal.
@@ -284,6 +287,7 @@ Works cited in this page's text, in first-appearance order. See [Sources](#sourc
 | # | Citation | Year | Type | Used on this page for |
 | --- | --- | ---: | --- | --- |
 | 1 | [[sources/fda2022-tds-elements-fy2018-fy2020\|FDA 2022]]. *FY2018-FY2020 TDS Elements Analytical Results*, FDA Total Diet Study | 2022 | Government dataset | FDA TDS FY2018–FY2020 multi-element occurrence distributions for Syrup, pancake (n=3); detectable concentrations for U |
+| 2 | [[sources/health-canada-tds-trace-elements-1993-2018\|Health Canada 2018]]. *Total Diet Study trace element results, 1993 to 2018*, Health Canada Open Government Portal | 2018 | Government dataset | Official Canadian TDS Table Syrups; closest official matrix, not labelled pancake syrup |
 <!-- END: hmi-source-legend -->
 
 <!-- BEGIN: hmi-page-history -->

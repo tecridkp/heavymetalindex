@@ -102,8 +102,8 @@ hmtc_standard: []
 hmtc_standard_source: category-default:5
 hmtc_panel: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
 evidence_coverage_missing: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
-updated: 2026-05-13
-sources: 1
+updated: '2026-11-11'
+sources: 6
 hero_image: /static/heroes/citrus-oranges-tangerines-grapefruit-juice.webp
 quick_read:
   summary: "Fruit juice ready drinks inherit metals from juice and dilution water, with fruit origin and dilution affecting finished concentrations."
@@ -216,6 +216,11 @@ The EU general food law maximum level for Pb in fruit juices under [[regulations
 | # | Citation | Year | Type | Used on this page for |
 | --- | --- | ---: | --- | --- |
 | 1 | [[sources/fda2022-tds-elements-fy2018-fy2020\|FDA 2022]]. *FY2018-FY2020 TDS Elements Analytical Results*, FDA Total Diet Study | 2022 | Government dataset | US-FDA Pb, Cd, tAs, iAs, tHg, Ni, Cr, U, Sb occurrence in 3276 prepared food, beverage and water composites across 307 TDS foods, FY2018-FY2020 US collections (n=3276) |
+| 2 | [[sources/anses2011-second-french-total-diet-study-report-1\|ANSES 2011]]. *Second French Total Diet Study (TDS 2), Report 1*, French Agency for Food, Environmental and Occupational Health and Safety | 2011 | Government report | Official French TDS 2 named fruit juices, including apple, pineapple, and 100% multivitamin fruit juice |
+| 3 | [[sources/bfr2024-meal-occurrence-as-cd-pb-hg-ni\|BfR 2022]]. *Occurrence of arsenic, cadmium, lead, mercury, methylmercury and nickel in prepared foods of the BfR MEAL Study*, German Federal Institute for Risk Assessment | 2022 | Government report | Official MEAL Fruit juice 100% and named apple, grape, and orange juice pools |
+| 4 | [[sources/cfia2019-pesticides-metals-beverages-2015-16\|CFIA 2019]]. *Pesticides and Metals in Beverages, April 1, 2015 to March 31, 2016*, Canadian Food Inspection Agency | 2019 | Government report | Official CFIA juice product-type composite (n=292) for arsenic, cadmium, lead, and mercury; not a single-flavour 100% juice result |
+| 5 | [[sources/health-canada-tds-trace-elements-1993-2018\|Health Canada 2018]]. *Total Diet Study trace element results, 1993 to 2018*, Health Canada Open Government Portal | 2018 | Government dataset | Official Canadian TDS named juices including apple, citrus, grape, vegetable, and tomato juice |
+| 6 | [[sources/mpi2018-2016-new-zealand-total-diet-study\|Pearson et al. 2018]]. *2016 New Zealand Total Diet Study*, Ministry for Primary Industries | 2018 | Government report | Official 2016 NZTDS orange juice, a named juice, not a multi-fruit composite |
 <!-- END: hmi-source-legend -->
 
 <!-- BEGIN: hmi-fda-tds-occurrence -->
@@ -240,6 +245,9 @@ FDA measured the prepared foods named below. Each row describes that food and pr
 | 307: Fruit drink (5% - 25% juice), canned or bottled | Ni | 3 | 0 | ND in all composites | 20 |
 | 307: Fruit drink (5% - 25% juice), canned or bottled | U | 3 | 1 | 1.4 | 1 |
 <!-- END: hmi-fda-tds-occurrence -->
+
+The second French Total Diet Study included named fruit juices, including apple juice from pasteurised concentrate, pineapple juice made from concentrate, and multivitamin fruit juice from 100% pure juice. [[sources/anses2011-second-french-total-diet-study-report-1]] The BfR MEAL Study occurrence workbooks include Fruit juice 100% and named apple, grape, and orange juices. [[sources/bfr2024-meal-occurrence-as-cd-pb-hg-ni]] The CFIA 2015 to 2016 beverages survey reported arsenic, cadmium, lead, and mercury in 292 juice samples as a product-type composite, not a single-flavour 100% juice result. [[sources/cfia2019-pesticides-metals-beverages-2015-16]] The Health Canada Total Diet Study trace-element results for 1993 to 2018 include Apple Juice; Citrus Juice, Canned; Juice, Citrus Frozen Concentrate; Juice, Grape; Vegetable Juices; and Tomato Juice. [[sources/health-canada-tds-trace-elements-1993-2018]] The 2016 New Zealand Total Diet Study includes orange juice as a named food type; that is not a multi-fruit juice composite. [[sources/mpi2018-2016-new-zealand-total-diet-study]]
+
 
 <!-- BEGIN: hmi-page-references -->
 ## References

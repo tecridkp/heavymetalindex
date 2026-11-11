@@ -123,8 +123,8 @@ hmtc_standard: []
 hmtc_standard_source: category-default:11
 hmtc_panel: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
 evidence_coverage_missing: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
-updated: 2026-05-13
-sources: 4
+updated: '2026-11-11'
+sources: 9
 hero_image: /static/heroes/pork-chops-bacon-slices.webp
 quick_read:
   summary: "The tested pork chop composites had no detected metals, which establishes reporting-limit bounds rather than zero concentrations."
@@ -253,6 +253,9 @@ FDA measured the prepared foods named below. Each row describes that food and pr
 | 18: Pork chop, pan-cooked with oil | U | 27 | 0 | ND in all composites | 1 |
 <!-- END: hmi-fda-tds-occurrence -->
 
+The second French Total Diet Study included pork chop as a named regional food. [[sources/anses2011-second-french-total-diet-study-report-1]] The BfR MEAL Study occurrence workbooks include Pork meat and breaded pork schnitzel, which are the closest official MEAL pork matrices and are not labelled pork chop. [[sources/bfr2024-meal-occurrence-as-cd-pb-hg-ni]] The Second Hong Kong Total Diet Study reported cadmium and lead in pork chop, listed separately from other pork items. [[sources/cfs2026-2nd-hktds-cadmium-lead]] The 22nd Australian Total Diet Study included pork chops, but only for iodine, selenium, molybdenum, chromium, and nickel, not arsenic, cadmium, lead, or mercury. [[sources/fsanz2008-22nd-australian-total-diet-study]] The Health Canada Total Diet Study trace-element results for 1993 to 2018 include Pork, other, which is the closest official Canadian pork matrix and is not labelled pork chop. [[sources/health-canada-tds-trace-elements-1993-2018]]
+
+
 <!-- BEGIN: hmi-profile-evidence-correction -->
 ## Interpretation of source evidence
 
@@ -291,6 +294,11 @@ Works cited in this page's text, in first-appearance order. See [Sources](#sourc
 | 1 | [[sources/fda2022-tds-elements-fy2018-fy2020\|FDA 2022]]. *FY2018-FY2020 TDS Elements Analytical Results*, FDA Total Diet Study | 2022 | Government dataset | FDA TDS FY2018–FY2020 Cd, Cr, Ni, Pb, U, tAs, tHg occurrence distributions for Pork chop, pan-cooked with oil (n=27); all analytes reported as zero (BDL) |
 | 2 | [[sources/wang2020-jilin-total-diet-metals\|Wang et al. 2020]]. *Contamination and health risk assessment of lead, arsenic, cadmium, and aluminum from a total diet study of Jilin Province, China*, Food Science & Nutrition | 2020 | Peer-reviewed | CN Pb, tAs, Cd, Al occurrence in Jilin Province total-diet-study composites across 12 food groups and 48 product groups, with consumption inputs for 7700 residents... |
 | 3 | [[sources/ren2018-crvi-pork-electron-beam\|Ren et al. 2018]]. *One-Step and Nondestructive Reduction of Cr(VI) in Pork by High-Energy Electron Beam Irradiation*, Journal of Food Science | 2018 | Peer-reviewed | CN Cr-VI, Cr occurrence in Laboratory experiment using lean, fat, and marbled pork purchased from a market in Hefei, China; pork tissues (2... |
+| 4 | [[sources/anses2011-second-french-total-diet-study-report-1\|ANSES 2011]]. *Second French Total Diet Study (TDS 2), Report 1*, French Agency for Food, Environmental and Occupational Health and Safety | 2011 | Government report | Official French TDS 2 pork chop, a named regional food |
+| 5 | [[sources/bfr2024-meal-occurrence-as-cd-pb-hg-ni\|BfR 2022]]. *Occurrence of arsenic, cadmium, lead, mercury, methylmercury and nickel in prepared foods of the BfR MEAL Study*, German Federal Institute for Risk Assessment | 2022 | Government report | Official MEAL Pork meat and breaded pork schnitzel pools; closest official matrices, not labelled pork chop |
+| 6 | [[sources/cfs2026-2nd-hktds-cadmium-lead\|Centre for Food Safety 2026]]. *Report of the Second Hong Kong Total Diet Study: Cadmium and Lead*, Food and Environmental Hygiene Department | 2026 | Government report | Official 2nd HKTDS cadmium and lead results for pork chop, listed separately from other pork items |
+| 7 | [[sources/fsanz2008-22nd-australian-total-diet-study\|FSANZ 2008]]. *The 22nd Australian Total Diet Study*, Food Standards Australia New Zealand | 2008 | Government report | Official 22nd ATDS pork chops for iodine, selenium, molybdenum, chromium, and nickel only |
+| 8 | [[sources/health-canada-tds-trace-elements-1993-2018\|Health Canada 2018]]. *Total Diet Study trace element results, 1993 to 2018*, Health Canada Open Government Portal | 2018 | Government dataset | Official Canadian TDS Pork, other; closest official pork matrix, not labelled pork chop |
 <!-- END: hmi-source-legend -->
 
 <!-- BEGIN: hmi-page-history -->

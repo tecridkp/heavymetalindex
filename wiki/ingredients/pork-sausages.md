@@ -105,8 +105,8 @@ hmtc_standard: []
 hmtc_standard_source: category-default:11
 hmtc_panel: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
 evidence_coverage_missing: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
-updated: 2026-05-13
-sources: 2
+updated: '2026-11-11'
+sources: 3
 hero_image: /static/heroes/frankfurter-sausages.webp
 quick_read:
   summary: "Pork sausage metal levels depend on formulation, particularly organ meat and cereal fillers, so testing should match the recipe."
@@ -247,6 +247,9 @@ FDA measured the prepared foods named below. Each row describes that food and pr
 | 19: Pork sausage (link/patty), pan-cooked | U | 27 | 7 | 1.1–1.9 | 1 |
 <!-- END: hmi-fda-tds-occurrence -->
 
+Barone and colleagues measured metals in Italian pork meat products, including cured sausage (n=16), tabulated separately from wurstel and from other products. That cured-sausage result is the closest official matrix for pork sausages in that paper, not a fresh or mixed pork-sausage mean. [[sources/barone2021-italy-pork-meat-products-metals]]
+
+
 <!-- BEGIN: hmi-profile-evidence-correction -->
 ## Interpretation of source evidence
 
@@ -277,6 +280,7 @@ Works cited in this page's text, in first-appearance order. See [Sources](#sourc
 | --- | --- | ---: | --- | --- |
 | 1 | [[sources/fda2022-tds-elements-fy2018-fy2020\|FDA 2022]]. *FY2018-FY2020 TDS Elements Analytical Results*, FDA Total Diet Study | 2022 | Government dataset | FDA TDS FY2018–FY2020 multi-element occurrence distributions for Pork sausage (link/patty), pan-cooked (n=27); detectable concentrations for Cd, Ni, Pb, U |
 | 2 | [[sources/hoha2014-pork-pb-cd-cu-zn-romania\|Hoha et al. 2014]]. *Heavy metals contamination levels in processed meat marketed in Romania*, Environmental Engineering and Management Journal | 2014 | Peer-reviewed | RO Pb, Cd, Cu, Zn occurrence in Bacon (n=6), ham (n=6), sausage (n=12), and salami (n=12) purchased from four commercial centers in Iasi, Romania; produced... (n=36) |
+| 3 | [[sources/barone2021-italy-pork-meat-products-metals\|Barone et al. 2021]]. *Metals in Italian pork meat products*, Biological Trace Element Research | 2021 | Peer-reviewed | Cured sausage (n=16), closest matrix for pork sausages in that paper, tabulated separately from wurstel |
 <!-- END: hmi-source-legend -->
 
 <!-- BEGIN: hmi-page-history -->

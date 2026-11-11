@@ -13,7 +13,7 @@ evidence_tier: A
 license: "CC BY 4.0"
 raw_path: raw/markdown/FM_10384816/FM_10384816.md
 metals: [tAs, tHg, Pb, Cd, Ni, Al, Cr, U]
-ingredients: ["[[ingredients/fish]]", "[[ingredients/chicken]]", "[[ingredients/beef]]", "[[ingredients/fruit]]"]
+ingredients: ["[[ingredients/fish]]", "[[ingredients/chicken]]", "[[ingredients/beef]]", "[[ingredients/fruit]]", "[[ingredients/meat-and-poultry-purees]]"]
 products: ["[[products/fruit-purees]]", "[[products/meat-and-poultry-purees]]", "[[products/fish-containing-baby-foods]]"]
 matrices: [baby-purees-ready-to-eat, wet-weight]
 jurisdictions: [ES]
