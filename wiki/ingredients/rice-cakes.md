@@ -116,7 +116,7 @@ hero_image_alt: "Rice grain, rice flour, rice noodles, puffed rice and rice cake
   </ul>
 </div>
 
-This page draws on evidence from [[sources/fsa2016-infant-food-formula-metals-survey|UK Food Standards Agency]] and [[sources/eu-2023-915-contaminants-maximum-levels|European Commission]], together with 1 peer-reviewed study. The complete citation list is at the bottom of the page.
+This page draws on evidence from [[sources/fsa2016-infant-food-formula-metals-survey|UK Food Standards Agency]] and [[sources/eu-2023-915-contaminants-maximum-levels|European Commission]], together with 3 peer-reviewed studies. The complete citation list is at the bottom of the page.
 <!-- END: hmi-opening -->
 
 ## Overview

@@ -63,7 +63,7 @@ hero_image_alt: "Pale fish steak portions with dark skin edges illustrating shar
   </ul>
 </div>
 
-This page draws on evidence from [[sources/codex-cxs-193-1995|Codex Alimentarius]], together with 1 peer-reviewed study and 1 other cited source. The complete citation list is at the bottom of the page.
+This page draws on evidence from [[sources/codex-cxs-193-1995|Codex Alimentarius]], together with 2 peer-reviewed studies and 1 other cited source. The complete citation list is at the bottom of the page.
 <!-- END: hmi-opening -->
 
 ## Overview
