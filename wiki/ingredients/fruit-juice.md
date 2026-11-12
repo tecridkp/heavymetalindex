@@ -34,7 +34,7 @@ lower_risk_variants: []
 higher_risk_variants: []
 used_in_products: ["[[products/fruit-juice-not-canned]]"]
 audience: [regulator, educator, consumer, app]
-sources: 32
+sources: 37
 wiki_doi: null
 evidence_coverage: partial
 hmtc_standard: [fruit-juice]
@@ -119,6 +119,21 @@ FDA measured the prepared foods named below. Each row describes that food and pr
 | 762: BF, juice, mixed fruit | U | 3 | 0 | ND in all composites | 1 |
 <!-- END: hmi-fda-tds-occurrence -->
 
+The CFIA Children's Food Project 2015 annual report [[sources/cfia2015-childrens-food-project]] measured metals only in 11 infant juices. None of those 11 juices had detectable cadmium, mercury, or arsenic. Ten juices did not contain detectable lead, and one sample contained lead at 0.015 ppm, which the report describes as a compliant level. These results are exact for fruit juice as infant juice (n=11).
+
+
+The CFIA Children's Food Project 2017 annual report [[sources/cfia2017-childrens-food-project]] tested metals only in juices. Aluminum and tin are tabulated for 51 juice samples. Aluminum was detected in 30 of 51 juices (maximum 2.2 ppm, mean 0.351 ppm). Tin was not detected in any of the 51 juices. The juice row is a closest-matrix grouping of juices for toddlers and infants, not a single-fruit juice type.
+
+
+The CFIA Children's Food Project 2021 annual report [[sources/cfia2021-childrens-food-project]] tabulates aluminum and tin in a "Juice" group (n=67). Aluminum was detected in 22 of 67 juices (maximum 1.61 ppm, mean 0.28 ppm). Tin was detected in 1 of 67 juices (maximum 87 ppm, mean 1.30 ppm). The juice row is a closest-matrix grouping of juices for children, not a single-fruit juice type. The report also states that no juice samples tested contained detectable arsenic or lead.
+
+
+The March 2025 FSANZ survey of metals in apple juice and other apple products [[sources/fsanz2025-metals-apple-juice-other-apple-products]] reports lead in apple juice (n=47). Lead was detected in 6 of 47 apple juice samples (13%) at 0.010 mg/kg, equal to the limit of reporting, and was not detected in the remaining 41 juices. Apple juice is an apple-juice subset of fruit juice, not a mixed-fruit composite.
+
+
+Stahl, Taschan, and Brunn (2011) [[sources/stahl2011-aluminium-content-selected-foods]] report aluminum in 59 fruit juices and fruit juice beverages as one category in a 1,431-sample selected-foods survey. That n=59 group is a closest-matrix juice-and-juice-drink grouping, not a juice-only split.
+
+
 <!-- BEGIN: hmi-page-references -->
 ## References
 
@@ -165,6 +180,11 @@ Works cited in this page's text, in first-appearance order. See [Sources](#sourc
 | 24 | [[sources/savic2015-clear-orange-juice-minerals\|Savic et al. 2015]]. *The Presence of Minerals in Clear Orange Juices*, Advanced Technologies | 2015 | Peer-reviewed | RS Ag, Al, tAs, Cd, Co, Cr, Cu, Fe, Li, Mg, Mn, Mo, Ni, Pb, Sb, Zn occurrence in Seven clear orange-juice samples with 50% fruit content, produced by different manufacturers and purchased from the local market... (n=7) |
 | 25 | [[sources/maduabuchi2007-nigeria-beverages-arsenic-chromium\|Maduabuchi et al. 2007]]. *Arsenic and Chromium in Canned and Non-Canned Beverages in Nigeria: A Potential Public Health Concern*, International Journal of Environmental Research and Public Health | 2007 | Peer-reviewed | NG tAs, Cr occurrence in Fifty commonly consumed canned and non-canned beverages purchased in Nigeria in March 2005: 21 canned beverages and 29... (n=50) |
 | 26 | [[sources/fda2004-juice-haccp-lead\|FDA 2004]]. *Juice HACCP Hazards and Controls Guidance, First Edition — Lead in Juice*, FDA Guidance for Industry | 2004 | Government guidance | FDA Juice HACCP guidance establishing 50 ppb Pb as the original hazard threshold for ready-to-drink fruit juices; superseded by the 2022 draft action levels |
+| 27 | [[sources/stahl2011-aluminium-content-selected-foods|Stahl et al. 2011]]. *Aluminium content of selected foods and food products*, Environmental Sciences Europe | 2011 | Peer-reviewed | Aluminum in 59 fruit juices and fruit juice beverages (closest-matrix grouping) |
+| 28 | [[sources/fsanz2025-metals-apple-juice-other-apple-products|FSANZ 2025]]. *Metals in Apple Juice and other Apple Products. Survey Report, March 2025*, Food Standards Australia New Zealand | 2025 | Government report | Lead in Australian apple juice (n=47); 6 of 47 detected at the 0.010 mg/kg limit of reporting |
+| 29 | [[sources/cfia2021-childrens-food-project|CFIA 2021]]. *Children's Food Project - Annual Report 2021*, Canadian Food Inspection Agency | 2021 | Government report | Aluminum and tin in CFIA 2021 Juice group (n=67), closest-matrix children's juice |
+| 30 | [[sources/cfia2017-childrens-food-project|CFIA 2017]]. *Children's Food Project - Annual report 2017*, Canadian Food Inspection Agency | 2017 | Government report | Aluminum and tin in CFIA 2017 juice samples (n=51), closest-matrix toddler and infant juice |
+| 31 | [[sources/cfia2015-childrens-food-project|CFIA 2015]]. *Children's Food Project - Annual report 2015*, Canadian Food Inspection Agency | 2015 | Government report | Lead in 11 infant juices; 10 not detected, one at 0.015 ppm |
 <!-- END: hmi-source-legend -->
 ## Why this commodity accumulates heavy metals
 

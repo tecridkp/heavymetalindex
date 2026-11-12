@@ -101,7 +101,7 @@ hmtc_standard_source: category-default:4
 hmtc_panel: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
 evidence_coverage_missing: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
 updated: 2026-05-16
-sources: 22
+sources: 23
 hero_image: /static/heroes/alliums-garlic-onion.webp
 quick_read:
   summary: "Onion measurements include detections and non-detects, while outer scale removal and drying affect how the metal results should be interpreted."
@@ -189,6 +189,9 @@ FDA measured the prepared foods named below. Each row describes that food and pr
 | 128: Onion, mature, raw | Ni | 27 | 6 | 52–100 | 40 |
 | 128: Onion, mature, raw | U | 27 | 0 | ND in all composites | 1 |
 <!-- END: hmi-fda-tds-occurrence -->
+
+The First Hong Kong Total Diet Study metallic contaminants report [[sources/cfs2013-hktds-metallic-contaminants]] tabulates tin in onions. Some tabulated cells are not detected; those non-detects are still a reported tin result for this food and should be read from the original table rather than assumed to be a numeric value.
+
 
 ## Ranges by source, region, and variety
 
@@ -283,6 +286,7 @@ Works cited in this page's text, in first-appearance order. See [Sources](#sourc
 | 18 | [[sources/stasinos2014-heavy-metals-tubers-review\|Stasinos et al. 2014]]. *The Bioaccumulation and Physiological Effects of Heavy Metals in Carrots, Onions, and Potatoes and Dietary Implications for Cr and Ni: A Review*, Journal of Food Science | 2014 | Review | GR/LV/US Pb, Cd, tAs, Cr, Ni, Al occurrence in Review of global studies on carrots, onions, and potatoes from polluted irrigation water contexts |
 | 19 | [[sources/gergen2012-banat-mining-vegetable-pca\|Gergen et al. 2012]]. *Application of principal component analysis in the pollution assessment with heavy metals of vegetable food chain in the old mining areas*, Chemistry Central Journal6:156 | 2012 | Peer-reviewed | RO Fe, Mn, Zn, Cu, Ni, Cd, Pb occurrence in Three Banat areas: Ruschita,MoldovaNoua and Borlova reference;27soil composites from10grabs each;27vegetable/tissue-region summaries reused from Harmanescu2011. |
 | 20 | [[sources/loutfy2012-ismailia-foodstuffs-metals\|Loutfy et al. 2012]]. *Analysis and exposure assessment of some heavy metals in foodstuffs from Ismailia city, Egypt*, Toxicological & Environmental Chemistry | 2012 | Peer-reviewed | EG Cd, Pb, Cr, Zn, Cu occurrence in About 350 locally produced individual food samples purchased in 2007 from four local markets around Ismailia city, Egypt,... (n=117) |
+| 21 | [[sources/cfs2013-hktds-metallic-contaminants|CFS 2013]]. *The First Hong Kong Total Diet Study: Metallic Contaminants*, Centre for Food Safety, Hong Kong | 2013 | Government report | Tin in Hong Kong TDS onions rows, including not-detected cells |
 <!-- END: hmi-source-legend -->
 
 <!-- BEGIN: hmi-page-history -->

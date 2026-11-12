@@ -94,7 +94,7 @@ hmtc_standard_source: category-default:4
 hmtc_panel: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
 evidence_coverage_missing: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
 updated: 2026-05-16
-sources: 27
+sources: 28
 created_by: autonomy_v0
 created_from: routing_unresolved
 created_routed_sources: 9
@@ -210,6 +210,9 @@ FDA measured the prepared foods named below. Each row describes that food and pr
 | 357: Lettuce, leaf, raw | U | 27 | 9 | 1.1–3.4 | 1 |
 <!-- END: hmi-fda-tds-occurrence -->
 
+The First Hong Kong Total Diet Study metallic contaminants report [[sources/cfs2013-hktds-metallic-contaminants]] tabulates tin in lettuce (including Chinese and European lettuce rows where tabulated). Some tabulated cells are not detected; those non-detects are still a reported tin result for this food and should be read from the original table rather than assumed to be a numeric value.
+
+
 <!-- BEGIN: hmi-page-references -->
 ## References
 
@@ -261,6 +264,7 @@ Works cited in this page's text, in first-appearance order. See [Sources](#sourc
 | 25 | [[sources/alimohammadi2018-tehran-supermarket-vegetables\|Alimohammadi et al. 2018]]. *Heavy metal(oid)s concentration in Tehran supermarket vegetables: carcinogenic and non-carcinogenic health risk assessment*, Toxin Reviews | 2018 | Peer-reviewed | IR tAs, Cd, Cr, Cu, Ni, Pb, Zn occurrence in Six vegetable types (lettuce, cabbage, tomato, cucumber, potato, carrot; n=16 each, 96 total) collected from Tehran central fruit... (n=96) |
 | 26 | [[sources/salehipour2015-iran-isfahan-cereals-vegetables-metals\|Salehipour et al. 2015]]. *Health Risks from Heavy Metals via Consumption of Cereals and Vegetables in Isfahan Province, Iran*, Human and Ecological Risk Assessment: An International Journal | 2015 | Peer-reviewed | IR Pb, tAs, Ni, Zn, Cu occurrence in Seventy edible-part samples of nine commodities — onion (Allium cepa), leek (Allium pp.; species not stated by authors),... (n=70) |
 | 27 | [[sources/gergen2012-banat-mining-vegetable-pca\|Gergen et al. 2012]]. *Application of principal component analysis in the pollution assessment with heavy metals of vegetable food chain in the old mining areas*, Chemistry Central Journal6:156 | 2012 | Peer-reviewed | RO Fe, Mn, Zn, Cu, Ni, Cd, Pb occurrence in Three Banat areas: Ruschita,MoldovaNoua and Borlova reference;27soil composites from10grabs each;27vegetable/tissue-region summaries reused from Harmanescu2011. |
+| 28 | [[sources/cfs2013-hktds-metallic-contaminants|CFS 2013]]. *The First Hong Kong Total Diet Study: Metallic Contaminants*, Centre for Food Safety, Hong Kong | 2013 | Government report | Tin in Hong Kong TDS lettuce (including Chinese and European lettuce rows where tabulated) rows, including not-detected cells |
 <!-- END: hmi-source-legend -->
 
 <!-- BEGIN: hmi-page-history -->

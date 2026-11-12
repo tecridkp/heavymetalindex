@@ -21,7 +21,7 @@ primary_metals_of_concern: [Al, Ni, Cd, Pb, tAs, iAs, tHg, MeHg, Cr-VI, Sn]
 vulnerable_population: infants-0-12mo
 audience: [regulator, educator, consumer, app]
 review_state: draft
-sources: 104
+sources: 105
 wiki_doi: null
 updated: 2026-05-08
 hero_image: /static/heroes/infant-formula-powder-unmarked-container.webp
@@ -297,6 +297,7 @@ Works cited in this page's text, in first-appearance order. This is not the full
 | 102 | [[sources/eu2020-retained-1881-2006-contaminants\|EU 2020]]. *Commission Regulation (EC) No 1881/2006, consolidated text 28 September 2020*, EUR-Lex consolidated text | 2020 | Government report | Contribution to this topic remains under review; see the source record for its reported scope. |
 | 103 | [[sources/eu2015-consolidated-1881-2006-contaminants\|EU 2015]]. *Commission Regulation (EC) No 1881/2006, consolidated text of 21 May 2015*, EUR-Lex consolidated text, CELEX 02006R1881-20150521 | 2015 | Government report | Contribution to this topic remains under review; see the source record for its reported scope. |
 | 104 | [[sources/mhlw2007-milk-products-standards\|Japan Ministry of Health, 2007]]. *Ministerial Ordinance on Milk and Milk products Concerning Compositional Standards, etc.*, Ministerial Ordinance on Milk and Milk products Concerning Compositional Standards, etc. (English translation) | 2007 | Government report | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 105 | [[sources/chuchu2013-aluminium-in-infant-formulas|Chuchu et al. 2013]]. *The aluminium content of infant formulas remains too high*, BMC Pediatrics | 2013 | Peer-reviewed | Aluminum in infant formulas |
 <!-- END: hmi-source-legend -->
 
 <!-- BEGIN: hmi-page-history -->
@@ -314,6 +315,8 @@ The five most recent substantive edits to this page, classified major (evidence 
 <!-- END: hmi-page-history -->
 
 ## Measurements filed from the retired ingredient page
+
+Chuchu et al. (2013) [[sources/chuchu2013-aluminium-in-infant-formulas]] report aluminum in infant formulas. That study is cited here for aluminum in the infant-formula matrix, not as a soy-only result.
 
 These sources were cited on the ingredient record before that record was retired.
 

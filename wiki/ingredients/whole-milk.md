@@ -104,7 +104,7 @@ hmtc_standard_source: category-default:24
 hmtc_panel: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
 evidence_coverage_missing: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
 updated: 2026-05-13
-sources: 10
+sources: 11
 hero_image: /static/heroes/dairy-butter-protein-powder-milk.webp
 quick_read:
   summary: "Whole milk generally has low metal concentrations because transfer from feed into milk is restricted, though some market samples contain detectable lead."
@@ -193,6 +193,9 @@ FDA measured the prepared foods named below. Each row describes that food and pr
 | 1: Milk, whole, fluid | U | 27 | 0 | ND in all composites | 1 |
 <!-- END: hmi-fda-tds-occurrence -->
 
+The First Hong Kong Total Diet Study metallic contaminants report [[sources/cfs2013-hktds-metallic-contaminants]] tabulates tin in whole milk. Some tabulated cells are not detected; those non-detects are still a reported tin result for this food and should be read from the original table rather than assumed to be a numeric value.
+
+
 ## Ranges by source, region, and variety
 
 FDA TDS FY2018-FY2020 data (n=27) for whole fluid milk in the US show zero values across all analytes (Cd, Cr, Ni, Pb, U, tAs, tHg) throughout the distribution ([[sources/fda2022-tds-elements-fy2018-fy2020]]). The Marques et al. 2021 Spanish retail study detected Pb in non-organic whole cow milk, illustrating that while distribution-wide surveys show predominantly zero values, some market contexts yield detectable Pb ([[sources/marques2021-trace-elements-milks-plant-based-drinks]]). Dairy from herds grazing pastures with elevated Pb or Cd, such as land near legacy mining or smelting operations, can produce milk with elevated concentrations; this is a localised exception rather than a characteristic of the commodity category. Organic versus conventional milk is not systematically associated with different metal profiles in the published literature, as the primary determinant of milk metal content is the metal burden of the pasture and feed rather than production system.
@@ -279,6 +282,7 @@ Works cited in this page's text, in first-appearance order. See [Sources](#sourc
 | 8 | [[sources/el-daouk2020-aluminum-food-lebanon\|EL et al. 2020]]. *Aluminum exposure from food in the population of Lebanon*, Toxicology Reports | 2020 | Peer-reviewed | LB Al occurrence in Ninety-seven food items collected May–September 2018 from the Beirut retail market (105 sampled; 8 discarded for turbidity), comprising... (n=97) |
 | 9 | [[sources/pankiewicz2012-thg-dairy-products-poland\|Pankiewicz 2012]]. *Monitoring of total mercury level in selected dairy products from the south-east regions of Poland*, Ecological Chemistry and Engineering A | 2012 | Peer-reviewed | PL tHg occurrence in 48 dairy products (milk, kefir, natural and flavoured yogurt, cream, cream cheese, cottage cheese, butter, milk powder, buttermilk,... (n=48) |
 | 10 | [[sources/starska2011-noxious-elements-milk-products-poland\|Starska et al. 2011]]. *Noxious Elements in Milk and Milk Products in Poland*, Polish Journal of Environmental Studies | 2011 | Peer-reviewed | PL Pb, Cd, tHg, tAs occurrence in 483 milk and dairy product samples from all 16 Polish voivodships (2006–2007); 92% domestic production, 8% imported from... (n=483) |
+| 11 | [[sources/cfs2013-hktds-metallic-contaminants|CFS 2013]]. *The First Hong Kong Total Diet Study: Metallic Contaminants*, Centre for Food Safety, Hong Kong | 2013 | Government report | Tin in Hong Kong TDS whole milk rows, including not-detected cells |
 <!-- END: hmi-source-legend -->
 
 <!-- BEGIN: hmi-page-history -->

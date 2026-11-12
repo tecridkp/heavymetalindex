@@ -98,7 +98,7 @@ hmtc_standard_source: category-default:32
 hmtc_panel: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
 evidence_coverage_missing: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
 updated: 2026-05-16
-sources: 4
+sources: 5
 created_by: autonomy_v0
 created_from: routing_unresolved
 created_routed_sources: 4
@@ -139,6 +139,8 @@ Balsamic vinegar — the aged grape-must-derived condiment from the Modena and R
 Balsamic vinegar accumulates heavy metals through two principal pathways: the grape-must substrate and the aging-vessel extraction. The substrate is concentrated grape must from Trebbiano, Lambrusco, or other Modenese grape varieties; grape-must carries grape-source Pb and Cd at modest levels driven by vineyard soil and atmospheric deposition. Concentration of the must (cooked to roughly 1/3 of its original volume) raises per-mass metal concentrations proportionally before aging begins. Aging is the dominant pathway for traditional product: the multi-wood-barrel sequence over 12-25+ years allows the acidic concentrated must to extract trace Pb, Cd, Al, and other metals from the wood, from previous-batch residual concentrate that has bonded to the barrel interior, and from any historical barrel-coating or sealing materials. The Karavoltsos 2020 Greek work found significantly higher Cu, Pb, and trace metals in balsamic versus common (white) vinegar from Greek production, with the elevation correlated with organic-matter content — the longer-aged, more concentrated, more organic-rich product carries higher metal loads ([[sources/karavoltsos2020-copper-trace-metals-vinegars-greece]]). The ESCP 2021 US-market sampling (n=24 balsamic vinegars from US retail) found Pb concentrations across the sample reaching levels that the petitioners argued required FDA regulatory action ([[sources/escp2021-pb-as-balsamic-vinegar-fda-letter]]). Industrial-imitation balsamic uses caramel and acidic concentrate rather than traditional aging; both forms can carry elevated Pb, but for different reasons (substrate-driven for industrial, aging-vessel-driven for traditional).
 
 ## Heavy metal contamination profile
+
+Akpinar-Bayizit et al. (2010) [[sources/akpinar-bayizit2010-vinegar-major-minor-elements]] report tin, lead, cadmium, and nickel, among other elements, in five balsamic vinegar samples in Table 2. Those rows are exact for balsamic vinegar.
 
 Per-analyte snapshot derived from the machine-readable `contamination_profile` in the frontmatter above. `data gap` indicates the literature has been reviewed for this commodity-analyte combination and no usable occurrence data was found (a finding, not a placeholder). The Key sources column shows the top 2-3 contributing sources by year and sample size, with numbered wikilink aliases.
 
@@ -219,6 +221,7 @@ Works cited in this page's text, in first-appearance order. This is not the full
 | 2 | [[sources/karavoltsos2020-copper-trace-metals-vinegars-greece\|Karavoltsos et al. 2020]]. *Copper Complexing Capacity and Trace Metal Content in Common and Balsamic Vinegars: Impact of Organic Matter*, Molecules | 2020 | Peer-reviewed | Greek balsamic-vs-common-vinegar 7-metal panel (n=43); aging-driven metal accumulation evidence |
 | 3 | [[sources/ozbek2016-mip-oes-turkish-vinegars\|Ozbek et al. 2016]]. *A Practical Method for the Determination of Al, B, Co, Cr, Cu, Fe, Mg, Mn, Pb, and Zn in Different Types of Vinegars by Microwave Induced Plasma Optical Emission Spectrometry*, Food Analytical Methods | 2016 | Peer-reviewed | Turkish-market vinegar 5-metal panel (n=32) including Al rarely measured elsewhere |
 | 4 | [[sources/ndungu2004-lead-vinegar-icpms-gfaas\|Ndung'u et al. 2004]]. *Determination of lead in vinegar by ICP-MS and GFAAS: evaluation of different sample preparation procedures*, Talanta | 2004 | Peer-reviewed | Methodological evaluation of vinegar Pb sample-preparation procedures (n=59) |
+| 5 | [[sources/akpinar-bayizit2010-vinegar-major-minor-elements|Akpinar-Bayizit et al. 2010]]. *Inductively Coupled Plasma Optical-Emission Spectroscopy Determination of Major and Minor Elements in Vinegar*, Notulae Botanicae Horti Agrobotanici Cluj-Napoca | 2010 | Peer-reviewed | Tin, lead, cadmium, and nickel in balsamic vinegar (n=5) from Table 2 |
 <!-- END: hmi-source-legend -->
 
 <!-- BEGIN: hmi-page-history -->

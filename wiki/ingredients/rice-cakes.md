@@ -94,7 +94,7 @@ hmtc_standard_source: category-default:3
 hmtc_panel: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr, iAs]
 evidence_coverage_missing: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr, iAs]
 updated: 2026-10-14
-sources: 5
+sources: 7
 hero_image: /static/heroes/rice-grain-flour-noodles-cakes.webp
 quick_read:
   summary: "Rice cakes retain arsenic from their source grain, while the cited finished-product measurements describe rice crackers rather than every rice-cake format."
@@ -133,6 +133,10 @@ FSA/Fera measured this ingredient or non-infant-specific food composite in Table
 Rice cakes are produced by puffing or compressing whole or milled rice under heat and pressure, yielding a product that is essentially concentrated rice with minimal water content. The metal contamination profile of rice cakes is driven by the same pathway that makes all rice-derived products high-priority for inorganic arsenic (iAs) surveillance: rice (Oryza sativa) is uniquely efficient at accumulating iAs from paddy soil water, through the same silicon uptake transporter system the plant uses to acquire silicon as a structural nutrient. In flooded paddy conditions, soil reduction converts insoluble arsenate to soluble arsenite, which becomes highly bioavailable to rice roots. The grain accumulates both iAs (the toxicologically relevant species) and total arsenic in concentrations that substantially exceed those found in other staple cereals grown under non-flooded conditions. Because rice cakes are made from rice with minimal dilution by other ingredients, they concentrate this arsenic load into a small-volume, low-moisture product. Unlike some grain products where refining (for example, removal of the bran in white rice) reduces iAs content, the puffing or compression step in rice cake manufacture does not remove arsenic; indeed, the low moisture content of the finished product means that metal concentrations on a wet-weight basis are proportionally higher than in cooked rice. Rice cakes marketed specifically to infants and young children are of particular regulatory and public health concern because infants have higher per-kilogram-body-weight dietary exposure and developing nervous systems that are more susceptible to iAs neurotoxicity. The relevant canonical page for the rice primary commodity is [[ingredients/rice]].
 
 ## Heavy metal contamination profile
+
+The National Food Institute at the Technical University of Denmark 2012 to 2013 monitoring report [[sources/dtu2015-chemical-contaminants-food-monitoring-2012-2013]] tabulates both inorganic arsenic and total arsenic in rice cake (puffed) variants, including organic rice cake (puffed) and rice cake (puffed) with quinoa. Those rows are exact for puffed rice cakes.
+
+Jung et al. (2017) [[sources/jung2017-iAs-infant-rice-snacks-korea]] report inorganic arsenic in infant rice powders and rice snacks from Korea. Those products are a closest matrix for rice cakes; they are not labelled rice cakes in the paper.
 
 Per-analyte snapshot derived from the machine-readable `contamination_profile` in the frontmatter above. `data gap` indicates the literature has been reviewed for this commodity-analyte combination and no usable occurrence data was found (a finding, not a placeholder). The Key sources column shows the top 2-3 contributing sources by year and sample size, with numbered wikilink aliases.
 
@@ -231,6 +235,8 @@ Works cited in this page's text, in first-appearance order. This is not the full
 | 4 | [[sources/meharg2008-rice-arsenic-literature-review\|Meharg et al. 2008]]. *Levels of arsenic in rice - literature review*, Food Standards Agency contract C101045 | 2008 | Government report | UK tAs, iAs occurrence in Food Standards Agency-commissioned literature review and secondary tabulation of published, FSA, and University of Aberdeen rice arsenic data,... |
 | 5 | [[sources/goli2021-the-effect-of-chelating-agents-including-potassium-tartrate\|Karimi and Goli 2021]]. *The effect of chelating agents including potassium tartrate and citrate on the maximum reduction of lead and cadmium during soaking and cooking from some different varieties of rice available in Iran*, Food Science & Nutrition | 2021 | Peer-reviewed | Parent-matrix evidence: Pb, Cd reduction by chelating agents during soaking and cooking of rice grain (not measured in rice cakes) |
 | 6 | [[sources/carey2015-rice-arsenic-percolating-cooking\|Carey et al. 2015]]. *Rethinking Rice Preparation for Highly Efficient Removal of Inorganic Arsenic Using Percolating Cooking Water*, PLOS ONE | 2015 | Peer-reviewed | Parent-matrix evidence: iAs reduction by high water ratio and percolating cooking of rice grain (not measured in rice cakes) |
+| 7 | [[sources/jung2017-iAs-infant-rice-snacks-korea|Jung et al. 2017]]. *Inorganic arsenic contents in infant rice powders and infant rice snacks marketed in Korea determined by a highly sensitive gas chromatography-tandem mass spectrometry following derivatization with British Anti-Lewisite*, Food Science and Biotechnology | 2017 | Peer-reviewed | Closest matrix: inorganic arsenic in infant rice powders and snacks, not labelled rice cakes |
+| 8 | [[sources/dtu2015-chemical-contaminants-food-monitoring-2012-2013|DTU 2015]]. *Chemical contaminants. Food monitoring 2012-2013*, National Food Institute, Technical University of Denmark | 2015 | Government report | Inorganic arsenic and total arsenic in Danish monitoring of puffed rice cakes |
 <!-- END: hmi-source-legend -->
 
 <!-- BEGIN: hmi-page-history -->

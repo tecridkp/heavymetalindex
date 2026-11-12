@@ -11,7 +11,7 @@ applicable_regulations: []
 audience: [regulator, educator, consumer, app]
 wiki_doi: null
 updated: 2026-05-14
-sources: 15
+sources: 16
 created_by: autonomy_v0
 created_from: routing_unresolved
 created_routed_sources: 2
@@ -87,6 +87,7 @@ _Auto-generated from source-page frontmatter, with the "Used on this page for" c
 | 12 | [[sources/fsa2014-infant-foods-metals\|FSA 2014]]. *Survey of metals and other elements in commercial infant foods, infant formula and non-infant specific foods*, Food Standards Agency report | 2014 | Government report | Contribution to this topic remains under review; see the source record for its reported scope. |
 | 13 | [[sources/cot2003-infant-food-metals\|Committee on Toxicity of 2003]]. *COT statement on a survey of metals in infant food*, Committee on Toxicity statement | 2003 | Government report | Contribution to this topic remains under review; see the source record for its reported scope. |
 
+| 14 | [[sources/toledo2024-essential-toxic-elements-infant-cereal-brazil|Toledo et al. 2024]]. *Essential and Toxic Elements in Infant Cereal in Brazil: Exposure Risk Assessment*, International Journal of Environmental Research and Public Health | 2024 | Peer-reviewed | Aluminum, nickel, and other tabulated elements in 18 Brazilian infant cereals (closest matrix); tin not reported |
 <!-- END: hmi-source-legend -->
 
 <!-- BEGIN: hmi-page-history -->
@@ -104,6 +105,8 @@ The five most recent substantive edits to this page, classified major (evidence 
 <!-- END: hmi-page-history -->
 
 ## Measurements filed from the retired ingredient page
+
+Toledo et al. (2024) [[sources/toledo2024-essential-toxic-elements-infant-cereal-brazil]] report aluminum, nickel, and other elements (including arsenic, cadmium, lead, chromium, and cobalt) in 18 Brazilian infant cereals as a combined rice, rice-containing multi-grain, and non-rice set. That 18-sample pool is a closest-matrix grouping for generic infant cereal. Tin is not among the elements reported in that paper and is not cited from this source.
 
 These sources were cited on the ingredient record before that record was retired.
 

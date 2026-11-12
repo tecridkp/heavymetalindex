@@ -102,7 +102,7 @@ hmtc_standard_source: category-default:8
 hmtc_panel: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
 evidence_coverage_missing: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
 updated: 2026-10-15
-sources: 58
+sources: 59
 hero_image: /static/heroes/antimony-water-polyester.webp
 quick_read:
   summary: "Drinking-water metals arise from source geology and plumbing, so sampling and treatment need to match the contamination pathway."
@@ -250,6 +250,9 @@ FDA measured the prepared foods named below. Each row describes that food and pr
 | 738: BF, water, baby, bottled | U | 8 | 0 | ND in all composites | 0.05 |
 <!-- END: hmi-fda-tds-occurrence -->
 
+Martinez-Morata et al. (2022) [[sources/martinezmorata2022-drinking-water-arsenic-uranium-us]] report arsenic and uranium in U.S. drinking water. The uranium results are the analyte cited on this water page.
+
+
 <!-- BEGIN: hmi-page-references -->
 ## References
 
@@ -329,6 +332,7 @@ Works cited in this page's text, in first-appearance order. See [Sources](#sourc
 | 56 | [[sources/codex-cxs-193-1995\|Codex 1995]]. *General Standard for Contaminants and Toxins in Food and Feed (CXS 193-1995)*, Codex Alimentarius (Joint FAO/WHO Food Standards Programme) | 1995 | Government report | International Codex MLs for Cd, Pb, Hg, and iAs across food and feed matrices, including limits applicable to natural mineral waters |
 | 57 | [[sources/iarc1990-chromium-nickel-welding\|IARC 1990]]. *Chromium, Nickel and Welding*, IARC Monographs on the Evaluation of Carcinogenic Risks to Humans, Volume 49 | 1990 | Government report | INTL Cr, Cr-VI, Ni occurrence in International scientific working group; review of global occupational, environmental, dietary, and experimental data for Cr, Ni, and welding... |
 | 58 | [[sources/epa-iris-cadmium-1989\|EPA 1989]]. *Cadmium (CASRN 7440-43-9) — IRIS Chemical Assessment Summary*, U.S. Environmental Protection Agency, Integrated Risk Information System | 1989 | Government report | EPA IRIS RfD for Cd from drinking water (5×10⁻⁴ mg/kg/day), a route-specific value reflecting higher Cd absorption from water than from food |
+| 59 | [[sources/martinezmorata2022-drinking-water-arsenic-uranium-us|Martinez-Morata et al. 2022]]. *Nationwide geospatial analysis of county racial and ethnic composition and public drinking water arsenic and uranium*, Nature Communications | 2022 | Peer-reviewed | Uranium in U.S. drinking water |
 <!-- END: hmi-source-legend -->
 
 <!-- BEGIN: hmi-page-history -->
