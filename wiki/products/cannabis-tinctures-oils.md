@@ -25,7 +25,7 @@ audience: [regulator, educator, brand-legal, brand-qa, retailer-compliance]
 products_status: stub
 splits_locked: false
 literature_scope: cited
-sources: 2
+sources: 4
 contamination_profile:
   Pb:
     status: populated
@@ -174,16 +174,19 @@ Aluminum was the most prominent metal detected in hemp dry ingredients in the av
 
 2. [[sources/shiponi2026-zinc-cannabis-cannabinoids|The power of zinc: excess and deficiency of Zn decrease cannabinoids in cannabis without Zn toxicity concerns to consumers]]<span class="hmi-ref-meta">Shiponi S, Bernstein N · Journal of Cannabis Research · 2026 · [doi.org/10.1186/s42238-026-00404-0](https://doi.org/10.1186/s42238-026-00404-0)</span><span class="hmi-ref-tag">Peer-reviewed</span>
 
+<!-- BEGIN: hmi-source-legend -->
 ## Sources
 
-<p class="hmi-table-note">Sources catalogued for this page. The last column says how each source is used here.</p>
+<p class="hmi-table-note">Source records associated with this topic. Inclusion does not establish that every finding applies to this product or ingredient. References above identify works cited in the text.</p>
 
 | # | Citation | Year | Type | Used on this page for |
 | --- | --- | ---: | --- | --- |
-| 1 | [[sources/baidoo2024-hemp-flakes-heavy-metals\|Baidoo et al. 2024]]. *CBD oil by-product (Hemp flakes): Evaluation for nutritional composition, heavy metals and functionality as a food ingredient*, Heliyon | 2024 | Peer-reviewed survey | Lead, total arsenic, cadmium, cobalt, aluminum, copper in hemp flakes (CBD oil by-product) and three commercial hemp protein products (dry solid ingredients, dry-weight basis) |
-| 2 | [[sources/shiponi2026-zinc-cannabis-cannabinoids\|Shiponi and Bernstein 2026]]. *The power of zinc: excess and deficiency of Zn decrease cannabinoids in cannabis without Zn toxicity concerns to consumers*, Journal of Cannabis Research | 2026 | Peer-reviewed controlled experiment | Zinc bioaccumulation and organ distribution in drug-type medical cannabis inflorescences and roots under varying fertigation zinc levels; plant uptake pathway context |
+| 1 | [[sources/bosco2026-cannabis-reclaimed-water-argentina\|Bosco et al. 2026]]. *Feasibility of medicinal cannabis cultivation in outdoor conditions using municipal reclaimed water*, Journal of Cannabis Research | 2026 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 2 | [[sources/shiponi2026-zinc-cannabis-cannabinoids\|Shiponi et al. 2026]]. *The power of zinc: excess and deficiency of Zn decrease cannabinoids in cannabis without Zn toxicity concerns to consumers*, Journal of Cannabis Research | 2026 | Peer-reviewed | Zinc bioaccumulation and organ distribution in drug-type medical cannabis inflorescences and roots under varying fertigation zinc levels; plant uptake pathway context |
+| 3 | [[sources/baidoo2024-hemp-flakes-heavy-metals\|Baidoo et al. 2024]]. *CBD oil by-product (Hemp flakes): Evaluation for nutritional composition, heavy metals and functionality as a food ingredient*, Heliyon | 2024 | Peer-reviewed | Lead, total arsenic, cadmium, cobalt, aluminum, copper in hemp flakes (CBD oil by-product) and three commercial hemp protein products (dry solid ingredients, dry-weight basis) |
+| 4 | [[sources/gidal2024-cbd-products-labeling-contamination\|Gidal et al. 2024]]. *Product labeling accuracy and contamination analysis of commercially available cannabidiol product samples*, Frontiers in Pharmacology, 15:1335441 | 2024 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+<!-- END: hmi-source-legend -->
 
-<!-- BEGIN: hmi-page-history -->
 ## Update history
 
 The five most recent substantive edits to this page, classified major (evidence or structure moved), correction (a published value or statement was wrong and has been fixed), or minor (narrative rewritten without changing the underlying evidence). Each description is derived from what the edit did to this page; the linked commit is the authoritative record, routine regeneration passes are excluded, and the full version history lives in [git](https://github.com/paleofoundation/heavymetalindex). When DOI minting comes online (see [[../docs/schemas/index.md|schema docs]]), each entry below will also link to a version-pinned DataCite DOI.

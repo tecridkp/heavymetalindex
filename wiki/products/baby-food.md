@@ -24,7 +24,7 @@ primary_metals_of_concern: []
 typical_ingredients: []
 applicable_regulations: []
 literature_scope: cited
-sources: 17
+sources: 11
 wiki_doi: null
 updated: 2026-11-05
 hero_image: /static/heroes/infant-food-purees-unmarked-bowls.webp
@@ -163,13 +163,6 @@ Works cited in this page's text, in first-appearance order. See [Sources](#sourc
 | 8 | [[sources/eu2015-consolidated-1881-2006-contaminants\|EU 2015]]. *Commission Regulation (EC) No 1881/2006, consolidated text of 21 May 2015*, EUR-Lex consolidated text, CELEX 02006R1881-20150521 | 2015 | Government report | Contribution to this topic remains under review; see the source record for its reported scope. |
 | 9 | [[sources/fsa2014-infant-foods-metals\|FSA 2014]]. *Survey of metals and other elements in commercial infant foods, infant formula and non-infant specific foods*, Food Standards Agency report | 2014 | Government report | GB Al, Sb, tAs, iAs, Cd, Cr, Cu, Pb, Mn, tHg, Ni, Se, Sn, Zn occurrence in Forty-seven infant formula samples, 200 commercial infant foods, and 50 composite 'other foods' samples purchased from UK retail... (n=297) |
 | 10 | [[sources/cot2003-infant-food-metals\|Committee on Toxicity of 2003]]. *COT statement on a survey of metals in infant food*, Committee on Toxicity statement | 2003 | Government report | GB Al, Sb, tAs, Cd, Cr, Cu, Pb, tHg, Ni, Se, Sn, Zn occurrence in Commercial UK baby foods and formulae, including infant formulae, manufactured baby foods, desserts, rusks, and infant drinks, surveyed... (n=189) |
-| 11 | [[sources/collado-lopez2025-heavy-metals-baby-food-formula\|Collado-Lopez et al. 2025]]. *Concentrations of Heavy Metals in Processed Baby Foods and Infant Formulas Worldwide: A Scoping Review*, Nutrition Reviews | 2025 | Peer-reviewed | Global Pb, Cd, tAs, tHg occurrence across 580 baby foods and 251 infant formulas from 75 included studies (2014 to 2024); detection rates, medians by product category and formula stage, and ML exceedance summaries |
-| 12 | [[sources/bair2022-infant-toddler-food-heavy-metals-policy\|Bair 2022]]. *A Narrative Review of Toxic Heavy Metal Content of Infant and Toddler Foods and Evaluation of United States Policy*, Frontiers in Nutrition | 2022 | Peer-reviewed | US, EU policy context for iAs, Pb, Cd, tHg in infant and toddler foods; narrative review of Congressional subcommittee findings, FDA CTZ action plan, Baby Food Safety Act proposed action levels, and international regulatory limits |
-| 13 | [[sources/toledo2024-essential-toxic-elements-infant-cereal-brazil\|Toledo et al. 2024]]. *Essential and Toxic Elements in Infant Cereal in Brazil: Exposure Risk Assessment*, International Journal of Environmental Research and Public Health | 2024 | Peer-reviewed | BR iAs, tAs, Pb, Cd, and 13 additional elements in 18 Brazilian infant cereal samples (9 rice, 5 multigrain with rice, 4 non-rice); ILCR and HQ risk assessment (n=18) |
-| 14 | [[sources/chronchol2026-dairy-free-infant-porridges-poland\|Chronchol et al. 2026]]. *Trace Element Intake from Dairy-Free Infant Porridges*, Nutrients | 2026 | Peer-reviewed | PL Pb, Cd, tHg in 7 dairy-free infant porridges, 5 replicates x 3 batches each; estimated daily intake compared to reference values (n=105 measurements) |
-| 15 | [[sources/rahati2026-infant-formula-baby-food-iran-health-risk\|Rahati et al. 2026]]. *Monte Carlo simulation approach for health risk analysis of heavy metals' contamination in infant formula and food on the Iranian market*, Journal of Health, Population and Nutrition | 2026 | Peer-reviewed | IR Pb, Cd, Hg (all below LOD), Al, Cr, Co, Cu, Fe, Mn, Zn in 80 infant formula and 27 baby food samples; Monte Carlo health risk assessment with HI and CR by age stratum (n=107) |
-| 16 | [[sources/du2025-infant-thickener-urinary-arsenic\|Du et al. 2025]]. *Heavy metal exposures in aerodigestive clinic cohort of infants with reflux or dysphagia*, Scientific Reports | 2025 | Peer-reviewed | US urinary arsenic and other metals in 56 infants by thickener type (gelmix/purees, Enfamil AR, oatmeal/rice cereal); biomarker study, not product concentrations (n=56) |
-| 17 | [[sources/hassan2025-cornflakes-lebanon-metals\|Hassan et al. 2025]]. *Cornflakes as a source of dietary metal exposure in Lebanon: Risk assessment and regulatory compliance*, RSC Advances | 2025 | Peer-reviewed | LB tAs, Cd, Cr, tHg, Pb in 42 commercial cornflake SKUs; EU limit exceedance analysis and adult HQ risk assessment (n=42) |
 <!-- END: hmi-source-legend -->
 
 ## Who this page is for

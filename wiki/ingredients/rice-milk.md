@@ -139,7 +139,7 @@ used_in_products:
   - plant-milks-rice-based
 audience: ["regulator", "educator", "consumer", "app"]
 literature_scope: cited
-sources: 10
+sources: 12
 wiki_doi: null
 evidence_coverage: partial
 hmtc_standard: []
@@ -323,21 +323,21 @@ Works cited in this page's text, in first-appearance order. See [Sources](#sourc
 <!-- BEGIN: hmi-source-legend -->
 ## Sources
 
-<p class="hmi-table-note">Sources catalogued for this page. The last column says how each source is used here.</p>
+<p class="hmi-table-note">Source records associated with this topic. Inclusion does not establish that every finding applies to this product or ingredient. References above identify works cited in the text.</p>
 
 | # | Citation | Year | Type | Used on this page for |
 | --- | --- | ---: | --- | --- |
-| 1 | [[sources/damato2026-inorganic-arsenic-rice-based-beverages\|D'Amato et al. 2026]]. *Inorganic Arsenic in Rice-Based Beverages: Occurrence in Products Available on the Italian Market and Dietary Exposure Assessment*, Foods | 2026 | Peer-reviewed | IT iAs, tAs, DMA occurrence and dietary exposure assessment; n=25 Italian market rice drinks; primary concentration data |
-| 2 | [[sources/darosa2019-rice-milk-arsenic-speciation\|da Rosa et al. 2019]]. *Arsenic speciation analysis in rice milk using LC-ICP-MS*, Food Chemistry: X | 2019 | Peer-reviewed | BR iAs, tAs, speciation (As(III), As(V), DMA) in n=4 Brazilian commercial rice milks by LC-ICP-MS; brown vs polished rice comparison |
-| 3 | [[sources/ruzik2022-poland-plant-drinks-arsenic-speciation\|Ruzik and Jakubowska 2022]]. *Speciation of Arsenic(III) and Arsenic(V) in Plant-Based Drinks*, Foods | 2022 | Peer-reviewed | PL iAs, tAs in n=1 Polish retail rice drink; AEC-ICP-MS/MS method; no organic arsenic species detected |
-| 4 | [[sources/good2026-plant-milk-heavy-metals\|Good et al. 2026]]. *Comparative exposure and risk assessment of heavy metals, nutrients, and organochlorine pesticides in cow and plant-based milks*, Scientific Reports | 2026 | Peer-reviewed | US tAs, Cd, Pb, Cr occurrence in n=2 US retail rice milk brands; ICP-MS multi-element |
-| 5 | [[sources/marques2021-trace-elements-milks-plant-based-drinks\|Marques et al. 2022]]. *Essential and Non-essential Trace Elements in Milks and Plant-Based Drinks*, Biological Trace Element Research | 2022 | Peer-reviewed | ES Pb, Hg, U, V not detected in Spanish retail rice drink; macro-element composition conventional and organic |
-| 6 | [[sources/signes-pastor2022-infant-elements-nhbcs\|Signes-Pastor et al. 2023]]. *Dietary Exposure to Essential and Non-essential Elements During Infants' First Year of Life in the New Hampshire Birth Cohort Study*, Exposure and Health | 2023 | Peer-reviewed | US urinary biomarker context; rice consumption at 1 year associated with higher urinary total As in infants; not a rice drink concentration measurement |
-| 7 | [[sources/zhao2024-toxic-metals-metalloids-food-review\|Zhao et al. 2024]]. *Toxic Metals and Metalloids in Food: Current Status, Health Risks, and Mitigation Strategies*, Current Environmental Health Reports | 2024 | Peer-reviewed | Rice grain arsenic review context; iAs pathway context; not a rice drink measurement |
-| 8 | [[sources/efsa2024-organoarsenic-species\|EFSA CONTAM Panel 2024]]. *Risk assessment of small organoarsenic species in food*, EFSA Journal | 2024 | Regulatory body | DMA occurrence data for rice (Table 9); dietary exposure assessment for DMA in rice consumers; MOE analysis for toddlers and children |
-| 9 | [[sources/khan2022-arsenic-dietary-intake-middle-east\|Khan et al. 2022]]. *Arsenic Exposure through Dietary Intake and Associated Health Hazards in the Middle East*, Nutrients | 2022 | Peer-reviewed | Rice grain arsenic levels across countries; regulatory limits; Middle East dietary context; not a rice drink measurement |
-| 10 | [[sources/goli2021-the-effect-of-chelating-agents-including-potassium-tartrate\|Karimi and Goli 2021]]. *The effect of chelating agents including potassium tartrate and citrate on the maximum reduction of lead and cadmium during soaking and cooking from some different varieties of rice available in Iran*, Food Science & Nutrition | 2021 | Peer-reviewed | Parent-matrix evidence: Pb, Cd reduction by chelating agents during soaking and cooking of rice grain (not measured in rice milk) |
-| 11 | [[sources/carey2015-rice-arsenic-percolating-cooking\|Carey et al. 2015]]. *Rethinking Rice Preparation for Highly Efficient Removal of Inorganic Arsenic Using Percolating Cooking Water*, PLOS ONE | 2015 | Peer-reviewed | Parent-matrix evidence: iAs reduction by high water ratio and percolating cooking of rice grain (not measured in rice milk) |
+| 1 | [[sources/begday2026-plant-milk-heavy-metal-safety\|Begday et al. 2026]]. *Integral assessment of the environmental safety of plant-based milk alternatives based on heavy metal analysis*, Izvestiya KGTU (KSTU News) | 2026 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 2 | [[sources/good2026-plant-milk-heavy-metals\|Good et al. 2026]]. *Comparative exposure and risk assessment of heavy metals, nutrients, and organochlorine pesticides in cow and plant-based milks*, Scientific Reports | 2026 | Peer-reviewed | US tAs, Cd, Pb, Cr occurrence in n=2 US retail rice milk brands; ICP-MS multi-element |
+| 3 | [[sources/sohlberg2026-plant-based-dairy-meat-food-safety-review\|Sohlberg et al. 2026]]. *Food Safety and Nutritional Aspects of Plant-Based Dairy and Meat Alternatives: A Review*, Food Science and Nutrition | 2026 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 4 | [[sources/zverina2025-plant-dairy-toxic-elements\|Zvěřina et al. 2025]]. *Essential and toxic elements in plant-based dairy alternatives: implications for vegan diets*, European Food Research and Technology | 2025 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 5 | [[sources/khan2022-arsenic-dietary-intake-middle-east\|Khan et al. 2022]]. *Arsenic Exposure through Dietary Intake and Associated Health Hazards in the Middle East*, Nutrients | 2022 | Peer-reviewed | Rice grain arsenic levels across countries; regulatory limits; Middle East dietary context; not a rice drink measurement |
+| 6 | [[sources/ruzik2022-poland-plant-drinks-arsenic-speciation\|Ruzik et al. 2022]]. *Speciation of Arsenic(III) and Arsenic(V) in Plant-Based Drinks*, Foods 2022, 11, 1441 | 2022 | Peer-reviewed | PL iAs, tAs in n=1 Polish retail rice drink; AEC-ICP-MS/MS method; no organic arsenic species detected |
+| 7 | [[sources/marques2021-trace-elements-milks-plant-based-drinks\|Marques et al. 2021]]. *Essential and Non-essential Trace Elements in Milks and Plant-Based Drinks*, Biological Trace Element Research | 2021 | Peer-reviewed | ES Pb, Hg, U, V not detected in Spanish retail rice drink; macro-element composition conventional and organic |
+| 8 | [[sources/darosa2019-rice-milk-arsenic-speciation\|da et al. 2019]]. *Arsenic speciation analysis in rice milk using LC-ICP-MS*, Food Chemistry: X 2 (2019) 100028 | 2019 | Peer-reviewed | BR iAs, tAs, speciation (As(III), As(V), DMA) in n=4 Brazilian commercial rice milks by LC-ICP-MS; brown vs polished rice comparison |
+| 9 | [[sources/frisbie2019-manganese-infant-formula-beverages\|Frisbie et al. 2019]]. *Manganese levels in infant formula and young child nutritional beverages in the United States and France: Comparison to breast milk and regulations*, PLOS ONE | 2019 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 10 | [[sources/guillod-magnin2018-swiss-toddler-rice-arsenic-species\|Guillod-Magnin et al. 2018]]. *Arsenic species in rice and rice-based products consumed by toddlers in Switzerland*, Food Additives & Contaminants: Part A, 35(6): 1164-1178 | 2018 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 11 | [[sources/meharg2008-rice-arsenic-literature-review\|Meharg et al. 2008]]. *Levels of arsenic in rice - literature review*, Food Standards Agency contract C101045 | 2008 | Government report | Contribution to this topic remains under review; see the source record for its reported scope. |
 <!-- END: hmi-source-legend -->
 
 ## Page history

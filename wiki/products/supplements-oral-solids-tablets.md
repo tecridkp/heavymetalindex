@@ -14,7 +14,7 @@ panel_metals: [Pb, iAs, Hg, Cd, Cr, Ni, Sn, Al]
 audience: [regulator, educator, brand-legal, brand-qa, retailer-compliance]
 products_status: scaffold
 splits_locked: false
-sources: 4
+sources: 8
 wiki_doi: null
 updated: 2026-05-17
 hero_image: /static/heroes/solid-supplement-tablets-softgels-gummies.webp
@@ -101,14 +101,18 @@ HMT&C certification thresholds for this row are developed under the certificatio
 <!-- BEGIN: hmi-source-legend -->
 ## Sources
 
-<p class="hmi-table-note">Sources catalogued for this page. The last column says how each source is used here.</p>
+<p class="hmi-table-note">Source records associated with this topic. Inclusion does not establish that every finding applies to this product or ingredient. References above identify works cited in the text.</p>
 
 | # | Citation | Year | Type | Used on this page for |
 | --- | --- | ---: | --- | --- |
 | 1 | [[sources/sochacka2025-spirulina-chlorella-supplements-poland\|Sochacka et al. 2025]]. *Spirulina and Chlorella Dietary Supplements—Are They a Source Solely of Valuable Nutrients?*, International Journal of Molecular Sciences | 2025 | Peer-reviewed | PL/EU Al, Ba, Cd, Co, Cr, Cs, Cu, Ga, Mn, Mo, Ni, Pb, Rb, Sr, Tl, V, Zn occurrence in 52 commercially available microalgae-based dietary supplements sold on the Polish market: 29 Spirulina (Spirulina platensis) products and 23... (n=52) |
 | 2 | [[sources/brzezinska-rojek2023-beetroot-supplements-safety\|Brzezinska-Rojek et al. 2023]]. *Evaluation of the Safety and Potential Benefits of Beetroot-Based Dietary Supplements According to Their Elemental Composition*, Biological Trace Element Research (published online 7 October 2023) | 2023 | Peer-reviewed | PL Cd, Pb, Al occurrence in 37 beetroot-based dietary supplements (10 tablets, 14 capsules, 13 powders) from Polish market (online and in-person shops); products... (n=37) |
-| 3 | [[sources/al-dhabi2013-spirulina-products-metals\|Al-Dhabi 2013]]. *Heavy metal analysis in commercial Spirulina products for human consumption*, Saudi Journal of Biological Sciences | 2013 | Peer-reviewed | AU/US/JP Ni, Zn, tHg, Pt, Mg, Mn occurrence in Twenty-five commercially available Spirulina dietary supplements in tablet (n = 16) and capsule (n = 9) forms, with... (n=25) |
-| 4 | [[sources/brizio2013-italian-food-supplements-metals\|Brizio et al. 2013]]. *Heavy metals occurrence in Italian food supplements*, E3S Web of Conferences | 2013 | Peer-reviewed | IT tAs, Cd, Cr, Pb, tHg occurrence in Twelve food supplements seized in a Piedmont shop by Italian food-adulteration authorities: six single-herbal samples and six mixed... (n=12) |
+| 3 | [[sources/oltulu2023-turkey-food-supplements-metals\|Ç et al. 2023]]. *DETERMINATION OF TOXIC METALS IN SOME FOOD SUPPLEMENTS BY ICP-MS*, J. Fac. Pharm. Ankara / Ankara Ecz. Fak. Derg., 48(1): 86-96 | 2023 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 4 | [[sources/yao2023-china-calcium-supplements-metals\|Yao et al. 2023]]. *Quantification and Risk Assessment of Lead, Cadmium, Arsenic and Other Harmful Metals in Calcium Supplements in China*, Journal of Food and Nutrition Research, 2023, Vol. 11, No. 2, 150-157 | 2023 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 5 | [[sources/poniedzialek2018-eu-multi-ingredient-supplements-elements\|Poniedziałek et al. 2018]]. *Monitoring of essential and toxic elements in multi-ingredient food supplements produced in European Union*, Journal of Consumer Protection and Food Safety (2018) 13:41-48 | 2018 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 6 | [[sources/al-dhabi2013-spirulina-products-metals\|Al-Dhabi 2013]]. *Heavy metal analysis in commercial Spirulina products for human consumption*, Saudi Journal of Biological Sciences | 2013 | Peer-reviewed | AU/US/JP Ni, Zn, tHg, Pt, Mg, Mn occurrence in Twenty-five commercially available Spirulina dietary supplements in tablet (n = 16) and capsule (n = 9) forms, with... (n=25) |
+| 7 | [[sources/brizio2013-italian-food-supplements-metals\|Brizio et al. 2013]]. *Heavy metals occurrence in Italian food supplements*, E3S Web of Conferences | 2013 | Peer-reviewed | IT tAs, Cd, Cr, Pb, tHg occurrence in Twelve food supplements seized in a Piedmont shop by Italian food-adulteration authorities: six single-herbal samples and six mixed... (n=12) |
+| 8 | [[sources/korfali2013-lebanon-dietary-supplements-metals\|Korfali et al. 2013]]. *Evaluation of heavy metals content in dietary supplements in Lebanon*, Chemistry Central Journal 2013, 7:10 | 2013 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
 <!-- END: hmi-source-legend -->
 
 <!-- BEGIN: hmi-page-history -->

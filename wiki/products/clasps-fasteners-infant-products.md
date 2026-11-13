@@ -15,7 +15,7 @@ audience: [regulator, educator, brand-legal, brand-qa, retailer-compliance]
 products_status: scaffold
 splits_locked: false
 literature_scope: thin
-sources: 2
+sources: 4
 wiki_doi: null
 updated: 2026-05-17
 hero_image: /static/heroes/textile-fasteners-snaps-zippers-buttons.webp
@@ -106,12 +106,14 @@ HMT&C certification thresholds for this row are developed under the certificatio
 <!-- BEGIN: hmi-source-legend -->
 ## Sources
 
-<p class="hmi-table-note">Sources catalogued for this page. The last column says how each source is used here.</p>
+<p class="hmi-table-note">Source records associated with this topic. Inclusion does not establish that every finding applies to this product or ingredient. References above identify works cited in the text.</p>
 
 | # | Citation | Year | Type | Used on this page for |
 | --- | --- | ---: | --- | --- |
 | 1 | [[sources/cirs2023-reach-annex-xvii-restrictions\|CIRS – C&K Testing (Hangzhou C&K Testing Technic Co. 2023]]. *REACH ANNEX XVII — Restrictions on the Manufacture, Placing on the Market and Use of Certain Dangerous Substances, Mixtures and Articles*, CIRS – C&K Testing (Hangzhou C&K Testing Technic Co., Ltd), Hangzhou, China; downloadable consolidated reproduction of Annex XVII to EU REACH Regulation (EC) No 1907/2006; document header states 'Last update: 2023-07-17'. 64 pages, two-column 'Column 1 (substance or group) / Column 2 (conditions of restriction)' tabular layout reproducing entries 1 through 77. | 2023 | Industry | EU Pb, Cd, tHg, iHg, Cr-VI, Ni, tAs, Sn occurrence in Not a primary-measurement study. The document is a third-party reproduction of Annex XVII to EU REACH Regulation (EC)... |
 | 2 | [[sources/hohenstein2023-en-1811-2023-nickel-release\|Hohenstein 2023]]. *EU Releases New Standard For Nickel EN 1811:2023*, Hohenstein Technical Bulletin (Bönnigheim, Germany; June 2023) | 2023 | Industry | EU Ni occurrence in Industry technical bulletin. No primary sampling or measurement. Summarises the published CEN standard EN 1811:2023 and identifies four... |
+| 3 | [[sources/jacob2011-infant-clothing-snaps-nickel\|Jacob et al. 2011]]. *Infant Clothing Snaps as a Potential Source of Nickel Exposure*, Pediatric Dermatology 28(3):338-339 | 2011 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 4 | [[sources/heim2009-clothing-fastener-nickel-release\|Heim et al. 2009]]. *Children's clothing fasteners as a potential source of exposure to releasable nickel ions*, Contact Dermatitis 2009: 60: 100-105 | 2009 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
 <!-- END: hmi-source-legend -->
 
 <!-- BEGIN: hmi-page-history -->

@@ -87,14 +87,14 @@ Works cited in this page's text, in first-appearance order. See [Sources](#sourc
 <!-- BEGIN: hmi-source-legend -->
 ## Sources
 
-<p class="hmi-table-note">Sources catalogued for this page. The last column says how each source is used here.</p>
+<p class="hmi-table-note">Source records associated with this topic. Inclusion does not establish that every finding applies to this product or ingredient. References above identify works cited in the text.</p>
 
 | # | Citation | Year | Type | Used on this page for |
 | --- | --- | ---: | --- | --- |
-| 1 | [[sources/adilbekov2026-kazakhstan-livestock-fish-metals\|1]]. *Technogenic contamination of livestock- and fish-derived food products with heavy metals and radionuclides in industrial and post-nuclear regions of Kazakhstan*, Veterinary World | 2026 | Peer-reviewed | KZ Pb, Cd, Cu, Zn occurrence in whole milk and cottage cheese from industrial and post-nuclear districts of Abai, Akmola and Karaganda regions (n = 6 per site, 15 milk sites) |
-| 2 | [[sources/ibrahim2024-heavy-metals-egyptian-milk-cheese\|2]]. *Assessment of some chemical residues in Egyptian raw milk and traditional cheese*, Open Veterinary Journal | 2024 | Peer-reviewed | EG Pb, Cd, Fe, Zn, Cu, tAs, tHg occurrence in 100 raw bovine milk samples from Alexandria and Cairo, Egypt |
-| 3 | [[sources/ibrahim2025-metals-flavored-dairy-egypt\|3]]. *Dietary Exposure and Health Risk Assessment of Selected Toxic and Essential Metals in Various Flavored Dairy Products*, Biological Trace Element Research | 2025 | Peer-reviewed | EG Pb, tAs, Al, Ni, Cr, Sb, Cd, tHg occurrence in 180 flavored dairy products (UHT milk, pasteurized milk, milk powder, yogurt, drinking yogurt, ice cream) from Giza, Egypt |
-| 4 | [[sources/chira2026-milk-coagulation-metal-partitioning\|4]]. *Study on the Effect of Heavy Metal Contamination of Milk on the Coagulation Process*, Foods | 2026 | Peer-reviewed | Mechanistic context: Pb, Cd, Cu partitioning between curd and whey in buffalo, cow, donkey, goat and sheep milk under enzymatic and acid coagulation (controlled spiking experiment, not occurrence data) |
+| 1 | [[sources/adilbekov2026-kazakhstan-livestock-fish-metals\|Adilbekov et al. 2026]]. *Technogenic contamination of livestock- and fish-derived food products with heavy metals and radionuclides in industrial and post-nuclear regions of Kazakhstan*, Veterinary World 2026, 19(3): 1052-1068 | 2026 | Peer-reviewed | KZ Pb, Cd, Cu, Zn occurrence in whole milk and cottage cheese from industrial and post-nuclear districts of Abai, Akmola and Karaganda regions (n = 6 per site, 15 milk sites) |
+| 2 | [[sources/chira2026-milk-coagulation-metal-partitioning\|Chira et al. 2026]]. *Study on the Effect of Heavy Metal Contamination of Milk on the Coagulation Process*, Foods 15(9):1498 | 2026 | Peer-reviewed | Mechanistic context: Pb, Cd, Cu partitioning between curd and whey in buffalo, cow, donkey, goat and sheep milk under enzymatic and acid coagulation (controlled spiking experiment, not occurrence data) |
+| 3 | [[sources/ibrahim2025-metals-flavored-dairy-egypt\|Ibrahim et al. 2025]]. *Dietary Exposure and Health Risk Assessment of Selected Toxic and Essential Metals in Various Flavored Dairy Products*, Biological Trace Element Research | 2025 | Peer-reviewed | EG Pb, tAs, Al, Ni, Cr, Sb, Cd, tHg occurrence in 180 flavored dairy products (UHT milk, pasteurized milk, milk powder, yogurt, drinking yogurt, ice cream) from Giza, Egypt |
+| 4 | [[sources/ibrahim2024-heavy-metals-egyptian-milk-cheese\|Ibrahim et al. 2024]]. *Heavy metals in raw milk and Egyptian cheese types*, Open Veterinary Journal | 2024 | Peer-reviewed | EG Pb, Cd, Fe, Zn, Cu, tAs, tHg occurrence in 100 raw bovine milk samples from Alexandria and Cairo, Egypt |
 <!-- END: hmi-source-legend -->
 
 <!-- BEGIN: hmi-page-history -->

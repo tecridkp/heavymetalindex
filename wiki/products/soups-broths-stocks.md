@@ -16,7 +16,7 @@ audience: [regulator, educator, brand-legal, brand-qa, retailer-compliance]
 products_status: scaffold
 splits_locked: false
 literature_scope: none
-sources: 0
+sources: 4
 wiki_doi: null
 updated: 2026-06-09
 hero_image: /static/heroes/chicken-broth-noodle-soup.webp
@@ -33,12 +33,19 @@ hero_image_alt: "A glass vessel of pale clear broth and a bowl of noodle soup wi
 
 No sources are catalogued for this row yet.
 
+<!-- BEGIN: hmi-source-legend -->
 ## Sources
 
-<!-- BEGIN: source-legend -->
-<!-- END: source-legend -->
+<p class="hmi-table-note">Source records associated with this topic. Inclusion does not establish that every finding applies to this product or ingredient. References above identify works cited in the text.</p>
 
-<!-- BEGIN: hmi-page-history -->
+| # | Citation | Year | Type | Used on this page for |
+| --- | --- | ---: | --- | --- |
+| 1 | [[sources/shaikh2025-mumbai-ready-to-eat-foods-voltammetry\|Shaikh et al. 2025]]. *Quantitative Determination of Heavy Metals in Ready to Eat Food Products*, International Journal for Multidisciplinary Research (IJFMR) 7(6), November-December 2025 | 2025 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 2 | [[sources/nieblacanelo2022-tenerife-instant-soups-al-cd-pb\|Niebla-Canelo et al. 2022]]. *Toxic Metals (Al, Cd, and Pb) in Instant Soups: An Assessment of Dietary Intake*, Foods 2022, 11, 3810 | 2022 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 3 | [[sources/hsu2017-animal-bone-broth-metals\|Hsu et al. 2017]]. *Essential and toxic metals in animal bone broths*, Food & Nutrition Research 2017, 61, 1347478 | 2017 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 4 | [[sources/roberge2009-tucson-beverages-broths-arsenic\|Roberge et al. 2009]]. *Presence of Arsenic in Commercial Beverages*, American Journal of Environmental Sciences 5 (6): 688-694, 2009 | 2009 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+<!-- END: hmi-source-legend -->
+
 ## Update history
 
 The five most recent substantive edits to this page, classified major (evidence or structure moved), correction (a published value or statement was wrong and has been fixed), or minor (narrative rewritten without changing the underlying evidence). Each description is derived from what the edit did to this page; the linked commit is the authoritative record, routine regeneration passes are excluded, and the full version history lives in [git](https://github.com/paleofoundation/heavymetalindex). When DOI minting comes online (see [[../docs/schemas/index.md|schema docs]]), each entry below will also link to a version-pinned DataCite DOI.

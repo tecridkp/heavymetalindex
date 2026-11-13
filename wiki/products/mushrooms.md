@@ -19,7 +19,7 @@ primary_metals_of_concern: []
 typical_ingredients: []
 applicable_regulations: []
 literature_scope: thin
-sources: 4
+sources: 5
 updated: 2026-06-09
 ---
 
@@ -46,14 +46,15 @@ Works cited in this page's text, in first-appearance order. This is not the full
 <!-- BEGIN: hmi-source-legend -->
 ## Sources
 
-<p class="hmi-table-note">Sources catalogued for this page. The last column says how each source is used here.</p>
+<p class="hmi-table-note">Source records associated with this topic. Inclusion does not establish that every finding applies to this product or ingredient. References above identify works cited in the text.</p>
 
 | # | Citation | Year | Type | Used on this page for |
 | --- | --- | ---: | --- | --- |
-| 1 | [[sources/falandysz2022-boletus-mercury-methylmercury\|Falandysz et al. 2022]]. *Total mercury and methylmercury (MeHg) in braised and crude Boletus edulis carpophores during various developmental stages*, Environmental Science and Pollution Research | 2022 | Peer-reviewed | PL tHg, MeHg occurrence in Boletus edulis carpophores grouped by developmental stage (button, young-white, large-white, large-yellow), analyzed as crude mushrooms and after braising. (n=4) |
-| 2 | [[sources/lalotra2016-jammu-wild-mushrooms-metals\|Lalotra et al. 2016]]. *Bioaccumulation of heavy metals in the sporocarps of some wild mushrooms*, Current Research in Environmental & Applied Mycology | 2016 | Peer-reviewed | IN Pb, Cd, Fe, Mn, Cu, Zn occurrence in Three wild macrofungi from forest areas in Jammu Province, India: Macrolepiota procera (edible), Amanita augusta (non-edible), and Boletus... (n=3) |
-| 3 | [[sources/mleczek2016-mushroom-arsenic-substrate\|Mleczek et al. 2016]]. *Importance of low substrate arsenic content in mushroom cultivation and safety of final food product*, European Food Research and Technology | 2016 | Peer-reviewed | PL tAs, iAs occurrence in Cultivated edible fungi (Agaricus bisporus, Pleurotus ostreatus, Pleurotus eryngii, Hericium erinaceus) grown experimentally on substrates amended separately with... |
-| 4 | [[sources/saba2016-suillus-luteus-mercury\|Saba et al. 2016]]. *Accumulation and distribution of mercury in fruiting bodies by fungus Suillus luteus foraged in Poland, Belarus and Sweden*, Environmental Science and Pollution Research | 2016 | Peer-reviewed | PL/BY/SE tHg occurrence in Suillus luteus fruiting bodies and underlying soil substratum from Central, Eastern, and Northern Europe, including Poland, Belarus, and... |
+| 1 | [[sources/pena-fernandez2026-ultratrace-osmium-wild-mushrooms\|Pena-Fernandez et al. 2026]]. *Ultratrace Osmium in Wild Mushrooms: Environmental Occurrence and Chemical-Form-Dependent Molecular and Toxicological Interpretation.*, International journal of molecular sciences | 2026 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 2 | [[sources/falandysz2022-boletus-mercury-methylmercury\|Falandysz et al. 2022]]. *Total mercury and methylmercury (MeHg) in braised and crude Boletus edulis carpophores during various developmental stages*, Environmental Science and Pollution Research | 2022 | Peer-reviewed | PL tHg, MeHg occurrence in Boletus edulis carpophores grouped by developmental stage (button, young-white, large-white, large-yellow), analyzed as crude mushrooms and after braising. (n=4) |
+| 3 | [[sources/lalotra2016-jammu-wild-mushrooms-metals\|Lalotra et al. 2016]]. *Bioaccumulation of heavy metals in the sporocarps of some wild mushrooms*, Current Research in Environmental & Applied Mycology | 2016 | Peer-reviewed | IN Pb, Cd, Fe, Mn, Cu, Zn occurrence in Three wild macrofungi from forest areas in Jammu Province, India: Macrolepiota procera (edible), Amanita augusta (non-edible), and Boletus... (n=3) |
+| 4 | [[sources/mleczek2016-mushroom-arsenic-substrate\|Mleczek et al. 2016]]. *Importance of low substrate arsenic content in mushroom cultivation and safety of final food product*, European Food Research and Technology | 2016 | Peer-reviewed | PL tAs, iAs occurrence in Cultivated edible fungi (Agaricus bisporus, Pleurotus ostreatus, Pleurotus eryngii, Hericium erinaceus) grown experimentally on substrates amended separately with... |
+| 5 | [[sources/saba2016-suillus-luteus-mercury\|Saba et al. 2016]]. *Accumulation and distribution of mercury in fruiting bodies by fungus Suillus luteus foraged in Poland, Belarus and Sweden*, Environmental Science and Pollution Research | 2016 | Peer-reviewed | PL/BY/SE tHg occurrence in Suillus luteus fruiting bodies and underlying soil substratum from Central, Eastern, and Northern Europe, including Poland, Belarus, and... |
 <!-- END: hmi-source-legend -->
 
 <!-- BEGIN: hmi-page-history -->

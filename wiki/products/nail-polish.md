@@ -18,7 +18,7 @@ primary_metals_of_concern: []
 typical_ingredients: []
 applicable_regulations: []
 literature_scope: thin
-sources: 0
+sources: 1
 updated: 2026-06-09
 ---
 
@@ -34,14 +34,16 @@ updated: 2026-06-09
 
 The literature corpus for this product class is currently thin. Sources route here as ingest proceeds; once enough sources accumulate, the synthesis pass will populate the Literature Evidence Summary, Source Evidence Inventory, and downstream sections.
 
+<!-- BEGIN: hmi-source-legend -->
 ## Sources
 
-Sources for this page are listed below as they are catalogued.
+<p class="hmi-table-note">Source records associated with this topic. Inclusion does not establish that every finding applies to this product or ingredient. References above identify works cited in the text.</p>
 
-<!-- BEGIN: source-legend -->
-<!-- END: source-legend -->
+| # | Citation | Year | Type | Used on this page for |
+| --- | --- | ---: | --- | --- |
+| 1 | [[sources/iwegbue2016-facial-cosmetics-nigeria\|Iwegbue et al. 2016]]. *Concentrations and exposure risks of some metals in facial cosmetics in Nigeria*, Toxicology Reports 3:464-472 | 2016 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+<!-- END: hmi-source-legend -->
 
-<!-- BEGIN: hmi-page-references -->
 ## References
 
 Works cited in this page's text, in first-appearance order. This is not the full corpus for this page; it is only what the prose above draws on. The complete set of sources is listed under [Sources](#sources) below. Each title links to its source record.

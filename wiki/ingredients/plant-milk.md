@@ -16,7 +16,7 @@ audience:
   - app
 wiki_doi: null
 updated: '2026-11-11'
-sources: 8
+sources: 9
 page_contract_version: 1.0.0
 question_record: data/evidence/engine/ingredient/plant-milk/question-record.json
 synthesis_record: data/evidence/engine/ingredient/plant-milk/synthesis.json
@@ -70,7 +70,7 @@ ingredient_chrome:
     milk base: monitoring results, studies, references by form and basis,
     limits, testing and controls.
   updated: '2026-10-22'
-  reference_count: 8
+  reference_count: 9
   snapshot:
     - label: Research sources referenced
       count: 3
@@ -185,6 +185,8 @@ The table holds every extracted plant milk base result: one row for each statist
 <!-- END: hmi-fda-tds-occurrence -->
 
 The second French Total Diet Study (TDS 2) measured inorganic contaminants in soya drink (also referred to as soy or soy milk, tonyu), which is the closest official French TDS matrix for plant milk, not a census of all plant milks. [[sources/anses2011-second-french-total-diet-study-report-1]] The BfR MEAL Study occurrence workbooks include Soya drink and Rice drink as exact plant-milk pools. [[sources/bfr2024-meal-occurrence-as-cd-pb-hg-ni]] The Health Canada Total Diet Study trace-element results for 1993 to 2018 include Soya Beverage, fortified, which is the closest official Canadian TDS matrix for plant milk. [[sources/health-canada-tds-trace-elements-1993-2018]]
+
+The 25th Australian Total Diet Study measured inorganic arsenic, total arsenic, cadmium, lead, and mercury species in soy beverage, which is the official ATDS plant-milk matrix in that study. [[sources/fsanz2019-25th-australian-total-diet-study]]
 
 
 
@@ -371,6 +373,7 @@ Works cited on this page, in citation-number order. See [Sources](#sources) for 
 
 Browse [Plant milk base Sources](../sources/index?topic=ingredients%2Fplant-milk) for sources cited on this page and additional discovery candidates. The searchable index distinguishes verified citation use from discovery relationships whose relevance has not been established.
 
+
 <p class="hmi-table-note">Sources catalogued for this page. The last column says how each source is used here.</p>
 
 | # | Citation | Year | Type | Used on this page for |
@@ -378,6 +381,7 @@ Browse [Plant milk base Sources](../sources/index?topic=ingredients%2Fplant-milk
 | 1 | [[sources/anses2011-second-french-total-diet-study-report-1\|ANSES 2011]]. *Second French Total Diet Study (TDS 2), Report 1*, French Agency for Food, Environmental and Occupational Health and Safety | 2011 | Government report | Official French TDS 2 soya drink (tonyu) results; closest official matrix for plant milk |
 | 2 | [[sources/bfr2024-meal-occurrence-as-cd-pb-hg-ni\|BfR 2022]]. *Occurrence of arsenic, cadmium, lead, mercury, methylmercury and nickel in prepared foods of the BfR MEAL Study*, German Federal Institute for Risk Assessment | 2022 | Government report | Official MEAL Soya drink and Rice drink occurrence pools; exact plant-milk matrices |
 | 3 | [[sources/health-canada-tds-trace-elements-1993-2018\|Health Canada 2018]]. *Total Diet Study trace element results, 1993 to 2018*, Health Canada Open Government Portal | 2018 | Government dataset | Official Canadian TDS Soya Beverage, fortified; closest official matrix for plant milk |
+| 4 | [[sources/fsanz2019-25th-australian-total-diet-study\|FSANZ 2019]]. *25th Australian Total Diet Study*, Food Standards Australia New Zealand | 2019 | Government report | Official ATDS soy beverage results for inorganic arsenic, total arsenic, cadmium, lead, and mercury species |
 <!-- END: hmi-source-legend -->
 
 <!-- BEGIN: hmi-page-history -->

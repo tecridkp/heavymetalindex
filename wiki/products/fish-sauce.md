@@ -116,13 +116,13 @@ Works cited in this page's text, in first-appearance order. See [Sources](#sourc
 <!-- BEGIN: hmi-source-legend -->
 ## Sources
 
-<p class="hmi-table-note">Sources catalogued for this page. The last column says how each source is used here.</p>
+<p class="hmi-table-note">Source records associated with this topic. Inclusion does not establish that every finding applies to this product or ingredient. References above identify works cited in the text.</p>
 
 | # | Citation | Year | Type | Used on this page for |
 | --- | --- | ---: | --- | --- |
-| 1 | [[sources/divis2020-mercury-fish-sauce-dgt-tda-aas\|Diviš et al. 2020]]. *Determination of Mercury in Fish Sauces by Thermal Decomposition Gold Amalgamation Atomic Absorption Spectroscopy after Preconcentration by Diffusive Gradients in Thin Films Technique*, Foods | 2020 | Peer-reviewed | VN/TH/CZ tHg occurrence in Ten commercial fish sauces purchased at Asian markets in Brno (Czech Republic) and Brussels (Belgium); three coded as... (n=10) |
-| 2 | [[sources/rodriguez2009-fish-sauce-arsenic-speciation\|Rodriguez et al. 2009]]. *Arsenic speciation in fish sauce samples determined by HPLC coupled to inductively coupled plasma mass spectrometry*, Food Chemistry | 2009 | Peer-reviewed | AT/TH/VN tAs, iAs occurrence in Six commercial fish sauces — four brands from Thailand and two from Vietnam — purchased at local stores... (n=6) |
-| 3 | [[sources/danza2024-colatura-alici-heavy-metals-histamine\|D'Anza et al. 2024]]. *Assessment of environmental chemical contamination and histamine levels in the production of Colatura di Alici di Cetara*, Italian Journal of Food Safety | 2024 | Peer-reviewed | IT Cd, Pb, tHg process-characterization study of one production batch of Colatura di Alici di Cetara (PDO Italian fermented anchovy sauce) across 390-day fermentation; all three metals below LOQ in final sauce (n=1 batch) |
+| 1 | [[sources/danza2024-colatura-alici-heavy-metals-histamine\|D'Anza et al. 2024]]. *Assessment of environmental chemical contamination and histamine levels in the production of Colatura di Alici di Cetara*, Italian Journal of Food Safety | 2024 | Peer-reviewed | IT Cd, Pb, tHg process-characterization study of one production batch of Colatura di Alici di Cetara (PDO Italian fermented anchovy sauce) across 390-day fermentation; all three metals below LOQ in final sauce (n=1 batch) |
+| 2 | [[sources/divis2020-mercury-fish-sauce-dgt-tda-aas\|Diviš et al. 2020]]. *Determination of Mercury in Fish Sauces by Thermal Decomposition Gold Amalgamation Atomic Absorption Spectroscopy after Preconcentration by Diffusive Gradients in Thin Films Technique*, Foods | 2020 | Peer-reviewed | VN/TH/CZ tHg occurrence in Ten commercial fish sauces purchased at Asian markets in Brno (Czech Republic) and Brussels (Belgium); three coded as... (n=10) |
+| 3 | [[sources/rodriguez2009-fish-sauce-arsenic-speciation\|Rodriguez et al. 2009]]. *Arsenic speciation in fish sauce samples determined by HPLC coupled to inductively coupled plasma mass spectrometry*, Food Chemistry | 2009 | Peer-reviewed | AT/TH/VN tAs, iAs occurrence in Six commercial fish sauces — four brands from Thailand and two from Vietnam — purchased at local stores... (n=6) |
 <!-- END: hmi-source-legend -->
 
 <!-- BEGIN: hmi-page-history -->

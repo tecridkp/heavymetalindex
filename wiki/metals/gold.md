@@ -6,7 +6,7 @@ name: Gold
 species: [Au, gold-compounds, gold-nanoparticles, gold-nanoclusters]
 audience: [regulator, educator, researcher]
 microbiome_relevance: unknown
-sources: 17
+sources: 19
 wiki_doi: null
 updated: 2026-11-06
 status: stub

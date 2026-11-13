@@ -18,7 +18,7 @@ review_state: phase3
 audience: [regulator, educator, consumer, app]
 wiki_doi: null
 updated: 2026-05-15
-sources: 2
+sources: 4
 hero_image: /static/heroes/beverages-beer-tea-juice-water.webp
 hero_image_alt: "An unmarked bottle, a glass of amber beer, a tea cup, orange juice, water and barley grains illustrating kombucha tea based product-format context."
 ---
@@ -161,12 +161,14 @@ The 2023 Ibiza family outbreak (munilla-garcia2023) is the primary documented re
 <!-- BEGIN: hmi-source-legend -->
 ## Sources
 
-<p class="hmi-table-note">Sources catalogued for this page. The last column says how each source is used here.</p>
+<p class="hmi-table-note">Source records associated with this topic. Inclusion does not establish that every finding applies to this product or ingredient. References above identify works cited in the text.</p>
 
 | # | Citation | Year | Type | Used on this page for |
 | --- | --- | ---: | --- | --- |
-| 1 | [[sources/tandhanskul2025-kombucha-metabiotics-review\|Tandhanskul et al. 2025]]. *Kombucha as a Sustainable Source of Metabiotics: Potential, Applications, and Future Perspectives*, Beverages | 2025 | Peer-reviewed | Pb, Cd, Cr, Co, Ni occurrence in Narrative review of secondary literature on kombucha as a source of postbiotics/metabiotics. No new measurements; heavy-metal content appears... |
-| 2 | [[sources/munilla-garcia2023-lead-kombucha-ceramics\|Munilla et al. 2023]]. *Family outbreak of lead poisoning associated with the consumption of kombucha manufactured and marketed in ceramic containers*, Revista Española de Salud Pública | 2023 | Peer-reviewed | Pb contamination in kombucha via ceramic food-contact-material leaching; time-dependent concentration increase (0.95 → 7.1 → 47 mg/kg over 14–19 days); blood Pb in affected family; regulatory gap for ML in kombucha; FCM lever magnitude |
+| 1 | [[sources/assuncao2026-fermented-foods-safety-review\|Assuncao et al. 2026]]. *Are fermented foods safe for human health? A systematic analysis of the literature*, Frontiers in Nutrition | 2026 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 2 | [[sources/tandhanskul2025-kombucha-metabiotics-review\|Tandhanskul et al. 2025]]. *Kombucha as a Sustainable Source of Metabiotics: Potential, Applications, and Future Perspectives*, Beverages | 2025 | Peer-reviewed | Pb, Cd, Cr, Co, Ni occurrence in Narrative review of secondary literature on kombucha as a source of postbiotics/metabiotics. No new measurements; heavy-metal content appears... |
+| 3 | [[sources/meeme2023-uganda-kombucha-quality-standards\|Meeme et al. 2023]]. *Kombucha Production in Uganda: Quality Aspects and Compliance with Standards*, Food ScienTech Journal 5(2) 2023, pp 145-165 | 2023 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 4 | [[sources/munilla-garcia2023-lead-kombucha-ceramics\|Munilla et al. 2023]]. *Family outbreak of lead poisoning associated with the consumption of kombucha manufactured and marketed in ceramic containers*, Revista Española de Salud Pública | 2023 | Peer-reviewed | Pb contamination in kombucha via ceramic food-contact-material leaching; time-dependent concentration increase (0.95 → 7.1 → 47 mg/kg over 14–19 days); blood Pb in affected family; regulatory gap for ML in kombucha; FCM lever magnitude |
 <!-- END: hmi-source-legend -->
 
 <!-- BEGIN: hmi-page-history -->

@@ -24,7 +24,7 @@ duplicate_filesystem_copies:
     sha256: "f87da014f81ceae5a964f8df6b5b7274bb2da1c805a1f7466cc27359b51d1f6c"
     note: "Byte-identical copy of the canonical raw_path; surfaced as a June 8 re-extraction batch under raw/Manual Fetch Kimi /June 8/Kimi_Agent_Download Corruption Issue/ (vegetables-and-vegetable-products subfolder). Same sha256 as the canonical raw_path and the three previously-recorded duplicate locations. Recorded 2026-06-08 so future manual-fetch identity-check cycles recognize this fourth Kimi-folder location as already-ingested."
 metals: [Al, Sb, Cd, Pb, MeHg, Ni, Sn, V]
-ingredients: ["[[ingredients/cereals]]", "[[ingredients/leafy-vegetables]]", "[[ingredients/vegetables]]", "[[ingredients/legumes]]", "[[ingredients/fruits]]", "[[ingredients/meat]]", "[[ingredients/seafood]]", "[[ingredients/eggs]]", "[[ingredients/milk-and-dairy]]", "[[ingredients/beverages]]"]
+ingredients: ["[[ingredients/cereals]]", "[[ingredients/leafy-vegetables]]", "[[ingredients/vegetables]]", "[[ingredients/legumes]]", "[[ingredients/fruits]]", "[[ingredients/meat]]", "[[ingredients/seafood]]", "[[ingredients/eggs]]", "[[ingredients/milk-and-dairy]]", "[[ingredients/beverages]]", "[[ingredients/ground-beef]]"]
 products: ["[[products/seafood]]", "[[products/fruit-juices-non-apple]]"]
 matrices: [dietary-intake, vegetable, seafood, cereal, beverage, egg, fruit, legume, meat, dairy]
 jurisdictions: [HK]

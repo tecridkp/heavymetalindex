@@ -25,7 +25,7 @@ audience: [regulator, educator, brand-legal, brand-qa, retailer-compliance]
 products_status: scaffold
 splits_locked: false
 literature_scope: cited
-sources: 2
+sources: 7
 wiki_doi: null
 updated: 2026-10-15
 hero_image: /static/heroes/dairy-butter-protein-powder-milk.webp
@@ -83,12 +83,17 @@ Works cited in this page's text, in first-appearance order. See [Sources](#sourc
 <!-- BEGIN: hmi-source-legend -->
 ## Sources
 
-<p class="hmi-table-note">Sources catalogued for this page. The last column says how each source is used here.</p>
+<p class="hmi-table-note">Source records associated with this topic. Inclusion does not establish that every finding applies to this product or ingredient. References above identify works cited in the text.</p>
 
 | # | Citation | Year | Type | Used on this page for |
 | --- | --- | ---: | --- | --- |
-| 1 | [[sources/arellano2023-dairy-products-arsenic-argentina\|Arellano et al. 2023]]. *Arsenic risk assessment through dairy products ingestion*, Arsenic in the Environment: Bridging Science to Practice for Sustainable Development | 2023 | Conference proceedings | AR tAs occurrence in Raw bovine, caprine, and ovine milk from 37 farms in Cordoba and Buenos Aires provinces, plus market commercial... (n=157) |
-| 2 | [[sources/mhlw2007-milk-products-standards\|Japan Ministry of Health, 2007]]. *Ministerial Ordinance on Milk and Milk products Concerning Compositional Standards, etc.*, Ministerial Ordinance on Milk and Milk products Concerning Compositional Standards, etc. (English translation) | 2007 | Government report | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 1 | [[sources/souto2025-milk-dairy-metals-review\|Souto et al. 2025]]. *Heavy Metals in Milk and Dairy Products: Safety and Analysis*, Pollutants 2025, 5(3), 29 | 2025 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 2 | [[sources/nguyen2024-vietnam-milk-dairy-cadmium-mercury\|Nguyen et al. 2024]]. *Assessment of Cadmium and Mercury Contamination of Milk and Dairy Products in Vietnam*, Journal of Nutrition and Food Security 9(3):460-468 | 2024 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 3 | [[sources/arellano2023-dairy-products-arsenic-argentina\|Arellano et al. 2023]]. *Arsenic risk assessment through dairy products ingestion*, Arsenic in the Environment: Bridging Science to Practice for Sustainable Development | 2023 | Conference proceedings | AR tAs occurrence in Raw bovine, caprine, and ovine milk from 37 farms in Cordoba and Buenos Aires provinces, plus market commercial... (n=157) |
+| 4 | [[sources/abdelkhalek2015-mansoura-milk-powder-infant-formula-metals\|Abdelkhalek et al. 2015]]. *Assessment of Heavy Metals Residues in Milk Powder and Infant Milk Formula Sold in Mansoura City, Egypt*, Alexandria Journal of Veterinary Sciences 2015, 47: 71-77 | 2015 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 5 | [[sources/lutfullah2014-peshawar-dried-fluid-milk-metals\|Lutfullah et al. 2014]]. *Comparative study of heavy metals in dried and fluid milk in Peshawar by atomic absorption spectrophotometry*, The Scientific World Journal | 2014 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 6 | [[sources/castro2010-brasilia-infant-formula-milk-pb-cd\|De et al. 2010]]. *Toxic Metals (Pb and Cd) and Their Respective Antagonists (Ca and Zn) in Infant Formulas and Milk Marketed in Brasilia, Brazil*, International Journal of Environmental Research and Public Health 2010, 7: 4062-4077 | 2010 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 7 | [[sources/mhlw2007-milk-products-standards\|Japan Ministry of Health, 2007]]. *Ministerial Ordinance on Milk and Milk products Concerning Compositional Standards, etc.*, Ministerial Ordinance on Milk and Milk products Concerning Compositional Standards, etc. (English translation) | 2007 | Government report | Contribution to this topic remains under review; see the source record for its reported scope. |
 <!-- END: hmi-source-legend -->
 
 <!-- BEGIN: hmi-page-history -->

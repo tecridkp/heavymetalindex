@@ -16,7 +16,7 @@ audience:
   - app
 wiki_doi: null
 updated: '2026-11-11'
-sources: 4
+sources: 6
 page_contract_version: 1.0.0
 question_record: data/evidence/engine/ingredient/dill-pickles/question-record.json
 synthesis_record: data/evidence/engine/ingredient/dill-pickles/synthesis.json
@@ -68,7 +68,7 @@ ingredient_chrome:
     results, studies, references by form and basis, limits, testing and
     controls.
   updated: '2026-10-22'
-  reference_count: 4
+  reference_count: 6
   snapshot:
     - label: Research sources referenced
       count: 1
@@ -183,6 +183,8 @@ The table holds every extracted dill pickles result: one row for each statistic 
 <!-- END: hmi-fda-tds-occurrence -->
 
 The BfR MEAL Study occurrence workbooks include Gherkin, pickled, which is the closest official MEAL matrix for dill pickles; the pool is pickled gherkin, not labelled dill. [[sources/bfr2024-meal-occurrence-as-cd-pb-hg-ni]]
+
+Shavali-Gilani and colleagues reported heavy metals in canned pickled cucumbers, along with canned tomato paste and olives. That cucumber-pickle matrix is not labelled dill. [[sources/shavali-gilani2025-canned-tomato-olive-pickle-iran]] The 2014 UK Total Diet Study measured metals in a pickles and sauces composite, not in a dill-pickle-only mean. [[sources/fera2015-uk-tds-metals]]
 
 
 
@@ -358,11 +360,14 @@ Works cited on this page, in citation-number order. See [Sources](#sources) for 
 
 Browse [Dill pickles Sources](../sources/index?topic=ingredients%2Fdill-pickles) for sources cited on this page and additional discovery candidates. The searchable index distinguishes verified citation use from discovery relationships whose relevance has not been established.
 
+
 <p class="hmi-table-note">Sources catalogued for this page. The last column says how each source is used here.</p>
 
 | # | Citation | Year | Type | Used on this page for |
 | --- | --- | ---: | --- | --- |
 | 1 | [[sources/bfr2024-meal-occurrence-as-cd-pb-hg-ni\|BfR 2022]]. *Occurrence of arsenic, cadmium, lead, mercury, methylmercury and nickel in prepared foods of the BfR MEAL Study*, German Federal Institute for Risk Assessment | 2022 | Government report | Official MEAL Gherkin, pickled pool; closest official matrix, not labelled dill |
+| 2 | [[sources/shavali-gilani2025-canned-tomato-olive-pickle-iran\|Shavali-Gilani et al. 2025]]. *Investigation of heavy metal levels in canned tomato paste, olives, and pickled cucumbers*, Scientific Reports | 2025 | Peer-reviewed | Heavy metals in canned pickled cucumbers, not labelled dill |
+| 3 | [[sources/fera2015-uk-tds-metals\|Fera 2015]]. *Total Diet Study of metals and other elements in food*, Food and Environment Research Agency report for the UK Food Standards Agency, Fera report 15/06, project FS102081 | 2015 | Government report | Official 2014 UK TDS metals results for a pickles and sauces composite, not a dill-pickle-only mean |
 <!-- END: hmi-source-legend -->
 
 <!-- BEGIN: hmi-page-history -->

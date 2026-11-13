@@ -14,7 +14,7 @@ audience:
   - consumer
   - app
 updated: '2026-11-11'
-sources: 6
+sources: 7
 last_full_resynthesis: null
 page_contract_version: 1.0.0
 question_record: data/evidence/engine/ingredient/coconut-water/question-record.json
@@ -182,6 +182,8 @@ The table holds every extracted coconut water result: one row for each statistic
 <!-- END: hmi-fda-tds-occurrence -->
 
 The Second Hong Kong Total Diet Study reported cadmium and lead in coconut water as a named non-alcoholic beverage item. [[sources/cfs2026-2nd-hktds-cadmium-lead]]
+
+Islam and colleagues reported heavy metals in coconut water. [[sources/islam2018-coconut-water-heavy-metals]]
 
 
 
@@ -364,11 +366,13 @@ Works cited on this page, in citation-number order. See [Sources](#sources) for 
 
 Browse [Coconut water Sources](../sources/index?topic=ingredients%2Fcoconut-water) for sources cited on this page and additional discovery candidates. The searchable index distinguishes verified citation use from discovery relationships whose relevance has not been established.
 
+
 <p class="hmi-table-note">Sources catalogued for this page. The last column says how each source is used here.</p>
 
 | # | Citation | Year | Type | Used on this page for |
 | --- | --- | ---: | --- | --- |
 | 1 | [[sources/cfs2026-2nd-hktds-cadmium-lead\|Centre for Food Safety 2026]]. *Report of the Second Hong Kong Total Diet Study: Cadmium and Lead*, Food and Environmental Hygiene Department | 2026 | Government report | Official 2nd HKTDS cadmium and lead results for coconut water, an exact study item |
+| 2 | [[sources/islam2018-coconut-water-heavy-metals\|Islam et al. 2018]]. *Assessment of Heavy Metal Concentration in Coconut Water*, Recent Research in Science and Technology | 2018 | Peer-reviewed | Peer-reviewed coconut-water heavy metal measurements |
 <!-- END: hmi-source-legend -->
 
 <!-- BEGIN: hmi-page-history -->

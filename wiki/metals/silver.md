@@ -6,7 +6,7 @@ name: Silver
 species: [Ag, Ag+, silver-nanoparticles, silver-compounds]
 audience: [regulator, educator, researcher]
 microbiome_relevance: unknown
-sources: 20
+sources: 32
 wiki_doi: null
 updated: 2026-11-06
 status: stub

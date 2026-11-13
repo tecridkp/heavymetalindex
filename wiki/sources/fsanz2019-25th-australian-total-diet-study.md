@@ -17,7 +17,7 @@ raw_sha256: 529f57593c5918a3be9112c061dea3e084455531e7ac464e179f4d0742c6391f
 near_duplicates: ["raw/reports/fsanz2019-25th-australian-total-diet-study.pdf"]
 access_date: 2026-05-12
 metals: [tAs, iAs, Cd, Pb, tHg, iHg, MeHg]
-ingredients: ["[[ingredients/rice]]", "[[ingredients/fish]]", "[[ingredients/seafood]]", "[[ingredients/shellfish]]", "[[ingredients/canned-tuna]]", "[[ingredients/tinned-fish]]"]
+ingredients: ["[[ingredients/rice]]", "[[ingredients/fish]]", "[[ingredients/seafood]]", "[[ingredients/shellfish]]", "[[ingredients/canned-tuna]]", "[[ingredients/tinned-fish]]", "[[ingredients/plant-milk]]", "[[ingredients/canned-tomatoes]]", "[[ingredients/fruit-juice-ready-drinks]]", "[[ingredients/infant-mixed-grain-cereal]]", "[[ingredients/ground-beef]]"]
 products: ["[[products/seafood]]", "[[products/fresh-fish]]", "[[products/canned-fish]]"]
 matrices: [dietary-intake, fish, shellfish, rice]
 jurisdictions: [AU, NZ]

@@ -12,7 +12,7 @@ evidence_tier: A
 license: "CC BY 4.0"
 raw_path: /Users/kmfp/papers-for-claude/hmi-thin/batch-03-addendum/pdfs/10.3390_foods9121861.pdf
 metals: [Al, As, Cd, Cr, Ni, Pb, Cu, Fe, Mg, Mn, Mo, Se, Zn]
-ingredients: ["[[ingredients/meat-and-poultry]]", "[[ingredients/beef]]", "[[ingredients/meat]]", "[[ingredients/organ-meats]]", "[[ingredients/pork-bacon]]"]
+ingredients: ["[[ingredients/meat-and-poultry]]", "[[ingredients/beef]]", "[[ingredients/meat]]", "[[ingredients/organ-meats]]", "[[ingredients/pork-bacon]]", "[[ingredients/pork-chop]]"]
 products: []
 matrices: [beef loin, beef neck, beef shoulder, beef mixed meat, beef kidney, beef fat, pork loin, pork neck, pork shoulder, pork mixed meat, pork kidney, pork fat, pork bacon]
 jurisdictions: [HR]

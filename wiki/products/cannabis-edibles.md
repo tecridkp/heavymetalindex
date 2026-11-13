@@ -187,15 +187,16 @@ Nickel is a documented contaminant in cannabis flower via soil hyperaccumulation
 
 1. [[sources/gidal2024-cbd-products-labeling-contamination|Product labeling accuracy and contamination analysis of commercially available cannabidiol product samples]]<span class="hmi-ref-meta">Gidal BE, Vandrey R, Wallin C, Callan S, Sutton A, Saurer TB, Triemstra JL · Frontiers in Pharmacology · 2024 · [doi.org/10.3389/fphar.2024.1335441](https://doi.org/10.3389/fphar.2024.1335441)</span><span class="hmi-ref-tag">Peer-reviewed</span>
 
+<!-- BEGIN: hmi-source-legend -->
 ## Sources
 
-<p class="hmi-table-note">Sources catalogued for this page. The last column says how each source is used here.</p>
+<p class="hmi-table-note">Source records associated with this topic. Inclusion does not establish that every finding applies to this product or ingredient. References above identify works cited in the text.</p>
 
 | # | Citation | Year | Type | Used on this page for |
 | --- | --- | ---: | --- | --- |
-| 1 | [[sources/gidal2024-cbd-products-labeling-contamination\|Gidal et al. 2024]]. *Product labeling accuracy and contamination analysis of commercially available cannabidiol product samples*, Frontiers in Pharmacology | 2024 | Peer-reviewed survey | Lead, total arsenic, cadmium, total mercury occurrence across 202 US CBD products including 48 gummies; threshold violation rates |
+| 1 | [[sources/gidal2024-cbd-products-labeling-contamination\|Gidal et al. 2024]]. *Product labeling accuracy and contamination analysis of commercially available cannabidiol product samples*, Frontiers in Pharmacology, 15:1335441 | 2024 | Peer-reviewed | Lead, total arsenic, cadmium, total mercury occurrence across 202 US CBD products including 48 gummies; threshold violation rates |
+<!-- END: hmi-source-legend -->
 
-<!-- BEGIN: hmi-page-history -->
 ## Update history
 
 | Commit | Date | Change | Description |

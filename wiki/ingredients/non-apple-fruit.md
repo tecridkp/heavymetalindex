@@ -92,7 +92,7 @@ hmtc_standard_source: category-default:4
 hmtc_panel: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
 evidence_coverage_missing: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
 updated: 2026-05-13
-sources: 2
+sources: 14
 hero_image: /static/heroes/tropical-fruit-banana-mango-pineapple.webp
 quick_read:
   summary: "Non-apple fruits differ by commodity and skin characteristics, while drying and concentration can increase metal concentrations through moisture removal."
@@ -199,11 +199,27 @@ _No quantified data on this lever in the current corpus; section will be expande
 
 European Union Regulation (EU) 2023/915 [[regulations/eu2023-contaminants-maximum-levels]] sets a maximum level of 0.10 mg/kg for Pb and 0.050 mg/kg for Cd in fresh fruit on a wet weight basis, applicable across the non-apple fruit category. Dried fruit carries different EU limits reflecting the concentration effect of water removal. The Codex General Standard for Contaminants and Toxins in Food and Feed (CXS 193-1995) sets Pb limits for fresh fruit. No specific iAs or tHg limit applies to fresh or dried fruit under major regulatory frameworks at the category level. See [[regulations/eu2023-contaminants-maximum-levels]] and [[regulations/codex-cadmium-mls]] for applicable regulatory reference pages.
 
+<!-- BEGIN: hmi-source-legend -->
 ## Sources
 
-- [[sources/fsa2016-infant-food-formula-metals-survey]]
+<p class="hmi-table-note">Source records associated with this topic. Inclusion does not establish that every finding applies to this product or ingredient. References above identify works cited in the text.</p>
 
-<!-- BEGIN: hmi-profile-evidence-correction -->
+| # | Citation | Year | Type | Used on this page for |
+| --- | --- | ---: | --- | --- |
+| 1 | [[sources/du2025-shanxi-jujube-heavy-elements\|Du et al. 2025]]. *Analysis of heavy element content in Shanxi specialty Ziziphus jujuba Mill. and health risk assessment*, Journal of Food Safety & Quality 2025, 16(8): 100-106 (in Chinese with English abstract) | 2025 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 2 | [[sources/zhang2021-shandong-vegetables-fruits-metals\|Zhang et al. 2021]]. *Occurrence and dietary exposure of heavy metals in marketed vegetables and fruits of Shandong Province, China*, Food Science & Nutrition 2021;9:5166-5173 | 2021 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 3 | [[sources/oladele2020-akure-sliced-watermelon-metals\|Oladele et al. 2020]]. *Level of heavy metals in sliced watermelon fruits in selected markets in Akure, Nigeria*, Bulletin of the National Research Centre (2020) 44:102 | 2020 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 4 | [[sources/gruszecka-kosowska2019-southern-poland-fruits-elements\|Gruszecka-Kosowska 2019]]. *Human Health Risk Assessment and Potentially Harmful Element Contents in the Fruits Cultivated in the Southern Poland*, International Journal of Environmental Research and Public Health 2019, 16, 5096 | 2019 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 5 | [[sources/romeroestevez2019-ecuador-bananas-cd-pb-ni\|Romero-Estévez et al. 2019]]. *Distribution, Contents, and Health Risk Assessment of Cadmium, Lead, and Nickel in Bananas Produced in Ecuador*, Foods 2019, 8, 330 | 2019 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 6 | [[sources/li2018-china-grapes-copper-heavy-metals\|Li et al. 2018]]. *Copper and other heavy metals in grapes: a pilot study tracing influential factors and evaluating potential risks in China*, Scientific Reports (2018) 8:17407 | 2018 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 7 | [[sources/rotimi2018-lagos-market-fruits-metals\|Rotimi et al. 2018]]. *Evaluation of Heavy Metals Level and Proximate Analysis of Common Fruits from Selected Markets in Lagos, Nigeria*, Journal of Applied Sciences and Environmental Management, Vol. 22 (5) 791-795 | 2018 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 8 | [[sources/antoine2017-jamaica-fruits-vegetables-metals\|Antoine et al. 2017]]. *Assessment of the potential health risks associated with the aluminium, arsenic, cadmium and lead content in selected fruits and vegetables grown in Jamaica*, Toxicology Reports 4 (2017) 181-187 | 2017 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 9 | [[sources/ezeonyejiaku2017-awka-market-fruits-arsenic\|Ezeonyejiaku et al. 2017]]. *A Market Basket Survey of Horticultural Fruits for Arsenic and Trace Metal Contamination in Southeast Nigeria and Potential Health Risk Implications*, Journal of Health & Pollution Vol. 7, No. 15: 40-50 (September 2017) | 2017 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 10 | [[sources/nie2016-china-deciduous-fruits-metals\|Nie et al. 2016]]. *Assessing the concentration and potential health risk of heavy metals in China's main deciduous fruits*, Journal of Integrative Agriculture 2016, 15(7): 1645-1655 | 2016 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 11 | [[sources/mehari2015-north-carolina-fruits-vegetables-processed-foods\|Mehari et al. 2015]]. *Trace and Macro Elements Concentrations in Selected Fresh Fruits, Vegetables, Herbs, and Processed Foods in North Carolina, USA*, Journal of Environmental Protection, 2015, 6, 573-583 | 2015 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 12 | [[sources/lee2011-korea-retail-fruits-heavy-metals\|Lee et al. 2011]]. *Monitoring of Heavy Metals in Fruits in Korea*, Korean Journal of Food Science and Technology 43(2): 230-234 (2011) | 2011 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+<!-- END: hmi-source-legend -->
+
 ## Interpretation of source evidence
 
 Source observations and population estimates are different. A non-detect supplies a reporting-limit bound for the tested composites. It does not show that this ingredient contains zero metal. Where a previous profile lacked matching source, species or basis support, its generic concentration has been withdrawn; the available source evidence is kept below.

@@ -106,7 +106,7 @@ hmtc_standard_source: category-default:24
 hmtc_panel: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
 evidence_coverage_missing: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
 updated: 2026-05-13
-sources: 2
+sources: 4
 hero_image: /static/heroes/cheddar-cheese-crackers-pizza.webp
 quick_read:
   summary: "Cheddar surveys report low metal concentrations, with cheesemaking and aging affecting how retained metals are distributed."
@@ -260,11 +260,13 @@ Works cited in this page's text, in first-appearance order. See [Sources](#sourc
 <!-- BEGIN: hmi-source-legend -->
 ## Sources
 
-<p class="hmi-table-note">Sources catalogued for this page. The last column says how each source is used here.</p>
+<p class="hmi-table-note">Source records associated with this topic. Inclusion does not establish that every finding applies to this product or ingredient. References above identify works cited in the text.</p>
 
 | # | Citation | Year | Type | Used on this page for |
 | --- | --- | ---: | --- | --- |
 | 1 | [[sources/fda2022-tds-elements-fy2018-fy2020\|FDA 2022]]. *FY2018-FY2020 TDS Elements Analytical Results*, FDA Total Diet Study | 2022 | Government dataset | FDA TDS FY2018–FY2020 multi-element occurrence distributions for Cheese, cheddar (sharp/mild) (n=27); detectable concentrations for U |
+| 2 | [[sources/thomson2008-new-zealand-total-diet-nutrient-elements\|Thomson et al. 2008]]. *Dietary exposure and trends of exposure to nutrient elements iodine, iron, selenium and sodium from the 2003-4 New Zealand Total Diet Survey*, British Journal of Nutrition 99: 614-625 | 2008 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 3 | [[sources/thorn1978-british-food-selenium\|Thorn et al. 1978]]. *Trace nutrients. Selenium in British food*, British Journal of Nutrition 39: 391-396 | 1978 | Government report | Contribution to this topic remains under review; see the source record for its reported scope. |
 <!-- END: hmi-source-legend -->
 
 <!-- BEGIN: hmi-page-history -->

@@ -24,7 +24,7 @@ audience: [regulator, educator, brand-legal, brand-qa, retailer-compliance]
 products_status: scaffold
 splits_locked: false
 literature_scope: thin
-sources: 3
+sources: 4
 wiki_doi: null
 updated: 2026-10-15
 hero_image: /static/heroes/supplement-capsules-powder-jars.webp
@@ -119,13 +119,14 @@ HMT&C certification thresholds for this row are developed under the certificatio
 <!-- BEGIN: hmi-source-legend -->
 ## Sources
 
-<p class="hmi-table-note">Sources catalogued for this page. The last column says how each source is used here.</p>
+<p class="hmi-table-note">Source records associated with this topic. Inclusion does not establish that every finding applies to this product or ingredient. References above identify works cited in the text.</p>
 
 | # | Citation | Year | Type | Used on this page for |
 | --- | --- | ---: | --- | --- |
 | 1 | [[sources/sochacka2025-spirulina-chlorella-supplements-poland\|Sochacka et al. 2025]]. *Spirulina and Chlorella Dietary Supplements—Are They a Source Solely of Valuable Nutrients?*, International Journal of Molecular Sciences | 2025 | Peer-reviewed | PL/EU Al, Ba, Cd, Co, Cr, Cs, Cu, Ga, Mn, Mo, Ni, Pb, Rb, Sr, Tl, V, Zn occurrence in 52 commercially available microalgae-based dietary supplements sold on the Polish market: 29 Spirulina (Spirulina platensis) products and 23... (n=52) |
-| 2 | [[sources/li2017-spirulina-arsenic-speciation\|Li et al. 2017]]. *Determination of different arsenic species in food-grade spirulina powder by ion chromatography combined with inductively coupled plasma mass spectrometry*, Journal of Separation Science | 2017 | Peer-reviewed | CN tAs, iAs occurrence in Food-grade spirulina powder samples purchased at production sites in seven Chinese provinces: Yunnan, Hainan, Guangxi, Fujian, Inner Mongolia,... (n=7) |
-| 3 | [[sources/brizio2013-italian-food-supplements-metals\|Brizio et al. 2013]]. *Heavy metals occurrence in Italian food supplements*, E3S Web of Conferences | 2013 | Peer-reviewed | IT tAs, Cd, Cr, Pb, tHg occurrence in Twelve food supplements seized in a Piedmont shop by Italian food-adulteration authorities: six single-herbal samples and six mixed... (n=12) |
+| 2 | [[sources/oltulu2023-turkey-food-supplements-metals\|Ç et al. 2023]]. *DETERMINATION OF TOXIC METALS IN SOME FOOD SUPPLEMENTS BY ICP-MS*, J. Fac. Pharm. Ankara / Ankara Ecz. Fak. Derg., 48(1): 86-96 | 2023 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 3 | [[sources/li2017-spirulina-arsenic-speciation\|Li et al. 2017]]. *Determination of different arsenic species in food-grade spirulina powder by ion chromatography combined with inductively coupled plasma mass spectrometry*, Journal of Separation Science | 2017 | Peer-reviewed | CN tAs, iAs occurrence in Food-grade spirulina powder samples purchased at production sites in seven Chinese provinces: Yunnan, Hainan, Guangxi, Fujian, Inner Mongolia,... (n=7) |
+| 4 | [[sources/brizio2013-italian-food-supplements-metals\|Brizio et al. 2013]]. *Heavy metals occurrence in Italian food supplements*, E3S Web of Conferences | 2013 | Peer-reviewed | IT tAs, Cd, Cr, Pb, tHg occurrence in Twelve food supplements seized in a Piedmont shop by Italian food-adulteration authorities: six single-herbal samples and six mixed... (n=12) |
 <!-- END: hmi-source-legend -->
 
 <!-- BEGIN: hmi-page-history -->

@@ -28,7 +28,7 @@ primary_metals_of_concern: [Pb, Cd, tAs]
 typical_ingredients: []
 applicable_regulations: []
 literature_scope: cited
-sources: 1
+sources: 2
 wiki_doi: null
 updated: 2026-10-15
 ---
@@ -102,11 +102,12 @@ Works cited in this page's text, in first-appearance order. See [Sources](#sourc
 <!-- BEGIN: hmi-source-legend -->
 ## Sources
 
-<p class="hmi-table-note">Sources catalogued for this page. The last column says how each source is used here.</p>
+<p class="hmi-table-note">Source records associated with this topic. Inclusion does not establish that every finding applies to this product or ingredient. References above identify works cited in the text.</p>
 
 | # | Citation | Year | Type | Used on this page for |
 | --- | --- | ---: | --- | --- |
 | 1 | [[sources/hidalgo2015-gluten-free-cereal-bars-argentina\|Hidalgo et al. 2015]]. *Toxic Trace Element Contents in Gluten-free Cereal Bars Marketed in Argentina*, International Journal of Celiac Disease 3(1):12-16 | 2015 | Peer-reviewed | AR tAs, Cd, Pb occurrence in Seventy-two commercial gluten-free cereal bars marketed in Argentina, grouped by flavor/main formulation into apple, blueberry, chocolate, coconut, honey,... (n=72) |
+| 2 | [[sources/holtcamp2012-organic-brown-rice-syrup-arsenic-news\|Holtcamp 2012]]. *Suspect Sweetener: Arsenic Detected in Organic Brown Rice Syrup*, Environmental Health Perspectives 120(5): A204 | 2012 | News | Contribution to this topic remains under review; see the source record for its reported scope. |
 <!-- END: hmi-source-legend -->
 
 ## Who this page is for

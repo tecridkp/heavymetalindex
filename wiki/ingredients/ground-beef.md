@@ -16,7 +16,7 @@ audience:
   - app
 wiki_doi: null
 updated: '2026-11-11'
-sources: 8
+sources: 12
 page_contract_version: 1.0.0
 question_record: data/evidence/engine/ingredient/ground-beef/question-record.json
 synthesis_record: data/evidence/engine/ingredient/ground-beef/synthesis.json
@@ -68,7 +68,7 @@ ingredient_chrome:
     results, studies, references by form and basis, limits, testing and
     controls.
   updated: '2026-10-22'
-  reference_count: 8
+  reference_count: 12
   snapshot:
     - label: Research sources referenced
       count: 2
@@ -183,6 +183,8 @@ The table holds every extracted ground beef result: one row for each statistic a
 <!-- END: hmi-fda-tds-occurrence -->
 
 The second French Total Diet Study included hamburger as a named regional food and discussed minced beef in the methods. Those items are related to ground beef but are not labelled as a single ground-beef product. [[sources/anses2011-second-french-total-diet-study-report-1]] The BfR MEAL Study occurrence workbooks include Minced meat (pork) and Minced meat (pork, beef). There is no beef-only mince pool, so those results are the closest official minced-meat matrices, not a beef-only ground-beef mean. [[sources/bfr2024-meal-occurrence-as-cd-pb-hg-ni]] The Health Canada Total Diet Study trace-element results for 1993 to 2018 include Beef Ground, Medium as a named food. [[sources/health-canada-tds-trace-elements-1993-2018]] The 2016 New Zealand Total Diet Study includes minced beef, also referred to as beef mince, as a named food type. [[sources/mpi2018-2016-new-zealand-total-diet-study]]
+
+The 2014 UK Total Diet Study measured metals in minced beef. [[sources/fera2015-uk-tds-metals]] The Irish 2012-2014 Total Diet Study included beef mince and beef burger. [[sources/fsai2016-total-diet-study-ireland-2012-2014]] The 25th Australian Total Diet Study reported inorganic arsenic, total arsenic, cadmium, lead, and mercury species in lean beef mince. [[sources/fsanz2019-25th-australian-total-diet-study]] The first Hong Kong Total Diet Study metallic contaminants report includes hamburger as a measured food; that is a hamburger matrix, not a food labelled ground beef. The same report's "steamed minced beef ball" results are a dim sum item and are not used as ground beef here. [[sources/cfs2013-hktds-metallic-contaminants]]
 
 
 
@@ -349,6 +351,7 @@ Works cited on this page, in citation-number order. See [Sources](#sources) for 
 
 Browse [Ground beef Sources](../sources/index?topic=ingredients%2Fground-beef) for sources cited on this page and additional discovery candidates. The searchable index distinguishes verified citation use from discovery relationships whose relevance has not been established.
 
+
 <p class="hmi-table-note">Sources catalogued for this page. The last column says how each source is used here.</p>
 
 | # | Citation | Year | Type | Used on this page for |
@@ -357,6 +360,10 @@ Browse [Ground beef Sources](../sources/index?topic=ingredients%2Fground-beef) f
 | 2 | [[sources/bfr2024-meal-occurrence-as-cd-pb-hg-ni\|BfR 2022]]. *Occurrence of arsenic, cadmium, lead, mercury, methylmercury and nickel in prepared foods of the BfR MEAL Study*, German Federal Institute for Risk Assessment | 2022 | Government report | Official MEAL minced meat (pork) and minced meat (pork, beef); closest matrices, no beef-only mince pool |
 | 3 | [[sources/health-canada-tds-trace-elements-1993-2018\|Health Canada 2018]]. *Total Diet Study trace element results, 1993 to 2018*, Health Canada Open Government Portal | 2018 | Government dataset | Official Canadian TDS Beef Ground, Medium; exact ground-beef item |
 | 4 | [[sources/mpi2018-2016-new-zealand-total-diet-study\|Pearson et al. 2018]]. *2016 New Zealand Total Diet Study*, Ministry for Primary Industries | 2018 | Government report | Official 2016 NZTDS minced beef (beef mince); exact ground-beef matrix |
+| 5 | [[sources/fera2015-uk-tds-metals\|Fera 2015]]. *Total Diet Study of metals and other elements in food*, Food and Environment Research Agency report for the UK Food Standards Agency, Fera report 15/06, project FS102081 | 2015 | Government report | Official 2014 UK TDS metals results for minced beef |
+| 6 | [[sources/fsai2016-total-diet-study-ireland-2012-2014\|FSAI 2016]]. *Report on a Total Diet Study Carried out by the Food Safety Authority of Ireland in the Period 2012–2014*, FSAI Chemical Monitoring and Surveillance Series | 2016 | Government report | Official Irish TDS foods including beef mince and beef burger |
+| 7 | [[sources/fsanz2019-25th-australian-total-diet-study\|FSANZ 2019]]. *25th Australian Total Diet Study*, Food Standards Australia New Zealand | 2019 | Government report | Official ATDS lean beef mince results for inorganic arsenic, total arsenic, cadmium, lead, and mercury species |
+| 8 | [[sources/cfs2013-hktds-metallic-contaminants\|CFS 2013]]. *The First Hong Kong Total Diet Study: Metallic Contaminants*, Centre for Food Safety, Food and Environmental Hygiene Department, Government of the Hong Kong Special Administrative Region | 2013 | Government report | Official first Hong Kong TDS hamburger results; hamburger matrix, not labelled ground beef |
 <!-- END: hmi-source-legend -->
 
 <!-- BEGIN: hmi-page-history -->

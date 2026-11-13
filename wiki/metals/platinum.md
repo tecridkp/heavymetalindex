@@ -6,7 +6,7 @@ name: Platinum
 species: [Pt, platinum-compounds, cisplatin, carboplatin, oxaliplatin, platinum-nanoparticles]
 audience: [regulator, educator, researcher]
 microbiome_relevance: unknown
-sources: 6
+sources: 4
 wiki_doi: null
 updated: 2026-11-06
 status: populated

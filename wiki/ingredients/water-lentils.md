@@ -142,6 +142,7 @@ contamination_profile:
     basis: null
     notes: Not yet measured in any source in this unit.
 literature_scope: thin
+sources: 9
 updated: 2026-11-04
 evidence_scope: populated
 quick_read:
@@ -265,15 +266,23 @@ The following questions remain open with the evidence in this unit:
 4. Hernani-Rodrigo I, Di Renzo A, Bhatt PM, et al. Duckweed (Wolffia globosa, Wolffia arrhiza, and Lemna minor) as novel therapeutic food for acute malnutrition and famine alleviation in low- and middle-income countries and humanitarian crisis settings. *Frontiers in Nutrition*. 2026. DOI: 10.3389/fnut.2026.1835959
 5. Islam MN, Mustafa B, Khan MA, et al. Evaluation of mineral composition and in-vitro nutrient digestibility of macrophytes to assess their potential as sustainable animal feed. *Scientific Reports*. 2026. DOI: 10.1038/s41598-026-37642-4
 
+<!-- BEGIN: hmi-source-legend -->
 ## Sources
 
-- [[sources/efsa2022-lemna-novel-food|Safety of Lemna minor and Lemna gibba whole plant material as a novel food pursuant to Regulation (EU) 2015/2283]] (2022; government report)
-- [[sources/tongyai2026-wolffia-globosa-food-ingredient|Integrated Characterization of Wolffia globosa as a Potential Food Ingredient]] (2026; primary research)
-- [[sources/ziec2025-lemnoideae-nutritional-safety-review|Nutritional Value, Health Properties, Safety Considerations, and Consumer Acceptance of Lemnoideae as Human Food]] (2025; review)
-- [[sources/hernani-rodrigo2026-duckweed-therapeutic-food-lmics|Duckweed as novel therapeutic food for acute malnutrition and famine alleviation in LMICs]] (2026; review)
-- [[sources/islam2026-macrophytes-mineral-kashmir|Evaluation of mineral composition and in-vitro nutrient digestibility of macrophytes, Kashmir]] (2026; primary research)
+<p class="hmi-table-note">Source records associated with this topic. Inclusion does not establish that every finding applies to this product or ingredient. References above identify works cited in the text.</p>
 
-<!-- BEGIN: hmi-page-history -->
+| # | Citation | Year | Type | Used on this page for |
+| --- | --- | ---: | --- | --- |
+| 1 | [[sources/hernani-rodrigo2026-duckweed-therapeutic-food-lmics\|Hernani-Rodrigo et al. 2026]]. *Duckweed (Wolffia globosa, Wolffia arrhiza, and Lemna minor) as novel therapeutic food for acute malnutrition and famine alleviation in low- and middle-income countries and humanitarian crisis settings*, Frontiers in Nutrition | 2026 | Review | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 2 | [[sources/islam2026-macrophytes-mineral-kashmir\|Islam et al. 2026]]. *Evaluation of mineral composition and in-vitro nutrient digestibility of macrophytes to assess their potential as sustainable animal feed*, Scientific Reports | 2026 | Primary research | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 3 | [[sources/tongyai2026-wolffia-globosa-food-ingredient\|Tongyai et al. 2026]]. *Integrated Characterization of Wolffia globosa as a Potential Food Ingredient: Nutritional and Physicochemical Properties, Selected Elements, and Preliminary In Vitro Responses*, Foods | 2026 | Primary research | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 4 | [[sources/sirison2025-thailand-wolffia-globosa-functional-food\|Sirison et al. 2025]]. *Cultivation of Wolffia globosa and its application in functional food development*, Scientific Reports (2025) 15:38255 | 2025 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 5 | [[sources/ziec2025-lemnoideae-nutritional-safety-review\|Ziąć et al. 2025]]. *Nutritional Value, Health Properties, Safety Considerations, and Consumer Acceptance of Lemnoideae as Human Food*, Nutrients | 2025 | Review | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 6 | [[sources/efsa2021-fresh-wolffia-traditional-food\|EFSA 2021]]. *Technical Report on the notification of fresh plants of Wolffia arrhiza and Wolffia globosa as a traditional food from a third country pursuant to Article 14 of Regulation (EU) 2015/2283*, EFSA Supporting publication 2021:EN-6658, 15 pp. | 2021 | Report | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 7 | [[sources/efsa2021-water-lentil-powder-novel-food\|EFSA 2021]]. *Safety of water lentil powder from Lemnaceae as a Novel Food pursuant to Regulation (EU) 2015/2283*, EFSA Journal 2021;19(11):6845 | 2021 | Report | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 8 | [[sources/efsa2021-wolffia-globosa-powder-novel-food\|EFSA 2021]]. *Safety of Wolffia globosa powder as a Novel food pursuant to Regulation (EU) 2015/2283*, EFSA Journal 2021;19(12):6938, 25 pp. | 2021 | Report | Contribution to this topic remains under review; see the source record for its reported scope. |
+<!-- END: hmi-source-legend -->
+
 ## Update history
 
 | Commit | Date | Change | Description |

@@ -106,7 +106,7 @@ hmtc_standard_source: category-default:11
 hmtc_panel: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
 evidence_coverage_missing: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
 updated: '2026-11-11'
-sources: 3
+sources: 5
 hero_image: /static/heroes/frankfurter-sausages.webp
 quick_read:
   summary: "Pork sausage metal levels depend on formulation, particularly organ meat and cereal fillers, so testing should match the recipe."
@@ -274,13 +274,15 @@ Works cited in this page's text, in first-appearance order. See [Sources](#sourc
 <!-- BEGIN: hmi-source-legend -->
 ## Sources
 
-<p class="hmi-table-note">Sources catalogued for this page. The last column says how each source is used here.</p>
+<p class="hmi-table-note">Source records associated with this topic. Inclusion does not establish that every finding applies to this product or ingredient. References above identify works cited in the text.</p>
 
 | # | Citation | Year | Type | Used on this page for |
 | --- | --- | ---: | --- | --- |
-| 1 | [[sources/fda2022-tds-elements-fy2018-fy2020\|FDA 2022]]. *FY2018-FY2020 TDS Elements Analytical Results*, FDA Total Diet Study | 2022 | Government dataset | FDA TDS FY2018–FY2020 multi-element occurrence distributions for Pork sausage (link/patty), pan-cooked (n=27); detectable concentrations for Cd, Ni, Pb, U |
-| 2 | [[sources/hoha2014-pork-pb-cd-cu-zn-romania\|Hoha et al. 2014]]. *Heavy metals contamination levels in processed meat marketed in Romania*, Environmental Engineering and Management Journal | 2014 | Peer-reviewed | RO Pb, Cd, Cu, Zn occurrence in Bacon (n=6), ham (n=6), sausage (n=12), and salami (n=12) purchased from four commercial centers in Iasi, Romania; produced... (n=36) |
-| 3 | [[sources/barone2021-italy-pork-meat-products-metals\|Barone et al. 2021]]. *Metals in Italian pork meat products*, Biological Trace Element Research | 2021 | Peer-reviewed | Cured sausage (n=16), closest matrix for pork sausages in that paper, tabulated separately from wurstel |
+| 1 | [[sources/todorovska2023-north-macedonia-meat-fish-metals\|Todorovska et al. 2023]]. *DETERMINATION OF As, Cd, Pb, Cu AND Zn IN MEAT, MEAT PRODUCTS AND FISH*, Journal of Agricultural, Food and Environmental Sciences 77(2) (2023) 86-91 | 2023 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 2 | [[sources/fda2022-tds-elements-fy2018-fy2020\|FDA 2022]]. *FY2018-FY2020 TDS Elements Analytical Results*, FDA Total Diet Study | 2022 | Government dataset | FDA TDS FY2018–FY2020 multi-element occurrence distributions for Pork sausage (link/patty), pan-cooked (n=27); detectable concentrations for Cd, Ni, Pb, U |
+| 3 | [[sources/barone2021-italy-pork-meat-products-metals\|Barone et al. 2021]]. *Trace Metals in Pork Meat Products Marketed in Italy: Occurrence and Health Risk Characterization*, Biological Trace Element Research (2021) 199: 2826-2836 | 2021 | Peer-reviewed | Cured sausage (n=16), closest matrix for pork sausages in that paper, tabulated separately from wurstel |
+| 4 | [[sources/chowdhury2015-west-bengal-pork-products-metals\|Chowdhury et al. 2015]]. *Nutritional and Sensory Quality and Heavy Metal Contents of Commercial Pork Products in West Bengal*, Journal of Meat Science 2015, 11(1): 39-42 | 2015 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 5 | [[sources/hoha2014-pork-pb-cd-cu-zn-romania\|Hoha et al. 2014]]. *Heavy metals contamination levels in processed meat marketed in Romania*, Environmental Engineering and Management Journal | 2014 | Peer-reviewed | RO Pb, Cd, Cu, Zn occurrence in Bacon (n=6), ham (n=6), sausage (n=12), and salami (n=12) purchased from four commercial centers in Iasi, Romania; produced... (n=36) |
 <!-- END: hmi-source-legend -->
 
 <!-- BEGIN: hmi-page-history -->

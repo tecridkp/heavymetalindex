@@ -116,7 +116,7 @@ contamination_profile:
     basis: null
     notes: "Not measured in any deposit study."
 literature_scope: cited
-sources: 8
+sources: 10
 updated: 2026-11-04
 hero_image: /static/heroes/golden-oil-unmarked-bottle.webp
 hero_image_alt: "Golden edible oil in an unmarked glass bottle and a shallow dish illustrating palm oil ingredient context."
@@ -301,18 +301,20 @@ Works cited in this page's text, in first-appearance order. See [Sources](#sourc
 <!-- BEGIN: hmi-source-legend -->
 ## Sources
 
-<p class="hmi-table-note">Sources catalogued for this page. The last column says how each source is used here.</p>
+<p class="hmi-table-note">Source records associated with this topic. Inclusion does not establish that every finding applies to this product or ingredient. References above identify works cited in the text.</p>
 
 | # | Citation | Year | Type | Used on this page for |
 | --- | --- | ---: | --- | --- |
-| 1 | [[sources/shaheen2024-bangladesh-soybean-palm-oil-metals\|Shaheen et al. 2024]]. *Measurement of Heavy Metals in Commercially Available Soybean and Palm Oils and Relevant Health Risk Assessment in Bangladesh*, Journal of Health and Pollution | 2024 | Peer-reviewed | BD As, Cd, Cr, Pb, tHg occurrence in retail and refinery palm oil composites (n=21 market composites plus 11 refinery samples) |
-| 2 | [[sources/thompson-morrison2024-elaeis-guineensis-chemical-elements\|Thompson-Morrison et al. 2024]]. *Chemical elements in Elaeis guineensis materials and derived oil*, Scientific Reports | 2024 | Peer-reviewed | ID Pb, Cd, As, Hg, Cr, Ni, Al, Na, Zn in refined palm oil (n=10) and E. guineensis plant tissues |
-| 3 | [[sources/chang2026-perilla-seed-oil-elemental-safety\|Chang et al. 2026]]. *Systematic Evaluation of the Nutritional Quality, Elemental Safety, and Preventive Effects of Perilla Seed Oil on Hyperlipidemia and Gut Microbiota Dysbiosis in High-Fat Diet-Fed Rats*, Nutrients | 2026 | Peer-reviewed | CN elemental panel (As, Cd, Pb, Zn, Na, Mg) in 16 commercial refined oils including palm oil (n=3) |
-| 4 | [[sources/martin2026-palm-oil-review-nutritional-contaminants\|John Martin et al. 2026]]. *Palm oil: a review on nutritional composition, processing, contaminants, and sustainability frameworks in the food system*, Frontiers in Plant Science | 2026 | Peer-reviewed | Processing mechanism context: bleaching earth trace metal removal, refining contaminant mitigation |
-| 5 | [[sources/ntigoroku2025-delta-state-edible-oils-metals\|Ntigoroku et al. 2025]]. *Physicochemical Properties, Heavy Metals levels and Health Risk Assessment of selected Edible Oils purchased from major markets in Delta State, Nigeria*, Journal of Applied Sciences and Environmental Management | 2025 | Peer-reviewed | NG Cd, Cr, Pb, Cu occurrence in edible oils from Delta State markets |
-| 6 | [[sources/enemuor2021-palm-oil-kogi-metals\|Enemuor et al. 2021]]. *Heavy metals and microbial contamination of palm oil produced and sold at some markets in Kogi East Area, Kogi State, Nigeria*, African Journal of Microbiology Research | 2021 | Peer-reviewed | NG Cd, Cr, Pb, tAs, Cu, Fe occurrence in 30 palm oils from three Kogi markets |
-| 7 | [[sources/olafisoye2020-virgin-palm-oil-metals\|Olafisoye et al. 2020]]. *Synthetic antioxidants and metallic elements as additives/contaminants in virgin palm oil*, Asian Journal of Agriculture and Biology | 2020 | Peer-reviewed | NG Al, Co, Cd, Cr, Cu, Fe, Mn, Ni, Pb, Se, Sn, Zn in 15 virgin palm oil plantation samples |
-| 8 | [[sources/samuel2020-palm-oil-metals-nigeria\|Samuel et al. 2020]]. *Variations on the physiochemical, microbiological and selected heavy metals of different palm oil samples sourced from Galadima, Tarauni, Sabon-Gari, Yan-Kura of Kano State and samples from Kogi and Edo States of Nigeria*, Chemical Sciences Journal | 2020 | Peer-reviewed | NG Cd, tAs, tHg, Pb in palm oil samples from Kano, Kogi, and Edo States |
+| 1 | [[sources/chang2026-perilla-seed-oil-elemental-safety\|Chang et al. 2026]]. *Systematic Evaluation of the Nutritional Quality, Elemental Safety, and Preventive Effects of Perilla Seed Oil on Hyperlipidemia and Gut Microbiota Dysbiosis in High-Fat Diet-Fed Rats*, Nutrients 18(13):2149 | 2026 | Peer-reviewed | CN elemental panel (As, Cd, Pb, Zn, Na, Mg) in 16 commercial refined oils including palm oil (n=3) |
+| 2 | [[sources/martin2026-palm-oil-review-nutritional-contaminants\|John et al. 2026]]. *Palm oil: a review on nutritional composition, processing, contaminants, and sustainability frameworks in the food system*, Frontiers in Plant Science 17:1798946 | 2026 | Peer-reviewed | Processing mechanism context: bleaching earth trace metal removal, refining contaminant mitigation |
+| 3 | [[sources/ntigoroku2025-delta-state-edible-oils-metals\|Ntigoroku et al. 2025]]. *Physicochemical Properties, Heavy Metals levels and Health Risk Assessment of selected Edible Oils purchased from major markets in Delta State, Nigeria*, Journal of Applied Sciences and Environmental Management | 2025 | Peer-reviewed | NG Cd, Cr, Pb, Cu occurrence in edible oils from Delta State markets |
+| 4 | [[sources/okori2024-cross-river-crude-palm-oil-metals\|Okori et al. 2024]]. *Health Risk Assessment of Selected Heavy Metals Present in Oils From Selected Oil Palm Plantations in Cross River State, Nigeria*, Environmental Contaminants Reviews 7(1): 37-42 | 2024 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 5 | [[sources/shaheen2024-bangladesh-soybean-palm-oil-metals\|Shaheen et al. 2024]]. *Measurement of Heavy Metals in Commercially Available Soybean and Palm Oils and Relevant Health Risk Assessment in Bangladesh*, Journal of Health and Pollution 12(1-4):017002 | 2024 | Peer-reviewed | BD As, Cd, Cr, Pb, tHg occurrence in retail and refinery palm oil composites (n=21 market composites plus 11 refinery samples) |
+| 6 | [[sources/thompson-morrison2024-elaeis-guineensis-chemical-elements\|Thompson-Morrison et al. 2024]]. *Chemical elements in Elaeis guineensis materials and derived oil*, Scientific Reports 14:1836 | 2024 | Peer-reviewed | ID Pb, Cd, As, Hg, Cr, Ni, Al, Na, Zn in refined palm oil (n=10) and E. guineensis plant tissues |
+| 7 | [[sources/enemuor2021-palm-oil-kogi-metals\|Enemuor et al. 2021]]. *Heavy metals and microbial contamination of palm oil produced and sold at some markets in Kogi East Area, Kogi State, Nigeria*, African Journal of Microbiology Research | 2021 | Peer-reviewed | NG Cd, Cr, Pb, tAs, Cu, Fe occurrence in 30 palm oils from three Kogi markets |
+| 8 | [[sources/olafisoye2020-virgin-palm-oil-metals\|Olafisoye et al. 2020]]. *Synthetic antioxidants and metallic elements as additives/contaminants in virgin palm oil*, Asian Journal of Agriculture and Biology | 2020 | Peer-reviewed | NG Al, Co, Cd, Cr, Cu, Fe, Mn, Ni, Pb, Se, Sn, Zn in 15 virgin palm oil plantation samples |
+| 9 | [[sources/samuel2020-palm-oil-metals-nigeria\|Samuel et al. 2020]]. *Variations on the physiochemical, microbiological and selected heavy metals of different palm oil samples sourced from Galadima, Tarauni, Sabon-Gari, Yan-Kura of Kano State and samples from Kogi and Edo States of Nigeria*, Chemical Sciences Journal | 2020 | Peer-reviewed | NG Cd, tAs, tHg, Pb in palm oil samples from Kano, Kogi, and Edo States |
+| 10 | [[sources/tesfaye2016-edible-oils-essential-metals-ethiopia\|Tesfaye et al. 2016]]. *Physico-Chemical Characteristics and Level of Some Selected Metal in Edible Oils*, Advances in Chemistry | 2016 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
 <!-- END: hmi-source-legend -->
 
 <!-- BEGIN: hmi-page-history -->

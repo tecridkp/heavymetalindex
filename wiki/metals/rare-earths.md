@@ -11,7 +11,7 @@ microbiome_relevance: low
 wikibiome_crosswalk: []
 wiki_doi: null
 updated: 2026-11-03
-sources: 41
+sources: 39
 quick_read:
   summary: "Cerium and lanthanum reach food crops from soil and from deliberate agricultural use, and lanthanum is also given orally as a phosphate binder, but measured food levels in the cited evidence are sparse and mostly experimental."
   points:

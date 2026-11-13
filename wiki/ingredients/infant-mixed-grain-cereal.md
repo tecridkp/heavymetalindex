@@ -14,7 +14,7 @@ provisional_reason: >-
   ingredient/infant-mixed-grain-cereal, no close-slug match
 provisional_source: '[[sources/trace2025-trace-element-intake-dairy-free]]'
 literature_scope: thin
-sources: 4
+sources: 6
 wiki_doi: null
 updated: '2026-11-11'
 page_contract_version: 1.0.0
@@ -70,7 +70,7 @@ ingredient_chrome:
     Mixed Grain Cereal: monitoring results, studies, references by form and
     basis, limits, testing and controls.
   updated: '2026-10-22'
-  reference_count: 4
+  reference_count: 6
   snapshot:
     - label: Research sources referenced
       count: 0
@@ -186,6 +186,8 @@ The table holds every extracted infant Mixed Grain Cereal result: one row for ea
 <!-- END: hmi-fda-tds-occurrence -->
 
 The BfR MEAL Study occurrence workbooks include Mixed cereal porridge, which is the closest official MEAL matrix for mixed-grain infant cereal; the pool is not labelled as an infant cereal. [[sources/bfr2024-meal-occurrence-as-cd-pb-hg-ni]] The Health Canada Total Diet Study trace-element results for 1993 to 2018 include Infant cereals, Mixed Grain Base as a named food. [[sources/health-canada-tds-trace-elements-1993-2018]]
+
+The 25th Australian Total Diet Study reported inorganic arsenic, total arsenic, cadmium, lead, and mercury species in mixed infant cereal. [[sources/fsanz2019-25th-australian-total-diet-study]] Signes-Pastor and colleagues measured inorganic arsenic in baby rice and other rice-based infant and toddler cereals. That paper is a rice-based infant-cereal matrix, not mixed-grain cereal. [[sources/signes-pastor2016-inorganic-arsenic-rice-products-infants]]
 
 
 
@@ -363,12 +365,15 @@ Works cited on this page, in citation-number order. See [Sources](#sources) for 
 
 Browse [Infant Mixed Grain Cereal Sources](../sources/index?topic=ingredients%2Finfant-mixed-grain-cereal) for sources cited on this page and additional discovery candidates. The searchable index distinguishes verified citation use from discovery relationships whose relevance has not been established.
 
+
 <p class="hmi-table-note">Sources catalogued for this page. The last column says how each source is used here.</p>
 
 | # | Citation | Year | Type | Used on this page for |
 | --- | --- | ---: | --- | --- |
 | 1 | [[sources/bfr2024-meal-occurrence-as-cd-pb-hg-ni\|BfR 2022]]. *Occurrence of arsenic, cadmium, lead, mercury, methylmercury and nickel in prepared foods of the BfR MEAL Study*, German Federal Institute for Risk Assessment | 2022 | Government report | Official MEAL Mixed cereal porridge pool; closest official matrix, not labelled as an infant cereal |
 | 2 | [[sources/health-canada-tds-trace-elements-1993-2018\|Health Canada 2018]]. *Total Diet Study trace element results, 1993 to 2018*, Health Canada Open Government Portal | 2018 | Government dataset | Official Canadian TDS Infant cereals, Mixed Grain Base; exact mixed-grain infant cereal item |
+| 3 | [[sources/fsanz2019-25th-australian-total-diet-study\|FSANZ 2019]]. *25th Australian Total Diet Study*, Food Standards Australia New Zealand | 2019 | Government report | Official ATDS mixed infant cereal results for inorganic arsenic, total arsenic, cadmium, lead, and mercury species |
+| 4 | [[sources/signes-pastor2016-inorganic-arsenic-rice-products-infants\|Signes-Pastor et al. 2016]]. *Inorganic arsenic in rice-based products for infants and young children*, Food Chemistry 191:128-134 | 2016 | Peer-reviewed | Inorganic arsenic in baby rice and other rice-based infant and toddler cereals, not mixed-grain cereal |
 <!-- END: hmi-source-legend -->
 
 <!-- BEGIN: hmi-page-history -->

@@ -285,18 +285,19 @@ Concentration data reviewed by EFSA for the E 472a,b,d,e,f series [[sources/efsa
 <!-- BEGIN: source-legend -->
 <!-- END: source-legend -->
 
+<!-- BEGIN: hmi-source-legend -->
 ## Sources
 
-The following sources are routed to this ingredient page. Sources with direct occurrence evidence are listed above in the contamination profile and evidence sections.
+<p class="hmi-table-note">Source records associated with this topic. Inclusion does not establish that every finding applies to this product or ingredient. References above identify works cited in the text.</p>
 
-- [[sources/vansnick2026-food-additives-toxic-elements-belgium|Vansnick et al. 2026]] (2026; peer-reviewed)
-- [[sources/efsa2026-rebaudioside-m-enzymatic-safety|EFSA FAF Panel 2026, Rebaudioside M]] (2026; government report)
-- [[sources/efsa2026-vegetable-carbon-e153-amendment|EFSA FAF Panel 2026, Vegetable carbon E 153]] (2026; government report)
-- [[sources/efsa2025-e472-fatty-acid-esters-specifications|EFSA FAF Panel 2025, E 472a,b,d,e,f]] (2025; government report)
-- [[sources/efsa2022-glycerol-e422-heavy-metals|EFSA FAF Panel 2022, Glycerol E 422]] (2022; government report)
-- [[sources/efsa2022-polyglycerol-esters-e475-heavy-metals|EFSA FAF Panel 2022, Polyglycerol esters E 475]] (2022; government report)
+| # | Citation | Year | Type | Used on this page for |
+| --- | --- | ---: | --- | --- |
+| 1 | [[sources/efsa2026-rebaudioside-m-enzymatic-safety\|EFSA 2026]]. *Safety evaluation of the food additive rebaudioside M produced via enzymatic conversion of purified steviol glycosides leaf extracts*, EFSA Journal 2026;24:e10232 | 2026 | Government report | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 2 | [[sources/efsa2026-vegetable-carbon-e153-amendment\|EFSA 2026]]. *Scientific opinion on the amendment of the specifications for vegetable carbon (E 153) as a food additive*, EFSA Journal 2026;24:e9855 | 2026 | Government report | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 3 | [[sources/vansnick2026-food-additives-toxic-elements-belgium\|Vansnick et al. 2026]]. *Occurrence of and Dietary Exposure to Toxic Element Impurities in Food Additives: A Probabilistic Exposure Assessment for the Belgian Population*, Foods 2026;15(20):3734 | 2026 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 4 | [[sources/efsa2025-e472-fatty-acid-esters-specifications\|EFSA 2025]]. *Scientific opinion as regards the specifications of the food additives acetic, lactic, tartaric, mono- and diacetyltartaric, mixed acetic and tartaric acids esters of mono- and diglycerides of fatty acids (E 472a,b,d,e,f)*, EFSA Journal 2025;23:e9602 | 2025 | Government report | Contribution to this topic remains under review; see the source record for its reported scope. |
+<!-- END: hmi-source-legend -->
 
-<!-- BEGIN: hmi-page-references -->
 ## References
 
 Works cited in this page's text, in first-appearance order. Each title links to a source record with bibliographic details, reported findings, and document provenance.

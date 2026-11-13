@@ -28,7 +28,7 @@ primary_metals_of_concern: []
 typical_ingredients: []
 applicable_regulations: []
 literature_scope: cited
-sources: 2
+sources: 4
 wiki_doi: null
 updated: 2026-10-15
 ---
@@ -101,12 +101,14 @@ Works cited in this page's text, in first-appearance order. See [Sources](#sourc
 <!-- BEGIN: hmi-source-legend -->
 ## Sources
 
-<p class="hmi-table-note">Sources catalogued for this page. The last column says how each source is used here.</p>
+<p class="hmi-table-note">Source records associated with this topic. Inclusion does not establish that every finding applies to this product or ingredient. References above identify works cited in the text.</p>
 
 | # | Citation | Year | Type | Used on this page for |
 | --- | --- | ---: | --- | --- |
-| 1 | [[sources/original2020-original-a\|Alharbi et al. 2020]]. *Occurrence and dietary exposure assessment of heavy metals in baby foods in the Kingdom of Saudi Arabia*, Food Science & Nutrition | 2020 | Peer reviewed journal article | Cited reference from Food Science & Nutrition |
-| 2 | [[sources/cot2013-uk-aluminium-infant-diet\|UK Committee on Toxicity 2013]]. *Statement on the potential risks from aluminium in the infant diet*, Committee on Toxicity (COT), Statement 2013/01, June 2013 | 2013 | Government report | UK Al occurrence in Synthesis of UK Drinking Water Inspectorate 2011 tap-water survey (n=42,400 England/Wales, n=1,730 Northern Ireland, n=5,020 Scotland); FSA 2006... |
+| 1 | [[sources/khan2026-quetta-biscuits-metals-icpms\|Khan et al. 2026]]. *Determination of Heavy Metals Contents in Different Brands of Biscuits Available in Quetta Using Inductively Coupled Plasma Mass Spectrometry (ICP-MS)*, Journal of Physics and Materials Science 3(1):9-13 | 2026 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 2 | [[sources/onwordi2024-nigeria-biscuits-metals\|Onwordi et al. 2024]]. *Chemometrics, health and environmental risk assessments of commonly consumed biscuits in Lagos and Ibadan metropolises, Southwestern Nigeria*, Heliyon 10 (2024) e34958 | 2024 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 3 | [[sources/altwaiq2019-jordan-selected-diets-metals\|Altwaiq et al. 2019]]. *The Determination of Some Heavy Metals in Different Selected Diets*, Eurasian Journal of Analytical Chemistry 2019, 14(4): 7-18 | 2019 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 4 | [[sources/cot2013-uk-aluminium-infant-diet\|UK Committee on Toxicity 2013]]. *Statement on the potential risks from aluminium in the infant diet*, Committee on Toxicity (COT), Statement 2013/01, June 2013 | 2013 | Government report | UK Al occurrence in Synthesis of UK Drinking Water Inspectorate 2011 tap-water survey (n=42,400 England/Wales, n=1,730 Northern Ireland, n=5,020 Scotland); FSA 2006... |
 <!-- END: hmi-source-legend -->
 
 ## Page history

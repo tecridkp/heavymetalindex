@@ -15,7 +15,7 @@ audience: [regulator, educator, brand-legal, brand-qa, retailer-compliance]
 products_status: scaffold
 splits_locked: false
 literature_scope: thin
-sources: 0
+sources: 2
 wiki_doi: null
 updated: 2026-05-17
 hero_image: /static/heroes/food-storage-containers-lids-pouch.webp
@@ -104,6 +104,14 @@ HMT&C certification thresholds for this row are developed under the certificatio
 *Sources for this row will be listed here once they are catalogued.*
 
 <!-- BEGIN: hmi-source-legend -->
+## Sources
+
+<p class="hmi-table-note">Source records associated with this topic. Inclusion does not establish that every finding applies to this product or ingredient. References above identify works cited in the text.</p>
+
+| # | Citation | Year | Type | Used on this page for |
+| --- | --- | ---: | --- | --- |
+| 1 | [[sources/wang2026-antimony-food-contact\|Wang et al. 2026]]. *Antimony: a cryptic metabolism disruptor ubiquitous in food contact materials*, Journal of the Endocrine Society 10(4):bvag011 | 2026 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 2 | [[sources/abahussain2025-plastic-waste-health-impacts\|Abahussain et al. 2025]]. *Toxic threats from plastic waste: human health impacts, challenges, and policy solutions*, RSC Advances 15 | 2025 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
 <!-- END: hmi-source-legend -->
 
 <!-- BEGIN: hmi-page-history -->

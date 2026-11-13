@@ -14,7 +14,7 @@ audience:
   - app
 wiki_doi: null
 updated: '2026-11-11'
-sources: 8
+sources: 10
 page_contract_version: 1.0.0
 question_record: data/evidence/engine/ingredient/tomato-paste/question-record.json
 synthesis_record: data/evidence/engine/ingredient/tomato-paste/synthesis.json
@@ -68,7 +68,7 @@ ingredient_chrome:
     Paste: monitoring results, studies, references by form and basis, limits,
     testing and controls.
   updated: '2026-10-22'
-  reference_count: 8
+  reference_count: 10
   snapshot:
     - label: Research sources referenced
       count: 5
@@ -183,6 +183,8 @@ The table holds every extracted tomato Paste result: one row for each statistic 
 <!-- END: hmi-fda-tds-occurrence -->
 
 The Second Hong Kong Total Diet Study reports cadmium and lead in a combined "Tomato paste / ketchup" item. That result is a composite, not a tomato-paste-only mean. [[sources/cfs2026-2nd-hktds-cadmium-lead]]
+
+Uroko and colleagues measured heavy metals in canned tomato paste sold in Ubani-Umuahia, Nigeria. [[sources/uroko2020-ubani-canned-tomato-paste-metals]] Shavali-Gilani and colleagues reported heavy metals in canned tomato paste, along with olives and canned pickled cucumbers. [[sources/shavali-gilani2025-canned-tomato-olive-pickle-iran]] The 2014 UK Total Diet Study measured metals in tomato paste. [[sources/fera2015-uk-tds-metals]]
 
 
 
@@ -371,11 +373,15 @@ Works cited on this page, in citation-number order. See [Sources](#sources) for 
 
 Browse [Tomato Paste Sources](../sources/index?topic=ingredients%2Ftomato-paste) for sources cited on this page and additional discovery candidates. The searchable index distinguishes verified citation use from discovery relationships whose relevance has not been established.
 
+
 <p class="hmi-table-note">Sources catalogued for this page. The last column says how each source is used here.</p>
 
 | # | Citation | Year | Type | Used on this page for |
 | --- | --- | ---: | --- | --- |
 | 1 | [[sources/cfs2026-2nd-hktds-cadmium-lead\|Centre for Food Safety 2026]]. *Report of the Second Hong Kong Total Diet Study: Cadmium and Lead*, Food and Environmental Hygiene Department | 2026 | Government report | Official 2nd HKTDS cadmium and lead in a Tomato paste / ketchup composite, not a tomato-paste-only mean |
+| 2 | [[sources/uroko2020-ubani-canned-tomato-paste-metals\|Uroko et al. 2020]]. *Quantification of Heavy Metals in Canned Tomato Paste Sold in Ubani-Umuahia, Nigeria*, Journal of Bio-Science | 2020 | Peer-reviewed | Peer-reviewed gold open-access measurements of heavy metals in canned tomato paste sold in Ubani-Umuahia, Nigeria |
+| 3 | [[sources/shavali-gilani2025-canned-tomato-olive-pickle-iran\|Shavali-Gilani et al. 2025]]. *Investigation of heavy metal levels in canned tomato paste, olives, and pickled cucumbers*, Scientific Reports | 2025 | Peer-reviewed | Heavy metals in canned tomato paste (the same paper also reports olives and canned pickled cucumbers) |
+| 4 | [[sources/fera2015-uk-tds-metals\|Fera 2015]]. *Total Diet Study of metals and other elements in food*, Food and Environment Research Agency report for the UK Food Standards Agency, Fera report 15/06, project FS102081 | 2015 | Government report | Official 2014 UK TDS metals results for tomato paste |
 <!-- END: hmi-source-legend -->
 
 <!-- BEGIN: hmi-page-history -->

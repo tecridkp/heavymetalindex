@@ -98,7 +98,7 @@ hmtc_standard_source: category-default:32
 hmtc_panel: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
 evidence_coverage_missing: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
 updated: 2026-05-16
-sources: 4
+sources: 6
 created_by: autonomy_v0
 created_from: routing_unresolved
 created_routed_sources: 4
@@ -154,6 +154,9 @@ Per-analyte snapshot derived from the machine-readable `contamination_profile` i
 | Cr | n=2 | 10–100 | low | [[sources/karavoltsos2020-copper-trace-metals-vinegars-greece\|1]], [[sources/ozbek2016-mip-oes-turkish-vinegars\|2]] |
 | Sn | data gap | — | — | — |
 | U | data gap | — | — | — |
+
+
+The Canadian Food Inspection Agency 2023-24 targeted survey sampled balsamic vinegar as its own commodity and reported arsenic, cadmium, lead, and mercury. [[sources/cfia2026-toxic-metals-selected-foods-2023-24]] The 2022-23 CFIA targeted survey also sampled vinegars, including balsamic, apple cider, rice, and wine vinegars, but published metal results for vinegar as one product type, not as a balsamic-only mean. [[sources/cfia2025-toxic-metals-selected-foods-2022-23]]
 
 ## Ranges by source, region, and variety
 
@@ -211,14 +214,16 @@ Works cited in this page's text, in first-appearance order. This is not the full
 <!-- BEGIN: hmi-source-legend -->
 ## Sources
 
-<p class="hmi-table-note">Sources catalogued for this page. The last column says how each source is used here.</p>
+<p class="hmi-table-note">Source records associated with this topic. Inclusion does not establish that every finding applies to this product or ingredient. References above identify works cited in the text.</p>
 
 | # | Citation | Year | Type | Used on this page for |
 | --- | --- | ---: | --- | --- |
-| 1 | [[sources/escp2021-pb-as-balsamic-vinegar-fda-letter\|Corrigan et al. 2021]]. *Letter to FDA: Dangerously high levels of arsenic and lead found in many vinegar products require action by the FDA*, Empire State Consumer Project / Food & Water Watch — FDA Citizen Petition Letter | 2021 | NGO report | US-market balsamic vinegar Pb and tAs at regulatory-concern levels (n=24); FDA petition policy anchor |
-| 2 | [[sources/karavoltsos2020-copper-trace-metals-vinegars-greece\|Karavoltsos et al. 2020]]. *Copper Complexing Capacity and Trace Metal Content in Common and Balsamic Vinegars: Impact of Organic Matter*, Molecules | 2020 | Peer-reviewed | Greek balsamic-vs-common-vinegar 7-metal panel (n=43); aging-driven metal accumulation evidence |
-| 3 | [[sources/ozbek2016-mip-oes-turkish-vinegars\|Ozbek et al. 2016]]. *A Practical Method for the Determination of Al, B, Co, Cr, Cu, Fe, Mg, Mn, Pb, and Zn in Different Types of Vinegars by Microwave Induced Plasma Optical Emission Spectrometry*, Food Analytical Methods | 2016 | Peer-reviewed | Turkish-market vinegar 5-metal panel (n=32) including Al rarely measured elsewhere |
-| 4 | [[sources/ndungu2004-lead-vinegar-icpms-gfaas\|Ndung'u et al. 2004]]. *Determination of lead in vinegar by ICP-MS and GFAAS: evaluation of different sample preparation procedures*, Talanta | 2004 | Peer-reviewed | Methodological evaluation of vinegar Pb sample-preparation procedures (n=59) |
+| 1 | [[sources/cfia2026-toxic-metals-selected-foods-2023-24\|CFIA 2026]]. *Toxic metals in selected foods - April 1, 2023, to March 31, 2024*, Canadian Food Inspection Agency, Food chemistry - Targeted surveys - Final report, Catalogue No. A104-247/1-2026E-PDF, ISBN 978-0-660-97674-7 | 2026 | Report | Official CFIA targeted survey with balsamic vinegar sampled as its own commodity; arsenic, cadmium, lead, and mercury |
+| 2 | [[sources/cfia2025-toxic-metals-selected-foods-2022-23\|CFIA 2025]]. *Toxic metals in selected foods – April 1, 2022 to March 31, 2023: Food chemistry – Targeted surveys – Final report*, Canadian Food Inspection Agency | 2025 | Government report | Official CFIA vinegar group results that included balsamic among sampled vinegar types; not a balsamic-only mean |
+| 3 | [[sources/escp2021-pb-as-balsamic-vinegar-fda-letter\|Corrigan et al. 2021]]. *Letter to FDA: Dangerously high levels of arsenic and lead found in many vinegar products require action by the FDA*, Empire State Consumer Project / Food & Water Watch — FDA Citizen Petition Letter | 2021 | NGO report | US-market balsamic vinegar Pb and tAs at regulatory-concern levels (n=24); FDA petition policy anchor |
+| 4 | [[sources/karavoltsos2020-copper-trace-metals-vinegars-greece\|Karavoltsos et al. 2020]]. *Copper Complexing Capacity and Trace Metal Content in Common and Balsamic Vinegars: Impact of Organic Matter*, Molecules | 2020 | Peer-reviewed | Greek balsamic-vs-common-vinegar 7-metal panel (n=43); aging-driven metal accumulation evidence |
+| 5 | [[sources/ozbek2016-mip-oes-turkish-vinegars\|Ozbek et al. 2016]]. *A Practical Method for the Determination of Al, B, Co, Cr, Cu, Fe, Mg, Mn, Pb, and Zn in Different Types of Vinegars by Microwave Induced Plasma Optical Emission Spectrometry*, Food Analytical Methods | 2016 | Peer-reviewed | Turkish-market vinegar 5-metal panel (n=32) including Al rarely measured elsewhere |
+| 6 | [[sources/ndungu2004-lead-vinegar-icpms-gfaas\|Ndung'u et al. 2004]]. *Determination of lead in vinegar by ICP-MS and GFAAS: evaluation of different sample preparation procedures*, Talanta | 2004 | Peer-reviewed | Methodological evaluation of vinegar Pb sample-preparation procedures (n=59) |
 <!-- END: hmi-source-legend -->
 
 <!-- BEGIN: hmi-page-history -->

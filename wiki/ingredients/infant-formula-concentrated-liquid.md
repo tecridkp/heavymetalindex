@@ -11,6 +11,7 @@ hmtc_standard: []
 hmtc_standard_source: default-claim-panel
 hmtc_panel: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
 evidence_coverage_missing: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
+sources: 0
 ---
 
 This record now lives at [[products/infant-formula-concentrated-liquid-non-soy]].
