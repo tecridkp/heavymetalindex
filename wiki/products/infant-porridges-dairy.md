@@ -15,7 +15,7 @@ primary_metals_of_concern: [Pb, Cd, tAs, iAs]
 typical_ingredients: []
 applicable_regulations: []
 literature_scope: cited
-sources: 16
+sources: 0
 wiki_doi: null
 updated: 2026-11-06
 hero_image: /static/heroes/infant-cereal-rice-oats-porridge.webp

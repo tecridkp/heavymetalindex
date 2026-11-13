@@ -26,7 +26,7 @@ audience:
   - app
 wiki_doi: null
 updated: 2026-05-09T00:00:00.000Z
-sources: 2
+sources: 4
 kind: Subcategory
 dek: "Powdered tea and its infusions are examined through matcha specific elemental measurements. The evidence distinguishes whole powder from soluble fractions and considers brewing temperature and analytical limitations."
 rail_highlights:
@@ -120,12 +120,14 @@ Works cited in this page's text, in first-appearance order. This is not the full
 <!-- BEGIN: hmi-source-legend -->
 ## Sources
 
-<p class="hmi-table-note">Sources catalogued for this page. The last column says how each source is used here.</p>
+<p class="hmi-table-note">Source records associated with this topic. Inclusion does not establish that every finding applies to this product or ingredient. References above identify works cited in the text.</p>
 
 | # | Citation | Year | Type | Used on this page for |
 | --- | --- | ---: | --- | --- |
 | 1 | [[sources/szymczykowska2026-matcha-elemental-composition\|Szymczykowska et al. 2026]]. *Elemental Composition of Japanese Matcha Powder and Infusions—Potential Role as a Functional Food in Metabolic Health*, Beverages | 2026 | Peer-reviewed | JP/PL Pb, Cr, Ni occurrence in Two Japanese organic matcha types (daily matcha and traditional matcha) from Uji region, Kyoto, Japan; two batches each,... (n=2) |
-| 2 | [[sources/masri2025-toxicant-foods-california\|Masri et al. 2025]]. *Assessing Dietary Consumption of Toxicant-Laden Foods and Beverages by Age and Ethnicity in California: Implications for Proposition 65*, Nutrients | 2025 | Peer-reviewed | US Pb, Cd, tAs, MeHg occurrence in Cross-sectional online dietary survey (Qualtrics) administered between 1 March and 15 June 2023 to Southern California residents (adults... (n=186) |
+| 2 | [[sources/thai2026-matcha-powder-thailand-metals\|รัสริณทร์ et al. 2026]]. *Determination of heavy metal contents in commercial matcha powder sold in Thailand (Thai: ปริมาณสารโลหะหนักตกค้างในผลิตภัณฑ์ผงมัทฉะที่จำหน่ายในประเทศไทย)*, Journal of Environmental Education Medical and Health (Thailand), Vol. 11 No. 2, April-July 2026, pp. 1204-1212 | 2026 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 3 | [[sources/masri2025-toxicant-foods-california\|Masri et al. 2025]]. *Assessing Dietary Consumption of Toxicant-Laden Foods and Beverages by Age and Ethnicity in California: Implications for Proposition 65*, Nutrients | 2025 | Peer-reviewed | US Pb, Cd, tAs, MeHg occurrence in Cross-sectional online dietary survey (Qualtrics) administered between 1 March and 15 June 2023 to Southern California residents (adults... (n=186) |
+| 4 | [[sources/kolackova2020-matcha-minerals-trace-elements\|Koláčková et al. 2020]]. *Free and bound amino acids, minerals and trace elements in matcha (Camellia sinensis L.): A nutritional evaluation*, Journal of Food Composition and Analysis (2020), article 103581 (Journal Pre-proof) | 2020 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
 <!-- END: hmi-source-legend -->
 This page is for readers who need matcha treated as its own exposure pathway rather than as ordinary steeped tea. Brand legal and QA teams should focus on the distinction between powder-as-consumed and infusion-only evidence: matcha suspends the whole leaf powder, so powder-basis Pb, total Cr, and Ni findings can matter even when brewed-tea data look modest. Retailers and regulators should use the page as a literature map, not as a pass/fail table, because the current source base is one small organic Japanese sample set and contains paper-internal tensions for powder Pb and Cr that need supplementary-table confirmation before quantitative pooling.
 

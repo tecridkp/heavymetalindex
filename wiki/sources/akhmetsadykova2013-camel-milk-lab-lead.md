@@ -13,7 +13,7 @@ evidence_tier: B
 license: "open-access PDF"
 raw_path: "raw/Manual Fetch Discovery/akhmetsadykova2012-camel-milk-heavy-metals.pdf"
 metals: [Pb]
-ingredients: ["[[ingredients/milk-and-dairy]]"]
+ingredients: ["[[ingredients/milk-and-dairy]]", "[[ingredients/camel-milk]]"]
 products: ["[[products/category-5-beverages]]"]
 matrices: [cow-milk]
 jurisdictions: [KZ]

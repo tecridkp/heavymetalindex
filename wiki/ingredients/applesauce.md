@@ -292,15 +292,15 @@ Works cited in this page's text, in first-appearance order. See [Sources](#sourc
 <!-- BEGIN: hmi-source-legend -->
 ## Sources
 
-<p class="hmi-table-note">Sources catalogued for this page. The last column says how each source is used here.</p>
+<p class="hmi-table-note">Source records associated with this topic. Inclusion does not establish that every finding applies to this product or ingredient. References above identify works cited in the text.</p>
 
 | # | Citation | Year | Type | Used on this page for |
 | --- | --- | ---: | --- | --- |
-| 1 | [[sources/troeschel2024-cinnamon-applesauce-lead\|Troeschel et al. 2024]]. *Investigation of Lead and Chromium Exposure After Consumption of Contaminated Cinnamon-Containing Applesauce — United States, November 2023–April 2024*, Morbidity and Mortality Weekly Report (MMWR) | 2024 | Government report | National CDC investigation of 566 lead and chromium poisoning cases tied to cinnamon-containing applesauce with lead chromate identified as the adulterating agent |
-| 2 | [[sources/fda2022-tds-elements-fy2018-fy2020\|FDA 2022]]. *FY2018-FY2020 TDS Elements Analytical Results*, FDA Total Diet Study | 2022 | Government dataset | FDA TDS FY2018–FY2020 Cd, Cr, Ni, Pb, U, tAs, tHg occurrence distributions for Applesauce, bottled (n=3); all analytes reported as zero (BDL) |
-| 3 | [[sources/fsanz2025-metals-apple-juice-other-apple-products|FSANZ 2025]]. *Metals in Apple Juice and other Apple Products. Survey Report, March 2025*, Food Standards Australia New Zealand | 2025 | Government report | Lead in Australian apple sauce (n=2); 1 of 2 detected at the 0.010 mg/kg limit of reporting |
-| 4 | [[sources/cfia2023-childrens-food-project|CFIA 2023]]. *Canadian Children's Food Project — 2023 Survey Results*, Canadian Food Inspection Agency | 2023 | Government survey | Aluminum (all 25 detected, 79–2360 ppb, mean 541 ppb) and chromium (3 of 25 detected, 23–32 ppb) in 25 Ottawa retail applesauce samples; arsenic, cadmium, lead, mercury, nickel, and tin all non-detect |
-| 5 | [[sources/cfia2009-2010-childrens-food-project|CFIA 2009-2010]]. *Canadian Children's Food Project — 2009-2010 Survey Results*, Canadian Food Inspection Agency | 2010 | Government survey | 8 applesauce samples (Table 2-1) analyzed for 18 metals within the "processed fruits and vegetables" aggregate; applesauce-specific values not separately reported in the published table |
+| 1 | [[sources/fsanz2025-metals-apple-juice-other-apple-products\|Zealand 2025]]. *Metals in Apple Juice and other Apple Products. Survey Report, March 2025*, Food Standards Australia New Zealand | 2025 | Government report | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 2 | [[sources/troeschel2024-cinnamon-applesauce-lead\|Troeschel et al. 2024]]. *Investigation of Lead and Chromium Exposure After Consumption of Contaminated Cinnamon-Containing Applesauce — United States, November 2023–April 2024*, Morbidity and Mortality Weekly Report (MMWR) | 2024 | Government report | National CDC investigation of 566 lead and chromium poisoning cases tied to cinnamon-containing applesauce with lead chromate identified as the adulterating agent |
+| 3 | [[sources/cfia2023-childrens-food-project\|CFIA 2023]]. *Children's Food Project - Annual Report 2023*, Canadian Food Inspection Agency | 2023 | Government report | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 4 | [[sources/fda2022-tds-elements-fy2018-fy2020\|FDA 2022]]. *FY2018-FY2020 TDS Elements Analytical Results*, FDA Total Diet Study | 2022 | Government dataset | FDA TDS FY2018–FY2020 Cd, Cr, Ni, Pb, U, tAs, tHg occurrence distributions for Applesauce, bottled (n=3); all analytes reported as zero (BDL) |
+| 5 | [[sources/cfia2009-2010-childrens-food-project\|CFIA 2011]]. *Children's Food Project 2009-2010 Report on Sampling*, Canadian Food Inspection Agency | 2011 | Government report | Contribution to this topic remains under review; see the source record for its reported scope. |
 <!-- END: hmi-source-legend -->
 
 <!-- BEGIN: hmi-page-history -->

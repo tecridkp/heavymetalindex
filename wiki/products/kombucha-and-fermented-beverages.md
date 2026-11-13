@@ -52,16 +52,16 @@ The absence of kombucha from the heavy metals section of a 54-year systematic se
 [[products/category-5-beverages|]].
 
 <!-- BEGIN: source-legend -->
+<!-- BEGIN: hmi-source-legend -->
 ## Sources
 
-<p class="hmi-table-note">Sources catalogued for this page. The last column says how each source is used here.</p>
+<p class="hmi-table-note">Source records associated with this topic. Inclusion does not establish that every finding applies to this product or ingredient. References above identify works cited in the text.</p>
 
 | # | Citation | Year | Type | Used on this page for |
 | --- | --- | ---: | --- | --- |
 | 1 | [[sources/assuncao2026-fermented-foods-safety-review\|Assuncao et al. 2026]]. *Are fermented foods safe for human health? A systematic analysis of the literature*, Frontiers in Nutrition | 2026 | Peer-reviewed | Systematic scoping review (PubMed/Scopus/Cochrane, 1970-2024) that included fermented beverages (kombucha, kefir) in scope but identified no published heavy metal measurement data for these products; documents the primary literature gap. Heavy metals data for bread, dairy, and coffee are on the source page as context only. |
-<!-- END: source-legend -->
+<!-- END: hmi-source-legend -->
 
-<!-- BEGIN: hmi-page-history -->
 ## Update history
 
 | Commit | Date | Change | Description |

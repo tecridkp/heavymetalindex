@@ -14,7 +14,7 @@ evidence_tier: A
 license: "© FSAI 2016, ISBN 978-1-910348-06-2"
 raw_path: "raw/Manual Fetch Kimi /condiment_papers/01_Oils/Report on a Total Diet Study carried out by the Food Safety Authority of Ireland (FSAI TDS).pdf"
 metals: [Al, tAs, iAs, Cd, Cr, Pb, tHg, Sn]
-ingredients: ["[[ingredients/cereals]]", "[[ingredients/rice]]", "[[ingredients/white-bread]]", "[[ingredients/fish]]", "[[ingredients/canned-tuna]]", "[[ingredients/tinned-fish]]", "[[ingredients/vegetables]]", "[[ingredients/fruit]]", "[[ingredients/potatoes]]", "[[ingredients/milk-and-dairy]]", "[[ingredients/meat]]", "[[ingredients/olive-oil]]", "[[ingredients/vegetable-oil]]", "[[ingredients/chocolate]]", "[[ingredients/tea]]", "[[ingredients/coffee]]"]
+ingredients: ["[[ingredients/cereals]]", "[[ingredients/rice]]", "[[ingredients/white-bread]]", "[[ingredients/fish]]", "[[ingredients/canned-tuna]]", "[[ingredients/tinned-fish]]", "[[ingredients/vegetables]]", "[[ingredients/fruit]]", "[[ingredients/potatoes]]", "[[ingredients/milk-and-dairy]]", "[[ingredients/meat]]", "[[ingredients/olive-oil]]", "[[ingredients/vegetable-oil]]", "[[ingredients/chocolate]]", "[[ingredients/tea]]", "[[ingredients/coffee]]", "[[ingredients/canned-tomatoes]]", "[[ingredients/fruit-juice-ready-drinks]]", "[[ingredients/ground-beef]]"]
 products: ["[[products/canned-fish]]"]
 matrices: [dietary-intake, total-diet-study, ready-to-eat-food]
 jurisdictions: [IE, EU]

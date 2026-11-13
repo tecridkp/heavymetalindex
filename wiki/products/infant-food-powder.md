@@ -26,7 +26,7 @@ applicable_regulations:
   - fda-iAs-rice-cereal-100ppb
   - eu2023-contaminants-maximum-levels
 literature_scope: populated
-sources: 7
+sources: 1
 wiki_doi: null
 updated: 2026-11-06
 hero_image: /static/heroes/infant-formula-powder-unmarked-container.webp
@@ -229,13 +229,7 @@ Works cited in this page's text, in first-appearance order. See [Sources](#sourc
 
 | # | Citation | Year | Type | Used on this page for |
 | --- | --- | ---: | --- | --- |
-| 1 | [[sources/bair2022-narrative-review-toxic-heavy-metals-infant-toddler-foods-us-policy\|Bair et al. 2022]]. *A Narrative Review of Toxic Heavy Metal Content of Infant and Toddler Foods and Evaluation of United States Policy*, Frontiers in Nutrition | 2022 | Peer-reviewed | US regulatory context and summary of congressional subcommittee concentration data for infant and toddler foods. |
-| 2 | [[sources/igweze2020-nigeria-infant-formula-al-as-hg\|Igweze et al. 2020]]. *Public Health and Paediatric Risk Assessment of Aluminium, Arsenic and Mercury in Infant Formulas Marketed in Nigeria*, Sultan Qaboos University Medical Journal | 2020 | Peer-reviewed | tAs, Al, tHg concentrations in Nigerian infant formula powder by AAS; risk assessment against JECFA PTDI. |
-| 3 | [[sources/mgbemena2026-nigeria-baby-milk-infant-formula\|Mgbemena et al. 2026]]. *Nutrient exploration and heavy metal risk assessment of baby milk and infant formulae sold within Umuahia metropolis, Nigeria*, Scientific Reports | 2026 | Peer-reviewed | Pb, Cd, Fe, Zn concentrations in Nigerian baby milk powder and infant formula powder by AAS. |
-| 4 | [[sources/toledo2024-brazil-infant-cereal-elements-risk\|Toledo et al. 2024]]. *Essential and Toxic Elements in Infant Cereal in Brazil: Exposure Risk Assessment*, International Journal of Environmental Research and Public Health | 2024 | Peer-reviewed | tAs, Cd, Pb in Brazilian infant cereal powder subtypes (rice, multigrain, non-rice); ILCR and HQ risk assessment. |
-| 5 | [[sources/rahati2025-iran-infant-formula-baby-food-monte-carlo\|Rahati et al. 2025]]. *Monte Carlo simulation approach for health risk analysis of heavy metals' contamination in infant formula and food on the Iranian market*, Journal of Health, Population, and Nutrition | 2025 | Peer-reviewed | Al, Cr, Zn, Fe, Se, Mn, Cu in Iranian infant formula powder; Pb, Cd, Hg below LOD; Monte Carlo hazard index. |
-| 6 | [[sources/nyasardzi2025-ghana-baby-foods-safety-risk\|Nyasardzi et al. 2025]]. *Evaluation of safety and health risk characterization of some baby foods in Ghana*, Scientific Reports | 2025 | Peer-reviewed | Broad supporting context: Pb, Cd, Hg, As in Ghanaian pureed (wet) baby foods; not direct powder evidence. |
-| 7 | [[sources/chronchol2026-poland-dairy-free-infant-porridges\|Chronchol et al. 2026]]. *Trace Element Intake from Dairy-Free Infant Porridges and Its Nutritional and Safety Implications for Infants Aged Six Months and Older*, Nutrients | 2026 | Peer-reviewed | Zn, Fe, Mn, Cu, Pb, Cd, Hg in Polish market dairy-free instant infant porridges; EDI and RDA coverage. |
+| 1 | [[sources/vincevica-gaile2024-libya-infant-toddler-food-arsenic\|Vincevica-Gaile et al. 2024]]. *Total Concentration of Arsenic in Commercial Infant/Toddler Food: A Preliminary Study in Libya*, BIO Web of Conferences | 2024 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
 <!-- END: hmi-source-legend -->
 
 ## Page history

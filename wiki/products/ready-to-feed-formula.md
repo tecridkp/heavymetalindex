@@ -28,7 +28,7 @@ typical_ingredients:
   - water
 applicable_regulations: []
 literature_scope: moderate
-sources: 13
+sources: 14
 updated: 2026-11-06
 evidence_scope: populated
 ---
@@ -169,3 +169,25 @@ Works cited in this page's text, in first-appearance order. Each title links to 
 | --- | --- | --- | --- |
 | initial | 2026-11-06 | major | Evidence fill from HMI-PROD-ready-to-feed-formula-1 deposit; 13 papers; provisional scaffold upgraded to populated page |
 <!-- END: hmi-page-history -->
+
+<!-- BEGIN: hmi-source-legend -->
+## Sources
+
+<p class="hmi-table-note">Source records associated with this topic. Inclusion does not establish that every finding applies to this product or ingredient. References above identify works cited in the text.</p>
+
+| # | Citation | Year | Type | Used on this page for |
+| --- | --- | ---: | --- | --- |
+| 1 | [[sources/dobrzynska2026-selenium-speciation-infant-formulae\|Dobrzynska et al. 2026]]. *Selenium Concentration and Speciation in Formulae for Infants: Implications for Infant Health*, Foods | 2026 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 2 | [[sources/largueza2026-milk-formulas-toxic-elements-review\|Largueza et al. 2026]]. *Essential and Potentially Toxic Elements in Commercial Milk Formulas: Health Risk Assessment Through a Systematic Review and Meta-analysis*, Biological Trace Element Research | 2026 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 3 | [[sources/latif2026-preterm-breastmilk-formula-mineral-profiling\|Latif et al. 2026]]. *Mineral Profiling of Preterm, Term Breast Milk, and Commercial Infant Formula: Evaluating Nutritional Adequacy for Premature Neonates*, Preventive Nutrition and Food Science | 2026 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 4 | [[sources/mgbemena2026-nigeria-baby-milk-infant-formula-heavy-metals\|Mgbemena et al. 2026]]. *Nutrient exploration and heavy metal risk assessment of baby milk and infant formulae sold within Umuahia metropolis, Nigeria*, Scientific Reports | 2026 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 5 | [[sources/oconnor2026-us-infant-exposure-hm-hm-if-systematic-reviews\|O'Connor et al. 2026]]. *Bioavailability of and US Infant Exposure to Arsenic, Cadmium, Lead, Mercury, and Per- and Polyfluoroalkyls from Human Milk and Infant Formula: Results from a Series of Systematic Reviews*, Advances in Nutrition | 2026 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 6 | [[sources/rahati2026-infant-formula-baby-food-iran-health-risk\|Rahati et al. 2026]]. *Monte Carlo simulation approach for health risk analysis of heavy metals' contamination in infant formula and food on the Iranian market*, Journal of Health, Population and Nutrition 45:13 | 2026 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 7 | [[sources/collado-lopez2025-heavy-metals-baby-food-formula\|Collado-Lopez et al. 2025]]. *Concentrations of Heavy Metals in Processed Baby Foods and Infant Formulas Worldwide: A Scoping Review*, Nutrition Reviews | 2025 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 8 | [[sources/dobrzynska2025-milk-formulae-elemental-composition\|Dobrzyńska et al. 2025]]. *Analysis of the Elemental Composition of Milk Formulae: Impact on the Nutritional Status of Infants From Birth to 1 Year of Age*, Biological Trace Element Research | 2025 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 9 | [[sources/thoerig2025-arsenic-cadmium-lead-mercury-hm-if-us-systematic-review\|Thoerig et al. 2025]]. *Assessment of arsenic, cadmium, lead, mercury, and per- and polyfluoroalkyl substances concentrations in human milk and infant formula in the United States: a systematic review*, The American Journal of Clinical Nutrition | 2025 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 10 | [[sources/pikounis-urinary-biomarkers-infant-formula-vs-human-milk\|Pikounis et al. 2024]]. *Urinary biomarkers of exposure to toxic and essential elements: A comparison of infants fed with human milk or formula*, Environmental Epidemiology | 2024 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 11 | [[sources/alharbi2023-baby-foods-saudi-arabia-heavy-metals\|Alharbi et al. 2023]]. *Occurrence and dietary exposure assessment of heavy metals in baby foods in the Kingdom of Saudi Arabia*, Food Science & Nutrition | 2023 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 12 | [[sources/amarh2023-ghana-infant-food-heavy-metals\|Amarh et al. 2023]]. *Health risk assessment of some selected heavy metals in infant food sold in Wa, Ghana*, Heliyon | 2023 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 13 | [[sources/almeida2022-brazil-infant-formula-toxic-metals\|Almeida et al. 2022]]. *Toxic Metals and Metalloids in Infant Formulas Marketed in Brazil, and Child Health Risks According to the Target Hazard Quotients and Target Cancer Risk*, International Journal of Environmental Research and Public Health 19(18):11178 | 2022 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+<!-- END: hmi-source-legend -->

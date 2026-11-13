@@ -16,7 +16,7 @@ audience: [regulator, educator, brand-legal, brand-qa, retailer-compliance]
 products_status: populated
 splits_locked: false
 literature_scope: "7 sources on geophagic clay from Ghana and Tanzania, commercial bentonite (EU animal-feed grade), and reviews of geophagy across sub-Saharan Africa; no US supplement-market surveillance data"
-sources: 7
+sources: 8
 wiki_doi: null
 updated: 2026-11-04
 hero_image: /static/heroes/mineral-earth-powders-unmarked.webp
@@ -147,3 +147,20 @@ The five most recent substantive edits to this page, classified major (evidence 
 | [50de6ab21](https://github.com/paleofoundation/heavymetalindex/commit/50de6ab21) | 2026-07-27 | minor | Narrative text revised |
 | [af9c97a50](https://github.com/paleofoundation/heavymetalindex/commit/af9c97a50) | 2026-06-23 | major | 1 section added |
 <!-- END: hmi-page-history -->
+
+<!-- BEGIN: hmi-source-legend -->
+## Sources
+
+<p class="hmi-table-note">Source records associated with this topic. Inclusion does not establish that every finding applies to this product or ingredient. References above identify works cited in the text.</p>
+
+| # | Citation | Year | Type | Used on this page for |
+| --- | --- | ---: | --- | --- |
+| 1 | [[sources/efsa2026-bentonite-feed-additive-renewal\|EFSA 2026]]. *Assessment of the feed additive consisting of bentonite (dioctahedral montmorillonite) as an anticaking agent for all animal species and as a substance for reduction of the contamination of feed by mycotoxins for pigs, poultry and ruminants for the renewal of its authorisation (BASF SE).*, EFSA Journal 2026;24:e10245 | 2026 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 2 | [[sources/lawluvi2026-maternal-geophagy-ghana\|Lawluvi et al. 2026]]. *Maternal geophagy in Ghana: a mini review of toxicological, microbial, nutritional, and radiological exposure pathways.*, Frontiers in Public Health 2026;14:1782963 | 2026 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 3 | [[sources/vulla2026-geophagy-pregnancy-ssa-review\|Vulla et al. 2026]]. *Geophagy During Pregnancy in Sub-Saharan Africa: A Review of Cultural Practices and Health Implications.*, Scientifica (2026) 9219293 | 2026 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 4 | [[sources/mafe2025-calabash-chalk-geophagia-review\|Mafe et al. 2025]]. *Geophagia among pregnant women: evaluating the microbiological and toxicological safety of calabash chalk and its implications on maternal health*, Environmental Geochemistry and Health (2025) 47:347 | 2025 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 5 | [[sources/rukondo2024-tanzania-geophagic-soils-metals\|Rukondo et al. 2024]]. *Mineral composition and heavy metal risk assesment of selected geophagic soils from Tanzania*, Toxicology Reports 12 (2024) 534-541 | 2024 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 6 | [[sources/mustatea2021-romania-food-supplements-lead-cadmium\|Mustatea et al. 2021]]. *Risk Assessment of Lead and Cadmium in Some Food Supplements Available on the Romanian Market*, Foods 2021, 10, 581 | 2021 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 7 | [[sources/kortei2020-clay-pica-risk-ghana-ho\|Kortei et al. 2020]]. *Potential health risk assessment of toxic metals contamination in clay eaten as pica (geophagia) among pregnant women of Ho in the Volta Region of Ghana*, BMC Pregnancy and Childbirth 20 (2020) 160 | 2020 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 8 | [[sources/kortei2019-kaolin-minerals-microbes-ghana-ho\|Kortei et al. 2019]]. *Elemental minerals and microbial compositions as well as knowledge and perceptions regarding kaolin (clay) consumption by pregnant women in the Ho municipality of Ghana*, The Pan African Medical Journal | 2019 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+<!-- END: hmi-source-legend -->

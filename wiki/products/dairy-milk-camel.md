@@ -25,7 +25,7 @@ audience: [regulator, educator, brand-legal, brand-qa, retailer-compliance]
 products_status: scaffold
 splits_locked: false
 literature_scope: cited
-sources: 5
+sources: 13
 wiki_doi: null
 updated: 2026-10-15
 hero_image: /static/heroes/milk-cream-unmarked-can-bottle.webp
@@ -126,12 +126,28 @@ Works cited in this page's text, in first-appearance order. See [Sources](#sourc
 17. [[sources/yang2023-nickel-gut-microbiome-uric-acid|Nickel exposure induces gut microbiome disorder and serum uric acid elevation]]<span class="hmi-ref-meta">Jinfeng Yang, Pengya Feng, Zhenmin Ling, Aman Khan, Xing Wang, Yanli Chen, et al. · Environmental Pollution, Vol. 324, 121349 · 2023 · [doi.org/10.1016/j.envpol.2023.121349](https://doi.org/10.1016/j.envpol.2023.121349)</span><span class="hmi-ref-tag">Peer-reviewed</span>
 <!-- END: hmi-page-references -->
 
+<!-- BEGIN: hmi-source-legend -->
 ## Sources
 
-<!-- BEGIN: source-legend -->
-<!-- END: source-legend -->
+<p class="hmi-table-note">Source records associated with this topic. Inclusion does not establish that every finding applies to this product or ingredient. References above identify works cited in the text.</p>
 
-<!-- BEGIN: hmi-page-history -->
+| # | Citation | Year | Type | Used on this page for |
+| --- | --- | ---: | --- | --- |
+| 1 | [[sources/soryal2026-egypt-desert-goat-ewe-camel-milk\|Soryal et al. 2026]]. *Mineral pollution of goat, ewe, and camel's milk in different desert regions of Egypt*, Research Square preprint (posted 18 May 2026) | 2026 | Preprint | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 2 | [[sources/abdelrahman2025-saudi-camel-milk-serum-metals\|Abdelrahman et al. 2025]]. *Regional and Seasonal Dynamics of Heavy Metal Accumulation in Saudi Dromedary Camel Serum and Milk as Bioindicators of Environmental Quality*, Sustainability 2025, 17, 10205 | 2025 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 3 | [[sources/ozler-2025-nutritional-approaches-asd-scoping-review\|Ozler et al. 2025]]. *Nutritional Approaches in Autism Spectrum Disorder: A Scoping Review*, Current Nutrition Reports | 2025 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 4 | [[sources/yang2025-xinjiang-camel-milk-minerals\|Yang et al. 2025]]. *Geographical Variation in the Mineral Profiles of Camel Milk from Xinjiang: Implications for Nutritional Value and Species Identification*, Agriculture 2025, 15(20), 2120 | 2025 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 5 | [[sources/saleh2024-bauchi-camel-milk-feed-urine-metals\|Saleh et al. 2024]]. *Comparative Evaluation of Heavy Metals Levels in Feeds, Milk and Urine of Camels at Giade Local Government Area, Bauchi State, Nigeria*, International Journal of Research and Innovation in Applied Science, Volume IX, Issue VI, June 2024 | 2024 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 6 | [[sources/amadi-2022-dietary-interventions-asd-systematic-review\|Amadi et al. 2022]]. *Dietary interventions for autism spectrum disorder: An updated systematic review of human studies*, Psychiatriki | 2022 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 7 | [[sources/shar2021-pakistan-milk-cadmium-lead\|Shar et al. 2021]]. *Assessing the risk of heavy metals contamination in milk from Pakistan*, International Journal of Science and Research Archive, 2021, 03(01), 107-113 | 2021 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 8 | [[sources/batool2019-pakistan-camel-cow-milk-metals\|Batool et al. 2019]]. *Comparative study of nutritional status, minerals and heavy metal contents in tetra pack branded milk samples with fresh milk from selected milk producing animals*, International Journal of Biosciences 15(1):162-168 | 2019 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 9 | [[sources/ahmad2017-kpk-camel-cattle-buffalo-goat-milk-metals\|Ahmad et al. 2017]]. *Atomic Absorption Spectrophotometery Detection of Heavy Metals in Milk of Camel, Cattle, Buffalo and Goat from Various Areas of Khyber- Pakhtunkhwa (KPK), Pakistan*, Journal of Analytical & Bioanalytical Techniques 2017, 8(3): 367 | 2017 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 10 | [[sources/fayed2017-egypt-camel-milk-trace-elements\|Fayed et al. 2017]]. *Physiological Composition of Egyptian Camel Milk (Camels Dromedaries) With Special Reference to Its Essential Trace Elements Concentration*, Alexandria Journal of Veterinary Sciences 53:138-142 | 2017 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 11 | [[sources/soltan2017-saudi-camel-sheep-milk-elements\|Soltan et al. 2017]]. *Effect of the environmental factors on some element contents in camel and sheep milks: A comparative study between Qassim and Riyadh regions, KSA*, International Research Journal of Public and Environmental Health 4(8):184-192 | 2017 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 12 | [[sources/mostafidi2016-iran-dromedary-camel-milk-metals\|Mostafidi et al. 2016]]. *Evaluation of mineral content and heavy metals of dromedary camel milk in Iran*, Food Science and Technology (Campinas) 36(4):717-723 | 2016 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 13 | [[sources/konuspayeva2011-kazakhstan-camel-milk-contaminants\|Konuspayeva et al. 2011]]. *Contamination of Camel Milk (Heavy Metals, Organic Pollutants and Radionuclides) in Kazakhstan*, Journal of Environmental Protection, 2011, 2, 90-96 | 2011 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+<!-- END: hmi-source-legend -->
+
 ## Update history
 
 The five most recent substantive edits to this page, classified major (evidence or structure moved), correction (a published value or statement was wrong and has been fixed), or minor (narrative rewritten without changing the underlying evidence). Each description is derived from what the edit did to this page; the linked commit is the authoritative record, routine regeneration passes are excluded, and the full version history lives in [git](https://github.com/paleofoundation/heavymetalindex). When DOI minting comes online (see [[../docs/schemas/index.md|schema docs]]), each entry below will also link to a version-pinned DataCite DOI.

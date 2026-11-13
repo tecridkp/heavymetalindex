@@ -124,7 +124,7 @@ hmtc_standard_source: category-default:24
 hmtc_panel: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
 evidence_coverage_missing: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
 updated: 2026-05-13
-sources: 1
+sources: 6
 hero_image: /static/heroes/dairy-butter-protein-powder-milk.webp
 quick_read:
   summary: "Reduced-fat milk measurements are mostly non-detects, and removing fat does not meaningfully remove metals retained in the aqueous and protein fractions."
@@ -280,11 +280,16 @@ Works cited in this page's text, in first-appearance order. See [Sources](#sourc
 <!-- BEGIN: hmi-source-legend -->
 ## Sources
 
-<p class="hmi-table-note">Sources catalogued for this page. The last column says how each source is used here.</p>
+<p class="hmi-table-note">Source records associated with this topic. Inclusion does not establish that every finding applies to this product or ingredient. References above identify works cited in the text.</p>
 
 | # | Citation | Year | Type | Used on this page for |
 | --- | --- | ---: | --- | --- |
-| 1 | [[sources/fda2022-tds-elements-fy2018-fy2020\|FDA 2022]]. *FY2018-FY2020 TDS Elements Analytical Results*, FDA Total Diet Study | 2022 | Government dataset | FDA TDS FY2018–FY2020 multi-element occurrence distributions for Milk, reduced fat, fluid (n=27); detectable concentrations for Pb |
+| 1 | [[sources/wall2025-uk-milk-plant-beverages-minerals\|Wall et al. 2025]]. *Macromineral and trace element concentrations in conventional and organic milk and plant-based beverages in the UK: implications for population intakes*, Food Chemistry 490 (2025) 145083 | 2025 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 2 | [[sources/korac2023-sarajevo-cow-sheep-goat-milk-metals\|Korać et al. 2023]]. *Content of Metals in Cow, Sheep and Goat Milk Samples*, Bulletin of the Chemists and Technologists of Bosnia and Herzegovina (Glasnik hemičara i tehnologa Bosne i Hercegovine) 60:1-6 | 2023 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 3 | [[sources/fda2022-tds-elements-fy2018-fy2020\|FDA 2022]]. *FY2018-FY2020 TDS Elements Analytical Results*, FDA Total Diet Study | 2022 | Government dataset | FDA TDS FY2018–FY2020 multi-element occurrence distributions for Milk, reduced fat, fluid (n=27); detectable concentrations for Pb |
+| 4 | [[sources/cidiroglu2021-istanbul-heat-treated-milk-metals\|Cıdıroğlu et al. 2021]]. *Investigation of Heavy Metal Residues in Heat-Treated Drinking Milk Offered for Sale in the Market*, Kocatepe Veterinary Journal 14(2):231-237 | 2021 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 5 | [[sources/sadeghi2020-tehran-packaged-raw-milk-metals\|Sadeghi et al. 2020]]. *Measurement of Zinc, Copper, Lead, and Cadmium in the Variety of Packaging Milk and Raw Milk in Tehran Markets by Anodic Striping Voltammetry*, Journal of Chemical Health Risks 10(3) (2020) 175-183 | 2020 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 6 | [[sources/lukacova2012-raw-uht-cow-milk-elements\|Lukáčová et al. 2012]]. *Concentration of Selected Elements in Raw and Ultra Heat Treated Cow Milk*, Journal of Microbiology, Biotechnology and Food Sciences 2(2), 795-802 | 2012 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
 <!-- END: hmi-source-legend -->
 
 <!-- BEGIN: hmi-page-history -->

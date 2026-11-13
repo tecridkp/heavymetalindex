@@ -13,7 +13,7 @@ primary_metals_of_concern: [tAs, iAs, Cd, Ni, Al, Pb, Cr]
 typical_ingredients: [plant-milk, rice, soy, oat, almond, coconut, hemp, cashew]
 applicable_regulations: [eu2023-arsenic-rice-based-drinks]
 literature_scope: populated
-sources: 6
+sources: 4
 updated: 2026-11-04
 evidence_scope: populated
 audience: [regulator, educator, app]
@@ -188,16 +188,14 @@ Works cited in this page's text, in first-appearance order. See [Sources](#sourc
 <!-- BEGIN: hmi-source-legend -->
 ## Sources
 
-<p class="hmi-table-note">Source records associated with this topic. Inclusion does not establish that every finding applies to every subcategory. References above identify works cited in the text.</p>
+<p class="hmi-table-note">Source records associated with this topic. Inclusion does not establish that every finding applies to this product or ingredient. References above identify works cited in the text.</p>
 
 | # | Citation | Year | Type | Used on this page for |
 | --- | --- | ---: | --- | --- |
-| 1 | [[sources/damato2026-inorganic-arsenic-rice-based-beverages\|D'Amato et al. 2026]]. *Inorganic Arsenic in Rice-Based Beverages: Occurrence in Products Available on the Italian Market and Dietary Exposure Assessment*, Foods | 2026 | Peer-reviewed | HPLC-ICP-MS speciation of iAs in 25 Italian-market rice-based beverages; primary direct iAs occurrence source for the rice-based plant-milk row with EU regulatory comparison and consumer exposure estimates |
-| 2 | [[sources/good2026-plant-milk-heavy-metals\|Good et al. 2026]]. *Comparative exposure and risk assessment of heavy metals, nutrients, and organochlorine pesticides in cow and plant-based milks*, Scientific Reports | 2026 | Peer-reviewed | US Cr, tAs, Cd, Pb occurrence across eight milk-type categories (cow plus seven PBMAs) in 22 products from Houston, TX; comparative cross-category contamination profile |
-| 3 | [[sources/sohlberg2026-plant-based-dairy-meat-food-safety-review\|Sohlberg et al. 2026]]. *Food Safety and Nutritional Aspects of Plant-Based Dairy and Meat Alternatives: A Review*, Food Science and Nutrition | 2026 | Peer-reviewed | Finnish narrative review synthesizing Al, tAs, iAs, Cd, Ni, Pb, Cr, Sn ranges across PBDA types from multiple primary studies; regulatory context for EU MLs; risk context for nickel in soy |
+| 1 | [[sources/sohlberg2026-plant-based-dairy-meat-food-safety-review\|Sohlberg et al. 2026]]. *Food Safety and Nutritional Aspects of Plant-Based Dairy and Meat Alternatives: A Review*, Food Science and Nutrition | 2026 | Peer-reviewed | Finnish narrative review synthesizing Al, tAs, iAs, Cd, Ni, Pb, Cr, Sn ranges across PBDA types from multiple primary studies; regulatory context for EU MLs; risk context for nickel in soy |
+| 2 | [[sources/wall2025-uk-milk-plant-beverages-minerals\|Wall et al. 2025]]. *Macromineral and trace element concentrations in conventional and organic milk and plant-based beverages in the UK: implications for population intakes*, Food Chemistry 490 (2025) 145083 | 2025 | Peer-reviewed | Contribution to this topic under review; UK mineral and trace element data for plant-based beverages |
+| 3 | [[sources/ruzik2022-poland-plant-drinks-arsenic-speciation\|Ruzik et al. 2022]]. *Speciation of Arsenic(III) and Arsenic(V) in Plant-Based Drinks*, Foods 2022, 11, 1441 | 2022 | Peer-reviewed | Contribution to this topic under review; arsenic speciation in plant-based drinks |
 | 4 | [[sources/walther2022-plantbased-drinks-arsenic\|Walther et al. 2022]]. *Comparison of nutritional composition between plant-based drinks and cow's milk*, Frontiers in Nutrition | 2022 | Peer-reviewed | Contribution to this topic under review; Swiss retail tAs in 27 plant-based drinks across 8 species |
-| 5 | [[sources/wall2025-uk-milk-plant-beverages-minerals\|Wall et al. 2025]]. *Macromineral and trace element concentrations in conventional and organic milk and plant-based beverages in the UK: implications for population intakes*, Food Chemistry 490 (2025) 145083 | 2025 | Peer-reviewed | Contribution to this topic under review; UK mineral and trace element data for plant-based beverages |
-| 6 | [[sources/ruzik2022-poland-plant-drinks-arsenic-speciation\|Ruzik et al. 2022]]. *Speciation of Arsenic(III) and Arsenic(V) in Plant-Based Drinks*, Foods 2022, 11, 1441 | 2022 | Peer-reviewed | Contribution to this topic under review; arsenic speciation in plant-based drinks |
 <!-- END: hmi-source-legend -->
 
 <!-- BEGIN: hmi-page-history -->

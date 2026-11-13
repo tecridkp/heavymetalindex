@@ -14,7 +14,7 @@ primary_metals_of_concern: [Pb, Cd, iAs, tAs, MeHg, tHg, Ni, Al, Cr-VI, Sn]
 typical_ingredients: []
 applicable_regulations: []
 literature_scope: moderate
-sources: 15
+sources: 5
 wiki_doi: null
 updated: 2026-11-06
 dek: "Stage 1 infant formula (intended for infants 0 to 6 months) examined through published metal measurements and exposure studies, with most evidence applying to formula of unspecified stage. Explore the global evidence on lead, cadmium, arsenic, and aluminium across formula markets."

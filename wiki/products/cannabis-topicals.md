@@ -16,7 +16,7 @@ audience: [regulator, educator, brand-legal, brand-qa, retailer-compliance]
 products_status: stub
 splits_locked: false
 literature_scope: cited
-sources: 1
+sources: 2
 wiki_doi: null
 updated: 2026-11-08
 hero_image: /static/heroes/cosmetic-cream-jars-tube.webp
@@ -128,11 +128,12 @@ Works cited in this page's text, in first-appearance order.
 <!-- BEGIN: hmi-source-legend -->
 ## Sources
 
-<p class="hmi-table-note">Sources catalogued for this page. The last column says how each source is used here.</p>
+<p class="hmi-table-note">Source records associated with this topic. Inclusion does not establish that every finding applies to this product or ingredient. References above identify works cited in the text.</p>
 
 | # | Citation | Year | Type | Used on this page for |
 | --- | --- | ---: | --- | --- |
 | 1 | [[sources/bosco2026-cannabis-reclaimed-water-argentina\|Bosco et al. 2026]]. *Feasibility of medicinal cannabis cultivation in outdoor conditions using municipal reclaimed water*, Journal of Cannabis Research | 2026 | Peer-reviewed | AR lead, total arsenic, cadmium, cobalt, total chromium, copper, nickel, zinc concentrations in dried cannabis flowers (n=3 cultivars, dry-weight basis) and medicinal oils; reclaimed-water irrigation context; phytoaccumulation pathway evidence |
+| 2 | [[sources/gidal2024-cbd-products-labeling-contamination\|Gidal et al. 2024]]. *Product labeling accuracy and contamination analysis of commercially available cannabidiol product samples*, Frontiers in Pharmacology, 15:1335441 | 2024 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
 <!-- END: hmi-source-legend -->
 
 <!-- BEGIN: hmi-page-history -->

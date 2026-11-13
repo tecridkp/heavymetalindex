@@ -39,7 +39,7 @@ hmtc_standard_source: default-claim-panel
 hmtc_panel: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
 evidence_coverage_missing: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
 updated: 2026-05-20
-sources: 2
+sources: 4
 created_by: autonomy_v0
 created_from: routing_unresolved
 created_routed_sources: 2
@@ -95,12 +95,14 @@ Works cited in this page's text, in first-appearance order. See [Sources](#sourc
 <!-- BEGIN: hmi-source-legend -->
 ## Sources
 
-<p class="hmi-table-note">Sources catalogued for this page. The last column says how each source is used here.</p>
+<p class="hmi-table-note">Source records associated with this topic. Inclusion does not establish that every finding applies to this product or ingredient. References above identify works cited in the text.</p>
 
 | # | Citation | Year | Type | Used on this page for |
 | --- | --- | ---: | --- | --- |
 | 1 | [[sources/fda2022-tds-elements-fy2018-fy2020\|FDA 2022]]. *FY2018-FY2020 TDS Elements Analytical Results*, FDA Total Diet Study | 2022 | Government dataset | US-FDA Pb, Cd, tAs, iAs, tHg, Ni, Cr, U, Sb occurrence in 3276 prepared food, beverage and water composites across 307 TDS foods, FY2018-FY2020 US collections (n=3276) |
 | 2 | [[sources/depa2019-baby-food-lead-cadmium\|Depa 2019]]. *Heavy Metals in Baby Foods and Cereal Products*, Turkish Journal of Computer and Mathematics Education | 2019 | Peer-reviewed | Pb, Cd occurrence in Baby foods and cereal products, including milk powder and cereal-based products (n=63) |
+| 3 | [[sources/pillay2018-uae-breakfast-cereals-metals\|Pillay et al. 2018]]. *Heavy metal toxins in breakfast cereals - a baseline study using hybrid plasma mass spectrometry*, Journal of Analytical & Pharmaceutical Research 2018; 7(4): 478-482 | 2018 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 4 | [[sources/atwa2009-egypt-infant-weaning-breakfast-foods-metals\|Atwa et al. 2009]]. *DETERMINATION OF HEAVY METALS IN EGYPTIAN INFANTS FORMULAS, WEANING FOODS AND SOME BREAKFAST FOODS.*, J. Agric. Sci. Mansoura Univ., 34(1): 229-238, 2009 (now Journal of Food and Dairy Sciences) | 2009 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
 <!-- END: hmi-source-legend -->
 
 <!-- BEGIN: hmi-page-history -->

@@ -14,8 +14,8 @@ audience:
   - consumer
   - app
 wiki_doi: null
-updated: '2026-10-22'
-sources: 5
+updated: '2026-11-11'
+sources: 10
 page_contract_version: 1.0.0
 question_record: data/evidence/engine/ingredient/canned-tomatoes/question-record.json
 synthesis_record: data/evidence/engine/ingredient/canned-tomatoes/synthesis.json
@@ -67,7 +67,7 @@ ingredient_chrome:
     monitoring results, studies, references by form and basis, limits, testing
     and controls.
   updated: '2026-10-22'
-  reference_count: 5
+  reference_count: 11
   snapshot:
     - label: Research sources referenced
       count: 3
@@ -182,6 +182,10 @@ The table holds every extracted canned tomatoes result: one row for each statist
 <!-- END: hmi-fda-tds-occurrence -->
 
 Welna and Szymczycha-Madeja (2014) [[sources/welna2014-tin-fresh-canned-tomato]] applied an optimized hydride-generation ICP-OES method to tin in digests of three fresh tomato samples and seven canned tomato samples, including tomatoes packed in lacquered and unlacquered cans. The canned tomato results are exact for canned tomatoes. Individual sample concentrations are in the paper's application table and are not recopied here.
+
+The Health Canada Total Diet Study trace-element results for 1993 to 2018 include Tomatoes, canned as a named food. [[sources/health-canada-tds-trace-elements-1993-2018]] The 2016 New Zealand Total Diet Study includes canned tomatoes among the 132 food types, including in the tin chapter. [[sources/mpi2018-2016-new-zealand-total-diet-study]]
+
+The 2014 UK Total Diet Study measured metals in tomatoes, canned or bottled. [[sources/fera2015-uk-tds-metals]] The Irish 2012-2014 Total Diet Study included canned tomatoes and tomato canned or concentrate among its foods. [[sources/fsai2016-total-diet-study-ireland-2012-2014]] The 25th Australian Total Diet Study reported inorganic arsenic, total arsenic, cadmium, lead, and mercury species in canned tomatoes. [[sources/fsanz2019-25th-australian-total-diet-study]] Terbeche and colleagues measured metals in canned tomato samples from Algeria. [[sources/terbeche2022-algeria-canned-tomato-fish-metals]]
 
 
 
@@ -362,11 +366,18 @@ Works cited on this page, in citation-number order. See [Sources](#sources) for 
 
 Browse [Canned tomatoes Sources](../sources/index?topic=ingredients%2Fcanned-tomatoes) for sources cited on this page and additional discovery candidates. The searchable index distinguishes verified citation use from discovery relationships whose relevance has not been established.
 
+
 <p class="hmi-table-note">Sources catalogued for this page. The last column says how each source is used here.</p>
 
 | # | Citation | Year | Type | Used on this page for |
 | --- | --- | ---: | --- | --- |
-| 1 | [[sources/welna2014-tin-fresh-canned-tomato|Welna and Szymczycha-Madeja 2014]]. *Evaluation of Optimal Conditions for Determination of Low Tin Content in Fresh and Canned Tomato Samples Using Hydride Generation Inductively Coupled Plasma Optical Emission Spectrometry*, Food Analytical Methods | 2014 | Peer-reviewed | Tin in canned tomato samples (7 canned, including lacquered and unlacquered cans) |
+| 1 | [[sources/terbeche2022-algeria-canned-tomato-fish-metals\|Terbeche et al. 2022]]. *Heavy metals and aluminium intake from stored canned tomato, sardines and tuna in Algeria*, Journal of Applied and Natural Science 2022, 14(2): 631-639 | 2022 | Peer-reviewed | Product survey of metals in canned tomato samples from Algeria |
+| 2 | [[sources/fsanz2019-25th-australian-total-diet-study\|FSANZ 2019]]. *25th Australian Total Diet Study*, Food Standards Australia New Zealand | 2019 | Government report | Official ATDS canned tomato results for inorganic arsenic, total arsenic, cadmium, lead, and mercury species |
+| 3 | [[sources/health-canada-tds-trace-elements-1993-2018\|Health Canada 2018]]. *Total Diet Study trace element results, 1993 to 2018*, Health Canada Open Government Portal | 2018 | Government dataset | Official Canadian TDS Tomatoes, canned; exact canned-tomato item |
+| 4 | [[sources/mpi2018-2016-new-zealand-total-diet-study\|Pearson et al. 2018]]. *2016 New Zealand Total Diet Study*, Ministry for Primary Industries | 2018 | Government report | Official 2016 NZTDS canned tomatoes among 132 food types |
+| 5 | [[sources/fsai2016-total-diet-study-ireland-2012-2014\|FSAI 2016]]. *Report on a Total Diet Study carried out by the Food Safety Authority of Ireland in the period 2012-2014*, Food Safety Authority of Ireland | 2016 | Government report | Official Irish TDS food list including canned tomatoes and tomato canned or concentrate |
+| 6 | [[sources/fera2015-uk-tds-metals\|Fera 2015]]. *Total diet study of metals and other elements in food*, UK Food Standards Agency / Fera | 2015 | Government report | Official 2014 UK TDS metals results for tomatoes, canned or bottled |
+| 7 | [[sources/welna2014-tin-fresh-canned-tomato|Welna and Szymczycha-Madeja 2014]]. *Evaluation of Optimal Conditions for Determination of Low Tin Content in Fresh and Canned Tomato Samples Using Hydride Generation Inductively Coupled Plasma Optical Emission Spectrometry*, Food Analytical Methods | 2014 | Peer-reviewed | Tin in canned tomato samples (7 canned, including lacquered and unlacquered cans) |
 <!-- END: hmi-source-legend -->
 
 <!-- BEGIN: hmi-page-history -->

@@ -13,8 +13,8 @@ audience:
   - consumer
   - app
 wiki_doi: null
-updated: '2026-10-22'
-sources: 3
+updated: '2026-11-11'
+sources: 4
 page_contract_version: 1.0.0
 question_record: data/evidence/engine/ingredient/meat-and-poultry-purees/question-record.json
 synthesis_record: data/evidence/engine/ingredient/meat-and-poultry-purees/synthesis.json
@@ -68,7 +68,7 @@ ingredient_chrome:
     monitoring results, studies, references by form and basis, limits, testing
     and controls.
   updated: '2026-10-22'
-  reference_count: 3
+  reference_count: 5
   snapshot:
     - label: Research sources referenced
       count: 0
@@ -184,6 +184,8 @@ The table holds every extracted meat And Poultry Purees result: one row for each
 <!-- END: hmi-fda-tds-occurrence -->
 
 Henriquez-Hernandez et al. (2023) [[sources/henriquez-hernandez2023-baby-purees-spain-elements]] report a multi-element panel, including tin, aluminum, nickel, thallium, and uranium, in Spanish baby purees. Meat-and-poultry puree results from that study should be read from the meat or mixed-meal rows, not from the fruit-puree rows in the same paper.
+
+Henriquez-Hernandez and colleagues reported elements in ready-to-eat baby purees from the Spanish market, including chicken and beef purees as exact meat and poultry puree items. [[sources/henriquez-hernandez2023-baby-purees-spain-elements]] Nyasordzi and colleagues reported safety results for commercial pureed baby food, including a beef-and-potato mixed puree, which is the closest matrix in that study, not a meat-only or poultry-only puree. [[sources/nyasordzi2025-ghana-pureed-baby-food-safety]]
 
 
 
@@ -350,7 +352,9 @@ Browse [Meat And Poultry Purees Sources](../sources/index?topic=ingredients%2Fme
 
 | # | Citation | Year | Type | Used on this page for |
 | --- | --- | ---: | --- | --- |
-| 1 | [[sources/henriquez-hernandez2023-baby-purees-spain-elements|Henriquez-Hernandez et al. 2023]]. *Concentration of Essential, Toxic, and Rare Earth Elements in Ready-to-Eat Baby Purees from the Spanish Market*, Nutrients | 2023 | Peer-reviewed | Multi-element panel including Al, Ni, Tl, U, and Sn in Spanish baby purees, using the meat or mixed-meal rows |
+| 1 | [[sources/nyasordzi2025-ghana-pureed-baby-food-safety\|Nyasordzi et al. 2025]]. *Safety of commercial pureed baby food, Ghana*, Scientific Reports | 2025 | Peer-reviewed | Beef-and-potato mixed puree; closest matrix, not a meat-only or poultry-only puree |
+| 2 | [[sources/henriquez-hernandez2023-baby-purees-spain-elements|Henriquez-Hernandez et al. 2023]]. *Concentration of Essential, Toxic, and Rare Earth Elements in Ready-to-Eat Baby Purees from the Spanish Market*, Nutrients | 2023 | Peer-reviewed | Multi-element panel including Al, Ni, Tl, U, and Sn in Spanish baby purees, using the meat or mixed-meal rows |
+| 3 | [[sources/henriquez-hernandez2023-baby-purees-spain-elements\|Henriquez-Hernandez et al. 2023]]. *Elements in baby purees from the Spanish market*, Nutrients | 2023 | Peer-reviewed | Ready-to-eat baby purees including chicken and beef purees; exact meat and poultry puree items |
 <!-- END: hmi-source-legend -->
 
 <!-- BEGIN: hmi-page-history -->

@@ -12,7 +12,7 @@ evidence_tier: A
 license: "CC BY 4.0"
 raw_path: /Users/kmfp/papers-for-claude/hmi-thin/batch-03/pdfs/meat-and-poultry__Barone2021__10.1007_s12011-020-02417-z.pdf
 metals: [Pb, Cd, Hg, Zn, Cu, Cr]
-ingredients: ["[[ingredients/meat-and-poultry]]", "[[ingredients/ham]]", "[[ingredients/pork-sausages]]", "[[ingredients/meat]]"]
+ingredients: ["[[ingredients/meat-and-poultry]]", "[[ingredients/ham]]", "[[ingredients/pork-sausages]]", "[[ingredients/meat]]", "[[ingredients/frankfurter]]"]
 products: ["[[products/processed-meats]]"]
 matrices: [baked ham, raw ham, mortadella, cured sausage, würstel, salami]
 jurisdictions: [IT]

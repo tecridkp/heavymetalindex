@@ -17,7 +17,7 @@ raw_sha256: a81547f2fa704a3cf67eccef13a5738ca3789acf6f74d10264f32cc147969187
 access_url: "https://doi.org/10.1038/s41598-025-06896-9"
 access_date: 2026-11-04
 metals: [Pb, Cd, tHg, Sn]
-ingredients: ["[[ingredients/tomato]]", "[[ingredients/olives]]", "[[ingredients/cucumbers]]"]
+ingredients: ["[[ingredients/tomato]]", "[[ingredients/olives]]", "[[ingredients/cucumbers]]", "[[ingredients/tomato-paste]]", "[[ingredients/dill-pickles]]"]
 products: ["[[products/canned-vegetables]]", "[[products/tomato-paste]]", "[[products/pickled-fermented-vegetables]]", "[[products/canned-tomatoes]]", "[[products/tomato-condiments]]"]
 matrices: [canned-tomato-paste, canned-olive, pickled-cucumber, canned-vegetable]
 jurisdictions: [IR]

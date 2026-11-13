@@ -8,7 +8,7 @@ audience:
   - regulator
   - educator
   - app
-sources: 5
+sources: 6
 updated: '2026-11-04'
 evidence_coverage: partial
 hmtc_standard: []
@@ -315,15 +315,16 @@ Works cited in this page's text, in first-appearance order.
 <!-- BEGIN: hmi-source-legend -->
 ## Sources
 
-<p class="hmi-table-note">Sources catalogued for this page. The last column says how each source is used here.</p>
+<p class="hmi-table-note">Source records associated with this topic. Inclusion does not establish that every finding applies to this product or ingredient. References above identify works cited in the text.</p>
 
 | # | Citation | Year | Type | Used on this page for |
 | --- | --- | ---: | --- | --- |
-| 1 | [[sources/chira2026-milk-coagulation-metal-partitioning\|Chira and Amariei 2026]]. *Study on the Effect of Heavy Metal Contamination of Milk on the Coagulation Process*, Foods | 2026 | Journal article | Controlled spiking experiment: lead and cadmium retention in casein-rich curd across five milk species |
-| 2 | [[sources/horvath2025-hungary-protein-powders-metals\|Horvath et al. 2025]]. *Analysis of heavy metal content in protein powders available on the Hungarian market*, Journal of Nutritional Science | 2025 | Journal article | ICP-MS of 22 protein powders including 1 micellar casein product; toxic metals below detection |
-| 3 | [[sources/philips2025-india-whey-protein-cpp2\|Philips et al. 2025]]. *The Citizens Protein Project 2*, Medicine | 2025 | Journal article | Heavy metal detection rates in 34 whey protein products from India; mercury absent in all |
-| 4 | [[sources/bandara2020-protein-powder-heavy-metals\|Bandara et al. 2020]]. *A human health risk assessment of heavy metal ingestion among consumers of protein powder supplements*, Toxicology Reports | 2020 | Journal article | Risk assessment and occurrence overview for protein powder category; whey type showed lowest hazard index |
-| 5 | [[sources/ibrahim2025-metals-flavored-dairy-egypt\|Ibrahim et al. 2025]]. *Dietary Exposure and Health Risk Assessment of Selected Toxic and Essential Metals in Various Flavored Dairy Products*, Biological Trace Element Research | 2025 | Journal article | Pb, Cd, Hg, Al in 180 flavored dairy products from Egypt; Cd and Hg below LOD across all samples |
+| 1 | [[sources/chira2026-milk-coagulation-metal-partitioning\|Chira et al. 2026]]. *Study on the Effect of Heavy Metal Contamination of Milk on the Coagulation Process*, Foods 15(9):1498 | 2026 | Peer-reviewed | Controlled spiking experiment: lead and cadmium retention in casein-rich curd across five milk species |
+| 2 | [[sources/horvath2025-hungary-protein-powders-metals\|Horváth et al. 2025]]. *Analysis of heavy metal content in protein powders available on the Hungarian market: a reassuring snapshot, but not a reassuring quality guarantee*, Journal of Nutritional Science 14: e49, 1-7 | 2025 | Peer-reviewed | ICP-MS of 22 protein powders including 1 micellar casein product; toxic metals below detection |
+| 3 | [[sources/horvath2025-protein-powders-hungary\|Horvath et al. 2025]]. *Analysis of heavy metal content in protein powders available on the Hungarian market*, Journal of Nutritional Science | 2025 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 4 | [[sources/philips2025-india-whey-protein-cpp2\|Philips et al. 2025]]. *The Citizens Protein Project 2: The first publicly crowd-funded observational study on exhaustive analysis of popular whey protein supplements in India reveal poor quality and deceptive marketing claims of medical pharmaceutical- compared to nutraceutical- industry powders*, Medicine 104:46(e45970) | 2025 | Peer-reviewed | Heavy metal detection rates in 34 whey protein products from India; mercury absent in all |
+| 5 | [[sources/ring2021-ireland-protein-powders-metals\|Ring et al. 2021]]. *Development, Validation and Application of an ICP-SFMS Method for the Determination of Metals in Protein Powder Samples, Sourced in Ireland, with Risk Assessment for Irish Consumers*, Molecules 2021, 26, 4347 | 2021 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 6 | [[sources/editor2019-manganese-levels-infant-formula\|Editor 2019]]. *Manganese Levels in Infant Formula and Young Child Nutritional Beverages in the United States and France*, Unknown | 2019 | Journal article | Contribution to this topic remains under review; see the source record for its reported scope. |
 <!-- END: hmi-source-legend -->
 
 <!-- BEGIN: hmi-page-history -->

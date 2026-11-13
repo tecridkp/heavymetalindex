@@ -99,7 +99,7 @@ higher_risk_variants: []
 used_in_products: []
 audience: ["regulator","educator","consumer","app"]
 updated: "2026-09-10"
-sources: 1
+sources: 3
 last_full_resynthesis: null
 hero_image: /static/heroes/turkey-raw-cooked-slices.webp
 hero_image_alt: "Separate dishes of raw turkey breast portions and thin cooked turkey slices illustrating turkey luncheon meat ingredient context."
@@ -139,7 +139,7 @@ Works cited in this page's text, in first-appearance order. See [Sources](#sourc
 <!-- BEGIN: hmi-source-legend -->
 ## Sources
 
-<p class="hmi-table-note">Sources catalogued for this page. The last column says how each source is used here.</p>
+<p class="hmi-table-note">Source records associated with this topic. Inclusion does not establish that every finding applies to this product or ingredient. References above identify works cited in the text.</p>
 
 | # | Citation | Year | Type | Used on this page for |
 | --- | --- | ---: | --- | --- |

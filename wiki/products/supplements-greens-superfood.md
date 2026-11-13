@@ -126,17 +126,18 @@ Inorganic arsenic product concentrations in spirulina and chlorella supplements 
 2. Vankawala J, Altweiss E, Glaeser AM. Over-the-Counter Supplement Overuse: A Rare Potential Cause of Arsenic Poisoning and Bradycardia. *Cureus* 2025; doi:10.7759/cureus.98745
 3. Thitame SN, Aher AA, Mopagar V. The Detoxifying Effects of Spirulina in Promoting Liver Health and Heavy Metal Elimination: A Review. *Journal of Pharmacy and Bioallied Sciences* 2025; doi:10.4103/jpbs.jpbs_570_25
 
+<!-- BEGIN: hmi-source-legend -->
 ## Sources
 
-<!-- BEGIN: source-legend -->
+<p class="hmi-table-note">Source records associated with this topic. Inclusion does not establish that every finding applies to this product or ingredient. References above identify works cited in the text.</p>
+
 | # | Citation | Year | Type | Used on this page for |
 | --- | --- | ---: | --- | --- |
-| 1 | [[sources/sochacka2025-spirulina-chlorella-supplements-poland\|Sochacka et al. 2025]]. *Spirulina and Chlorella Dietary Supplements: Are They a Source Solely of Valuable Nutrients?*, International Journal of Molecular Sciences | 2025 | Peer-reviewed | Direct product concentration measurements: lead, cadmium, aluminum, nickel, total chromium in spirulina and chlorella supplements on the Polish market, ICP-MS, dry weight |
-| 2 | [[sources/vankawala2025-arsenic-bradycardia-supplement\|Vankawala et al. 2025]]. *Over-the-Counter Supplement Overuse: A Rare Potential Cause of Arsenic Poisoning and Bradycardia*, Cureus | 2025 | Peer-reviewed | Clinical biomarker context: urine arsenic elevation in a supplement consumer; supplements not analytically tested |
-| 3 | [[sources/thitame2025-spirulina-detox-liver-review\|Thitame et al. 2025]]. *The Detoxifying Effects of Spirulina in Promoting Liver Health and Heavy Metal Elimination: A Review*, Journal of Pharmacy and Bioallied Sciences | 2025 | Peer-reviewed | Mechanistic context: biosorption basis for algae metal hyperaccumulation; no original food concentration data |
-<!-- END: source-legend -->
+| 1 | [[sources/sochacka2025-spirulina-chlorella-supplements-poland\|Sochacka et al. 2025]]. *Spirulina and Chlorella Dietary Supplements—Are They a Source Solely of Valuable Nutrients?*, International Journal of Molecular Sciences | 2025 | Peer-reviewed | Direct product concentration measurements: lead, cadmium, aluminum, nickel, total chromium in spirulina and chlorella supplements on the Polish market, ICP-MS, dry weight |
+| 2 | [[sources/thitame2025-spirulina-detox-liver-review\|Thitame et al. 2025]]. *The Detoxifying Effects of Spirulina in Promoting Liver Health and Heavy Metal Elimination - A Review*, Journal of Pharmacy and Bioallied Sciences | 2025 | Peer-reviewed | Mechanistic context: biosorption basis for algae metal hyperaccumulation; no original food concentration data |
+| 3 | [[sources/vankawala2025-arsenic-bradycardia-supplement\|Vankawala et al. 2025]]. *Over-the-Counter Supplement Overuse: A Rare Potential Cause of Arsenic Poisoning and Bradycardia*, Cureus | 2025 | Peer-reviewed | Clinical biomarker context: urine arsenic elevation in a supplement consumer; supplements not analytically tested |
+<!-- END: hmi-source-legend -->
 
-<!-- BEGIN: hmi-page-history -->
 ## Update history
 
 The five most recent substantive edits to this page, classified major (evidence or structure moved), correction (a published value or statement was wrong and has been fixed), or minor (narrative rewritten without changing the underlying evidence). Each description is derived from what the edit did to this page; the linked commit is the authoritative record, routine regeneration passes are excluded, and the full version history lives in [git](https://github.com/paleofoundation/heavymetalindex). When DOI minting comes online (see [[../docs/schemas/index.md|schema docs]]), each entry below will also link to a version-pinned DataCite DOI.

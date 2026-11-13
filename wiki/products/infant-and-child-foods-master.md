@@ -68,7 +68,7 @@ No row-specific public recall or enforcement synthesis has been promoted for Inf
 <!-- BEGIN: hmi-source-legend -->
 ## Sources
 
-_Auto-generated from source-page frontmatter, with the "Used on this page for" column populated by per-page synthesis._
+<p class="hmi-table-note">Source records associated with this topic. Inclusion does not establish that every finding applies to this product or ingredient. References above identify works cited in the text.</p>
 
 | # | Citation | Year | Type | Used on this page for |
 | --- | --- | ---: | --- | --- |
@@ -97,7 +97,6 @@ _Auto-generated from source-page frontmatter, with the "Used on this page for" c
 | 23 | [[sources/redgrove2019-prescription-infant-formulas-aluminium\|Redgrove et al. 2019]]. *Prescription Infant Formulas Are Contaminated with Aluminium*, International Journal of Environmental Research and Public Health 16(5):899 | 2019 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
 | 24 | [[sources/llorente-mirandes2016-ias-food-analytical-review\|Llorente-Mirandes et al. 2016]]. *Inorganic Arsenic Determination in Food: A Review of Analytical Proposals and Quality Assessment Over the Last Six Years*, Applied Spectroscopy | 2016 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
 | 25 | [[sources/efsa-lead-contam-2010\|EFSA 2010]]. *Scientific Opinion on Lead in Food*, EFSA Journal 2010;8(4):1570 | 2010 | Government report | Contribution to this topic remains under review; see the source record for its reported scope. |
-
 <!-- END: hmi-source-legend -->
 
 <!-- BEGIN: hmi-page-history -->

@@ -6,7 +6,7 @@ name: Cesium
 species: [Cs-133, Cs-134, Cs-137, Cs-plus]
 audience: [regulator, educator, researcher]
 microbiome_relevance: unknown
-sources: 4
+sources: 5
 wiki_doi: null
 updated: 2026-11-06
 status: developing

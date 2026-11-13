@@ -110,6 +110,7 @@ contamination_profile:
     basis: null
     notes: null
 literature_scope: thin
+sources: 5
 updated: 2026-10-15
 evidence_scope: navigation-only
 ---
@@ -132,3 +133,16 @@ This is a provisional evidence destination. A dedicated synthesis and concentrat
 
 <!-- BEGIN: source-legend -->
 <!-- END: source-legend -->
+
+<!-- BEGIN: hmi-source-legend -->
+## Sources
+
+<p class="hmi-table-note">Source records associated with this topic. Inclusion does not establish that every finding applies to this product or ingredient. References above identify works cited in the text.</p>
+
+| # | Citation | Year | Type | Used on this page for |
+| --- | --- | ---: | --- | --- |
+| 1 | [[sources/altikulac2025-kastamonu-vegetables-toxic-elements\|Altıkulaç et al. 2025]]. *Evaluation of Health Risks Associated with Potential Toxic Elements in Selected Vegetables Consumed in the Western Black Sea Region of Turkey*, ACS Omega 2025, 10, 8843-8858 | 2025 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 2 | [[sources/grandez2022-chachapoyas-market-vegetables-metals\|Grández et al. 2022]]. *Evaluation of Heavy Metals in Vegetables from Two Origins Marketed in Northern Peru*, Nature Environment and Pollution Technology 21(5 Suppl):2269-2274 | 2022 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 3 | [[sources/adeniyi2021-jos-market-vegetables-metals\|Adeniyi et al. 2021]]. *Assessment of Heavy Metals Concentration and Health Risks of Selected Vegetables Sold In Jos Metropolis*, Archives of Medical Case Reports and Case Study 4(5) | 2021 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 4 | [[sources/banyen2013-bangkok-vegetables-dpasv-metals\|Banyen 2013]]. *Anodic Stripping Voltammetry for Simultaneous Determination of Heavy Metals in Vegetables*, KMITL Science Journal (Ladkrabang) 22(1), January-June 2556 B.E., pp. 84-99 | 2013 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+<!-- END: hmi-source-legend -->

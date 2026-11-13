@@ -17,7 +17,7 @@ audience:
   - app
 wiki_doi: null
 updated: '2026-10-22'
-sources: 4
+sources: 5
 page_contract_version: 1.0.0
 question_record: data/evidence/engine/ingredient/apple-cider-vinegar/question-record.json
 synthesis_record: data/evidence/engine/ingredient/apple-cider-vinegar/synthesis.json
@@ -71,7 +71,7 @@ ingredient_chrome:
     monitoring results, studies, references by form and basis, limits, testing
     and controls.
   updated: '2026-10-22'
-  reference_count: 4
+  reference_count: 6
   snapshot:
     - label: Research sources referenced
       count: 2
@@ -186,6 +186,8 @@ The table holds every extracted apple Cider Vinegar result: one row for each sta
 <!-- END: hmi-fda-tds-occurrence -->
 
 Akpinar-Bayizit et al. (2010) [[sources/akpinar-bayizit2010-vinegar-major-minor-elements]] report tin, among other elements, in five apple cider vinegar samples in Table 2. Those rows are exact for apple cider vinegar.
+
+Karavoltsos and colleagues measured trace metals in Greek fruit vinegars labelled Apple (samples F1 to F3). That matrix is apple vinegar, not a product labelled apple cider vinegar. [[sources/karavoltsos2020-copper-trace-metals-vinegars-greece]] The 2022-23 CFIA targeted survey sampled apple cider or cider vinegar among other vinegar types and reported results for vinegar as a group, not as an apple-cider-vinegar-only mean. [[sources/cfia2025-toxic-metals-selected-foods-2022-23]]
 
 
 
@@ -359,12 +361,12 @@ Works cited on this page, in citation-number order. See [Sources](#sources) for 
 ## Sources
 
 Browse [Apple Cider Vinegar Sources](../sources/index?topic=ingredients%2Fapple-cider-vinegar) for sources cited on this page and additional discovery candidates. The searchable index distinguishes verified citation use from discovery relationships whose relevance has not been established.
-
 <p class="hmi-table-note">Sources catalogued for this page. The last column says how each source is used here.</p>
-
 | # | Citation | Year | Type | Used on this page for |
 | --- | --- | ---: | --- | --- |
-| 1 | [[sources/akpinar-bayizit2010-vinegar-major-minor-elements|Akpinar-Bayizit et al. 2010]]. *Inductively Coupled Plasma Optical-Emission Spectroscopy Determination of Major and Minor Elements in Vinegar*, Notulae Botanicae Horti Agrobotanici Cluj-Napoca | 2010 | Peer-reviewed | Tin in apple cider vinegar (n=5) from Table 2 |
+| 1 | [[sources/cfia2025-toxic-metals-selected-foods-2022-23\|CFIA 2025]]. *Toxic metals in selected foods, 2022-23 targeted survey*, Canadian Food Inspection Agency | 2025 | Government report | Official CFIA vinegar group results that included apple cider or cider vinegar among sampled types; not an apple-cider-vinegar-only mean |
+| 2 | [[sources/karavoltsos2020-copper-trace-metals-vinegars-greece\|Karavoltsos et al. 2020]]. *Copper Complexing Capacity and Trace Metal Content in Common and Balsamic Vinegars: Impact of Organic Matter*, Molecules | 2020 | Peer-reviewed | Greek fruit vinegars labelled Apple (samples F1 to F3); apple vinegar matrix, not labelled apple cider vinegar |
+| 3 | [[sources/akpinar-bayizit2010-vinegar-major-minor-elements|Akpinar-Bayizit et al. 2010]]. *Inductively Coupled Plasma Optical-Emission Spectroscopy Determination of Major and Minor Elements in Vinegar*, Notulae Botanicae Horti Agrobotanici Cluj-Napoca | 2010 | Peer-reviewed | Tin in apple cider vinegar (n=5) from Table 2 |
 <!-- END: hmi-source-legend -->
 
 <!-- BEGIN: hmi-page-history -->

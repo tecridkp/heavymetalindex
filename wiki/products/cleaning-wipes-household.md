@@ -15,7 +15,7 @@ audience: [regulator, educator, brand-legal, brand-qa, retailer-compliance]
 products_status: scaffold
 splits_locked: false
 literature_scope: thin
-sources: 1
+sources: 2
 wiki_doi: null
 updated: 2026-05-17
 hero_image: /static/heroes/wipes-unmarked-pack.webp
@@ -106,11 +106,12 @@ HMT&C certification thresholds for this row are developed under the certificatio
 <!-- BEGIN: hmi-source-legend -->
 ## Sources
 
-<p class="hmi-table-note">Sources catalogued for this page. The last column says how each source is used here.</p>
+<p class="hmi-table-note">Source records associated with this topic. Inclusion does not establish that every finding applies to this product or ingredient. References above identify works cited in the text.</p>
 
 | # | Citation | Year | Type | Used on this page for |
 | --- | --- | ---: | --- | --- |
 | 1 | [[sources/nydec2020-cleansing-product-disclosure-bmp\|New York State Department 2020]]. *Cleansing Product Information Disclosure Program — Recommended Best Management Practices*, New York State Department of Environmental Conservation (NY DEC) — undated post-court-ruling Recommended Best Management Practices (BMP) document supporting the statutory household-cleansing-product disclosure requirement at 6 NYCRR Part 659.6 (authorised by Environmental Conservation Law (ECL) Article 35). The predecessor Program Policy on Household Cleansing Product Information Disclosure was declared null and void by the NYS Supreme Court (Household & Commercial Products Association v. Seggos, ruling issued August 2020); DEC maintains the present BMP document as recommended practice while moving forward to implement the underlying statute and regulation. Document text references EPA's pre-MCL drinking-water values for 1,4-dioxane (350 ppt) and PFOA/PFOS (70 ppt combined), consistent with pre-July-2020 publication of the BMP framework prior to NY DOH's August 2020 adoption of stricter state MCLs for those chemicals. | 2020 | Government guidance | US-NY Pb, Cd, tAs, tHg, Cr-VI, Ni occurrence in Not applicable: post-2020 court-ruling Recommended Best Management Practices (BMP) guidance document. The 22-page document (sections A. Form of... |
+| 2 | [[sources/vanneste2013-methylisothiazolinone-wet-wipes\|Vanneste et al. 2013]]. *Allergic contact dermatitis caused by methylisothiazolinone from different sources, including household wet wipes*, Contact Dermatitis | 2013 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
 <!-- END: hmi-source-legend -->
 
 <!-- BEGIN: hmi-page-history -->

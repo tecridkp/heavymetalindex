@@ -85,17 +85,18 @@ The four sources below cover dried chili peppers from China (1 study), spice pow
 
 [[sources/masri2025-toxicant-foods-california|4]]. Nutrients, USA (2025): Cross-sectional dietary survey of 186 Southern California residents covering 20 spice categories and other toxicant-associated foods under Proposition 65. No metal concentrations measured. Contributes intake denominators and ethnic variability in chili powder, cayenne, and paprika consumption that are relevant for exposure estimation when multiplied against the spice concentration data above.
 
+<!-- BEGIN: hmi-source-legend -->
 ## Sources
 
-<p class="hmi-table-note">Sources catalogued for this page. The last column says how each source is used here.</p>
+<p class="hmi-table-note">Source records associated with this topic. Inclusion does not establish that every finding applies to this product or ingredient. References above identify works cited in the text.</p>
 
 | # | Citation | Year | Type | Used on this page for |
 | --- | --- | ---: | --- | --- |
-| 1 | [[sources/zhou2024-guizhou-dried-chili-metals\|Zhou and Liu 2024]]. *Pollution of four heavy metal elements in dried chili peppers in Guizhou Province and its health risk assessment*, Scientific Reports | 2024 | Peer-reviewed | CN Pb, Cd, tAs, Cr occurrence in 130 dried chili pepper samples from nine Guizhou Province regions; dry weight basis; regional means and exceedance rates vs GB 2762-2022 (n=130) |
-| 2 | [[sources/ghuniem2025-egyptian-spices-metals\|Ghuniem et al. 2025]]. *Health risk assessment of Sudan dyes, toxic elements, and pesticide residues in Egyptian spices*, Scientific Reports | 2025 | Peer-reviewed | EG As, Cd, Co, Cr, Cu, Fe, Hg, Mn, Ni, Pb, Sb, Zn occurrence in hot chili, paprika, curry, and cumin from five Egyptian governorates; dry weight basis; hazard index below 1 for hot chili (n=80) |
-| 3 | [[sources/duranteyanez2026-colombia-sweet-pepper-mining-soils\|Durante-Yanez et al. 2026]]. *Metal uptake in sweet peppers cultivated in soils contaminated by artisanal gold mining: implications for food safety*, Environmental Geochemistry and Health | 2026 | Peer-reviewed | CO Hg, Pb, As plant uptake context in sweet pepper (Capsicum annuum) fruit grown in gold-mining-impacted soils; controlled greenhouse experiment, not commercial food survey (n=12 harvests from 2 soil levels) |
-| 4 | [[sources/masri2025-toxicant-foods-california\|Masri et al. 2025]]. *Assessing Dietary Consumption of Toxicant-Laden Foods and Beverages by Age and Ethnicity in California: Implications for Proposition 65*, Nutrients | 2025 | Peer-reviewed | US chili powder, cayenne, paprika dietary intake by age and ethnicity; no metal concentration data; Prop 65 exposure context (n=186) |
-<!-- END: source-legend -->
+| 1 | [[sources/duranteyanez2026-colombia-sweet-pepper-mining-soils\|Durante-Yánez et al. 2026]]. *Metal uptake in sweet peppers cultivated in soils contaminated by artisanal gold mining: implications for food safety*, Environmental Geochemistry and Health (2026) 48:223 | 2026 | Peer-reviewed | CO Hg, Pb, As plant uptake context in sweet pepper (Capsicum annuum) fruit grown in gold-mining-impacted soils; controlled greenhouse experiment, not commercial food survey (n=12 harvests from 2 soil levels) |
+| 2 | [[sources/ghuniem2025-egyptian-spices-metals\|Ghuniem et al. 2025]]. *Health risk assessment of Sudan dyes, toxic elements, and pesticide residues in Egyptian spices*, Scientific Reports 2025, 15:44332 | 2025 | Peer-reviewed | EG As, Cd, Co, Cr, Cu, Fe, Hg, Mn, Ni, Pb, Sb, Zn occurrence in hot chili, paprika, curry, and cumin from five Egyptian governorates; dry weight basis; hazard index below 1 for hot chili (n=80) |
+| 3 | [[sources/masri2025-toxicant-foods-california\|Masri et al. 2025]]. *Assessing Dietary Consumption of Toxicant-Laden Foods and Beverages by Age and Ethnicity in California: Implications for Proposition 65*, Nutrients | 2025 | Peer-reviewed | US chili powder, cayenne, paprika dietary intake by age and ethnicity; no metal concentration data; Prop 65 exposure context (n=186) |
+| 4 | [[sources/zhou2024-guizhou-dried-chili-metals\|Zhou et al. 2024]]. *Pollution of four heavy metal elements in dried chili peppers in Guizhou Province and its health risk assessment*, Scientific Reports 2024, 14: 17759 | 2024 | Peer-reviewed | CN Pb, Cd, tAs, Cr occurrence in 130 dried chili pepper samples from nine Guizhou Province regions; dry weight basis; regional means and exceedance rates vs GB 2762-2022 (n=130) |
+<!-- END: hmi-source-legend -->
 
 ## Broad Product Context: Author-Scope Index
 

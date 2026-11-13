@@ -128,7 +128,7 @@ hmtc_standard_source: category-default:24
 hmtc_panel: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
 evidence_coverage_missing: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
 updated: 2026-05-13
-sources: 2
+sources: 8
 hero_image: /static/heroes/dairy-butter-protein-powder-milk.webp
 quick_read:
   summary: "Skim milk nondetections describe tested samples at their reporting limits, and fat removal does not eliminate metals from milk."
@@ -284,12 +284,18 @@ Works cited in this page's text, in first-appearance order. See [Sources](#sourc
 <!-- BEGIN: hmi-source-legend -->
 ## Sources
 
-<p class="hmi-table-note">Sources catalogued for this page. The last column says how each source is used here.</p>
+<p class="hmi-table-note">Source records associated with this topic. Inclusion does not establish that every finding applies to this product or ingredient. References above identify works cited in the text.</p>
 
 | # | Citation | Year | Type | Used on this page for |
 | --- | --- | ---: | --- | --- |
-| 1 | [[sources/arellano2023-dairy-products-arsenic-argentina\|Arellano et al. 2023]]. *Arsenic risk assessment through dairy products ingestion*, Arsenic in the Environment: Bridging Science to Practice for Sustainable Development | 2023 | Conference proceedings | AR tAs occurrence in Raw bovine, caprine, and ovine milk from 37 farms in Cordoba and Buenos Aires provinces, plus market commercial... (n=157) |
-| 2 | [[sources/fda2022-tds-elements-fy2018-fy2020\|FDA 2022]]. *FY2018-FY2020 TDS Elements Analytical Results*, FDA Total Diet Study | 2022 | Government dataset | FDA TDS FY2018–FY2020 Cd, Cr, Ni, Pb, U, tAs, tHg occurrence distributions for Milk, skim, fluid (n=27); all analytes reported as zero (BDL) |
+| 1 | [[sources/hassan2025-milk-products-metal-transfer\|Hassan et al. 2025]]. *Heavy Metals Transfer from Milk into Milk Products*, Turkish Journal of Agriculture - Food Science and Technology, 13(4): 900-906, 2025 | 2025 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 2 | [[sources/arellano2023-dairy-products-arsenic-argentina\|Arellano et al. 2023]]. *Arsenic risk assessment through dairy products ingestion*, Arsenic in the Environment: Bridging Science to Practice for Sustainable Development | 2023 | Conference proceedings | AR tAs occurrence in Raw bovine, caprine, and ovine milk from 37 farms in Cordoba and Buenos Aires provinces, plus market commercial... (n=157) |
+| 3 | [[sources/fda2022-tds-elements-fy2018-fy2020\|FDA 2022]]. *FY2018-FY2020 TDS Elements Analytical Results*, FDA Total Diet Study | 2022 | Government dataset | FDA TDS FY2018–FY2020 Cd, Cr, Ni, Pb, U, tAs, tHg occurrence distributions for Milk, skim, fluid (n=27); all analytes reported as zero (BDL) |
+| 4 | [[sources/amer2021-alexandria-raw-milk-dairy-processing-pb-cd-al\|AAEM et al. 2021]]. *Lead, cadmium, and aluminum in raw bovine milk: Residue level, estimated intake, and fate during artisanal dairy manufacture*, Journal of Advanced Veterinary and Animal Research 8(3):454-464 | 2021 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 5 | [[sources/cidiroglu2021-istanbul-heat-treated-milk-metals\|Cıdıroğlu et al. 2021]]. *Investigation of Heavy Metal Residues in Heat-Treated Drinking Milk Offered for Sale in the Market*, Kocatepe Veterinary Journal 14(2):231-237 | 2021 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 6 | [[sources/elbagermi2020-misurata-pasteurized-long-life-milk-metals\|Elbagermi et al. 2020]]. *Evaluation of essential and heavy metal levels in pasteurized and long-life cow milk*, International Journal of Advanced Chemistry 8(1): 6-14 | 2020 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 7 | [[sources/castro2010-brasilia-infant-formula-milk-pb-cd\|De et al. 2010]]. *Toxic Metals (Pb and Cd) and Their Respective Antagonists (Ca and Zn) in Infant Formulas and Milk Marketed in Brasilia, Brazil*, International Journal of Environmental Research and Public Health 2010, 7: 4062-4077 | 2010 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 8 | [[sources/roberge2009-tucson-beverages-broths-arsenic\|Roberge et al. 2009]]. *Presence of Arsenic in Commercial Beverages*, American Journal of Environmental Sciences 5 (6): 688-694, 2009 | 2009 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
 <!-- END: hmi-source-legend -->
 
 <!-- BEGIN: hmi-page-history -->

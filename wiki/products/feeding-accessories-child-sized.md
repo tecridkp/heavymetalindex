@@ -15,7 +15,7 @@ audience: [regulator, educator, brand-legal, brand-qa, retailer-compliance]
 products_status: locked
 splits_locked: true
 literature_scope: cited
-sources: 9
+sources: 8
 wiki_doi: null
 updated: 2026-11-05
 hero_image: /static/heroes/feeding-accessories-small-bowls-spoons.webp
@@ -175,19 +175,18 @@ Works cited in this page's text, in first-appearance order. See [Sources](#sourc
 <!-- BEGIN: hmi-source-legend -->
 ## Sources
 
-<p class="hmi-table-note">Sources catalogued for this page. The last column says how each source is used here.</p>
+<p class="hmi-table-note">Source records associated with this topic. Inclusion does not establish that every finding applies to this product or ingredient. References above identify works cited in the text.</p>
 
 | # | Citation | Year | Type | Used on this page for |
-| --- | --- | --- | ---: | --- |
-| 1 | [[sources/eti2023-bangladesh-plastic-fcm-metals\|Eti et al. 2023]]. *Assessment of heavy metals migrated from food contact plastic packaging: Bangladesh perspective*, Heliyon 9(2023) e19667. 25 plastic FCMs including baby food jars and baby water jars; migration of Pb, Cd, Hg, Cr, Sb into three food simulants at 70 degrees C for 2 h. | 2023 | Peer-reviewed | BD Pb, Cd, Hg, Cr, Sb occurrence in plastic FCMs; direct migration evidence for child-designated containers (baby food jar PC-5, baby water jar PC-3, baby food jar PET-5, baby packet PP-5). |
-| 2 | [[sources/garcia-gomez2026-blood-lead-mexico-children\|Garcia-Gomez et al. 2026]]. *Blood Lead Levels and Associated Sociodemographic and Occupational Factors in Children from Two Mexican Communities: A Comparative Study*, Toxics 14, 744. 874 children aged 0-15 years; graphite-furnace AAS; ISO-accredited QA; certified reference material. | 2026 | Peer-reviewed | MX Pb blood lead exposure-pathway evidence in children; household LGE ceramic food vessels as primary exposure source. |
-| 3 | [[sources/betanzos-robledo2026-blood-lead-mexico-women\|Betanzos-Robledo et al. 2026]]. *Environmental and Household Sources Associated with Elevated Blood Lead Levels Among Mexican Women of Childbearing Age*, Toxics 14, 695. 158 women, Mexico City community screening. | 2026 | Peer-reviewed | MX Pb blood lead exposure-pathway evidence; LGC use OR 9.43 for elevated BLL; 31% prevalence. |
-| 4 | [[sources/fellows2025-metal-cookware-lead-exposure\|Fellows et al. 2025]]. *Evaluating metal cookware as a source of lead exposure*, Journal of Exposure Science and Environmental Epidemiology 35:342-350. 44 metal cookware items; XRF + acetic acid leachate; FDA child IRL benchmarking. | 2025 | Peer-reviewed | US Pb cookware leaching context; child IRL exceedances from aluminum and brass pans; stainless steel safety comparison. |
-| 5 | [[sources/sultan2023-cookware-metal-leaching\|Sultan et al. 2023]]. *Assessing Leaching of Potentially Hazardous Elements from Cookware during Cooking*, Toxics 11, 640. 30 cookware samples; XRF bulk composition; AAS leachate analysis in acidic, alkaline, and neutral water. | 2023 | Peer-reviewed | PK Al, Pb, Cd, Cr, Ni, Sn cookware leaching context; pH-dependent migration data. |
-| 6 | [[sources/abdulrasheed2026-nigeria-cookware-metals\|Abdulrasheed et al. 2026]]. *Preliminary assessment of toxic metals in cookware from manufacturing sites in southwest Nigeria*, BMC Chemistry 20:23. 4 informally manufactured cookware samples; flame AAS. | 2026 | Peer-reviewed | NG Pb, Cd, Ni, Cr cookware bulk composition context; below-detection leachates in neutral water. |
-| 7 | [[sources/wang2026-antimony-food-contact\|Wang et al. 2026]]. *Antimony: a cryptic metabolism disruptor ubiquitous in food contact materials*, Journal of the Endocrine Society 10(4):bvag011. Systematic review; FCCmigex database; 102 database entries covering 78 plastic FCMs; NHANES biomonitoring. | 2026 | Peer-reviewed | INT Sb migration context for plastic FCMs including PET food containers; population biomonitoring. |
-| 8 | [[sources/kogut2026-dietary-aluminum-review\|Kogut et al. 2026]]. *Dietary Aluminium Exposure and Human Health*, Nutrients 18, 2719. Narrative review; EFSA exposure estimates and TWI; FCM migration context; preterm infant vulnerability. | 2026 | Peer-reviewed | EU/INT Al dietary exposure review; EFSA TWI 1 mg/kg bw/week; FCM migration context. |
-| 9 | [[sources/pagnotta2026-metal-packaging-review\|Pagnotta 2026]]. *Metal Packaging: From Monolithic Containers to Hybrid Architectures*, Materials 19, 1177. 71-page review; 110 references; aluminum alloys, tinplate, TFS, stainless steel. | 2026 | Peer-reviewed | INT Al, Cr, Sn metal packaging materials science review; tinplate coating weights; TFS chromium passivation. |
+| --- | --- | ---: | --- | --- |
+| 1 | [[sources/abdulrasheed2026-nigeria-cookware-metals\|Abdulrasheed et al. 2026]]. *Preliminary assessment of toxic metals in cookware, moulding materials and soils from manufacturing sites in southwest Nigeria, with evaluation of cookware leaching potential*, BMC Chemistry | 2026 | Peer-reviewed | NG Pb, Cd, Ni, Cr cookware bulk composition context; below-detection leachates in neutral water. |
+| 2 | [[sources/betanzos-robledo2026-blood-lead-mexico-women\|Betanzos-Robledo et al. 2026]]. *Environmental and Household Sources Associated with Elevated Blood Lead Levels Among Mexican Women of Childbearing Age: A Community-Based Screening Study*, Toxics | 2026 | Peer-reviewed | MX Pb blood lead exposure-pathway evidence; LGC use OR 9.43 for elevated BLL; 31% prevalence. |
+| 3 | [[sources/garcia-gomez2026-blood-lead-mexico-children\|Garcia-Gomez et al. 2026]]. *Blood Lead Levels and Associated Sociodemographic and Occupational Factors in Children from Two Mexican Communities: A Comparative Study*, Toxics | 2026 | Peer-reviewed | MX Pb blood lead exposure-pathway evidence in children; household LGE ceramic food vessels as primary exposure source. |
+| 4 | [[sources/kogut2026-dietary-aluminum-review\|Kogut et al. 2026]]. *Dietary Aluminium Exposure and Human Health: Sources, Bioavailability, Toxicokinetics, and Health Risk Assessment*, Nutrients | 2026 | Peer-reviewed | EU/INT Al dietary exposure review; EFSA TWI 1 mg/kg bw/week; FCM migration context. |
+| 5 | [[sources/wang2026-antimony-food-contact\|Wang et al. 2026]]. *Antimony: a cryptic metabolism disruptor ubiquitous in food contact materials*, Journal of the Endocrine Society 10(4):bvag011 | 2026 | Peer-reviewed | INT Sb migration context for plastic FCMs including PET food containers; population biomonitoring. |
+| 6 | [[sources/fellows2025-metal-cookware-lead-exposure\|Fellows et al. 2025]]. *Evaluating metal cookware as a source of lead exposure*, Journal of Exposure Science and Environmental Epidemiology | 2025 | Peer-reviewed | US Pb cookware leaching context; child IRL exceedances from aluminum and brass pans; stainless steel safety comparison. |
+| 7 | [[sources/eti2023-bangladesh-plastic-fcm-metals\|Eti et al. 2023]]. *Assessment of heavy metals migrated from food contact plastic packaging: Bangladesh perspective*, Heliyon | 2023 | Peer-reviewed | BD Pb, Cd, Hg, Cr, Sb occurrence in plastic FCMs; direct migration evidence for child-designated containers (baby food jar PC-5, baby water jar PC-3, baby food jar PET-5, baby packet PP-5). |
+| 8 | [[sources/sultan2023-cookware-metal-leaching\|Ali et al. 2023]]. *Assessing Leaching of Potentially Hazardous Elements from Cookware during Cooking: A Serious Public Health Concern*, Toxics | 2023 | Peer-reviewed | PK Al, Pb, Cd, Cr, Ni, Sn cookware leaching context; pH-dependent migration data. |
 <!-- END: hmi-source-legend -->
 
 <!-- BEGIN: hmi-page-history -->

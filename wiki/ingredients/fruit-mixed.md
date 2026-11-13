@@ -107,7 +107,7 @@ contamination_profile:
     basis: null
     notes: null
 literature_scope: thin-with-evidence
-sources: 4
+sources: 1
 wiki_doi: null
 evidence_coverage: partial
 hmtc_standard: []
@@ -256,14 +256,11 @@ Works cited in this page's text, in first-appearance order. This is not the full
 <!-- BEGIN: hmi-source-legend -->
 ## Sources
 
-<p class="hmi-table-note">Sources catalogued for this page. The last column says how each source is used here.</p>
+<p class="hmi-table-note">Source records associated with this topic. Inclusion does not establish that every finding applies to this product or ingredient. References above identify works cited in the text.</p>
 
 | # | Citation | Year | Type | Used on this page for |
 | --- | --- | ---: | --- | --- |
-| 1 | [[sources/ashfaq2026-citrus-heavy-metals-pakistan-irrigation\|Ashfaq et al. 2026]]. *Comparative assessment of heavy metal accumulation and associated ecological and health risks in citrus orchards under canal and domestic wastewater irrigation*, BMC Plant Biology | 2026 | Journal article | Citrus fruit metal concentrations, irrigation effects |
-| 2 | [[sources/hadi2025-dried-fruits-heavy-metals-iraq\|Hadi et al. 2025]]. *Health Impact of Heavy Metals in Samples of Dried Fruits in Iraq*, Int. J. Anal. Chem. | 2025 | Journal article | Dried fruit lead, cadmium, chromium concentrations |
-| 3 | [[sources/mode2026-calcium-carbide-ripening-climacteric-fruits\|Mode et al. 2026]]. *Effects of Chemical Ripening With Calcium Carbide on Nutritional Composition, Antioxidant Capacity and Heavy Metal Accumulation in Climacteric Fruits*, Int. J. Food Sci. | 2026 | Journal article | Calcium carbide contamination pathway, tropical fruit baseline metals |
-| 4 | [[sources/henriquez-hernandez2023-baby-purees-spain-elements\|Henriquez-Hernandez et al. 2023]]. *Concentration of Essential, Toxic, and Rare Earth Elements in Ready-to-Eat Baby Purees from the Spanish Market*, Nutrients | 2023 | Journal article | Routing source for mixed fruit in baby purees |
+| 1 | [[sources/ashfaq2026-citrus-heavy-metals-pakistan-irrigation\|Ashfaq et al. 2026]]. *Comparative assessment of heavy metal accumulation and associated ecological and health risks in citrus orchards under canal and domestic wastewater irrigation*, BMC Plant Biology 26:1581 | 2026 | Peer-reviewed | Citrus fruit metal concentrations, irrigation effects |
 <!-- END: hmi-source-legend -->
 
 <!-- BEGIN: hmi-page-history -->

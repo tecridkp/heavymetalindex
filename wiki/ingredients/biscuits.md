@@ -104,7 +104,7 @@ used_in_products: []
 audience: ["regulator","educator","consumer","app"]
 literature_scope: cited
 updated: "2026-10-15"
-sources: 3
+sources: 8
 last_full_resynthesis: null
 hero_image: /static/heroes/baked-foods-biscuits-crackers-muffin-brownie-crumbs.webp
 hero_image_alt: "Plain biscuits, butter crackers, a blueberry muffin, a chocolate brownie and a dish of breadcrumbs illustrating biscuits ingredient context."
@@ -180,13 +180,17 @@ Works cited in this page's text, in first-appearance order. See [Sources](#sourc
 <!-- BEGIN: hmi-source-legend -->
 ## Sources
 
-<p class="hmi-table-note">Sources catalogued for this page. The last column says how each source is used here.</p>
+<p class="hmi-table-note">Source records associated with this topic. Inclusion does not establish that every finding applies to this product or ingredient. References above identify works cited in the text.</p>
 
 | # | Citation | Year | Type | Used on this page for |
 | --- | --- | ---: | --- | --- |
-| 1 | [[sources/fda2022-tds-elements-fy2018-fy2020\|FDA 2022]]. *FY2018-FY2020 TDS Elements Analytical Results*, FDA Total Diet Study | 2022 | Government dataset | US-FDA Pb, Cd, tAs, iAs, tHg, Ni, Cr, U, Sb occurrence in 3276 prepared food, beverage and water composites across 307 TDS foods, FY2018-FY2020 US collections (n=3276) |
-| 2 | [[sources/elsheikh2020-toxic-trace-elements-children-foods-infant-formulae-saudi\|Elsheikh et al. 2020]]. *Evaluation of Some Toxic and Essential Trace Elements in Children Foods and Infant Formulae by Using ICP-OES*, Asian Journal of Chemistry 32(6):1273-1278 | 2020 | Peer-reviewed | SA Al, Pb, Cd, tAs, Mn, Ni, V, Si, Ba occurrence in Fifty-seven samples covering 19 different brands purchased in Turabah province, Saudi Arabia: 3 brands of infant formula (including... (n=57) |
-| 3 | [[sources/hernandez2019-cr-vi-cr-iii-milk-dairy-cereal-france\|Hernandez et al. 2019]]. *Cr(VI) and Cr(III) in milk, dairy and cereal products and dietary exposure assessment*, Food Additives & Contaminants Part B: Surveillance | 2019 | Peer-reviewed | FR/EU Cr-VI, Cr-III, Cr-total occurrence in Sixty-eight food samples representing the French population's national milk, dairy, and cereal product consumption: 38 dairy products (8... (n=68) |
+| 1 | [[sources/khan2026-quetta-biscuits-metals-icpms\|Khan et al. 2026]]. *Determination of Heavy Metals Contents in Different Brands of Biscuits Available in Quetta Using Inductively Coupled Plasma Mass Spectrometry (ICP-MS)*, Journal of Physics and Materials Science 3(1):9-13 | 2026 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 2 | [[sources/onwordi2024-nigeria-biscuits-metals\|Onwordi et al. 2024]]. *Chemometrics, health and environmental risk assessments of commonly consumed biscuits in Lagos and Ibadan metropolises, Southwestern Nigeria*, Heliyon 10 (2024) e34958 | 2024 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 3 | [[sources/fda2022-tds-elements-fy2018-fy2020\|FDA 2022]]. *FY2018-FY2020 TDS Elements Analytical Results*, FDA Total Diet Study | 2022 | Government dataset | US-FDA Pb, Cd, tAs, iAs, tHg, Ni, Cr, U, Sb occurrence in 3276 prepared food, beverage and water composites across 307 TDS foods, FY2018-FY2020 US collections (n=3276) |
+| 4 | [[sources/elsheikh2020-toxic-trace-elements-children-foods-infant-formulae-saudi\|Elsheikh et al. 2020]]. *Evaluation of Some Toxic and Essential Trace Elements in Children Foods and Infant Formulae by Using ICP-OES*, Asian Journal of Chemistry 32(6):1273-1278 | 2020 | Peer-reviewed | SA Al, Pb, Cd, tAs, Mn, Ni, V, Si, Ba occurrence in Fifty-seven samples covering 19 different brands purchased in Turabah province, Saudi Arabia: 3 brands of infant formula (including... (n=57) |
+| 5 | [[sources/altwaiq2019-jordan-selected-diets-metals\|Altwaiq et al. 2019]]. *The Determination of Some Heavy Metals in Different Selected Diets*, Eurasian Journal of Analytical Chemistry 2019, 14(4): 7-18 | 2019 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 6 | [[sources/hernandez2019-cr-vi-cr-iii-milk-dairy-cereal-france\|Hernandez et al. 2019]]. *Cr(VI) and Cr(III) in milk, dairy and cereal products and dietary exposure assessment*, Food Additives & Contaminants Part B: Surveillance | 2019 | Peer-reviewed | FR/EU Cr-VI, Cr-III, Cr-total occurrence in Sixty-eight food samples representing the French population's national milk, dairy, and cereal product consumption: 38 dairy products (8... (n=68) |
+| 7 | [[sources/salama2005-egypt-foodstuffs-cd-pb\|Salama et al. 2005]]. *Heavy metals (Cd, Pb) and trace elements (Cu, Zn) contents in some foodstuffs from the Egyptian market*, Emirates Journal of Agricultural Sciences 2005, 17(1): 34-42 | 2005 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
 <!-- END: hmi-source-legend -->
 
 <!-- BEGIN: hmi-fda-tds-occurrence -->

@@ -13,8 +13,8 @@ audience:
   - consumer
   - app
 wiki_doi: null
-updated: '2026-10-22'
-sources: 5
+updated: '2026-11-11'
+sources: 2
 page_contract_version: 1.0.0
 question_record: data/evidence/engine/ingredient/wine-vinegar/question-record.json
 synthesis_record: data/evidence/engine/ingredient/wine-vinegar/synthesis.json
@@ -181,6 +181,8 @@ The table holds every extracted wine Vinegar result: one row for each statistic 
 <!-- END: hmi-fda-tds-occurrence -->
 
 Akpinar-Bayizit et al. (2010) [[sources/akpinar-bayizit2010-vinegar-major-minor-elements]] report tin, among other elements, in 16 wine vinegar samples in Table 2. Those rows are exact for wine vinegar.
+
+The CFIA 2022 to 2023 toxic-metals survey reported arsenic, cadmium, lead, and mercury in a vinegar product-type composite that included wine vinegars together with other vinegar types. That result is a composite, not a wine-vinegar-only mean. [[sources/cfia2025-toxic-metals-selected-foods-2022-23]]
 
 
 
@@ -360,7 +362,8 @@ Browse [Wine Vinegar Sources](../sources/index?topic=ingredients%2Fwine-vinegar)
 
 | # | Citation | Year | Type | Used on this page for |
 | --- | --- | ---: | --- | --- |
-| 1 | [[sources/akpinar-bayizit2010-vinegar-major-minor-elements|Akpinar-Bayizit et al. 2010]]. *Inductively Coupled Plasma Optical-Emission Spectroscopy Determination of Major and Minor Elements in Vinegar*, Notulae Botanicae Horti Agrobotanici Cluj-Napoca | 2010 | Peer-reviewed | Tin in wine vinegar (n=16) from Table 2 |
+| 1 | [[sources/cfia2025-toxic-metals-selected-foods-2022-23\|CFIA 2025]]. *Toxic metals in selected foods, April 1, 2022 to March 31, 2023*, Canadian Food Inspection Agency | 2025 | Government report | Official CFIA vinegar product-type composite that includes wine vinegars with other vinegar types; not a wine-vinegar-only mean |
+| 2 | [[sources/akpinar-bayizit2010-vinegar-major-minor-elements|Akpinar-Bayizit et al. 2010]]. *Inductively Coupled Plasma Optical-Emission Spectroscopy Determination of Major and Minor Elements in Vinegar*, Notulae Botanicae Horti Agrobotanici Cluj-Napoca | 2010 | Peer-reviewed | Tin in wine vinegar (n=16) from Table 2 |
 <!-- END: hmi-source-legend -->
 
 <!-- BEGIN: hmi-page-history -->

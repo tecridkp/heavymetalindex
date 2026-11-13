@@ -16,7 +16,7 @@ raw_sha256: "0e96e4ffc69029e1ae4c2c6d0fd24e53e88a46f49171db6b39daa936c80904c5"
 metals: [Pb, Cd, tAs, tHg, Cr]
 products: [fruit-purees, non-root-vegetable-purees]
 context_only_products: []
-ingredients: [infant-cereal-ingredients]
+ingredients: [infant-cereal-ingredients, "[[ingredients/meat-and-poultry-purees]]"]
 matrices: [processed-baby-food, pureed-baby-food]
 jurisdictions: [GH]
 sample_n: 90

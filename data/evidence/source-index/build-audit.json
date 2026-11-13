@@ -1,9 +1,9 @@
 {
   "scope": "Public source catalogue; citation placement is separate from scientific appraisal",
-  "source_records": 3873,
+  "source_records": 3914,
   "pages": 862,
-  "verified_citation_edges": 7123,
-  "discovery_edges": 23515,
+  "verified_citation_edges": 7157,
+  "discovery_edges": 24500,
   "excluded": [
     {
       "source": "authors1981-arsenic-uptake-toxicity-detoxification-and",

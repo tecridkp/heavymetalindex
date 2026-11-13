@@ -15,7 +15,7 @@ audience: [regulator, educator, brand-legal, brand-qa, retailer-compliance]
 products_status: scaffold
 splits_locked: false
 literature_scope: thin
-sources: 0
+sources: 1
 wiki_doi: null
 updated: 2026-05-17
 hero_image: /static/heroes/solid-supplement-tablets-softgels-gummies.webp
@@ -104,6 +104,13 @@ HMT&C certification thresholds for this row are developed under the certificatio
 *Sources for this row will be listed here once they are catalogued.*
 
 <!-- BEGIN: hmi-source-legend -->
+## Sources
+
+<p class="hmi-table-note">Source records associated with this topic. Inclusion does not establish that every finding applies to this product or ingredient. References above identify works cited in the text.</p>
+
+| # | Citation | Year | Type | Used on this page for |
+| --- | --- | ---: | --- | --- |
+| 1 | [[sources/oltulu2023-turkey-food-supplements-metals\|Ç et al. 2023]]. *DETERMINATION OF TOXIC METALS IN SOME FOOD SUPPLEMENTS BY ICP-MS*, J. Fac. Pharm. Ankara / Ankara Ecz. Fak. Derg., 48(1): 86-96 | 2023 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
 <!-- END: hmi-source-legend -->
 
 <!-- BEGIN: hmi-page-history -->

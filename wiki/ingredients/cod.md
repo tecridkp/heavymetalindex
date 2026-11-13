@@ -161,7 +161,7 @@ higher_risk_variants: ["salted cod (baccala)", "stockfish", "dried cod"]
 used_in_products: []
 audience: ["regulator", "educator", "app"]
 updated: "2026-11-04"
-sources: 3
+sources: 5
 last_full_resynthesis: null
 hero_image: /static/heroes/cod-whitefish-fillets.webp
 hero_image_alt: "Thick pale whitefish fillet portions with subtle natural flaking illustrating cod ingredient context."
@@ -334,14 +334,15 @@ Works cited in this page's text, in first-appearance order. See [Sources](#sourc
 <!-- BEGIN: hmi-source-legend -->
 ## Sources
 
-<p class="hmi-table-note">Sources catalogued for this page. The last column says how each source is used here.</p>
+<p class="hmi-table-note">Source records associated with this topic. Inclusion does not establish that every finding applies to this product or ingredient. References above identify works cited in the text.</p>
 
 | # | Citation | Year | Type | Used on this page for |
 | --- | --- | ---: | --- | --- |
 | 1 | [[sources/nava2026-messina-cod-products-elements\|Nava et al. 2026]]. *Safety of Commercial Cod Products and Potential Impact on Consumers*, Foods 2026, 15, 1202 | 2026 | Peer-reviewed | Lead, cadmium, mercury, and total arsenic in fresh cod, stockfish, and salted cod (baccala); ten retail cod products from Messina, Italy (n=10 products, single sample each) |
 | 2 | [[sources/witczak2025-imported-fish-elements-poland\|Witczak et al. 2025]]. *An Assessment of the Public Health Risk Associated with Consumption of Imported Fish Based on the Intake of Essential and Harmful Elements*, Molecules 2025, 30, 3836 | 2025 | Peer-reviewed | Lead, cadmium, mercury, nickel, and zinc in Pacific cod (Gadus macrocephalus) frozen muscle; 130 samples from 13 retail batches, imported from China, purchased in Szczecin, Poland |
-| 3 | [[sources/fda2022-tds-elements-fy2018-fy2020\|FDA 2022]]. *FY2018-FY2020 TDS Elements Analytical Results*, FDA Total Diet Study | 2022 | Government dataset | US-FDA arsenic, cadmium, mercury, lead, chromium, nickel, and uranium in baked cod composites (FDA food 387: Cod, baked; n=27 composites, FY2018-FY2020) |
-| 4 | [[sources/makroum2026-marine-fish-damietta-cooking-effects\|Makroum et al. 2026]]. *Health hazard assessment and cooking effects on toxic metals in marine fish*, Scientific Reports | 2026 | Peer-reviewed | Parent-matrix evidence: As, Hg, Pb, Cd cooking effects in marine fish muscle (not measured in cod) |
+| 3 | [[sources/jensen2024-fish-bone-minerals-bioaccessibility\|Jensen et al. 2024]]. *Content and Bioaccessibility of Minerals and Proteins in Fish-Bone Containing Side-Streams from Seafood Industries*, Marine Drugs | 2024 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 4 | [[sources/fda2022-tds-elements-fy2018-fy2020\|FDA 2022]]. *FY2018-FY2020 TDS Elements Analytical Results*, FDA Total Diet Study | 2022 | Government dataset | US-FDA arsenic, cadmium, mercury, lead, chromium, nickel, and uranium in baked cod composites (FDA food 387: Cod, baked; n=27 composites, FY2018-FY2020) |
+| 5 | [[sources/thorn1978-british-food-selenium\|Thorn et al. 1978]]. *Trace nutrients. Selenium in British food*, British Journal of Nutrition 39: 391-396 | 1978 | Government report | Contribution to this topic remains under review; see the source record for its reported scope. |
 <!-- END: hmi-source-legend -->
 
 <!-- BEGIN: hmi-fda-tds-occurrence -->

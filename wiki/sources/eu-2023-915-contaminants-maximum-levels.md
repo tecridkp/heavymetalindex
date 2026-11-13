@@ -281,7 +281,7 @@ Selected Annex I heavy-metal maximum levels (mg/kg, wet weight unless otherwise 
 
 | Section | Matrix | tAs ML (mg/kg) |
 | --- | --- | --- |
-| 3.4.5 | Salt | 0,50 |
+| [3.4.9](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02023R0915-20260819) | Salt | 0,50 |
 
 ### Tin (inorganic) (Annex section 3.5)
 

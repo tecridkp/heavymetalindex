@@ -11,7 +11,7 @@ evidence_tier: A
 license: us-government-work
 raw_path: "raw/Digest/Analytical Results for Lead in Juice-Toxic Elements Food and Foodware Program (FY2005-FY2018).pdf"
 metals: [Pb]
-ingredients: ["[[ingredients/apple-juice]]", "[[ingredients/grapefruit-juice]]"]
+ingredients: ["[[ingredients/apple-juice]]", "[[ingredients/grapefruit-juice]]", "[[ingredients/coconut-water]]", "[[ingredients/fruit-juice-ready-drinks]]"]
 products: ["[[products/fruit-juice-not-canned]]", "[[products/fruit-juices-apple-containing]]", "[[products/fruit-juices-non-apple]]"]
 matrices: [juice, apple-juice, pomegranate-juice, mixed-juice]
 jurisdictions: [US]
