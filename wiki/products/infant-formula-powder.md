@@ -21,7 +21,7 @@ primary_metals_of_concern: [Al, Ni, Cd, Pb, tAs, iAs, tHg, MeHg, Cr-VI, Sn]
 vulnerable_population: infants-0-12mo
 audience: [regulator, educator, consumer, app]
 review_state: draft
-sources: 105
+sources: 106
 wiki_doi: null
 updated: 2026-05-08
 hero_image: /static/heroes/infant-formula-powder-unmarked-container.webp
@@ -298,6 +298,7 @@ Works cited in this page's text, in first-appearance order. This is not the full
 | 103 | [[sources/eu2015-consolidated-1881-2006-contaminants\|EU 2015]]. *Commission Regulation (EC) No 1881/2006, consolidated text of 21 May 2015*, EUR-Lex consolidated text, CELEX 02006R1881-20150521 | 2015 | Government report | Contribution to this topic remains under review; see the source record for its reported scope. |
 | 104 | [[sources/mhlw2007-milk-products-standards\|Japan Ministry of Health, 2007]]. *Ministerial Ordinance on Milk and Milk products Concerning Compositional Standards, etc.*, Ministerial Ordinance on Milk and Milk products Concerning Compositional Standards, etc. (English translation) | 2007 | Government report | Contribution to this topic remains under review; see the source record for its reported scope. |
 | 105 | [[sources/chuchu2013-aluminium-in-infant-formulas|Chuchu et al. 2013]]. *The aluminium content of infant formulas remains too high*, BMC Pediatrics | 2013 | Peer-reviewed | Aluminum in infant formulas |
+| 106 | [[sources/anses2016-eati-infant-tds-inorganic-compounds|ANSES 2016]]. *Etude de l'alimentation totale infantile (EATi) -- Partie 2: substances inorganiques*, ANSES | 2016 | Government report | FR iAs, tAs, Pb, Cd, tHg, Al, Ni, Cr, Sn and 10 additional inorganic elements in infant formula as consumed; Tableau C1 mean, percent detection, lower-bound and upper-bound means for three formula categories: stage 1 formulas (Preparations 1er age), stage 2 formulas (Preparations 2eme age), and growing-up milks (Laits de croissance); children under 3 years of age; official French regulator occurrence data |
 <!-- END: hmi-source-legend -->
 
 <!-- BEGIN: hmi-page-history -->

@@ -34,7 +34,7 @@ lower_risk_variants: []
 higher_risk_variants: []
 used_in_products: ["[[products/fruit-juice-not-canned]]"]
 audience: [regulator, educator, consumer, app]
-sources: 37
+sources: 39
 wiki_doi: null
 evidence_coverage: partial
 hmtc_standard: [fruit-juice]
@@ -134,6 +134,12 @@ The March 2025 FSANZ survey of metals in apple juice and other apple products [[
 Stahl, Taschan, and Brunn (2011) [[sources/stahl2011-aluminium-content-selected-foods]] report aluminum in 59 fruit juices and fruit juice beverages as one category in a 1,431-sample selected-foods survey. That n=59 group is a closest-matrix juice-and-juice-drink grouping, not a juice-only split.
 
 
+The CFIA Children's Food Project 2009-2010 report [[sources/cfia2009-2010-childrens-food-project]] included 93 fruit juice samples purchased in the Ottawa-Gatineau area. Pesticide residue findings are reported at the fruit juice subcategory level (10 positive samples out of 93). Metal concentrations, however, are reported in Table 3-6 only at the broader "processed fruits and vegetables" product-type level (n=282 combined), which encompasses fruit juices, applesauce, canned vegetables, and other subcategories; fruit-juice-only metal rows are not broken out. The aggregate processed-fruits-and-vegetables data for metals (n=282, in ppm): aluminum was detected in 241 of 282 samples (range 0.100 to 71.930, mean 1.984); tin in 193 of 282 (range 0.020 to 131, mean 6.151); nickel in 227 of 282 (range 0.010 to 2.851, mean 0.129); total arsenic in 142 of 282 (range 0.005 to 0.130, mean 0.022); cadmium in 126 of 282 (range 0.002 to 0.130, mean 0.019); lead in 154 of 282 (range 0.002 to 0.185, mean 0.014); chromium in 184 of 282 (range 0.010 to 0.422, mean 0.041); and mercury in 2 of 282 (range 0.010 to 0.060). These values are cited here as a closest-matrix reference only; they represent the broader product-type aggregate, not fruit-juice-specific occurrence.
+
+
+The 2006 UK Total Diet Study [[sources/fsa2009-uk-tds-metals-2006]], published by the Food Standards Agency in 2009, reports metal concentrations in 20 prepared-as-consumed food groups collected from 24 UK towns. Fruit juice is a subset of the Beverages composite group, which also includes tea, coffee, soft drinks, and other beverages; the TDS design combines all beverages into a single national composite, so fruit-juice-specific metal values cannot be extracted from the report. This source is cited here as broad-context TDS evidence for the UK dietary metal burden, not as direct fruit juice occurrence data.
+
+
 <!-- BEGIN: hmi-page-references -->
 ## References
 
@@ -145,6 +151,8 @@ Works cited in this page's text, in first-appearance order. See [Sources](#sourc
 4. [[sources/fda2004-juice-haccp-lead|Juice HACCP Hazards and Controls Guidance, First Edition — Lead in Juice]]<span class="hmi-ref-meta">U.S. Food and Drug Administration · FDA Guidance for Industry · 2004 · [www.fda.gov](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/guidance-industry-juice-hazard-analysis-critical-control-point-hazards-and-controls-guidance-first)</span><span class="hmi-ref-tag">Guidance</span>
 5. [[sources/fda2022-tds-elements-fy2018-fy2020|FY2018-FY2020 TDS Elements Analytical Results]]<span class="hmi-ref-meta">U.S. Food and Drug Administration · FDA Total Diet Study · 2022 · [www.fda.gov](https://www.fda.gov/food/fda-total-diet-study-tds/fda-total-diet-study-tds-results)</span><span class="hmi-ref-tag">Dataset</span>
 6. [[sources/codex-cxs-193-1995|General Standard for Contaminants and Toxins in Food and Feed (CXS 193-1995)]]<span class="hmi-ref-meta">Codex Alimentarius Commission · Codex Alimentarius (Joint FAO/WHO Food Standards Programme) · 1995 · [www.fao.org](https://www.fao.org/fao-who-codexalimentarius/sh-proxy/en/?lnk=1&url=https://workspace.fao.org/sites/codex/Standards/CXS+193-1995/CXS_193e.pdf)</span><span class="hmi-ref-tag">Government</span>
+7. [[sources/cfia2009-2010-childrens-food-project|Children's Food Project 2009-2010 Report on Sampling]]<span class="hmi-ref-meta">Canadian Food Inspection Agency · Canadian Food Inspection Agency · 2011 · [open-science.canada.ca](https://open-science.canada.ca/handle/123456789/3734)</span><span class="hmi-ref-tag">Government</span>
+8. [[sources/fsa2009-uk-tds-metals-2006|Measurement of the concentrations of metals and other elements from the 2006 UK Total Diet Study]]<span class="hmi-ref-meta">Food Standards Agency · Food Standards Agency, Food Survey Information Sheet 01/09 · 2009 · [web.archive.org](https://web.archive.org/web/2010/http://www.food.gov.uk/multimedia/pdfs/fsis0109metals.pdf)</span><span class="hmi-ref-tag">Government</span>
 <!-- END: hmi-page-references -->
 
 <!-- BEGIN: hmi-source-legend -->
@@ -185,6 +193,8 @@ Works cited in this page's text, in first-appearance order. See [Sources](#sourc
 | 29 | [[sources/cfia2021-childrens-food-project|CFIA 2021]]. *Children's Food Project - Annual Report 2021*, Canadian Food Inspection Agency | 2021 | Government report | Aluminum and tin in CFIA 2021 Juice group (n=67), closest-matrix children's juice |
 | 30 | [[sources/cfia2017-childrens-food-project|CFIA 2017]]. *Children's Food Project - Annual report 2017*, Canadian Food Inspection Agency | 2017 | Government report | Aluminum and tin in CFIA 2017 juice samples (n=51), closest-matrix toddler and infant juice |
 | 31 | [[sources/cfia2015-childrens-food-project|CFIA 2015]]. *Children's Food Project - Annual report 2015*, Canadian Food Inspection Agency | 2015 | Government report | Lead in 11 infant juices; 10 not detected, one at 0.015 ppm |
+| 32 | [[sources/cfia2009-2010-childrens-food-project|CFIA 2011]]. *Children's Food Project 2009-2010 Report on Sampling*, Canadian Food Inspection Agency | 2011 | Government report | CA Al, Sn, Ni, tAs, Cd, Pb, Cr, Hg occurrence in processed fruits and vegetables aggregate (n=282); fruit juice subcategory (n=93) is within that aggregate but metals are not disaggregated to the fruit-juice row (closest-matrix reference) |
+| 33 | [[sources/fsa2009-uk-tds-metals-2006|FSA 2009]]. *Measurement of the concentrations of metals and other elements from the 2006 UK Total Diet Study*, Food Standards Agency, Food Survey Information Sheet 01/09 | 2009 | Government report | UK TDS Beverages composite group (broad context; fruit juice is a subset of the composite and cannot be isolated; broad-context TDS evidence only) |
 <!-- END: hmi-source-legend -->
 ## Why this commodity accumulates heavy metals
 

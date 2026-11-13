@@ -182,6 +182,9 @@ The table holds every extracted fruit Purees result: one row for each statistic 
 
 <!-- END: hmi-fda-tds-occurrence -->
 
+The CFIA Children's Food Project 2023 annual report [[sources/cfia2023-childrens-food-project]] tested 80 fruit and/or vegetable purees (infant and young children's products) purchased in Ottawa in February 2024. The report does not split this group into fruit vs. vegetable, so the same combined data is cited here and on the vegetable purees page; the figures are exact-in-composite for fruit purees, not a fruit-only split. Aluminum was detected in all 80 samples (30 to 7,620 µg/kg, mean 1,610 µg/kg). Nickel was detected in 60 of 80 samples (20 to 724 µg/kg, mean 107 µg/kg). Chromium was detected in 47 of 80 samples (20 to 500 µg/kg, mean 71 µg/kg). Cadmium was detected in 11 of 80 samples (5 to 80 µg/kg, mean 18 µg/kg), with the highest results in pumpkin and root vegetable purees. Total arsenic was detected in 16 of 80 samples (5 to 25 µg/kg, mean 9 µg/kg), with the highest results in raspberry-containing purees. Lead was detected in 7 of 80 samples (5 to 20 µg/kg, mean 11 µg/kg), with the highest results in sweet potato purees. Mercury was not detected in any sample. Tin was not detected in any sample.
+
+
 The CFIA Children's Food Project 2021 annual report [[sources/cfia2021-childrens-food-project]] tabulates tin in a combined "Fruit and vegetable puree" group (n=124). Tin was not detected in any of those 124 samples. The row is exact-in-composite for fruit purees, not a fruit-only split.
 
 
@@ -370,6 +373,7 @@ Browse [Fruit Purees Sources](../sources/index?topic=ingredients%2Ffruit-purees)
 | 1 | [[sources/meli2024-chemical-characterization-baby-food-italy|Meli et al. 2024]]. *Chemical characterization of baby food consumed in Italy*, PLOS ONE | 2024 | Peer-reviewed | Tin in Italian baby-food fruit purees |
 | 2 | [[sources/cfia2019-childrens-food-project|CFIA 2019]]. *Children's Food Project - Annual report 2019*, Canadian Food Inspection Agency | 2019 | Government report | Tin in combined fruit-and-vegetable infant puree (n=98), all not detected; exact-in-composite |
 | 3 | [[sources/cfia2021-childrens-food-project|CFIA 2021]]. *Children's Food Project - Annual Report 2021*, Canadian Food Inspection Agency | 2021 | Government report | Tin in combined fruit-and-vegetable puree (n=124), all not detected; exact-in-composite |
+| 4 | [[sources/cfia2023-childrens-food-project|CFIA 2023]]. *Children's Food Project - Annual report 2023*, Canadian Food Inspection Agency | 2023 | Government report | Multi-analyte occurrence in combined fruit-and-vegetable puree (n=80); aluminum, nickel, chromium, cadmium, total arsenic, and lead detected at varying prevalences; mercury and tin not detected; exact-in-composite |
 <!-- END: hmi-source-legend -->
 
 <!-- BEGIN: hmi-page-history -->

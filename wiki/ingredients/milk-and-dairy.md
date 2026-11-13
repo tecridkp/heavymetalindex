@@ -18,7 +18,7 @@ audience:
   - educator
   - consumer
   - app
-sources: 155
+sources: 156
 wiki_doi: null
 updated: '2026-10-22'
 page_contract_version: 1.0.0
@@ -74,12 +74,12 @@ ingredient_chrome:
     and Dairy: monitoring results, studies, references by form and basis,
     limits, testing and controls.
   updated: '2026-10-22'
-  reference_count: 155
+  reference_count: 156
   snapshot:
     - label: Research sources referenced
       count: 139
     - label: Official guidance and instruments
-      count: 16
+      count: 17
   key_evidence:
     - label: Exposure
       text: >-
@@ -449,6 +449,7 @@ Works cited on this page, in citation-number order. See [Sources](#sources) for 
 62. [[sources/fera2015-uk-tds-metals|Total Diet Study of metals and other elements in food]]<span class="hmi-ref-meta">Baxter M and Brereton N · Food and Environment Research Agency report for the UK Food Standards Agency, Fera report 15/06, project FS102081 · 2015 · [www.food.gov.uk](https://www.food.gov.uk/research/total-diet-study)</span><span class="hmi-ref-tag">Government</span>
 63. [[sources/cfs2012-hktds-inorganic-arsenic|The First Hong Kong Total Diet Study: Inorganic Arsenic]]<span class="hmi-ref-meta">Centre for Food Safety FEHD HKSAR · Centre for Food Safety, Food and Environmental Hygiene Department, Government of the Hong Kong Special Administrative Region · 2012 · [www.cfs.gov.hk](https://www.cfs.gov.hk/english/programme/programme_rdss/programme_rdss_tds_report.html)</span><span class="hmi-ref-tag">Government</span>
 64. [[sources/efsa2021-chronic-exposure-iAs|Chronic dietary exposure to inorganic arsenic]]<span class="hmi-ref-meta">EFSA, Arcella D, Cascio C, and Gómez Ruiz JA · EFSA Journal · 2021 · [doi.org/10.2903/j.efsa.2021.6380](https://doi.org/10.2903/j.efsa.2021.6380)</span><span class="hmi-ref-tag">Government</span>
+65. [[sources/fsa2009-uk-tds-metals-2006|2006 UK Total Diet Study: concentrations of 24 elements in food]]<span class="hmi-ref-meta">Food Standards Agency · 2006 UK Total Diet Study, 20 food groups from 24 towns · 2009 · [www.food.gov.uk](https://www.food.gov.uk/research/total-diet-study)</span><span class="hmi-ref-tag">Government</span>
 <!-- END: hmi-page-references -->
 
 <!-- BEGIN: hmi-source-legend -->

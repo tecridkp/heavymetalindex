@@ -24,7 +24,7 @@ primary_metals_of_concern: []
 typical_ingredients: []
 applicable_regulations: []
 literature_scope: cited
-sources: 8
+sources: 11
 updated: 2026-10-15
 step0_status: provisional
 step0_provisional_reason: "Zero corpus coverage of the Sn (tinplate migration) platform that defines this row. Planned whole_row_platform (Sn). Discovery target: tin migration in canned food."
@@ -48,6 +48,12 @@ Reported measurements from source notes are below. Sections that are still empty
 <!-- BEGIN: hmi-cited-measurements -->
 
 ## Reported measurements
+
+The 2009-2010 Canadian Children's Food Project (CFIA) [[sources/cfia2009-2010-childrens-food-project]] surveyed metals in foods consumed by Canadian children. Within the processed fruits and vegetables product type (n=282), tin was detected in 193 of 282 samples at concentrations ranging from 0.020 to 131 ppm (mean 6.151 ppm); the survey narrative notes that high tin concentrations were observed in canned products. The canned vegetables subcategory (n=79) includes peas, corn, asparagus, mixed vegetables, carrots, tomatoes, beans, squash, mushrooms, beets, potatoes, okra, and other vegetables. The aggregate processed-fruits-and-vegetables figures include non-canned items; this page cites the canned vegetables subcategory as the most direct matrix within the survey.
+
+The 2006 UK Total Diet Study [[sources/fsa2009-uk-tds-metals-2006]] measured metals in 20 food groups prepared as consumed. The Canned Vegetables food group had the highest tin concentration of all 20 food groups at 36.1 mg/kg (36,100 ppb). Aluminum in Canned Vegetables was 1.02 mg/kg (1,020 ppb) and nickel was 0.338 mg/kg (338 ppb). These are TDS composite values representing the food group as a whole, not individual product measurements.
+
+The Belgian Federal Agency for the Safety of the Food Chain (FASFC) Scientific Committee Advice 21-2020 [[sources/favv2020-scicom-advies-21-metals]] reviewed monitoring data on metals in food. Tin was analyzed in 377 food samples from 2011 and was detected mainly in canned fruit; a statistically significant increasing trend in tin concentrations was observed in the 2016 to 2018 monitoring period. The advice recommends additional analyses of tin in canned vegetables, particularly tomatoes, to characterize the canned-vegetable tin burden more precisely.
 
 Ye et al. (2026) [[sources/ye2026-tin-foods-dietary-exposure-zhejiang]] report tin in a Zhejiang provincial survey that includes canned fruits and fruit products (n=82; mean 12.67 mg/kg dry weight; maximum 134 mg/kg dry weight) and canned vegetables and vegetable products (n=57; mean 1.05 mg/kg dry weight; maximum 19.80 mg/kg dry weight). Those two rows are exact-in-composite category totals, not single-commodity packs, and tomatoes are not split out of the canned-vegetable group. Values are dry weight as tabulated in the paper.
 
@@ -74,6 +80,9 @@ Works cited in this page's text, in first-appearance order. See [Sources](#sourc
 4. [[sources/fda2022-tds-elements-fy2018-fy2020|FY2018-FY2020 TDS Elements Analytical Results]]<span class="hmi-ref-meta">U.S. Food and Drug Administration · FDA Total Diet Study · 2022 · [www.fda.gov](https://www.fda.gov/food/fda-total-diet-study-tds/fda-total-diet-study-tds-results)</span><span class="hmi-ref-tag">Dataset</span>
 5. [[sources/schafer1984-tin-toxic-heavy-metal-review|Tin — A Toxic Heavy Metal? A Review of the Literature]]<span class="hmi-ref-meta">S. G. Schafer and U. Femfert · Regulatory Toxicology and Pharmacology, Vol. 4, pp. 57-69 · 1984 · [doi.org/10.1016/0273-2300(84)90006-0](https://doi.org/10.1016/0273-2300(84)90006-0)</span><span class="hmi-ref-tag">Peer-reviewed</span>
 6. [[sources/tarigan2016-factors-tin-released-canned-beverages|Factors are Affecting Tin Released in Canned Beverages]]<span class="hmi-ref-meta">Rida Evalina Tarigan, Jansen Silalahi, and Muchlisyam · International Journal of PharmTech Research, Vol. 9, No. 5, pp. 330-333 · 2016 · [sphinxsai.com](https://sphinxsai.com/2016/ph_vol9_no5/3/(330-333)V9N5PT.pdf)</span><span class="hmi-ref-tag">Peer-reviewed</span>
+7. [[sources/cfia2009-2010-childrens-food-project|2009-2010 Canadian Children's Food Project]]<span class="hmi-ref-meta">Canadian Food Inspection Agency · Health Canada / Canadian Food Inspection Agency · 2009–2010 · [inspection.canada.ca](https://inspection.canada.ca)</span><span class="hmi-ref-tag">Government</span>
+8. [[sources/fsa2009-uk-tds-metals-2006|2006 UK Total Diet Study: Metals and Other Elements]]<span class="hmi-ref-meta">Food Standards Agency / Central Science Laboratory · UK Food Standards Agency · 2009 · [www.food.gov.uk](https://www.food.gov.uk)</span><span class="hmi-ref-tag">Government</span>
+9. [[sources/favv2020-scicom-advies-21-metals|Scientific Committee Advice 21-2020 on metals in food]]<span class="hmi-ref-meta">Belgian Federal Agency for the Safety of the Food Chain (FASFC) Scientific Committee · FASFC · 2020 · [www.favv-afsca.be](https://www.favv-afsca.be)</span><span class="hmi-ref-tag">Government</span>
 <!-- END: hmi-page-references -->
 
 <!-- BEGIN: hmi-source-legend -->
@@ -117,6 +126,9 @@ Works cited in this page's text, in first-appearance order. See [Sources](#sourc
 | 32 | [[sources/efsa2005-tin-food-upper-intake\|EFSA 2005]]. *Opinion of the Scientific Panel on Dietetic Products, Nutrition and Allergies on a request from the Commission related to the tolerable upper intake level of tin*, EFSA Journal | 2005 | Regulatory opinion | EU/GB/FR Sn occurrence in EFSA opinion summarising dietary tin occurrence/intake literature, including UK 1997 Total Diet Study food-group means and French lacquered/unlacquered... |
 | 33 | [[sources/blunden2003-tin-canned-food-review\|Blunden et al. 2003]]. *Tin in canned food: a review and understanding of occurrence and effect*, Food and Chemical Toxicology, Vol. 41, Issue 12, pp. 1651-1662 | 2003 | Peer-reviewed | UK/EU/US Sn occurrence in Narrative review of tin-in-canned-food literature commissioned by ITRI Ltd (the International Tin Research Institute) compiling published primary clinical,... |
 | 34 | [[sources/jecfa-33rd-tin-1989\|JECFA 1989]]. *Tin — Toxicological monograph prepared by the 33rd meeting of the Joint FAO/WHO Expert Committee on Food Additives*, WHO Food Additives Series, No. 24 (Toxicological evaluation of certain food additives and contaminants, prepared by the 33rd meeting of JECFA, March 1988) | 1989 | Government report | international Sn occurrence in Re-examination of published human case-series and controlled-feeding data, 1887-1975 |
+| 35 | [[sources/cfia2009-2010-childrens-food-project\|CFIA 2009-2010]]. *2009-2010 Canadian Children's Food Project*, Health Canada / Canadian Food Inspection Agency | 2009 | Government report | CA Sn, Al, tAs, Ni, Pb, Cd, tHg occurrence in Processed fruits and vegetables (n=282) and canned vegetables subcategory (n=79) including peas, corn, asparagus, tomatoes, beans, and other canned vegetables; tin detected in 193 of 282 processed F&V samples (0.020-131 ppm, mean 6.151) |
+| 36 | [[sources/fsa2009-uk-tds-metals-2006\|FSA 2009]]. *2006 UK Total Diet Study: Metals and Other Elements*, UK Food Standards Agency | 2009 | Government report | GB Al, Sb, tAs, iAs, Cd, Cr, Cu, Pb, Mn, tHg, Ni, Se, Sn, Zn occurrence in 20 food groups prepared as consumed; Canned Vegetables group had the highest tin concentration of all 20 groups at 36.1 mg/kg; Al 1.02 mg/kg, Ni 0.338 mg/kg |
+| 37 | [[sources/favv2020-scicom-advies-21-metals\|FASFC 2020]]. *Scientific Committee Advice 21-2020 on metals in food*, Belgian Federal Agency for the Safety of the Food Chain | 2020 | Government report | BE Sn, tAs, iAs, Pb, Cd, tHg, Ni, Al occurrence in Review of Belgian monitoring data 2011-2018; tin analyzed in 377 foods, mainly detected in canned fruit; significant increasing trend 2016-2018; recommends more canned vegetable analyses, particularly tomatoes |
 <!-- END: hmi-source-legend -->
 
 ## Who this page is for

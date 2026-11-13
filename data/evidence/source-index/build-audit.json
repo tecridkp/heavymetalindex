@@ -1,9 +1,9 @@
 {
   "scope": "Public source catalogue; citation placement is separate from scientific appraisal",
-  "source_records": 3868,
-  "pages": 759,
-  "verified_citation_edges": 6918,
-  "discovery_edges": 23302,
+  "source_records": 3873,
+  "pages": 862,
+  "verified_citation_edges": 7123,
+  "discovery_edges": 23515,
   "excluded": [
     {
       "source": "authors1981-arsenic-uptake-toxicity-detoxification-and",
@@ -3962,6 +3962,58 @@
     {
       "source": "bair2022-heavy-metals-infant-toddler-foods",
       "page": "products/teething-and-snacks-rice-based"
+    },
+    {
+      "source": "fda-ias-rice-cereal-2020",
+      "page": "regulators/us-fda"
+    },
+    {
+      "source": "index",
+      "page": "mitigation/index"
+    },
+    {
+      "source": "efsa2024-inorganic-arsenic-update",
+      "page": "methodology/dose-response"
+    },
+    {
+      "source": "desai2024-atsdr-simulation",
+      "page": "methodology/dose-response"
+    },
+    {
+      "source": "satarug2025-cadmium-risk-assessment",
+      "page": "methodology/dose-response"
+    },
+    {
+      "source": "hayashi2024-urinary-cadmium-bmd",
+      "page": "methodology/dose-response"
+    },
+    {
+      "source": "depretis2025-bmd-case-control",
+      "page": "methodology/dose-response"
+    },
+    {
+      "source": "mak2025-cadmium-addendum",
+      "page": "methodology/dose-response"
+    },
+    {
+      "source": "chen2026-rice-cadmium-china",
+      "page": "methodology/dose-response"
+    },
+    {
+      "source": "efsa2024-organoarsenic",
+      "page": "methodology/dose-response"
+    },
+    {
+      "source": "yang2025-lead-hypertension",
+      "page": "methodology/dose-response"
+    },
+    {
+      "source": "bian2026-arsenic-lipids",
+      "page": "methodology/dose-response"
+    },
+    {
+      "source": "yin2026-mixture-statistics",
+      "page": "methodology/dose-response"
     }
   ],
   "canonical_issues": []

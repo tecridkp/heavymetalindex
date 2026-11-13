@@ -11,7 +11,7 @@ applicable_regulations: []
 audience: [regulator, educator, consumer, app]
 wiki_doi: null
 updated: 2026-05-14
-sources: 16
+sources: 17
 created_by: autonomy_v0
 created_from: routing_unresolved
 created_routed_sources: 2
@@ -88,6 +88,7 @@ _Auto-generated from source-page frontmatter, with the "Used on this page for" c
 | 13 | [[sources/cot2003-infant-food-metals\|Committee on Toxicity of 2003]]. *COT statement on a survey of metals in infant food*, Committee on Toxicity statement | 2003 | Government report | Contribution to this topic remains under review; see the source record for its reported scope. |
 
 | 14 | [[sources/toledo2024-essential-toxic-elements-infant-cereal-brazil|Toledo et al. 2024]]. *Essential and Toxic Elements in Infant Cereal in Brazil: Exposure Risk Assessment*, International Journal of Environmental Research and Public Health | 2024 | Peer-reviewed | Aluminum, nickel, and other tabulated elements in 18 Brazilian infant cereals (closest matrix); tin not reported |
+| 15 | [[sources/anses2016-eati-infant-tds-inorganic-compounds|ANSES 2016]]. *Etude de l'alimentation totale infantile (EATi): Composantes inorganiques*, Agence nationale de securite sanitaire de l'alimentation, de l'environnement et du travail | 2016 | Government report | French infant total diet study (EATi) occurrence data for a "Cereales infantiles" category covering 19 inorganic elements including aluminum, arsenic, cadmium, chromium, cobalt, copper, tin, mercury, nickel, and lead as prepared and consumed; children under 3 years; official French regulator data |
 <!-- END: hmi-source-legend -->
 
 <!-- BEGIN: hmi-page-history -->

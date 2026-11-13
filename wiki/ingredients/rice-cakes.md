@@ -94,7 +94,7 @@ hmtc_standard_source: category-default:3
 hmtc_panel: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr, iAs]
 evidence_coverage_missing: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr, iAs]
 updated: 2026-10-14
-sources: 7
+sources: 10
 hero_image: /static/heroes/rice-grain-flour-noodles-cakes.webp
 quick_read:
   summary: "Rice cakes retain arsenic from their source grain, while the cited finished-product measurements describe rice crackers rather than every rice-cake format."
@@ -121,7 +121,7 @@ hero_image_alt: "Rice grain, rice flour, rice noodles, puffed rice and rice cake
   </ul>
 </div>
 
-This page draws on evidence from [[sources/fsa2016-infant-food-formula-metals-survey|UK Food Standards Agency]] and [[sources/eu-2023-915-contaminants-maximum-levels|European Commission]], together with 3 peer-reviewed studies. The complete citation list is at the bottom of the page.
+This page draws on evidence from [[sources/fsa2016-infant-food-formula-metals-survey|UK Food Standards Agency]] and [[sources/eu-2023-915-contaminants-maximum-levels|European Commission]], together with peer-reviewed studies and government survey data including the 2009-2010 Canadian Children's Food Project, the 2006 UK Total Diet Study, and Belgian FASFC monitoring. The complete citation list is at the bottom of the page.
 <!-- END: hmi-opening -->
 
 ## Overview
@@ -152,6 +152,12 @@ Per-analyte snapshot derived from the machine-readable `contamination_profile` i
 | Cr | data gap | — | — | — |
 | Sn | data gap | — | — | — |
 | U | data gap | — | — | — |
+
+The 2009-2010 Canadian Children's Food Project (CFIA) [[sources/cfia2009-2010-childrens-food-project]] surveyed metals in foods consumed by Canadian children. Within the cereals and grains product type (n=252), the survey tested 14 rice snack samples described as rice crisps, cakes, squares, pudding, crackers, and rice beverage. Rice-snack-only analyte figures are not tabulated separately in the report; the values below are for the full cereals-and-grains aggregate and should not be read as rice-cake measurements. For that aggregate: aluminum was detected in 231 of 252 samples (0.048 to 1,451 ppm, mean 35.565 ppm); total arsenic in 200 of 252 (0.011 to 0.505 ppm, mean 0.057 ppm); nickel in 248 of 252 (0.014 to 2.387 ppm, mean 0.221 ppm); and tin in 24 of 252 (0.021 to 0.964 ppm, mean 0.262 ppm). These are the broadest available figures from the CFIA survey for grains including rice snacks; they serve as population context, not direct rice-cake estimates.
+
+The 2006 UK Total Diet Study [[sources/fsa2009-uk-tds-metals-2006]] measured metals in 20 food groups prepared as consumed. The Miscellaneous Cereals food group, which is a composite that includes cakes, biscuits, breakfast cereals, flour, and rice, had the highest aluminum concentration of all 20 food groups at 17.5 mg/kg (17,500 ppb). Inorganic arsenic in the Miscellaneous Cereals group was 0.012 mg/kg (12 ppb). These are TDS composite values across a broad cereal and grain category and are not specific to rice cakes or puffed rice products.
+
+The Belgian Federal Agency for the Safety of the Food Chain (FASFC) Scientific Committee Advice 21-2020 [[sources/favv2020-scicom-advies-21-metals]] reviewed monitoring data on metals in Belgian food. A statistically significant decreasing trend in total arsenic concentrations in rice was observed between 2010 and 2018. Inorganic arsenic was frequently detected in rice and rice crackers in the Belgian dataset. A statistically significant increasing trend in total arsenic in breakfast cereals was observed between 2016 and 2018. The advice recommends continued inorganic arsenic monitoring in rice products, including rice-based snacks.
 
 ## Routing
 
@@ -220,6 +226,9 @@ Works cited in this page's text, in first-appearance order. This is not the full
 2. [[sources/signes-pastor2016-inorganic-arsenic-rice-products-infants|Inorganic arsenic in rice-based products for infants and young children]]<span class="hmi-ref-meta">Signes-Pastor AJ, Carey M, and Meharg AA · Food Chemistry 191:128-134 · 2016 · [doi.org/10.1016/j.foodchem.2014.11.078](https://doi.org/10.1016/j.foodchem.2014.11.078)</span><span class="hmi-ref-tag">Peer-reviewed</span>
 4. [[sources/goli2021-the-effect-of-chelating-agents-including-potassium-tartrate|The effect of chelating agents including potassium tartrate and citrate on the maximum reduction of lead and cadmium during soaking and cooking from some different varieties of rice available in Iran]]<span class="hmi-ref-meta">Karimi Z and Goli M · Food Science & Nutrition · 2021 · [doi.org/10.1002/fsn3.2473](https://doi.org/10.1002/fsn3.2473)</span><span class="hmi-ref-tag">Peer-reviewed</span>
 5. [[sources/carey2015-rice-arsenic-percolating-cooking|Rethinking Rice Preparation for Highly Efficient Removal of Inorganic Arsenic Using Percolating Cooking Water]]<span class="hmi-ref-meta">Carey M, Jiujin X, Gomes Farias J, Meharg AA · PLOS ONE · 2015 · [doi.org/10.1371/journal.pone.0131608](https://doi.org/10.1371/journal.pone.0131608)</span><span class="hmi-ref-tag">Peer-reviewed</span>
+6. [[sources/cfia2009-2010-childrens-food-project|2009-2010 Canadian Children's Food Project]]<span class="hmi-ref-meta">Canadian Food Inspection Agency · Health Canada / Canadian Food Inspection Agency · 2009–2010 · [inspection.canada.ca](https://inspection.canada.ca)</span><span class="hmi-ref-tag">Government</span>
+7. [[sources/fsa2009-uk-tds-metals-2006|2006 UK Total Diet Study: Metals and Other Elements]]<span class="hmi-ref-meta">Food Standards Agency / Central Science Laboratory · UK Food Standards Agency · 2009 · [www.food.gov.uk](https://www.food.gov.uk)</span><span class="hmi-ref-tag">Government</span>
+8. [[sources/favv2020-scicom-advies-21-metals|Scientific Committee Advice 21-2020 on metals in food]]<span class="hmi-ref-meta">Belgian Federal Agency for the Safety of the Food Chain (FASFC) Scientific Committee · FASFC · 2020 · [www.favv-afsca.be](https://www.favv-afsca.be)</span><span class="hmi-ref-tag">Government</span>
 <!-- END: hmi-page-references -->
 
 <!-- BEGIN: hmi-source-legend -->
@@ -237,6 +246,9 @@ Works cited in this page's text, in first-appearance order. This is not the full
 | 6 | [[sources/carey2015-rice-arsenic-percolating-cooking\|Carey et al. 2015]]. *Rethinking Rice Preparation for Highly Efficient Removal of Inorganic Arsenic Using Percolating Cooking Water*, PLOS ONE | 2015 | Peer-reviewed | Parent-matrix evidence: iAs reduction by high water ratio and percolating cooking of rice grain (not measured in rice cakes) |
 | 7 | [[sources/jung2017-iAs-infant-rice-snacks-korea|Jung et al. 2017]]. *Inorganic arsenic contents in infant rice powders and infant rice snacks marketed in Korea determined by a highly sensitive gas chromatography-tandem mass spectrometry following derivatization with British Anti-Lewisite*, Food Science and Biotechnology | 2017 | Peer-reviewed | Closest matrix: inorganic arsenic in infant rice powders and snacks, not labelled rice cakes |
 | 8 | [[sources/dtu2015-chemical-contaminants-food-monitoring-2012-2013|DTU 2015]]. *Chemical contaminants. Food monitoring 2012-2013*, National Food Institute, Technical University of Denmark | 2015 | Government report | Inorganic arsenic and total arsenic in Danish monitoring of puffed rice cakes |
+| 9 | [[sources/cfia2009-2010-childrens-food-project\|CFIA 2009-2010]]. *2009-2010 Canadian Children's Food Project*, Health Canada / Canadian Food Inspection Agency | 2009 | Government report | CA Al, tAs, Ni, Sn, Pb, Cd, tHg occurrence in Cereals and grains product type (n=252) including 14 rice snack samples (crisps, cakes, squares, pudding, crackers, rice beverage); cereals-and-grains aggregate figures, not rice-snack-only |
+| 10 | [[sources/fsa2009-uk-tds-metals-2006\|FSA 2009]]. *2006 UK Total Diet Study: Metals and Other Elements*, UK Food Standards Agency | 2009 | Government report | GB Al, iAs, tAs, Sn, Pb, Cd, Ni, Cr, Se, Mn occurrence in 20 food groups prepared as consumed; Miscellaneous Cereals food group (cakes, biscuits, breakfast cereals, flour, rice) had highest Al of all 20 groups at 17.5 mg/kg; iAs 0.012 mg/kg |
+| 11 | [[sources/favv2020-scicom-advies-21-metals\|FASFC 2020]]. *Scientific Committee Advice 21-2020 on metals in food*, Belgian Federal Agency for the Safety of the Food Chain | 2020 | Government report | BE tAs, iAs, Sn occurrence in Belgian monitoring 2010-2018; decreasing trend in total arsenic in rice 2010-2018; iAs frequently detected in rice and rice crackers; increasing trend in total arsenic in breakfast cereals 2016-2018; recommends continued iAs monitoring in rice products |
 <!-- END: hmi-source-legend -->
 
 <!-- BEGIN: hmi-page-history -->

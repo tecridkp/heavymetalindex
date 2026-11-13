@@ -416,6 +416,19 @@
       "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
     },
     {
+      "page": "wiki/sources/abudarwish2014-jordan-garden-sage-trace-metals.md",
+      "cite_key": "abudarwish2014-jordan-garden-sage-trace-metals",
+      "metadata_complete": false,
+      "ingest_complete": false,
+      "gaps": [
+        "evidence_fitness",
+        "raw_sha256",
+        "raw_path",
+        "routing_input:products left empty: this paper reports garden sage plants from natural growing areas in Jordan, not a finished product page on this Index."
+      ],
+      "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
+    },
+    {
       "page": "wiki/sources/abulgasim2025-sabratha-processed-cheese-lead-cadmium.md",
       "cite_key": "abulgasim2025-sabratha-processed-cheese-lead-cadmium",
       "metadata_complete": false,
@@ -573,6 +586,16 @@
       "gaps": [
         "evidence_fitness",
         "raw_sha256"
+      ],
+      "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
+    },
+    {
+      "page": "wiki/sources/addison2021-rice-arsenic-gwas-straighthead.md",
+      "cite_key": "addison2021-rice-arsenic-gwas-straighthead",
+      "metadata_complete": false,
+      "ingest_complete": false,
+      "gaps": [
+        "evidence_fitness"
       ],
       "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
     },
@@ -1029,6 +1052,32 @@
       "ingest_complete": false,
       "gaps": [
         "evidence_fitness"
+      ],
+      "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
+    },
+    {
+      "page": "wiki/sources/akpinar-bayizit2010-vinegar-major-minor-elements.md",
+      "cite_key": "akpinar-bayizit2010-vinegar-major-minor-elements",
+      "metadata_complete": false,
+      "ingest_complete": false,
+      "gaps": [
+        "evidence_fitness",
+        "raw_sha256",
+        "raw_path",
+        "routing_input:products left empty: this retail vinegar survey is mapped to ingredient pages by vinegar type. Rice, sour-cherry, and date vinegars are matrices only, because those ingredient pages are not on this Index."
+      ],
+      "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
+    },
+    {
+      "page": "wiki/sources/aksouh2024-algeria-zucchini-fruits-vegetables-metals.md",
+      "cite_key": "aksouh2024-algeria-zucchini-fruits-vegetables-metals",
+      "metadata_complete": false,
+      "ingest_complete": false,
+      "gaps": [
+        "evidence_fitness",
+        "raw_sha256",
+        "raw_path",
+        "routing_input:products left empty: this paper reports farm produce (fruits and vegetables), not a finished product page on this Index. Potato, grape, and green pepper are listed only as matrices because those ingredient pages are not on this Index."
       ],
       "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
     },
@@ -1823,6 +1872,16 @@
       "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
     },
     {
+      "page": "wiki/sources/alvarenga2023-sprinkler-irrigation-compost-rice-metals.md",
+      "cite_key": "alvarenga2023-sprinkler-irrigation-compost-rice-metals",
+      "metadata_complete": false,
+      "ingest_complete": false,
+      "gaps": [
+        "evidence_fitness"
+      ],
+      "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
+    },
+    {
       "page": "wiki/sources/alvarez2026-chicken-arsenic-speciation-hgaas.md",
       "cite_key": "alvarez2026-chicken-arsenic-speciation-hgaas",
       "metadata_complete": false,
@@ -2078,8 +2137,8 @@
       "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
     },
     {
-      "page": "wiki/sources/ansari2025-raw-milk-iran-aflatoxin-metals.md",
-      "cite_key": "ansari2025-raw-milk-iran-aflatoxin-metals",
+      "page": "wiki/sources/anselm2022-artificial-sweat-ewaste-soil-bioaccess.md",
+      "cite_key": "anselm2022-artificial-sweat-ewaste-soil-bioaccess",
       "metadata_complete": false,
       "ingest_complete": false,
       "gaps": [
@@ -2089,13 +2148,15 @@
       "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
     },
     {
-      "page": "wiki/sources/anselm2022-artificial-sweat-ewaste-soil-bioaccess.md",
-      "cite_key": "anselm2022-artificial-sweat-ewaste-soil-bioaccess",
+      "page": "wiki/sources/anses2016-eati-infant-tds-inorganic-compounds.md",
+      "cite_key": "anses2016-eati-infant-tds-inorganic-compounds",
       "metadata_complete": false,
       "ingest_complete": false,
       "gaps": [
         "evidence_fitness",
-        "raw_sha256"
+        "raw_sha256",
+        "raw_path",
+        "routing_input:ingredients left empty: this report covers infant and common foods by prepared-as-consumed category, not by ingredient. Product pages for infant cereal and infant formula powder are declared as direct routes. Other EATi categories (infant fruit pots, infant vegetable pots, infant soups and purees, infant meat-and-vegetable pots, infant fruit juices, growing-up milks, dessert creams) are not routed from this page because no matching product page exists on main."
       ],
       "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
     },
@@ -2186,17 +2247,6 @@
       "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
     },
     {
-      "page": "wiki/sources/antunovic2023-lacaune-sheep-milk-metals-lactation.md",
-      "cite_key": "antunovic2023-lacaune-sheep-milk-metals-lactation",
-      "metadata_complete": false,
-      "ingest_complete": false,
-      "gaps": [
-        "evidence_fitness",
-        "raw_sha256"
-      ],
-      "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
-    },
-    {
       "page": "wiki/sources/anvisa2022-rdc-628-cosmetic-colorants.md",
       "cite_key": "anvisa2022-rdc-628-cosmetic-colorants",
       "metadata_complete": false,
@@ -2275,6 +2325,16 @@
     {
       "page": "wiki/sources/aranzazu2023-intoxication-in-a-a-n-amercury.md",
       "cite_key": "aranzazu2023-intoxication-in-a-a-n-amercury",
+      "metadata_complete": false,
+      "ingest_complete": false,
+      "gaps": [
+        "evidence_fitness"
+      ],
+      "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
+    },
+    {
+      "page": "wiki/sources/arboleda2023-cacao-rootstock-genotypes-cadmium.md",
+      "cite_key": "arboleda2023-cacao-rootstock-genotypes-cadmium",
       "metadata_complete": false,
       "ingest_complete": false,
       "gaps": [
@@ -11348,17 +11408,6 @@
       "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
     },
     {
-      "page": "wiki/sources/begovic2025-donkey-milk-seasonal-minerals-zasavica.md",
-      "cite_key": "begovic2025-donkey-milk-seasonal-minerals-zasavica",
-      "metadata_complete": false,
-      "ingest_complete": false,
-      "gaps": [
-        "evidence_fitness",
-        "raw_sha256"
-      ],
-      "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
-    },
-    {
       "page": "wiki/sources/begum2023-rawal-lake-water-quality.md",
       "cite_key": "begum2023-rawal-lake-water-quality",
       "metadata_complete": false,
@@ -11506,6 +11555,16 @@
       "gaps": [
         "evidence_fitness",
         "raw_sha256"
+      ],
+      "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
+    },
+    {
+      "page": "wiki/sources/benincasa2012-tunisian-olive-oil-treated-wastewater-trace-elements.md",
+      "cite_key": "benincasa2012-tunisian-olive-oil-treated-wastewater-trace-elements",
+      "metadata_complete": false,
+      "ingest_complete": false,
+      "gaps": [
+        "evidence_fitness"
       ],
       "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
     },
@@ -12631,6 +12690,16 @@
       "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
     },
     {
+      "page": "wiki/sources/burbanorosero2024-nanoparticles-cadmium-cocoa-soils-beans.md",
+      "cite_key": "burbanorosero2024-nanoparticles-cadmium-cocoa-soils-beans",
+      "metadata_complete": false,
+      "ingest_complete": false,
+      "gaps": [
+        "evidence_fitness"
+      ],
+      "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
+    },
+    {
       "page": "wiki/sources/burden2019-honey-bee-metal-feeding-behavior.md",
       "cite_key": "burden2019-honey-bee-metal-feeding-behavior",
       "metadata_complete": false,
@@ -13273,12 +13342,142 @@
       "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
     },
     {
+      "page": "wiki/sources/cfia2009-2010-childrens-food-project.md",
+      "cite_key": "cfia2009-2010-childrens-food-project",
+      "metadata_complete": false,
+      "ingest_complete": false,
+      "gaps": [
+        "evidence_fitness",
+        "raw_sha256",
+        "raw_path",
+        "routing_input:ingredients and products partially declared: this 2009-2010 CFP covers eight broad product types for children aged 2-15 years. Applesauce (n=8), chocolate (confectionery subset, n=18), fruit juice (n=93), and canned vegetables (n=79 in processed fruits and vegetables) are mapped. Other product type rows (cereals, dairy, legumes, meat, nuts) are not routed from this page."
+      ],
+      "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
+    },
+    {
+      "page": "wiki/sources/cfia2015-childrens-food-project.md",
+      "cite_key": "cfia2015-childrens-food-project",
+      "metadata_complete": false,
+      "ingest_complete": false,
+      "gaps": [
+        "evidence_fitness",
+        "raw_sha256",
+        "raw_path",
+        "routing_input:products left empty: metals in this cycle were measured only in 11 infant juices, mapped to the fruit-juice ingredient page. Other commodity rows were not tested for metals and are not routed from this page."
+      ],
+      "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
+    },
+    {
+      "page": "wiki/sources/cfia2017-childrens-food-project.md",
+      "cite_key": "cfia2017-childrens-food-project",
+      "metadata_complete": false,
+      "ingest_complete": false,
+      "gaps": [
+        "evidence_fitness",
+        "raw_sha256",
+        "raw_path",
+        "routing_input:products left empty: metals in this cycle were measured only in juices, mapped to the fruit-juice ingredient page as a closest-matrix juice grouping. Cereal, puree, and snack rows were not tested for metals and are not routed from this page."
+      ],
+      "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
+    },
+    {
+      "page": "wiki/sources/cfia2018-2019-childrens-food-project.md",
+      "cite_key": "cfia2018-2019-childrens-food-project",
+      "metadata_complete": false,
+      "ingest_complete": false,
+      "gaps": [
+        "evidence_fitness",
+        "raw_sha256",
+        "raw_path",
+        "routing_input:products left empty: metals tables include soy-based infant formula and other infant and toddler foods. Only the soy-formula and general infant-formula ingredient mappings are declared on the first index pass; other commodity rows are not routed from this page yet."
+      ],
+      "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
+    },
+    {
+      "page": "wiki/sources/cfia2019-childrens-food-project.md",
+      "cite_key": "cfia2019-childrens-food-project",
+      "metadata_complete": false,
+      "ingest_complete": false,
+      "gaps": [
+        "evidence_fitness",
+        "raw_sha256",
+        "raw_path",
+        "routing_input:products left empty: the puree metals table is a combined fruit-and-vegetable composite mapped to the fruit-purees and vegetable-purees ingredient pages. Other commodity rows in this cycle are not routed from this page yet."
+      ],
+      "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
+    },
+    {
+      "page": "wiki/sources/cfia2020-arsenic-speciation-infant-food-alcohol-fish.md",
+      "cite_key": "cfia2020-arsenic-speciation-infant-food-alcohol-fish",
+      "metadata_complete": false,
+      "ingest_complete": false,
+      "gaps": [
+        "evidence_fitness",
+        "raw_sha256",
+        "raw_path",
+        "routing_input:products left empty: this targeted survey covers several commodity groups. Only fish and shellfish ingredient pages are declared on the first index pass; infant-food and alcoholic-beverage rows are not routed from this page yet."
+      ],
+      "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
+    },
+    {
+      "page": "wiki/sources/cfia2020-childrens-food-project.md",
+      "cite_key": "cfia2020-childrens-food-project",
+      "metadata_complete": false,
+      "ingest_complete": false,
+      "gaps": [
+        "evidence_fitness",
+        "raw_sha256",
+        "raw_path",
+        "routing_input:ingredients, products, and matrices left empty on the first index pass: this official 2020 cycle tabulates children's cereals, snacks, and other foods, and no specific food row was mapped from this page yet. A later mapping should declare the matching row rather than invent a route."
+      ],
+      "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
+    },
+    {
       "page": "wiki/sources/cfia2020-toxic-metals-selected-foods-2018-19.md",
       "cite_key": "cfia2020-toxic-metals-selected-foods-2018-19",
       "metadata_complete": false,
       "ingest_complete": false,
       "gaps": [
         "evidence_fitness"
+      ],
+      "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
+    },
+    {
+      "page": "wiki/sources/cfia2021-childrens-food-project.md",
+      "cite_key": "cfia2021-childrens-food-project",
+      "metadata_complete": false,
+      "ingest_complete": false,
+      "gaps": [
+        "evidence_fitness",
+        "raw_sha256",
+        "raw_path",
+        "routing_input:products left empty: puree and juice metals tables are closest-matrix or composite groupings mapped to existing ingredient pages. Other commodity rows in this cycle are not routed from this page yet."
+      ],
+      "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
+    },
+    {
+      "page": "wiki/sources/cfia2022-childrens-food-project.md",
+      "cite_key": "cfia2022-childrens-food-project",
+      "metadata_complete": false,
+      "ingest_complete": false,
+      "gaps": [
+        "evidence_fitness",
+        "raw_sha256",
+        "raw_path",
+        "routing_input:ingredients, products, and matrices left empty on the first index pass: this official 2022 cycle tabulates infant cereals, snacks, yogurt, and dairy formula, and no specific food row was mapped from this page yet. A later mapping should declare the matching row rather than invent a route."
+      ],
+      "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
+    },
+    {
+      "page": "wiki/sources/cfia2023-childrens-food-project.md",
+      "cite_key": "cfia2023-childrens-food-project",
+      "metadata_complete": false,
+      "ingest_complete": false,
+      "gaps": [
+        "evidence_fitness",
+        "raw_sha256",
+        "raw_path",
+        "routing_input:products left empty: the 2023 CFP tested only pureed infant foods (apple sauce and fruit and/or vegetable purees). Ingredient pages for applesauce, fruit purees, and vegetable purees are declared as routes. The puree group is not split into fruit vs vegetable in the report."
       ],
       "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
     },
@@ -15885,6 +16084,45 @@
       "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
     },
     {
+      "page": "wiki/sources/dtu2001-chemical-contaminants-food-monitoring-1993-1997.md",
+      "cite_key": "dtu2001-chemical-contaminants-food-monitoring-1993-1997",
+      "metadata_complete": false,
+      "ingest_complete": false,
+      "gaps": [
+        "evidence_fitness",
+        "raw_sha256",
+        "raw_path",
+        "routing_input:ingredients, products, and matrices left empty on the first index pass: this official 1993 to 1997 compilation tabulates many foods, and no specific food row was mapped from this page yet. A later mapping should declare the matching row rather than invent a route."
+      ],
+      "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
+    },
+    {
+      "page": "wiki/sources/dtu2005-chemical-contaminants-food-monitoring-1998-2003.md",
+      "cite_key": "dtu2005-chemical-contaminants-food-monitoring-1998-2003",
+      "metadata_complete": false,
+      "ingest_complete": false,
+      "gaps": [
+        "evidence_fitness",
+        "raw_sha256",
+        "raw_path",
+        "routing_input:ingredients, products, and matrices left empty on the first index pass: this official 1998 to 2003 compilation tabulates many foods, and no specific food row was mapped from this page yet. A later mapping should declare the matching row rather than invent a route."
+      ],
+      "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
+    },
+    {
+      "page": "wiki/sources/dtu2015-chemical-contaminants-food-monitoring-2012-2013.md",
+      "cite_key": "dtu2015-chemical-contaminants-food-monitoring-2012-2013",
+      "metadata_complete": false,
+      "ingest_complete": false,
+      "gaps": [
+        "evidence_fitness",
+        "raw_sha256",
+        "raw_path",
+        "routing_input:products left empty: this official monitoring report tabulates many foods. Only puffed rice cake rows are declared as a matrix on the first index pass; other table rows are not routed from this page yet."
+      ],
+      "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
+    },
+    {
       "page": "wiki/sources/dtu2024-food-contact-pb-cd-limits.md",
       "cite_key": "dtu2024-food-contact-pb-cd-limits",
       "metadata_complete": false,
@@ -17778,17 +18016,6 @@
       "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
     },
     {
-      "page": "wiki/sources/fakhri2025-goat-milk-toxic-metals-global-review.md",
-      "cite_key": "fakhri2025-goat-milk-toxic-metals-global-review",
-      "metadata_complete": false,
-      "ingest_complete": false,
-      "gaps": [
-        "evidence_fitness",
-        "raw_sha256"
-      ],
-      "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
-    },
-    {
       "page": "wiki/sources/falade2026-nigeria-ginger-aflatoxins-heavy-metals.md",
       "cite_key": "falade2026-nigeria-ginger-aflatoxins-heavy-metals",
       "metadata_complete": false,
@@ -18082,6 +18309,19 @@
       "ingest_complete": false,
       "gaps": [
         "evidence_fitness"
+      ],
+      "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
+    },
+    {
+      "page": "wiki/sources/favv2020-scicom-advies-21-metals.md",
+      "cite_key": "favv2020-scicom-advies-21-metals",
+      "metadata_complete": false,
+      "ingest_complete": false,
+      "gaps": [
+        "evidence_fitness",
+        "raw_sha256",
+        "raw_path",
+        "routing_input:ingredients and products partially declared: this FAVV/SciCom advice evaluates the FASFC metals analysis programme across food, water, feed, and fertilisers for 2010-2018. Chocolate (section 4.1.3 notes Cd trends in chocolate products) and canned foods (section 4.1.7 notes Sn trends in canned fruit and vegetables) are mapped. Nickel in the FAVV food programme was only analysed in food additives (n=34, all below LOR), so Ni occurrence from the cited Innibel project means are secondary and not mapped. Other food categories (rice, supplements, fish, tea, mushrooms, spinach) are not routed."
       ],
       "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
     },
@@ -18511,17 +18751,6 @@
       "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
     },
     {
-      "page": "wiki/sources/filip2024-sheep-food-chain-bioaccumulation-romania.md",
-      "cite_key": "filip2024-sheep-food-chain-bioaccumulation-romania",
-      "metadata_complete": false,
-      "ingest_complete": false,
-      "gaps": [
-        "evidence_fitness",
-        "raw_sha256"
-      ],
-      "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
-    },
-    {
       "page": "wiki/sources/filon2006-lead-oxide-skin-penetration.md",
       "cite_key": "filon2006-lead-oxide-skin-penetration",
       "metadata_complete": false,
@@ -18727,6 +18956,19 @@
       "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
     },
     {
+      "page": "wiki/sources/fsa2009-uk-tds-metals-2006.md",
+      "cite_key": "fsa2009-uk-tds-metals-2006",
+      "metadata_complete": false,
+      "ingest_complete": false,
+      "gaps": [
+        "evidence_fitness",
+        "raw_sha256",
+        "raw_path",
+        "routing_input:ingredients and products partially declared: this 2006 UK TDS covers 20 composite food groups prepared as consumed. Chocolate maps as a closest-matrix subset of sugars and preserves. Fruit juice maps as a closest-matrix subset of beverages. Milk and dairy products are each a TDS group. Canned vegetables is a TDS group. Other groups (bread, cereals, meats, fish, eggs, potatoes, green vegetables, other vegetables, fresh fruit, fruit products, oils/fats, nuts, offal) are not routed from this page."
+      ],
+      "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
+    },
+    {
       "page": "wiki/sources/fsa2014-infant-foods-metals.md",
       "cite_key": "fsa2014-infant-foods-metals",
       "metadata_complete": false,
@@ -18823,6 +19065,19 @@
       "ingest_complete": false,
       "gaps": [
         "evidence_fitness"
+      ],
+      "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
+    },
+    {
+      "page": "wiki/sources/fsanz2025-metals-apple-juice-other-apple-products.md",
+      "cite_key": "fsanz2025-metals-apple-juice-other-apple-products",
+      "metadata_complete": false,
+      "ingest_complete": false,
+      "gaps": [
+        "evidence_fitness",
+        "raw_sha256",
+        "raw_path",
+        "routing_input:products left empty: surveyed apple products are declared as matrices and mapped to existing ingredient pages (fruit juice, applesauce, apple). No separate canned-apple or dried-apple product page is declared."
       ],
       "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
     },
@@ -18935,17 +19190,6 @@
     {
       "page": "wiki/sources/gafner2026-turmeric-adulteration-six-continents.md",
       "cite_key": "gafner2026-turmeric-adulteration-six-continents",
-      "metadata_complete": false,
-      "ingest_complete": false,
-      "gaps": [
-        "evidence_fitness",
-        "raw_sha256"
-      ],
-      "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
-    },
-    {
-      "page": "wiki/sources/gagliardi2024-donkey-milk-contaminants-review.md",
-      "cite_key": "gagliardi2024-donkey-milk-contaminants-review",
       "metadata_complete": false,
       "ingest_complete": false,
       "gaps": [
@@ -19676,6 +19920,16 @@
       "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
     },
     {
+      "page": "wiki/sources/gouvinhas2015-portuguese-monovarietal-commercial-olive-oil-trace-elements.md",
+      "cite_key": "gouvinhas2015-portuguese-monovarietal-commercial-olive-oil-trace-elements",
+      "metadata_complete": false,
+      "ingest_complete": false,
+      "gaps": [
+        "evidence_fitness"
+      ],
+      "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
+    },
+    {
       "page": "wiki/sources/govarts2016-prenatal-chemical-mixtures-birth-weight.md",
       "cite_key": "govarts2016-prenatal-chemical-mixtures-birth-weight",
       "metadata_complete": false,
@@ -19683,6 +19937,16 @@
       "gaps": [
         "evidence_fitness",
         "raw_sha256"
+      ],
+      "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
+    },
+    {
+      "page": "wiki/sources/goyzueta2022-bacillus-cadmium-cacao-amazonas.md",
+      "cite_key": "goyzueta2022-bacillus-cadmium-cacao-amazonas",
+      "metadata_complete": false,
+      "ingest_complete": false,
+      "gaps": [
+        "evidence_fitness"
       ],
       "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
     },
@@ -21134,6 +21398,19 @@
       "ingest_complete": false,
       "gaps": [
         "evidence_fitness"
+      ],
+      "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
+    },
+    {
+      "page": "wiki/sources/hodaj2026-albania-oregano-sage-metals.md",
+      "cite_key": "hodaj2026-albania-oregano-sage-metals",
+      "metadata_complete": false,
+      "ingest_complete": false,
+      "gaps": [
+        "evidence_fitness",
+        "raw_sha256",
+        "raw_path",
+        "routing_input:products left empty: this paper reports wild or locally collected medicinal plants (sage and oregano), not a finished product page on this Index."
       ],
       "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
     },
@@ -25630,6 +25907,16 @@
       "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
     },
     {
+      "page": "wiki/sources/li2026-humic-substance-cadmium-arsenic-rice.md",
+      "cite_key": "li2026-humic-substance-cadmium-arsenic-rice",
+      "metadata_complete": false,
+      "ingest_complete": false,
+      "gaps": [
+        "evidence_fitness"
+      ],
+      "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
+    },
+    {
       "page": "wiki/sources/li2026-metal-mixtures-hypertension-ckd-nhanes.md",
       "cite_key": "li2026-metal-mixtures-hypertension-ckd-nhanes",
       "metadata_complete": false,
@@ -28225,6 +28512,16 @@
       "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
     },
     {
+      "page": "wiki/sources/mlangeni2022-rice-cobalt-lead-zero-valent-iron.md",
+      "cite_key": "mlangeni2022-rice-cobalt-lead-zero-valent-iron",
+      "metadata_complete": false,
+      "ingest_complete": false,
+      "gaps": [
+        "evidence_fitness"
+      ],
+      "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
+    },
+    {
       "page": "wiki/sources/mleczek2016-mushroom-arsenic-substrate.md",
       "cite_key": "mleczek2016-mushroom-arsenic-substrate",
       "metadata_complete": false,
@@ -29054,6 +29351,26 @@
       "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
     },
     {
+      "page": "wiki/sources/nackley2024-tectonite-dust-amendment-dryland-crops.md",
+      "cite_key": "nackley2024-tectonite-dust-amendment-dryland-crops",
+      "metadata_complete": false,
+      "ingest_complete": false,
+      "gaps": [
+        "evidence_fitness"
+      ],
+      "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
+    },
+    {
+      "page": "wiki/sources/naeem2025-rice-salt-cadmium-arsenic-grain-quality.md",
+      "cite_key": "naeem2025-rice-salt-cadmium-arsenic-grain-quality",
+      "metadata_complete": false,
+      "ingest_complete": false,
+      "gaps": [
+        "evidence_fitness"
+      ],
+      "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
+    },
+    {
       "page": "wiki/sources/naess2020-norwegian-seafood-metals.md",
       "cite_key": "naess2020-norwegian-seafood-metals",
       "metadata_complete": false,
@@ -29258,6 +29575,26 @@
       "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
     },
     {
+      "page": "wiki/sources/nasr2021-tunisian-european-evoo-trace-elements-soil.md",
+      "cite_key": "nasr2021-tunisian-european-evoo-trace-elements-soil",
+      "metadata_complete": false,
+      "ingest_complete": false,
+      "gaps": [
+        "evidence_fitness"
+      ],
+      "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
+    },
+    {
+      "page": "wiki/sources/nasr2022-olive-oil-traceability-inorganic-isotopic-review.md",
+      "cite_key": "nasr2022-olive-oil-traceability-inorganic-isotopic-review",
+      "metadata_complete": false,
+      "ingest_complete": false,
+      "gaps": [
+        "evidence_fitness"
+      ],
+      "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
+    },
+    {
       "page": "wiki/sources/nassar2025-spectrophotometric-cadmium-method.md",
       "cite_key": "nassar2025-spectrophotometric-cadmium-method",
       "metadata_complete": false,
@@ -29328,6 +29665,16 @@
       "gaps": [
         "evidence_fitness",
         "raw_sha256"
+      ],
+      "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
+    },
+    {
+      "page": "wiki/sources/nawaz2026-phytoremediation-microbial-toxic-metal-soils-review.md",
+      "cite_key": "nawaz2026-phytoremediation-microbial-toxic-metal-soils-review",
+      "metadata_complete": false,
+      "ingest_complete": false,
+      "gaps": [
+        "evidence_fitness"
       ],
       "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
     },
@@ -31362,17 +31709,6 @@
       "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
     },
     {
-      "page": "wiki/sources/palencia2025-dromedary-serum-elements-canary-islands.md",
-      "cite_key": "palencia2025-dromedary-serum-elements-canary-islands",
-      "metadata_complete": false,
-      "ingest_complete": false,
-      "gaps": [
-        "evidence_fitness",
-        "raw_sha256"
-      ],
-      "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
-    },
-    {
       "page": "wiki/sources/palka2022-rabbit-meat-feed-metals.md",
       "cite_key": "palka2022-rabbit-meat-feed-metals",
       "metadata_complete": false,
@@ -33152,17 +33488,6 @@
       "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
     },
     {
-      "page": "wiki/sources/riaz2024-dna-damage-hudiara-drain-pakistan.md",
-      "cite_key": "riaz2024-dna-damage-hudiara-drain-pakistan",
-      "metadata_complete": false,
-      "ingest_complete": false,
-      "gaps": [
-        "evidence_fitness",
-        "raw_sha256"
-      ],
-      "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
-    },
-    {
       "page": "wiki/sources/richardson2018-toxic-metals-rat-gut-microbiota.md",
       "cite_key": "richardson2018-toxic-metals-rat-gut-microbiota",
       "metadata_complete": false,
@@ -33555,6 +33880,16 @@
       "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
     },
     {
+      "page": "wiki/sources/roy2025-laterite-biochar-arsenic-rice-immobilization.md",
+      "cite_key": "roy2025-laterite-biochar-arsenic-rice-immobilization",
+      "metadata_complete": false,
+      "ingest_complete": false,
+      "gaps": [
+        "evidence_fitness"
+      ],
+      "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
+    },
+    {
       "page": "wiki/sources/roya2016-iran-torbat-heidarieh-rice-metals.md",
       "cite_key": "roya2016-iran-torbat-heidarieh-rice-metals",
       "metadata_complete": false,
@@ -33880,17 +34215,6 @@
       "ingest_complete": false,
       "gaps": [
         "evidence_fitness"
-      ],
-      "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
-    },
-    {
-      "page": "wiki/sources/sadeghzadeh2026-cocoa-butter-alkalization-lead.md",
-      "cite_key": "sadeghzadeh2026-cocoa-butter-alkalization-lead",
-      "metadata_complete": false,
-      "ingest_complete": false,
-      "gaps": [
-        "evidence_fitness",
-        "raw_sha256"
       ],
       "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
     },
@@ -34363,17 +34687,6 @@
     {
       "page": "wiki/sources/sandil2023-arsenic-bean-lettuce.md",
       "cite_key": "sandil2023-arsenic-bean-lettuce",
-      "metadata_complete": false,
-      "ingest_complete": false,
-      "gaps": [
-        "evidence_fitness",
-        "raw_sha256"
-      ],
-      "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
-    },
-    {
-      "page": "wiki/sources/sandoval2026-arsenic-goat-milk-water-mexico.md",
-      "cite_key": "sandoval2026-arsenic-goat-milk-water-mexico",
       "metadata_complete": false,
       "ingest_complete": false,
       "gaps": [
@@ -35315,6 +35628,16 @@
       "gaps": [
         "evidence_fitness",
         "raw_sha256"
+      ],
+      "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
+    },
+    {
+      "page": "wiki/sources/shan2024-rice-root-cadmium-dry-cultivation.md",
+      "cite_key": "shan2024-rice-root-cadmium-dry-cultivation",
+      "metadata_complete": false,
+      "ingest_complete": false,
+      "gaps": [
+        "evidence_fitness"
       ],
       "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
     },
@@ -36675,6 +36998,19 @@
       "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
     },
     {
+      "page": "wiki/sources/stahl2011-aluminium-content-selected-foods.md",
+      "cite_key": "stahl2011-aluminium-content-selected-foods",
+      "metadata_complete": false,
+      "ingest_complete": false,
+      "gaps": [
+        "evidence_fitness",
+        "raw_sha256",
+        "raw_path",
+        "routing_input:products left empty: this selected-foods survey covers many non-animal foods and beverages. Only the fruit juice and fruit juice beverage grouping is declared as a matrix on the first index pass; other categories are not routed from this page."
+      ],
+      "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
+    },
+    {
       "page": "wiki/sources/stahl2017-aluminum-food-contact-part1.md",
       "cite_key": "stahl2017-aluminum-food-contact-part1",
       "metadata_complete": false,
@@ -36703,17 +37039,6 @@
       "ingest_complete": false,
       "gaps": [
         "routing_input:The PDF filename uses 2013. The journal issue is Pediatric Dermatology 2014, volume 31. Year 2014 is the publication year. Authors are affiliated with a consumer-products company. The brand name of the ointments is omitted."
-      ],
-      "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
-    },
-    {
-      "page": "wiki/sources/stan2023-turcana-sheep-milk-feeding-system.md",
-      "cite_key": "stan2023-turcana-sheep-milk-feeding-system",
-      "metadata_complete": false,
-      "ingest_complete": false,
-      "gaps": [
-        "evidence_fitness",
-        "raw_sha256"
       ],
       "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
     },
@@ -36990,6 +37315,32 @@
       "gaps": [
         "evidence_fitness",
         "raw_sha256"
+      ],
+      "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
+    },
+    {
+      "page": "wiki/sources/sukalic2018-lead-nectarines.md",
+      "cite_key": "sukalic2018-lead-nectarines",
+      "metadata_complete": false,
+      "ingest_complete": false,
+      "gaps": [
+        "evidence_fitness",
+        "raw_sha256",
+        "raw_path",
+        "routing_input:products left empty: this paper reports nectarine fruit from orchards, not a finished product page on this Index."
+      ],
+      "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
+    },
+    {
+      "page": "wiki/sources/sukalic2019-arsenic-nectarine-fruit-herzegovina.md",
+      "cite_key": "sukalic2019-arsenic-nectarine-fruit-herzegovina",
+      "metadata_complete": false,
+      "ingest_complete": false,
+      "gaps": [
+        "evidence_fitness",
+        "raw_sha256",
+        "raw_path",
+        "routing_input:products left empty: this paper reports nectarine fruit from orchards, not a finished product page on this Index."
       ],
       "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
     },
@@ -39533,6 +39884,16 @@
       "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
     },
     {
+      "page": "wiki/sources/wang2025-cadmium-asian-rice-mechanistic-review.md",
+      "cite_key": "wang2025-cadmium-asian-rice-mechanistic-review",
+      "metadata_complete": false,
+      "ingest_complete": false,
+      "gaps": [
+        "evidence_fitness"
+      ],
+      "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
+    },
+    {
       "page": "wiki/sources/wang2025-heavy-metal-levels-in.md",
       "cite_key": "wang2025-heavy-metal-levels-in",
       "metadata_complete": false,
@@ -39594,6 +39955,16 @@
       "gaps": [
         "evidence_fitness",
         "raw_sha256"
+      ],
+      "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
+    },
+    {
+      "page": "wiki/sources/wang2026-lanthanum-biochar-ammonium-adsorption.md",
+      "cite_key": "wang2026-lanthanum-biochar-ammonium-adsorption",
+      "metadata_complete": false,
+      "ingest_complete": false,
+      "gaps": [
+        "evidence_fitness"
       ],
       "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
     },
@@ -39734,6 +40105,19 @@
       "gaps": [
         "license",
         "evidence_fitness"
+      ],
+      "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
+    },
+    {
+      "page": "wiki/sources/welna2014-tin-fresh-canned-tomato.md",
+      "cite_key": "welna2014-tin-fresh-canned-tomato",
+      "metadata_complete": false,
+      "ingest_complete": false,
+      "gaps": [
+        "evidence_fitness",
+        "raw_sha256",
+        "raw_path",
+        "routing_input:products left empty: the application set is fresh and canned tomato samples. The canned tomato results are mapped to the canned-tomatoes ingredient page rather than a separate product SKU."
       ],
       "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
     },
@@ -40461,6 +40845,16 @@
     {
       "page": "wiki/sources/yang2025-microalgae-heavy-metal-strategies.md",
       "cite_key": "yang2025-microalgae-heavy-metal-strategies",
+      "metadata_complete": false,
+      "ingest_complete": false,
+      "gaps": [
+        "evidence_fitness"
+      ],
+      "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
+    },
+    {
+      "page": "wiki/sources/yang2025-rice-cerium-oxide-salt-tolerance.md",
+      "cite_key": "yang2025-rice-cerium-oxide-salt-tolerance",
       "metadata_complete": false,
       "ingest_complete": false,
       "gaps": [
@@ -41394,17 +41788,6 @@
     {
       "page": "wiki/sources/zhao2024-toxic-metals-metalloids-food-review.md",
       "cite_key": "zhao2024-toxic-metals-metalloids-food-review",
-      "metadata_complete": false,
-      "ingest_complete": false,
-      "gaps": [
-        "evidence_fitness",
-        "raw_sha256"
-      ],
-      "completion_note": "Metadata completeness alone does not prove extraction, routing, or primary-source coverage. Completed ingest requires its reconciliation and route audits."
-    },
-    {
-      "page": "wiki/sources/zhao2024-znosi-cd-fluorescence-sensor.md",
-      "cite_key": "zhao2024-znosi-cd-fluorescence-sensor",
       "metadata_complete": false,
       "ingest_complete": false,
       "gaps": [
