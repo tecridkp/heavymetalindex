@@ -103,7 +103,7 @@ hmtc_standard_source: category-default:5
 hmtc_panel: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
 evidence_coverage_missing: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
 updated: 2026-05-13
-sources: 1
+sources: 6
 hero_image: /static/heroes/citrus-oranges-tangerines-grapefruit-juice.webp
 quick_read:
   summary: "Fruit juice ready drinks inherit metals from juice and dilution water, with fruit origin and dilution affecting finished concentrations."
@@ -216,6 +216,11 @@ The EU general food law maximum level for Pb in fruit juices under [[regulations
 | # | Citation | Year | Type | Used on this page for |
 | --- | --- | ---: | --- | --- |
 | 1 | [[sources/fda2022-tds-elements-fy2018-fy2020\|FDA 2022]]. *FY2018-FY2020 TDS Elements Analytical Results*, FDA Total Diet Study | 2022 | Government dataset | US-FDA Pb, Cd, tAs, iAs, tHg, Ni, Cr, U, Sb occurrence in 3276 prepared food, beverage and water composites across 307 TDS foods, FY2018-FY2020 US collections (n=3276) |
+| 2 | [[sources/fda2018-lead-in-juice-fy2005-fy2018\|FDA 2018]]. *Analytical Results for Lead in Juice Sampled Under the FDA's Toxic Elements in Food and Foodware, and Radionuclides in Food – Import and Domestic Compliance Program (FY2005-FY2018)*, FDA analytical results table | 2018 | Government dataset | Official FDA lead-in-juice results for fiscal years 2005 to 2018, including ready-to-drink juices by type; lead only |
+| 3 | [[sources/ventura2025-portuguese-total-diet-study-trace-elements\|Ventura et al. 2025]]. *Dietary Exposure to Essential and Toxic Trace Elements in the Portuguese Population: A Total Diet Study Approach*, Foods | 2025 | Peer-reviewed | Portuguese TDS fruit juices and nectars subgroup; arsenic, cadmium, lead, tin and other elements, no mercury panel |
+| 4 | [[sources/fera2015-uk-tds-metals\|Fera 2015]]. *Total Diet Study of metals and other elements in food*, Food and Environment Research Agency report for the UK Food Standards Agency, Fera report 15/06, project FS102081 | 2015 | Government report | Official 2014 UK TDS metals results for fruit juice |
+| 5 | [[sources/fsai2016-total-diet-study-ireland-2012-2014\|FSAI 2016]]. *Report on a Total Diet Study Carried out by the Food Safety Authority of Ireland in the Period 2012–2014*, FSAI Chemical Monitoring and Surveillance Series | 2016 | Government report | Official Irish TDS foods including fruit juice, nectar, apple juice, and orange juice |
+| 6 | [[sources/fsanz2019-25th-australian-total-diet-study\|FSANZ 2019]]. *25th Australian Total Diet Study*, Food Standards Australia New Zealand | 2019 | Government report | Official ATDS fruit juice results for inorganic arsenic, total arsenic, cadmium, lead, and mercury species |
 <!-- END: hmi-source-legend -->
 
 <!-- BEGIN: hmi-fda-tds-occurrence -->
@@ -240,6 +245,9 @@ FDA measured the prepared foods named below. Each row describes that food and pr
 | 307: Fruit drink (5% - 25% juice), canned or bottled | Ni | 3 | 0 | ND in all composites | 20 |
 | 307: Fruit drink (5% - 25% juice), canned or bottled | U | 3 | 1 | 1.4 | 1 |
 <!-- END: hmi-fda-tds-occurrence -->
+
+FDA's lead-in-juice dataset for fiscal years 2005 to 2018 reports lead in ready-to-drink and other juices by type. [[sources/fda2018-lead-in-juice-fy2005-fy2018]] Ventura and colleagues reported trace elements, including arsenic, cadmium, lead, and tin, in the Portuguese Total Diet Study subgroup for fruit juices and nectars; mercury is not in that paper's panel, and cadmium and lead were often below the limit of quantification in the main tables. [[sources/ventura2025-portuguese-total-diet-study-trace-elements]] The 2014 UK Total Diet Study measured metals in fruit juice. [[sources/fera2015-uk-tds-metals]] The Irish 2012-2014 Total Diet Study included fruit juice, nectar, apple juice, and orange juice. [[sources/fsai2016-total-diet-study-ireland-2012-2014]] The 25th Australian Total Diet Study reported inorganic arsenic, total arsenic, cadmium, lead, and mercury species in fruit juice and other juice items. [[sources/fsanz2019-25th-australian-total-diet-study]]
+
 
 <!-- BEGIN: hmi-page-references -->
 ## References

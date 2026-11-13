@@ -22,7 +22,7 @@ products: ["[[products/baby-cereals-dry-rice-based]]", "[[products/teething-and-
 product_metal_scope:
   baby-cereals-dry-rice-based: [iAs, tAs]
   teething-and-snacks-rice-based: [iAs, tAs]
-ingredients: ["[[ingredients/rice]]", "[[ingredients/rice-cereal]]", "[[ingredients/rice-cakes]]"]
+ingredients: ["[[ingredients/rice]]", "[[ingredients/rice-cereal]]", "[[ingredients/rice-cakes]]", "[[ingredients/infant-mixed-grain-cereal]]", "[[ingredients/infant-cereal-ingredients]]"]
 matrices: [rice, infant-cereal, baby-snack]
 jurisdictions: [GB, EU]
 sample_n: 179

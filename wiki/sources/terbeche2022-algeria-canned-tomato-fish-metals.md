@@ -12,7 +12,7 @@ evidence_tier: A
 license: "CC BY-NC 4.0"
 raw_path: /Users/kmfp/papers-for-claude/hmi-thin/batch-07/pdfs/barbecue-sauce__Terbeche2022__10.31018_jans.v14i2.3435.pdf
 metals: [Al, Fe, Pb, Cr, Ni, Sn]
-ingredients: ["[[ingredients/tomato-paste]]", "[[ingredients/canned-tuna]]"]
+ingredients: ["[[ingredients/tomato-paste]]", "[[ingredients/canned-tuna]]", "[[ingredients/canned-tomatoes]]"]
 products: ["[[products/canned-fish]]"]
 matrices: [double concentrated tomato, canned tuna in tomato sauce, canned sardines in tomato sauce, cooked tuna]
 jurisdictions: [DZ]

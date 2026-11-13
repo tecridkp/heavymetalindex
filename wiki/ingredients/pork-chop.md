@@ -124,7 +124,7 @@ hmtc_standard_source: category-default:11
 hmtc_panel: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
 evidence_coverage_missing: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
 updated: 2026-05-13
-sources: 4
+sources: 8
 hero_image: /static/heroes/pork-chops-bacon-slices.webp
 quick_read:
   summary: "The tested pork chop composites had no detected metals, which establishes reporting-limit bounds rather than zero concentrations."
@@ -253,6 +253,9 @@ FDA measured the prepared foods named below. Each row describes that food and pr
 | 18: Pork chop, pan-cooked with oil | U | 27 | 0 | ND in all composites | 1 |
 <!-- END: hmi-fda-tds-occurrence -->
 
+The 2014 UK Total Diet Study measured metals in pork chops, along with pork joints, fillets, and steaks. [[sources/fera2015-uk-tds-metals]] Bilandzic and colleagues measured elements in pork loin and other pork and beef cuts available in Zagreb; the pork result is loin, not a cut labelled chop. [[sources/bilandzic2020-zagreb-beef-pork-cuts-elements]] Chowdhury and colleagues reported heavy metals in commercial pork products in West Bengal, including pork chop. [[sources/chowdhury2015-west-bengal-pork-products-metals]] Okeke and colleagues measured heavy metals in pork and beef sold at market in Okpuno, Nigeria; the cut is not specified, so that result is not a chop-only mean. [[sources/okeke2024-okpuno-pork-beef-metals]]
+
+
 <!-- BEGIN: hmi-profile-evidence-correction -->
 ## Interpretation of source evidence
 
@@ -291,6 +294,10 @@ Works cited in this page's text, in first-appearance order. See [Sources](#sourc
 | 1 | [[sources/fda2022-tds-elements-fy2018-fy2020\|FDA 2022]]. *FY2018-FY2020 TDS Elements Analytical Results*, FDA Total Diet Study | 2022 | Government dataset | FDA TDS FY2018–FY2020 Cd, Cr, Ni, Pb, U, tAs, tHg occurrence distributions for Pork chop, pan-cooked with oil (n=27); all analytes reported as zero (BDL) |
 | 2 | [[sources/wang2020-jilin-total-diet-metals\|Wang et al. 2020]]. *Contamination and health risk assessment of lead, arsenic, cadmium, and aluminum from a total diet study of Jilin Province, China*, Food Science & Nutrition | 2020 | Peer-reviewed | CN Pb, tAs, Cd, Al occurrence in Jilin Province total-diet-study composites across 12 food groups and 48 product groups, with consumption inputs for 7700 residents... |
 | 3 | [[sources/ren2018-crvi-pork-electron-beam\|Ren et al. 2018]]. *One-Step and Nondestructive Reduction of Cr(VI) in Pork by High-Energy Electron Beam Irradiation*, Journal of Food Science | 2018 | Peer-reviewed | CN Cr-VI, Cr occurrence in Laboratory experiment using lean, fat, and marbled pork purchased from a market in Hefei, China; pork tissues (2... |
+| 4 | [[sources/fera2015-uk-tds-metals\|Fera 2015]]. *Total Diet Study of metals and other elements in food*, Food and Environment Research Agency report for the UK Food Standards Agency, Fera report 15/06, project FS102081 | 2015 | Government report | Official 2014 UK TDS metals results for pork chops, along with pork joints, fillets, and steaks |
+| 5 | [[sources/bilandzic2020-zagreb-beef-pork-cuts-elements\|Bilandzic et al. 2020]]. *Evaluation of Element Concentrations in Beef and Pork Meat Cuts Available to the Population in the Croatian Capital*, Foods 2020, 9, 1861 | 2020 | Peer-reviewed | Elements in pork loin and other pork and beef cuts in Zagreb; pork loin, not a cut labelled chop |
+| 6 | [[sources/chowdhury2015-west-bengal-pork-products-metals\|Chowdhury et al. 2015]]. *Nutritional and Sensory Quality and Heavy Metal Contents of Commercial Pork Products in West Bengal*, Journal of Meat Science 2015, 11(1): 39-42 | 2015 | Peer-reviewed | Heavy metals in commercial pork products in West Bengal, including pork chop |
+| 7 | [[sources/okeke2024-okpuno-pork-beef-metals\|Okeke et al. 2024]]. *Evaluation and Health Risk Assessment of Some Heavy Metals in Pork and Beef Sold in Okpuno, Awka South, Anambra State, Nigeria*, Advanced Journal of Science, Technology and Engineering 4(3), 65-73 | 2024 | Peer-reviewed | Heavy metals in market pork and beef in Okpuno, Nigeria; cut not specified, not a chop-only mean |
 <!-- END: hmi-source-legend -->
 
 <!-- BEGIN: hmi-page-history -->

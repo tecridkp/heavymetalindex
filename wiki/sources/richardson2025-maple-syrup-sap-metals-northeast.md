@@ -15,7 +15,7 @@ license: "CC BY"
 raw_path: /Users/kmfp/hmi-evidence-deposits/deposits/HMI-FILL-0029/10.1007_s00128-025-04055-4.pdf
 raw_sha256: f13a758ba0e3bfeabe5d41e89df7629d34f08bf2f5b50ac77e79628f34c05662
 metals: [As, Cd, Co, Cr, Cu, Ni, Pb, Sb, Se, Sn, Th, U, Zn, Al]
-ingredients: []
+ingredients: ["[[ingredients/pancake-syrup]]"]
 products: ["[[products/syrups-maple-agave-molasses]]"]
 matrices: [maple-syrup, maple-sap, soil]
 jurisdictions: [US]

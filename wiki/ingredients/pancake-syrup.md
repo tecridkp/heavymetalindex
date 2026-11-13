@@ -125,7 +125,7 @@ hmtc_standard_source: category-default:31
 hmtc_panel: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
 evidence_coverage_missing: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
 updated: 2026-05-13
-sources: 1
+sources: 4
 hero_image: /static/heroes/pancakes-amber-syrup.webp
 quick_read:
   summary: "Tested pancake syrup composites mostly had metals below reporting limits, with a trace uranium detection and refining central to the product profile."
@@ -208,6 +208,9 @@ FDA measured the prepared foods named below. Each row describes that food and pr
 | 170: Syrup, pancake | U | 3 | 1 | 1.4 | 1 |
 <!-- END: hmi-fda-tds-occurrence -->
 
+The 2014 UK Total Diet Study measured metals in a composite of syrup, honey, treacle, and maple syrup, not in a pancake-syrup-only or maple-only mean. [[sources/fera2015-uk-tds-metals]] The 2022-23 CFIA targeted survey reported metals in a sugar and syrups group; the report's example is molasses, not pancake or maple syrup. [[sources/cfia2025-toxic-metals-selected-foods-2022-23]] Richardson and colleagues measured nutrient and trace elements in sugar maple sap and syrup, which is the closest named syrup matrix already on the Index. [[sources/richardson2025-maple-syrup-sap-metals-northeast]]
+
+
 ## Ranges by source, region, and variety
 
 Commercial pancake syrup does not exhibit meaningful geographic or variety-based variation in metal content because the product is manufactured from highly refined corn syrup rather than from a primary agricultural commodity that tracks soil conditions. The principal source of any trace metal variability would be the water used in manufacturing (which may contribute trace U and other metals at very low levels depending on source water quality) and equipment used in production. The FDA TDS FY2018-FY2020 data [[sources/fda2022-tds-elements-fy2018-fy2020]] represent the only quantitative occurrence dataset for this product in the current corpus (n=3 composites) and confirm a uniformly low-metal profile across all analytes tested. Brand-to-brand variation is expected to be minimal.
@@ -284,6 +287,9 @@ Works cited in this page's text, in first-appearance order. See [Sources](#sourc
 | # | Citation | Year | Type | Used on this page for |
 | --- | --- | ---: | --- | --- |
 | 1 | [[sources/fda2022-tds-elements-fy2018-fy2020\|FDA 2022]]. *FY2018-FY2020 TDS Elements Analytical Results*, FDA Total Diet Study | 2022 | Government dataset | FDA TDS FY2018–FY2020 multi-element occurrence distributions for Syrup, pancake (n=3); detectable concentrations for U |
+| 2 | [[sources/fera2015-uk-tds-metals\|Fera 2015]]. *Total Diet Study of metals and other elements in food*, Food and Environment Research Agency report for the UK Food Standards Agency, Fera report 15/06, project FS102081 | 2015 | Government report | Official 2014 UK TDS metals results for a syrup, honey, treacle, and maple syrup composite, not a pancake-syrup-only mean |
+| 3 | [[sources/cfia2025-toxic-metals-selected-foods-2022-23\|CFIA 2025]]. *Toxic metals in selected foods – April 1, 2022 to March 31, 2023: Food chemistry – Targeted surveys – Final report*, Canadian Food Inspection Agency | 2025 | Government report | Official CFIA sugar and syrups group results; the report's example is molasses, not pancake or maple syrup |
+| 4 | [[sources/richardson2025-maple-syrup-sap-metals-northeast\|Richardson et al. 2025]]. *Nutrient and Trace Elements in Suburban Sugar Maple (Acer saccharum) Sap, Syrup, and Soils from Massachusetts, Connecticut, New Jersey, and Pennsylvania*, Bulletin of Environmental Contamination and Toxicology | 2025 | Peer-reviewed | Nutrient and trace elements in sugar maple sap and syrup, the closest named syrup matrix already on the Index |
 <!-- END: hmi-source-legend -->
 
 <!-- BEGIN: hmi-page-history -->
