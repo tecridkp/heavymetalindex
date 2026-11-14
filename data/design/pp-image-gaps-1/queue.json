@@ -2018,225 +2018,325 @@
       "title": "Joint/skin/coat functional blends",
       "previous_image": "/static/heroes/supplement-capsules-powder-jars.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "A still life of plain small pet supplement chew pieces in a dish beside an unmarked closed container. No animals, ingredient claims, dosage information or markings.",
-      "alt": "Plain small pet supplement chew pieces in a dish beside an unmarked closed container."
+      "alt": "Plain small pet supplement chew pieces in a dish beside an unmarked closed container.",
+      "path": "quartz/static/heroes/product-pet-supplements-functional-blends-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-ab965f2e-f929-4f5a-ac87-b000a3e63337.png",
+      "batch": 101,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "pet-supplements-oils",
       "title": "Oils (omega-3, fish oil, coconut oil)",
       "previous_image": "/static/heroes/golden-oil-unmarked-bottle.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "A still life of plain capped bottles of pale golden oil beside a small empty pet bowl. No animals, ingredient claims, dosage information or markings.",
-      "alt": "Plain capped bottles of pale golden oil beside a small empty pet bowl."
+      "alt": "Plain capped bottles of pale golden oil beside a small empty pet bowl.",
+      "path": "quartz/static/heroes/product-pet-supplements-oils-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-b7abe34d-792c-46fc-9b1b-62eb7d10b46c.png",
+      "batch": 101,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "pet-supplements-other",
       "title": "Other pet ingestibles (case-by-case)",
       "previous_image": "/static/heroes/supplement-capsules-powder-jars.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "A still life of plain small pet supplement chew pieces in a dish beside an unmarked closed container. No animals, ingredient claims, dosage information or markings.",
-      "alt": "Plain small pet supplement chew pieces in a dish beside an unmarked closed container."
+      "alt": "Plain small pet supplement chew pieces in a dish beside an unmarked closed container.",
+      "path": "quartz/static/heroes/product-pet-supplements-other-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-13818868-a0bf-4e5f-b624-8581a82c77ba.png",
+      "batch": 101,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "pet-supplements-probiotics-digestive",
       "title": "Probiotics/digestive aids",
       "previous_image": "/static/heroes/supplement-capsules-powder-jars.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "A still life of plain small pet supplement chew pieces in a dish beside an unmarked closed container. No animals, ingredient claims, dosage information or markings.",
-      "alt": "Plain small pet supplement chew pieces in a dish beside an unmarked closed container."
+      "alt": "Plain small pet supplement chew pieces in a dish beside an unmarked closed container.",
+      "path": "quartz/static/heroes/product-pet-supplements-probiotics-digestive-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-b464b717-1685-46d8-af3b-d2b32c6c82d1.png",
+      "batch": 101,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "pet-supplements-vitamin-mineral",
       "title": "Vitamin/mineral supplements",
       "previous_image": "/static/heroes/supplement-capsules-powder-jars.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "A still life of plain small supplement tablets in a dish beside an unmarked closed container. No animals, ingredient claims, dosage information or markings.",
-      "alt": "Plain small supplement tablets in a dish beside an unmarked closed container."
+      "alt": "Plain small supplement tablets in a dish beside an unmarked closed container.",
+      "path": "quartz/static/heroes/product-pet-supplements-vitamin-mineral-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-deadfe70-0f9e-4dea-ae67-99427b626168.png",
+      "batch": 101,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "plant-based-meat-alternatives",
       "title": "Plant-based meat alternatives (burgers, sausages, nuggets; pea/soy/wheat-protein base)",
       "previous_image": "/static/heroes/vegetable-burger-patty.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "A plain plant-based burger patty, two simple plant-based sausage shapes and a few breaded plant-based nuggets on a dark ceramic plate, no branded packaging.",
-      "alt": "plain plant-based burger patty, two simple plant-based sausage shapes and a few breaded plant-based nuggets on a dark ceramic plate"
+      "alt": "plain plant-based burger patty, two simple plant-based sausage shapes and a few breaded plant-based nuggets on a dark ceramic plate",
+      "path": "quartz/static/heroes/product-plant-based-meat-alternatives-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-ccf2bde1-5b9b-4caf-afee-6b7d1aa9f9f3.png",
+      "batch": 101,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "pre-treaters-stain-removers",
       "title": "Pre-treaters (spray/gel/stick) and stand-alone stain/spot removers",
       "previous_image": "/static/heroes/laundry-fabric-spray-sheets.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "Two plain unmarked pre treaters stain removers containers, one trigger bottle and one capped bottle, beside a small folded cleaning cloth. No visible labels, use instructions, chemical mixing, pouring or cleaning-result demonstration.",
-      "alt": "Plain closed cleaner bottles beside a folded cloth."
+      "alt": "Plain closed cleaner bottles beside a folded cloth.",
+      "path": "quartz/static/heroes/product-pre-treaters-stain-removers-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-674d1e82-519b-42ad-ae4b-484f46b27fff.png",
+      "batch": 101,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "processed-meats",
       "title": "Processed meats (sausage, deli meat, bacon, hot dogs)",
       "previous_image": "/static/heroes/bologna-luncheon-meat-slices.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "Plain sausage links, sliced deli meat and two bacon slices arranged on a dark ceramic tray.",
-      "alt": "Plain sausage links, sliced deli meat and two bacon slices arranged on a dark ceramic tray."
+      "alt": "Plain sausage links, sliced deli meat and two bacon slices arranged on a dark ceramic tray.",
+      "path": "quartz/static/heroes/product-processed-meats-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-539210d8-0cda-491b-ad38-9e7aadfac9db.png",
+      "batch": 101,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "puddings-and-gelatin-desserts",
       "title": "Puddings and gelatin desserts",
       "previous_image": "/static/heroes/chocolate-milk-pudding-syrup.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "A small ceramic cup of smooth chocolate pudding, a cup of vanilla pudding and a simple amber gelatin dessert on a small dish.",
-      "alt": "small ceramic cup of smooth chocolate pudding, a cup of vanilla pudding and a simple amber gelatin dessert on a small dish."
+      "alt": "small ceramic cup of smooth chocolate pudding, a cup of vanilla pudding and a simple amber gelatin dessert on a small dish.",
+      "path": "quartz/static/heroes/product-puddings-and-gelatin-desserts-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-88fc0f5d-0ecd-4f27-a146-17fce948707d.png",
+      "batch": 101,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "research-chem-raw-powders",
       "title": "Raw AAS / peptide powders (pre-formulation)",
       "previous_image": "/static/heroes/baking-powder-unmarked-jar.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "Plain small sealed laboratory powder containers and a shallow sample dish of fine white powder, research material context only. No dosing, treatment, injection equipment or use demonstration.",
-      "alt": "Plain laboratory powder containers and a shallow dish of white powder."
+      "alt": "Plain laboratory powder containers and a shallow dish of white powder.",
+      "path": "quartz/static/heroes/product-research-chem-raw-powders-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-ef56b3d6-e207-46b5-a1a7-18465a378988.png",
+      "batch": 101,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "research-chemicals-peptides-sarms",
       "title": "Research Chemicals, Peptides & SARMs (HMTc Category 26 master)",
       "previous_image": "/static/heroes/injectable-vials-closed-syringe.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "Small plain sealed amber and clear laboratory vials beside a simple empty glass sample dish, research-material context only. No syringes, needles, doses, formulas, treatment claims or use demonstration.",
-      "alt": "Plain sealed laboratory vials beside an empty glass dish."
+      "alt": "Two plain capped glass containers and an empty glass dish illustrating research chemical product context.",
+      "path": "quartz/static/heroes/product-research-chemicals-peptides-sarms-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-c5a6a157-1306-4663-a4bc-25fc326eb1c1.png",
+      "batch": 101,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "rinse-aids",
       "title": "Rinse aids",
       "previous_image": "/static/heroes/dishwasher-tablets-powder.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "A small plain capped bottle of clear dishwasher rinse aid beside a clean empty drinking glass, no performance demonstration.",
-      "alt": "small plain capped bottle of clear dishwasher rinse aid beside a clean empty drinking glass"
+      "alt": "small plain capped bottle of clear dishwasher rinse aid beside a clean empty drinking glass",
+      "path": "quartz/static/heroes/product-rinse-aids-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-f8adaa9b-fcdd-465e-853c-21c70912d47f.png",
+      "batch": 101,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "rinse-off-preparations-other",
       "title": "Other rinse-off preparations (case-by-case)",
       "previous_image": "/static/heroes/washing-soap-bars-pump-bottles.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "A plain unmarked tube and small open jar of neutral white cosmetic cream beside a folded soft cloth, representing generic rinse off preparations other products. No people, readable packaging, claims or results.",
-      "alt": "A plain cosmetic tube and open jar beside a folded cloth."
+      "alt": "A plain cosmetic tube and open jar beside a folded cloth.",
+      "path": "quartz/static/heroes/product-rinse-off-preparations-other-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-b2532b55-751d-466f-8b6e-db598235b1d0.png",
+      "batch": 101,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "sarms-oral",
       "title": "Oral SARMs",
       "previous_image": "/static/heroes/supplement-capsules-powder-jars.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "Small plain sealed amber and clear laboratory vials beside a simple empty glass sample dish, research-material context only. No syringes, needles, doses, formulas, treatment claims or use demonstration.",
-      "alt": "Plain sealed laboratory vials beside an empty glass dish."
+      "alt": "Plain sealed laboratory vials beside an empty glass dish.",
+      "path": "quartz/static/heroes/product-sarms-oral-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-a2ae80f5-7e80-4d91-bc0a-422e7aef7066.png",
+      "batch": 101,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "sensor-puff-releasers",
       "title": "Sensor puff releasers",
       "previous_image": "/static/heroes/air-dispenser-refill-bottles.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "A simple unmarked sensor air freshener dispenser with a small dark sensor window and a separate plain refill can, no lights or emissions.",
-      "alt": "simple unmarked sensor air freshener dispenser with a small dark sensor window and a separate plain refill can"
+      "alt": "simple unmarked sensor air freshener dispenser with a small dark sensor window and a separate plain refill can",
+      "path": "quartz/static/heroes/product-sensor-puff-releasers-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-bc8b5df3-1e2e-4cd5-bb79-21e5910a5923.png",
+      "batch": 101,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "shampoo-adult",
       "title": "Shampoo (general adult)",
       "previous_image": "/static/heroes/washing-soap-bars-pump-bottles.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "Plain unmarked shampoo adult bottles and a small dish of neutral cleansing gel beside a folded soft washcloth. No people, readable packaging or results.",
-      "alt": "Unmarked wash bottles and a small dish of gel beside a washcloth."
+      "alt": "Unmarked wash bottles and a small dish of gel beside a washcloth.",
+      "path": "quartz/static/heroes/product-shampoo-adult-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-2809e618-dcbe-474a-b789-f292aacfc8d8.png",
+      "batch": 101,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "snacks-general",
       "title": "Snacks, General",
       "previous_image": "/static/heroes/baked-foods-biscuits-crackers-muffin-brownie-crumbs.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "A small bowl of pretzels and plain crackers with a few simple cereal snack pieces beside it.",
-      "alt": "small bowl of pretzels and plain crackers with a few simple cereal snack pieces beside it."
+      "alt": "small bowl of pretzels and plain crackers with a few simple cereal snack pieces beside it.",
+      "path": "quartz/static/heroes/product-snacks-general-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-a8851f75-03e2-4444-8f45-236e0e0ae7ea.png",
+      "batch": 101,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "soups-broths-stocks",
       "title": "Soups, broths, and stocks (canned, dry-mix, bouillon, RTD carton)",
       "previous_image": "/static/heroes/chicken-broth-noodle-soup.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "A ceramic bowl of clear golden broth beside a plain open soup can, a small dry soup sachet without markings and two plain bouillon cubes.",
-      "alt": "ceramic bowl of clear golden broth beside a plain open soup can, a small dry soup sachet without markings and two plain bouillon cubes."
+      "alt": "ceramic bowl of clear golden broth beside a plain open soup can, a small dry soup sachet without markings and two plain bouillon cubes.",
+      "path": "quartz/static/heroes/product-soups-broths-stocks-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-8a34510f-68ba-4b89-94f0-b44612ad63c4.png",
+      "batch": 101,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "soy-products",
       "title": "Soy Products",
       "previous_image": "/static/heroes/soybeans-tofu-powder-sauce.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "Plain tofu cubes, a small bowl of soybeans and a few tempeh slices on a dark ceramic plate.",
-      "alt": "Plain tofu cubes, a small bowl of soybeans and a few tempeh slices on a dark ceramic plate."
+      "alt": "Plain tofu cubes, a small bowl of soybeans and a few tempeh slices on a dark ceramic plate.",
+      "path": "quartz/static/heroes/product-soy-products-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-0cf71e9c-0fb6-4709-98d2-e5edd3d45e5f.png",
+      "batch": 101,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "sun-suntan-mineral",
       "title": "Sun/suntan products, mineral UV filters (dirty sibling of r10 chemical)",
       "previous_image": "/static/heroes/cosmetic-cream-jars-tube.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "A plain unmarked tube and small open jar of neutral white cosmetic cream beside a folded soft cloth, representing generic sun suntan mineral products. No people, readable packaging, claims or results.",
-      "alt": "A plain cosmetic tube and open jar beside a folded cloth."
+      "alt": "A plain cosmetic tube and open jar beside a folded cloth.",
+      "path": "quartz/static/heroes/product-sun-suntan-mineral-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-63d55b75-da3c-41a5-8f83-085ad9c0bce3.png",
+      "batch": 101,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "sun-suntan-products",
       "title": "Sun/suntan products (including spray, self-tan, airbrush)",
       "previous_image": "/static/heroes/cosmetic-cream-jars-tube.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "A plain unmarked tube and small open jar of neutral white cosmetic cream beside a folded soft cloth, representing generic sun suntan products products. No people, readable packaging, claims or results.",
-      "alt": "A plain cosmetic tube and open jar beside a folded cloth."
+      "alt": "A plain cosmetic tube and open jar beside a folded cloth.",
+      "path": "quartz/static/heroes/product-sun-suntan-products-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-2c87c5e8-e06f-41b1-8aa0-03d056a0fa4f.png",
+      "batch": 101,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "supplements-amino-acids-isolates",
       "title": "Ingredient class \u2014 amino acids & isolates",
       "previous_image": "/static/heroes/supplement-capsules-powder-jars.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "An unmarked closed supplement container beside fine pale supplement powder in a small ceramic bowl beside a plain scoop. No ingredient names, labels, dosage cues, molecular diagrams or health claims.",
-      "alt": "Unmarked supplement container with fine pale supplement powder in a small ceramic bowl beside a plain scoop."
+      "alt": "Unmarked supplement container with fine pale supplement powder in a small ceramic bowl beside a plain scoop.",
+      "path": "quartz/static/heroes/product-supplements-amino-acids-isolates-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-a53ce019-0a25-47bd-89f1-731d033e10b6.png",
+      "batch": 101,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "supplements-enzymes",
       "title": "Ingredient class \u2014 enzymes",
       "previous_image": "/static/heroes/supplement-capsules-powder-jars.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "An unmarked closed supplement container beside plain pale supplement capsules in a small dish. No ingredient names, labels, dosage cues, molecular diagrams or health claims.",
-      "alt": "Unmarked supplement container with plain pale supplement capsules in a small dish."
+      "alt": "Unmarked supplement container with plain pale supplement capsules in a small dish.",
+      "path": "quartz/static/heroes/product-supplements-enzymes-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-621c03b8-fb88-4475-8b7d-f7a92c1d19fa.png",
+      "batch": 101,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "supplements-greens-superfood",
       "title": "Ingredient class \u2014 greens/superfood blends (Pb/Cd/iAs hyperaccumulator)",
       "previous_image": "/static/heroes/matcha-green-powder-tea.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "An unmarked closed supplement container beside fine green supplement powder in a small bowl and a plain scoop. No ingredient names, labels, dosage cues, molecular diagrams or health claims.",
-      "alt": "Unmarked supplement container with fine green supplement powder in a small bowl and a plain scoop."
+      "alt": "Unmarked supplement container with fine green supplement powder in a small bowl and a plain scoop.",
+      "path": "quartz/static/heroes/product-supplements-greens-superfood-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-a9d85d49-3e49-470e-85a7-430d51994e59.png",
+      "batch": 101,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "supplements-mushroom-fungal",
       "title": "Ingredient class \u2014 mushroom/fungal extracts (lion's mane, reishi, cordyceps, chaga)",
       "previous_image": "/static/heroes/mushrooms-fresh-button-oyster.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "An unmarked closed supplement container beside fine muted brown mushroom extract powder in a small dish and a plain scoop. No ingredient names, labels, dosage cues, molecular diagrams or health claims.",
-      "alt": "Unmarked supplement container with fine muted brown mushroom extract powder in a small dish and a plain scoop."
+      "alt": "Unmarked supplement container with fine muted brown mushroom extract powder in a small dish and a plain scoop.",
+      "path": "quartz/static/heroes/product-supplements-mushroom-fungal-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-4023c070-caba-410a-bacb-066acb79e5f0.png",
+      "batch": 101,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "supplements-oral-solids-capsules",
@@ -4443,6 +4543,11 @@
     {
       "batch": 5,
       "sha": "87ae2de82bb762751ab727ba91007375d5507d5b",
+      "count": 25
+    },
+    {
+      "batch": 6,
+      "sha": "632d3c5d882ccb6410db3731180dc08455be1bd2",
       "count": 25
     }
   ],

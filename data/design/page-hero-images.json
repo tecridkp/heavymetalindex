@@ -462,7 +462,32 @@
     "/static/heroes/product-peptides-nasal-sublingual-editorial.webp": "5e49822d4449319eacf2a303804190c8680193dc0c38e7b36b56bc3c0369e5a9",
     "/static/heroes/product-permanent-hair-dyes-tints-editorial.webp": "c3d3a71fbfc91877292942fb699c002f3eca6e0eba78d277a30eb48bfe7e636c",
     "/static/heroes/product-pet-supplements-botanical-herbal-editorial.webp": "0691b2675f59ae7f231673fe0c40809188c51d8ad3bf2c1966cc7ebf5574613a",
-    "/static/heroes/product-pet-supplements-calming-behavioral-editorial.webp": "57c757ced320d7da4a7d3d4906288b7968f297f0038535ed8663c36d11689586"
+    "/static/heroes/product-pet-supplements-calming-behavioral-editorial.webp": "57c757ced320d7da4a7d3d4906288b7968f297f0038535ed8663c36d11689586",
+    "/static/heroes/product-pet-supplements-functional-blends-editorial.webp": "e4d162c1c50efb9a11b40f46f34ca2d83399f15638fb1767f286050c91162fc1",
+    "/static/heroes/product-pet-supplements-oils-editorial.webp": "e6f5a5111a499886e5424c0fa9e964be44fe9eb591dfbd62d17f25124f842e80",
+    "/static/heroes/product-pet-supplements-other-editorial.webp": "e242d9685da0072448beae47963932d26f0d8bd4a90e387490f705f382ed1e29",
+    "/static/heroes/product-pet-supplements-probiotics-digestive-editorial.webp": "dfb019c4e5e1c75d4ce4acd0a25f8aa7478a412b3d76968c68745b54e74d4ed5",
+    "/static/heroes/product-pet-supplements-vitamin-mineral-editorial.webp": "8368aa39d704233937e7995e9c7beb0b52c171dfb1efdd40a677b6662b9788b8",
+    "/static/heroes/product-plant-based-meat-alternatives-editorial.webp": "d2fd416fc9369842b338745785ade5ab5c3f705cadc85e114161d77ffb5c36d2",
+    "/static/heroes/product-pre-treaters-stain-removers-editorial.webp": "543f33622b4acc4b9ac7ac65d6477f6b304ec870ea14f0353088b4e4ee3260f6",
+    "/static/heroes/product-processed-meats-editorial.webp": "b92f047c9a4c8e68bdb1bf8d1d4841f9aa74a86af775bc79f01123c15712f1c0",
+    "/static/heroes/product-puddings-and-gelatin-desserts-editorial.webp": "07c670c5e1c5c04ff13a0dfd9a6b76e9c72c2fcdc4ddb7b34ade7588d08a92de",
+    "/static/heroes/product-research-chem-raw-powders-editorial.webp": "abc6de1ddbc0121af6b9d2c4f2e75e9f8ad7ecbbe3b7471ee09999e50c92ece8",
+    "/static/heroes/product-research-chemicals-peptides-sarms-editorial.webp": "92007a90afc402aee8eff2460363a82d5092d8ae05fa4d611ce4ff5101054245",
+    "/static/heroes/product-rinse-aids-editorial.webp": "5f456ce0029dda377d68b9b574733a5a281353652210ecd2b480ca3d81deb020",
+    "/static/heroes/product-rinse-off-preparations-other-editorial.webp": "051b8b83d43bd92e52aaca3fa54787dd366bb657c0f4ef659483cb58ee2d5566",
+    "/static/heroes/product-sarms-oral-editorial.webp": "577aee775cc2142651442e6beea7d04e43432f3e840557a9cc0b1be295de39b9",
+    "/static/heroes/product-sensor-puff-releasers-editorial.webp": "288e6957b16566af327fa98d702e832f4b5e0863b0a74ea6ad92c7d2f6f32e1b",
+    "/static/heroes/product-shampoo-adult-editorial.webp": "c308e87c22fc7d4fe9bd6753a6b46c6ddfc47923218814b3fb25c39e3dbb1e42",
+    "/static/heroes/product-snacks-general-editorial.webp": "756c259bc26176071ddd012c578fdad573cf08655866e257a07ff4b5082304bc",
+    "/static/heroes/product-soups-broths-stocks-editorial.webp": "d0efec73633c1260db378db7422814d0e183564317ba8cc025528ef4afd2365e",
+    "/static/heroes/product-soy-products-editorial.webp": "75e7cb832f71531dc915d7d757cae9f3d57a078e6eb82fe03c913779c0817294",
+    "/static/heroes/product-sun-suntan-mineral-editorial.webp": "42d0fc278ea915897cccb647299fc998a231e63cd6e75974203a2f485b6a2f7f",
+    "/static/heroes/product-sun-suntan-products-editorial.webp": "eb42da0b435c0cd94eef88d20b0581f59446d5c9134b5b452aa69038dabe5466",
+    "/static/heroes/product-supplements-amino-acids-isolates-editorial.webp": "333bdca1ccc28aa049b025b3794ba13b7d634dc8a2ab7983c71848ec7f99b9c8",
+    "/static/heroes/product-supplements-enzymes-editorial.webp": "ee4010501299eeb1f8bd21026469fc9f888957cb484c57f0f726ef600dfd037b",
+    "/static/heroes/product-supplements-greens-superfood-editorial.webp": "c02ab87f8d23b821b2e1537145a451c9b4897c24b347cc018fe411cfec969d91",
+    "/static/heroes/product-supplements-mushroom-fungal-editorial.webp": "7f52a9f60fc780b83a93f4832749e009737ebb30cc28d65122427b114ad51928"
   },
   "pages": {
     "about": {
@@ -3602,24 +3627,29 @@
       "override_frontmatter": true
     },
     "products/pet-supplements-functional-blends": {
-      "hero_image": "/static/heroes/supplement-capsules-powder-jars.webp",
-      "hero_image_alt": "Unmarked containers, pale capsules and a separate dish of fine off-white powder illustrating pet supplements functional blends product-format context."
+      "hero_image": "/static/heroes/product-pet-supplements-functional-blends-editorial.webp",
+      "hero_image_alt": "Plain small pet supplement chew pieces in a dish beside an unmarked closed container.",
+      "override_frontmatter": true
     },
     "products/pet-supplements-oils": {
-      "hero_image": "/static/heroes/golden-oil-unmarked-bottle.webp",
-      "hero_image_alt": "Golden edible oil in an unmarked glass bottle and a shallow dish illustrating pet supplements oils product-format context."
+      "hero_image": "/static/heroes/product-pet-supplements-oils-editorial.webp",
+      "hero_image_alt": "Plain capped bottles of pale golden oil beside a small empty pet bowl.",
+      "override_frontmatter": true
     },
     "products/pet-supplements-other": {
-      "hero_image": "/static/heroes/supplement-capsules-powder-jars.webp",
-      "hero_image_alt": "Unmarked containers, pale capsules and a separate dish of fine off-white powder illustrating pet supplements other product-format context."
+      "hero_image": "/static/heroes/product-pet-supplements-other-editorial.webp",
+      "hero_image_alt": "Plain small pet supplement chew pieces in a dish beside an unmarked closed container.",
+      "override_frontmatter": true
     },
     "products/pet-supplements-probiotics-digestive": {
-      "hero_image": "/static/heroes/supplement-capsules-powder-jars.webp",
-      "hero_image_alt": "Unmarked containers, pale capsules and a separate dish of fine off-white powder illustrating pet supplements probiotics digestive product-format context."
+      "hero_image": "/static/heroes/product-pet-supplements-probiotics-digestive-editorial.webp",
+      "hero_image_alt": "Plain small pet supplement chew pieces in a dish beside an unmarked closed container.",
+      "override_frontmatter": true
     },
     "products/pet-supplements-vitamin-mineral": {
-      "hero_image": "/static/heroes/supplement-capsules-powder-jars.webp",
-      "hero_image_alt": "Unmarked containers, pale capsules and a separate dish of fine off-white powder illustrating pet supplements vitamin mineral product-format context."
+      "hero_image": "/static/heroes/product-pet-supplements-vitamin-mineral-editorial.webp",
+      "hero_image_alt": "Plain small supplement tablets in a dish beside an unmarked closed container.",
+      "override_frontmatter": true
     },
     "products/pet-toppers-mixers-broths": {
       "hero_image": "/static/heroes/pet-food-raw-freeze-dried-broth.webp",
@@ -3638,8 +3668,9 @@
       "hero_image_alt": "Plain metal piercing stud posts and separate matching backings illustrating piercing post assemblies product-format context."
     },
     "products/plant-based-meat-alternatives": {
-      "hero_image": "/static/heroes/vegetable-burger-patty.webp",
-      "hero_image_alt": "A vegetable-burger patty and a cut patty showing coarse bean-and-vegetable texture illustrating plant based meat alternatives product-format context."
+      "hero_image": "/static/heroes/product-plant-based-meat-alternatives-editorial.webp",
+      "hero_image_alt": "plain plant-based burger patty, two simple plant-based sausage shapes and a few breaded plant-based nuggets on a dark ceramic plate",
+      "override_frontmatter": true
     },
     "products/plant-milks-non-soy-non-rice": {
       "hero_image": "/static/heroes/almond-plant-beverage.webp",
@@ -3666,12 +3697,14 @@
       "hero_image_alt": "An unseasoned raw beef cut and plain raw chicken breast pieces on separate dishes illustrating poultry product product-format context."
     },
     "products/pre-treaters-stain-removers": {
-      "hero_image": "/static/heroes/laundry-fabric-spray-sheets.webp",
-      "hero_image_alt": "An unmarked spray bottle beside folded neutral fabric and plain laundry sheets illustrating pre treaters stain removers product-format context."
+      "hero_image": "/static/heroes/product-pre-treaters-stain-removers-editorial.webp",
+      "hero_image_alt": "Plain closed cleaner bottles beside a folded cloth.",
+      "override_frontmatter": true
     },
     "products/processed-meats": {
-      "hero_image": "/static/heroes/bologna-luncheon-meat-slices.webp",
-      "hero_image_alt": "An unwrapped bologna cylinder and round slices of pink luncheon meat illustrating processed meats product-format context."
+      "hero_image": "/static/heroes/product-processed-meats-editorial.webp",
+      "hero_image_alt": "Plain sausage links, sliced deli meat and two bacon slices arranged on a dark ceramic tray.",
+      "override_frontmatter": true
     },
     "products/refined-sugar": {
       "hero_image": "/static/heroes/white-sugar-granules.webp",
@@ -3682,12 +3715,14 @@
       "hero_image_alt": "Unmarked glass laboratory vessels, a closed notebook, sampling spoon and empty specimen dish illustrating the regulatory crosswalk and field findings research context."
     },
     "products/research-chem-raw-powders": {
-      "hero_image": "/static/heroes/baking-powder-unmarked-jar.webp",
-      "hero_image_alt": "An unmarked glass jar and ceramic dish of fine white powder with a plain metal spoon illustrating research chem raw powders product-format context."
+      "hero_image": "/static/heroes/product-research-chem-raw-powders-editorial.webp",
+      "hero_image_alt": "Plain laboratory powder containers and a shallow dish of white powder.",
+      "override_frontmatter": true
     },
     "products/research-chemicals-peptides-sarms": {
-      "hero_image": "/static/heroes/injectable-vials-closed-syringe.webp",
-      "hero_image_alt": "Plain sealed injectable-style vials and a capped unused syringe illustrating research chemicals peptides sarms product-format context."
+      "hero_image": "/static/heroes/product-research-chemicals-peptides-sarms-editorial.webp",
+      "hero_image_alt": "Two plain capped glass containers and an empty glass dish illustrating research chemical product context.",
+      "override_frontmatter": true
     },
     "products/rice-beverages-rice-milk": {
       "hero_image": "/static/heroes/rice-plant-beverage.webp",
@@ -3710,12 +3745,14 @@
       "hero_image_alt": "Rice grain, rice flour, rice noodles, puffed rice and rice cakes illustrating rice snacks crackers product-format context."
     },
     "products/rinse-aids": {
-      "hero_image": "/static/heroes/dishwasher-tablets-powder.webp",
-      "hero_image_alt": "Plain detergent tablets, a dish of white powder and an unmarked bottle beside a clean plate illustrating rinse aids product-format context."
+      "hero_image": "/static/heroes/product-rinse-aids-editorial.webp",
+      "hero_image_alt": "small plain capped bottle of clear dishwasher rinse aid beside a clean empty drinking glass",
+      "override_frontmatter": true
     },
     "products/rinse-off-preparations-other": {
-      "hero_image": "/static/heroes/washing-soap-bars-pump-bottles.webp",
-      "hero_image_alt": "Plain soap bars beside an unmarked pump bottle and closed squeeze bottle illustrating rinse off preparations other product-format context."
+      "hero_image": "/static/heroes/product-rinse-off-preparations-other-editorial.webp",
+      "hero_image_alt": "A plain cosmetic tube and open jar beside a folded cloth.",
+      "override_frontmatter": true
     },
     "products/root-tuber-vegetables": {
       "hero_image": "/static/heroes/root-vegetables-carrots-beets-potatoes.webp",
@@ -3730,8 +3767,9 @@
       "hero_image_alt": "White salt crystals in a dark dish and an unmarked glass container illustrating salt product-format context."
     },
     "products/sarms-oral": {
-      "hero_image": "/static/heroes/supplement-capsules-powder-jars.webp",
-      "hero_image_alt": "Unmarked containers, pale capsules and a separate dish of fine off-white powder illustrating sarms oral product-format context."
+      "hero_image": "/static/heroes/product-sarms-oral-editorial.webp",
+      "hero_image_alt": "Plain sealed laboratory vials beside an empty glass dish.",
+      "override_frontmatter": true
     },
     "products/scented-candles": {
       "hero_image": "/static/heroes/candles-wax-blocks-unlit.webp",
@@ -3750,12 +3788,14 @@
       "hero_image_alt": "Folded dark-green dried seaweed sheets and curled seaweed pieces illustrating seaweed kelp foods product-format context."
     },
     "products/sensor-puff-releasers": {
-      "hero_image": "/static/heroes/air-dispenser-refill-bottles.webp",
-      "hero_image_alt": "An unmarked air-product dispenser beside closed refill containers and a sealed refill pod illustrating sensor puff releasers product-format context."
+      "hero_image": "/static/heroes/product-sensor-puff-releasers-editorial.webp",
+      "hero_image_alt": "simple unmarked sensor air freshener dispenser with a small dark sensor window and a separate plain refill can",
+      "override_frontmatter": true
     },
     "products/shampoo-adult": {
-      "hero_image": "/static/heroes/washing-soap-bars-pump-bottles.webp",
-      "hero_image_alt": "Plain soap bars beside an unmarked pump bottle and closed squeeze bottle illustrating shampoo adult product-format context."
+      "hero_image": "/static/heroes/product-shampoo-adult-editorial.webp",
+      "hero_image_alt": "Unmarked wash bottles and a small dish of gel beside a washcloth.",
+      "override_frontmatter": true
     },
     "products/shaving-cream-gel-foam": {
       "hero_image": "/static/heroes/cosmetic-cream-jars-tube.webp",
@@ -3770,20 +3810,23 @@
       "hero_image_alt": "Plain spout-lid and straw-lid drinking cups beside separate lid and valve components illustrating sippy cups toddler drinkware product-format context."
     },
     "products/snacks-general": {
-      "hero_image": "/static/heroes/baked-foods-biscuits-crackers-muffin-brownie-crumbs.webp",
-      "hero_image_alt": "Plain biscuits, butter crackers, a blueberry muffin, a chocolate brownie and a dish of breadcrumbs illustrating snacks general product-format context."
+      "hero_image": "/static/heroes/product-snacks-general-editorial.webp",
+      "hero_image_alt": "small bowl of pretzels and plain crackers with a few simple cereal snack pieces beside it.",
+      "override_frontmatter": true
     },
     "products/soft-drinks-carbonated-beverages": {
       "hero_image": "/static/heroes/cola-dark-carbonated-drink.webp",
       "hero_image_alt": "An unmarked bottle and glass of dark carbonated drink illustrating soft drinks carbonated beverages product-format context."
     },
     "products/soups-broths-stocks": {
-      "hero_image": "/static/heroes/chicken-broth-noodle-soup.webp",
-      "hero_image_alt": "A glass vessel of pale clear broth and a bowl of noodle soup with white chicken pieces and carrots illustrating soups broths stocks product-format context."
+      "hero_image": "/static/heroes/product-soups-broths-stocks-editorial.webp",
+      "hero_image_alt": "ceramic bowl of clear golden broth beside a plain open soup can, a small dry soup sachet without markings and two plain bouillon cubes.",
+      "override_frontmatter": true
     },
     "products/soy-products": {
-      "hero_image": "/static/heroes/soybeans-tofu-powder-sauce.webp",
-      "hero_image_alt": "Separate dishes of soybeans, tofu cubes, pale powder and dark soy sauce illustrating soy products product-format context."
+      "hero_image": "/static/heroes/product-soy-products-editorial.webp",
+      "hero_image_alt": "Plain tofu cubes, a small bowl of soybeans and a few tempeh slices on a dark ceramic plate.",
+      "override_frontmatter": true
     },
     "products/soy-sauce-fermented": {
       "hero_image": "/static/heroes/soybeans-tofu-powder-sauce.webp",
@@ -3810,12 +3853,14 @@
       "hero_image_alt": "An empty compact stroller with a charcoal frame and burgundy upholstery illustrating strollers product-format context."
     },
     "products/sun-suntan-mineral": {
-      "hero_image": "/static/heroes/cosmetic-cream-jars-tube.webp",
-      "hero_image_alt": "Two unmarked cosmetic cream jars, a squeeze tube and a dish of white cream illustrating sun suntan mineral product-format context."
+      "hero_image": "/static/heroes/product-sun-suntan-mineral-editorial.webp",
+      "hero_image_alt": "A plain cosmetic tube and open jar beside a folded cloth.",
+      "override_frontmatter": true
     },
     "products/sun-suntan-products": {
-      "hero_image": "/static/heroes/cosmetic-cream-jars-tube.webp",
-      "hero_image_alt": "Two unmarked cosmetic cream jars, a squeeze tube and a dish of white cream illustrating sun suntan products product-format context."
+      "hero_image": "/static/heroes/product-sun-suntan-products-editorial.webp",
+      "hero_image_alt": "A plain cosmetic tube and open jar beside a folded cloth.",
+      "override_frontmatter": true
     },
     "products/sunflower-seed-butter": {
       "hero_image": "/static/heroes/nut-seed-butters-almond-sunflower.webp",
@@ -3830,8 +3875,9 @@
       "hero_image_alt": "Folded dark-green dried seaweed sheets and curled seaweed pieces illustrating supplements algae seaweed based product-format context."
     },
     "products/supplements-amino-acids-isolates": {
-      "hero_image": "/static/heroes/supplement-capsules-powder-jars.webp",
-      "hero_image_alt": "Unmarked containers, pale capsules and a separate dish of fine off-white powder illustrating supplements amino acids isolates product-format context."
+      "hero_image": "/static/heroes/product-supplements-amino-acids-isolates-editorial.webp",
+      "hero_image_alt": "Unmarked supplement container with fine pale supplement powder in a small ceramic bowl beside a plain scoop.",
+      "override_frontmatter": true
     },
     "products/supplements-bars-labeled": {
       "hero_image": "/static/heroes/cereal-granola-bars-oats.webp",
@@ -3846,16 +3892,19 @@
       "hero_image_alt": "Separate dishes of pale mineral-like and earthy-brown powders beside an unmarked jar and mineral stone illustrating supplements clay mineral earth product-format context."
     },
     "products/supplements-enzymes": {
-      "hero_image": "/static/heroes/supplement-capsules-powder-jars.webp",
-      "hero_image_alt": "Unmarked containers, pale capsules and a separate dish of fine off-white powder illustrating supplements enzymes product-format context."
+      "hero_image": "/static/heroes/product-supplements-enzymes-editorial.webp",
+      "hero_image_alt": "Unmarked supplement container with plain pale supplement capsules in a small dish.",
+      "override_frontmatter": true
     },
     "products/supplements-greens-superfood": {
-      "hero_image": "/static/heroes/matcha-green-powder-tea.webp",
-      "hero_image_alt": "Fine muted-green matcha powder and a plain bowl of green tea illustrating supplements greens superfood product-format context."
+      "hero_image": "/static/heroes/product-supplements-greens-superfood-editorial.webp",
+      "hero_image_alt": "Unmarked supplement container with fine green supplement powder in a small bowl and a plain scoop.",
+      "override_frontmatter": true
     },
     "products/supplements-mushroom-fungal": {
-      "hero_image": "/static/heroes/mushrooms-fresh-button-oyster.webp",
-      "hero_image_alt": "Whole and cut button mushrooms beside oyster mushrooms illustrating supplements mushroom fungal product-format context."
+      "hero_image": "/static/heroes/product-supplements-mushroom-fungal-editorial.webp",
+      "hero_image_alt": "Unmarked supplement container with fine muted brown mushroom extract powder in a small dish and a plain scoop.",
+      "override_frontmatter": true
     },
     "products/supplements-oil-based": {
       "hero_image": "/static/heroes/golden-oil-unmarked-bottle.webp",
@@ -9825,6 +9874,11 @@
     "products/meal-replacement-drinks": {
       "hero_image": "/static/heroes/product-meal-replacement-drinks-editorial.webp",
       "hero_image_alt": "plain glass of opaque beige beverage, an unmarked closed beverage bottle and a small plain cup.",
+      "override_frontmatter": true
+    },
+    "products/puddings-and-gelatin-desserts": {
+      "hero_image": "/static/heroes/product-puddings-and-gelatin-desserts-editorial.webp",
+      "hero_image_alt": "small ceramic cup of smooth chocolate pudding, a cup of vanilla pudding and a simple amber gelatin dessert on a small dish.",
       "override_frontmatter": true
     }
   }
