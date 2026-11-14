@@ -1693,225 +1693,325 @@
       "title": "Intimate washes/cleansers",
       "previous_image": "/static/heroes/washing-soap-bars-pump-bottles.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "Plain unmarked intimate washes cleansers bottles and a small dish of neutral cleansing gel beside a folded soft washcloth. No people, readable packaging or results.",
-      "alt": "Unmarked wash bottles and a small dish of gel beside a washcloth."
+      "alt": "Unmarked wash bottles and a small dish of gel beside a washcloth.",
+      "path": "quartz/static/heroes/product-intimate-washes-cleansers-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-db9b7bf9-32e5-4e4d-a5de-929c2b5420bc.png",
+      "batch": 100,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "jams-and-jellies",
       "title": "Jams and jellies",
       "previous_image": "/static/heroes/grape-juice-jelly-gelatin-dessert.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "Two plain open glass jars of dark berry jam and amber fruit jelly, a little jam on a plain spoon.",
-      "alt": "Two plain open glass jars of dark berry jam and amber fruit jelly, a little jam on a plain spoon."
+      "alt": "Two plain open glass jars of dark berry jam and amber fruit jelly, a little jam on a plain spoon.",
+      "path": "quartz/static/heroes/product-jams-and-jellies-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-3f4bad1f-b102-4597-98fa-2e8c59f9ecf8.png",
+      "batch": 100,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "kitchen-countertop-cleaners",
       "title": "Kitchen/countertop cleaners",
       "previous_image": "/static/heroes/household-cleaner-bottles.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "Two plain unmarked kitchen countertop cleaners containers, one trigger bottle and one capped bottle, beside a small folded cleaning cloth. No visible labels, use instructions, chemical mixing, pouring or cleaning-result demonstration.",
-      "alt": "Plain closed cleaner bottles beside a folded cloth."
+      "alt": "Plain closed cleaner bottles beside a folded cloth.",
+      "path": "quartz/static/heroes/product-kitchen-countertop-cleaners-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-b997fffc-9636-4c7b-b182-339276f91449.png",
+      "batch": 100,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "leave-on-hair-preparations",
       "title": "Leave-on hair preparations (leave-in conditioners, tonics/dressings, styling aids, hair sprays, color sprays)",
       "previous_image": "/static/heroes/cosmetic-cream-jars-tube.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "A plain pump hair lotion bottle, a small closed styling cream jar and an unmarked hair spray bottle, no people.",
-      "alt": "plain pump hair lotion bottle, a small closed styling cream jar and an unmarked hair spray bottle"
+      "alt": "plain pump hair lotion bottle, a small closed styling cream jar and an unmarked hair spray bottle",
+      "path": "quartz/static/heroes/product-leave-on-hair-preparations-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-a8fbf74b-0e21-4028-ab7b-568e072b828a.png",
+      "batch": 100,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "leave-on-preparations-other",
       "title": "Other leave-on preparations (case-by-case)",
       "previous_image": "/static/heroes/cosmetic-cream-jars-tube.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "A plain unmarked tube and small open jar of neutral white cosmetic cream beside a folded soft cloth, representing generic leave on preparations other products. No people, readable packaging, claims or results.",
-      "alt": "A plain cosmetic tube and open jar beside a folded cloth."
+      "alt": "A plain cosmetic tube and open jar beside a folded cloth.",
+      "path": "quartz/static/heroes/product-leave-on-preparations-other-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-3e908a67-ca04-4b87-bf8f-8fd231eda9d5.png",
+      "batch": 100,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "legumes-pulses-other",
       "title": "Legumes and Pulses, Other",
       "previous_image": "/static/heroes/beans-dry-cooked-baked.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "Three small ceramic bowls holding dried lentils, chickpeas and split peas, with a few loose pulses.",
-      "alt": "Three small ceramic bowls holding dried lentils, chickpeas and split peas, with a few loose pulses."
+      "alt": "Three small ceramic bowls holding dried lentils, chickpeas and split peas, with a few loose pulses.",
+      "path": "quartz/static/heroes/product-legumes-pulses-other-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-4e48725c-41f3-4311-aee6-cdb220853dc4.png",
+      "batch": 100,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "lipstick",
       "title": "Lip products (lipstick, gloss, lip liner, adult lip balm)",
       "previous_image": "/static/heroes/lip-balms-cosmetic-compacts.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "A plain lipstick with cap removed, a small unmarked gloss tube and a plain lip pencil on a ceramic tray.",
-      "alt": "plain lipstick with cap removed, a small unmarked gloss tube and a plain lip pencil on a ceramic tray."
+      "alt": "plain lipstick with cap removed, a small unmarked gloss tube and a plain lip pencil on a ceramic tray.",
+      "path": "quartz/static/heroes/product-lipstick-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-7bed02b0-2b3e-43b4-af39-bf9727c0fce2.png",
+      "batch": 100,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "makeup-body-paints-bases-fixatives",
       "title": "Makeup \u2014 body/leg paints, bases, fixatives (including airbrush)",
       "previous_image": "/static/heroes/lip-balms-cosmetic-compacts.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "Small plain body-makeup paint pots beside a plain cosmetic brush and an unmarked fixative spray bottle, no body.",
-      "alt": "Small plain body-makeup paint pots beside a plain cosmetic brush and an unmarked fixative spray bottle"
+      "alt": "Small plain body-makeup paint pots beside a plain cosmetic brush and an unmarked fixative spray bottle",
+      "path": "quartz/static/heroes/product-makeup-body-paints-bases-fixatives-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-933f3f88-1b84-4a55-9b61-654183a4bdfd.png",
+      "batch": 100,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "makeup-foundation-powders-blush",
       "title": "Makeup \u2014 foundation, powders, blush/rouge",
       "previous_image": "/static/heroes/lip-balms-cosmetic-compacts.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "A plain foundation bottle, open powder compact and muted rose blush compact beside a soft cosmetic brush.",
-      "alt": "plain foundation bottle, open powder compact and muted rose blush compact beside a soft cosmetic brush."
+      "alt": "plain foundation bottle, open powder compact and muted rose blush compact beside a soft cosmetic brush.",
+      "path": "quartz/static/heroes/product-makeup-foundation-powders-blush-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-dfaed5ae-5f15-4617-9951-47923b945148.png",
+      "batch": 100,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "manicuring-preparations-leave-on",
       "title": "Manicuring preparations that remain on nails/skin (basecoats, polishes/enamels, cuticle softeners/creams)",
       "previous_image": "/static/heroes/nail-polish-unmarked-bottles.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "Plain nail polish bottles, a small cuticle cream jar and a plain basecoat bottle, no hands or lettering.",
-      "alt": "Plain nail polish bottles, a small cuticle cream jar and a plain basecoat bottle"
+      "alt": "Plain nail polish bottles, a small cuticle cream jar and a plain basecoat bottle",
+      "path": "quartz/static/heroes/product-manicuring-preparations-leave-on-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-703669a2-66fb-41c1-a2c7-dfd30a86d37e.png",
+      "batch": 100,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "meal-replacement-drinks",
       "title": "Meal-replacement drinks",
       "previous_image": "/static/heroes/shake-unmarked-bottle-glass.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "A plain glass of opaque beige beverage, an unmarked closed beverage bottle and a small plain cup.",
-      "alt": "plain glass of opaque beige beverage, an unmarked closed beverage bottle and a small plain cup."
+      "alt": "plain glass of opaque beige beverage, an unmarked closed beverage bottle and a small plain cup.",
+      "path": "quartz/static/heroes/product-meal-replacement-drinks-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-56a405bd-379e-438c-8301-a4e4d67f94ee.png",
+      "batch": 100,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "menstrual-cups",
       "title": "Menstrual cups (silicone/latex/other polymers)",
       "previous_image": "/static/heroes/feminine-care-unmarked-products.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "Two plain flexible silicone menstrual cups in muted neutral colors on a dark ceramic tray, unused.",
-      "alt": "Two plain flexible silicone menstrual cups in muted neutral colors on a dark ceramic tray, unused."
+      "alt": "Two plain flexible silicone menstrual cups in muted neutral colors on a dark ceramic tray, unused.",
+      "path": "quartz/static/heroes/product-menstrual-cups-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-d001b1ba-7ff8-4f6d-919c-fc410c4de088.png",
+      "batch": 100,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "menstrual-intimate-products-other",
       "title": "Other menstrual/intimate products (case-by-case)",
       "previous_image": "/static/heroes/feminine-care-unmarked-products.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "A plain small package of folded absorbent pads beside a neutral silicone menstrual cup, all unused, no body or demonstration.",
-      "alt": "plain small package of folded absorbent pads beside a neutral silicone menstrual cup, all unused"
+      "alt": "plain small package of folded absorbent pads beside a neutral silicone menstrual cup, all unused",
+      "path": "quartz/static/heroes/product-menstrual-intimate-products-other-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-56114a13-12d5-4a3a-8f2d-83db4fff7b4a.png",
+      "batch": 100,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "menstrual-pads",
       "title": "Menstrual pads (disposable, panty liners, intralabial pads, reusable menstrual pads)",
       "previous_image": "/static/heroes/feminine-care-unmarked-products.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "Plain unused disposable menstrual pads and a neatly folded reusable fabric pad on a dark work surface, no branding.",
-      "alt": "Plain unused disposable menstrual pads and a neatly folded reusable fabric pad on a dark work surface"
+      "alt": "Plain unused disposable menstrual pads and a neatly folded reusable fabric pad on a dark work surface",
+      "path": "quartz/static/heroes/product-menstrual-pads-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-2de1da28-45ac-462d-a9fe-cf45e984509b.png",
+      "batch": 100,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "menstrual-tampons",
       "title": "Menstrual tampons (scented/unscented; applicator tested as distinct component)",
       "previous_image": "/static/heroes/feminine-care-unmarked-products.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "Plain unused cotton tampons beside a simple unmarked applicator and a small plain wrapper with no writing.",
-      "alt": "Plain unused cotton tampons beside a simple unmarked applicator and a small plain wrapper with no writing."
+      "alt": "Plain unused cotton tampons beside a simple unmarked applicator and a small plain wrapper with no writing.",
+      "path": "quartz/static/heroes/product-menstrual-tampons-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-99ebf0d2-7419-4da1-9f82-a6345eceb557.png",
+      "batch": 100,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "mixed-meals-prepared-foods",
       "title": "Mixed Meals / Prepared Foods",
       "previous_image": "/static/heroes/soft-grain-vegetable-food-bowls.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "A small plate of plain cooked pasta with vegetables and a ceramic bowl of simple rice and vegetables, no branding or restaurant cues.",
-      "alt": "small plate of plain cooked pasta with vegetables and a ceramic bowl of simple rice and vegetables"
+      "alt": "small plate of plain cooked pasta with vegetables and a ceramic bowl of simple rice and vegetables",
+      "path": "quartz/static/heroes/product-mixed-meals-prepared-foods-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-0fe47d0d-d8bb-4c32-b7bc-577e990b345d.png",
+      "batch": 100,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "mustard-mayo-dressings",
       "title": "Mustard, mayonnaise, dressings",
       "previous_image": "/static/heroes/condiments-ketchup-mayonnaise-vinaigrette.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "Three small ceramic dishes of yellow mustard, white mayonnaise and pale salad dressing beside plain unmarked jars.",
-      "alt": "Three small ceramic dishes of yellow mustard, white mayonnaise and pale salad dressing beside plain unmarked jars."
+      "alt": "Three small ceramic dishes of yellow mustard, white mayonnaise and pale salad dressing beside plain unmarked jars.",
+      "path": "quartz/static/heroes/product-mustard-mayo-dressings-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-160870f0-b542-4654-803a-6ae4f2c4a71d.png",
+      "batch": 100,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "odor-removers-hard-surfaces",
       "title": "Odor removers for hard surfaces",
       "previous_image": "/static/heroes/household-cleaner-bottles.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "A plain closed hard-surface odor-remover trigger bottle beside a small neutral ceramic tile and a folded cloth.",
-      "alt": "plain closed hard-surface odor-remover trigger bottle beside a small neutral ceramic tile and a folded cloth."
+      "alt": "plain closed hard-surface odor-remover trigger bottle beside a small neutral ceramic tile and a folded cloth.",
+      "path": "quartz/static/heroes/product-odor-removers-hard-surfaces-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-27a48f01-da78-47d8-94af-4f77b3fe4d68.png",
+      "batch": 100,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "oral-electrolyte-solutions",
       "title": "Oral Electrolyte Solutions",
       "previous_image": "/static/heroes/clear-solution-unmarked-bottle.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "A clear glass holding pale translucent oral hydration liquid beside a plain closed bottle and a small unmarked cup, no medical equipment.",
-      "alt": "clear glass holding pale translucent oral hydration liquid beside a plain closed bottle and a small unmarked cup"
+      "alt": "clear glass holding pale translucent oral hydration liquid beside a plain closed bottle and a small unmarked cup",
+      "path": "quartz/static/heroes/product-oral-electrolyte-solutions-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-3438daed-3c79-4864-abf7-ee3b69663f86.png",
+      "batch": 100,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "other-grain-products",
       "title": "Other grain products (oat, millet, quinoa, barley)",
       "previous_image": "/static/heroes/pasta-noodles-quinoa-grains.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "Small ceramic bowls holding rolled oats, millet grains, quinoa and barley, all on a dark tray.",
-      "alt": "Small ceramic bowls holding rolled oats, millet grains, quinoa and barley, all on a dark tray."
+      "alt": "Small ceramic bowls holding rolled oats, millet grains, quinoa and barley, all on a dark tray.",
+      "path": "quartz/static/heroes/product-other-grain-products-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-14467a33-300a-4970-859c-0044745bb355.png",
+      "batch": 100,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "oven-grill-bbq-cleaners",
       "title": "Oven/grill/BBQ cleaners",
       "previous_image": "/static/heroes/household-cleaner-bottles.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "A plain capped oven-cleaner spray bottle beside a clean small metal oven rack and a folded cloth, no spraying or mixing.",
-      "alt": "plain capped oven-cleaner spray bottle beside a clean small metal oven rack and a folded cloth"
+      "alt": "plain capped oven-cleaner spray bottle beside a clean small metal oven rack and a folded cloth",
+      "path": "quartz/static/heroes/product-oven-grill-bbq-cleaners-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-a5acfaf2-215c-4e9f-b0d1-22f033cd03e8.png",
+      "batch": 100,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "peptides-nasal-sublingual",
       "title": "Nasal/sublingual/troche gray-market peptide preparations (mucosal route)",
       "previous_image": "/static/heroes/breath-freshener-spray-strips-lozenges.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "Small plain sealed amber and clear laboratory vials beside a simple empty glass sample dish, research-material context only. No syringes, needles, doses, formulas, treatment claims or use demonstration.",
-      "alt": "Plain sealed laboratory vials beside an empty glass dish."
+      "alt": "Plain sealed laboratory vials beside an empty glass dish.",
+      "path": "quartz/static/heroes/product-peptides-nasal-sublingual-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-eea4fcdd-3268-4282-80d5-21015d2ce2bb.png",
+      "batch": 100,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "permanent-hair-dyes-tints",
       "title": "Permanent hair dyes/tints (remain in hair after application)",
       "previous_image": "/static/heroes/washing-soap-bars-pump-bottles.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "Two plain unmarked hair-color tubes beside a small empty dark mixing bowl and a plain tint brush. No chemical mixing, results or hair model.",
-      "alt": "Two plain unmarked hair-color tubes beside a small empty dark mixing bowl and a plain tint brush."
+      "alt": "Two plain unmarked hair-color tubes beside a small empty dark mixing bowl and a plain tint brush.",
+      "path": "quartz/static/heroes/product-permanent-hair-dyes-tints-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-99157b21-568e-4ade-b82a-15a5022f646d.png",
+      "batch": 100,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "pet-supplements-botanical-herbal",
       "title": "Botanical/herbal blends",
       "previous_image": "/static/heroes/herbs-fresh-dried-cumin-seeds.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "A still life of a small dish of dried botanical supplement powder beside a plain closed container. No animals, ingredient claims, dosage information or markings.",
-      "alt": "A small dish of dried botanical supplement powder beside a plain closed container."
+      "alt": "A small dish of dried botanical supplement powder beside a plain closed container.",
+      "path": "quartz/static/heroes/product-pet-supplements-botanical-herbal-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-b66c8482-6070-4c7f-9ad0-c26460958ec6.png",
+      "batch": 100,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "pet-supplements-calming-behavioral",
       "title": "Calming/behavioral supplements",
       "previous_image": "/static/heroes/supplement-capsules-powder-jars.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "A still life of plain small pet supplement chew pieces in a dish beside an unmarked closed container. No animals, ingredient claims, dosage information or markings.",
-      "alt": "Plain small pet supplement chew pieces in a dish beside an unmarked closed container."
+      "alt": "Plain small pet supplement chew pieces in a dish beside an unmarked closed container.",
+      "path": "quartz/static/heroes/product-pet-supplements-calming-behavioral-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-4dd3b10a-0425-418a-b41c-02b8ff7805e1.png",
+      "batch": 100,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "pet-supplements-functional-blends",
@@ -4338,6 +4438,11 @@
     {
       "batch": 4,
       "sha": "896320e4177abfa6f202cc12ae8a64d5ad6bcc96",
+      "count": 25
+    },
+    {
+      "batch": 5,
+      "sha": "87ae2de82bb762751ab727ba91007375d5507d5b",
       "count": 25
     }
   ],

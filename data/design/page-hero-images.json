@@ -437,7 +437,32 @@
     "/static/heroes/product-gummies-jellies-editorial.webp": "00f668b379fc03a2aba34f976402f9dff566f78e7249e78057e1082185f4132a",
     "/static/heroes/product-hair-dye-rinse-off-editorial.webp": "9ce238c1ded831e075e56370d03c7940ca1acaa82ca3b63b4c92df45965e0a9e",
     "/static/heroes/product-hair-removal-products-editorial.webp": "9e84efd691725da73c5fb654f64b7cd68c00c65a4bcf0b2c5ffe1a01ce4341a4",
-    "/static/heroes/product-instant-air-refreshment-sprays-editorial.webp": "55923bd0311cb8990a9d119fd54bcb4b79d6b9f3466793a74544dc0c25cfb8dc"
+    "/static/heroes/product-instant-air-refreshment-sprays-editorial.webp": "55923bd0311cb8990a9d119fd54bcb4b79d6b9f3466793a74544dc0c25cfb8dc",
+    "/static/heroes/product-intimate-washes-cleansers-editorial.webp": "85e62d8077946ac631831ca38a3b869f7de2d8608dc116b48823edc680cbc7d9",
+    "/static/heroes/product-jams-and-jellies-editorial.webp": "42e3d2323e02960ab8fdfadcd4a098c8f4537e699765a347a2ed7dbaa62e0124",
+    "/static/heroes/product-kitchen-countertop-cleaners-editorial.webp": "9c52b6a506f4b6ec9208b24c85f2389094ff9f32c58eae65b2e2c7db0818ad70",
+    "/static/heroes/product-leave-on-hair-preparations-editorial.webp": "bbe3e342729a125885ed9929e579bd1abd26dc09f1362b0bd215bed0a7f2451a",
+    "/static/heroes/product-leave-on-preparations-other-editorial.webp": "2523dae33fdd4fb9cf77ca8b43264afe00c5f7fa4a89ee5f52fbf4a60386f6ea",
+    "/static/heroes/product-legumes-pulses-other-editorial.webp": "d85aac2bee7e7b3ccdd405344ddeba1a55f9b02fce67d1f2b01b38232ae8c73a",
+    "/static/heroes/product-lipstick-editorial.webp": "3533e6146214619642fbaf108858729e11240f8c14005ab78c538edb51695974",
+    "/static/heroes/product-makeup-body-paints-bases-fixatives-editorial.webp": "46dad90279f110d1f7c1f54a71d9f5b5f06dc0c900b8bb44db7ad56402a7fe73",
+    "/static/heroes/product-makeup-foundation-powders-blush-editorial.webp": "474b2c083c308ea68eba6a3734803a6ae843f5c8e2df6962d6c87a9cf0528cdc",
+    "/static/heroes/product-manicuring-preparations-leave-on-editorial.webp": "66f74fc2510df0ba259ce364fd074b1e18a41925ad25b97ee225131af022f6a9",
+    "/static/heroes/product-meal-replacement-drinks-editorial.webp": "456b9dee774874a8059e21da30c4f35fa31af2ae3ea9861484be65c47be10c9b",
+    "/static/heroes/product-menstrual-cups-editorial.webp": "309be8939283d076127b33a86bf6429afb63f904d6110bdf4352a18f333754db",
+    "/static/heroes/product-menstrual-intimate-products-other-editorial.webp": "82ccc9a347e87dfa798aae9d618fb5a79b190be71fed097f36de03e7788592a3",
+    "/static/heroes/product-menstrual-pads-editorial.webp": "4d3c9c6847649cfc3b4f481179d00d4a8d2ad3f771b741c05497585a9fc0d328",
+    "/static/heroes/product-menstrual-tampons-editorial.webp": "a9f49a970fb12eb2ce20d2bd2ef35c2ee7ffd75cffd98373583008c5e2543506",
+    "/static/heroes/product-mixed-meals-prepared-foods-editorial.webp": "3b1b35f5bb22ef50d41daa50fa0179d498571074aa676aaef8e88a81e3d8e1b2",
+    "/static/heroes/product-mustard-mayo-dressings-editorial.webp": "cb42e3d2dd973b6f4330b56e0edbac92b86ce6fcd968770f6f56e33721e955be",
+    "/static/heroes/product-odor-removers-hard-surfaces-editorial.webp": "0d7071e201d4b19c1991296c24c5eb822c12d04755b764a05edf413d2fde76b4",
+    "/static/heroes/product-oral-electrolyte-solutions-editorial.webp": "aef819dd4e679de13133cd0bf32cf360df2530f8ed4ea842f043211b5c66d855",
+    "/static/heroes/product-other-grain-products-editorial.webp": "df07e573c866d7499249de9965ae07979d077327eafe84950085d42447b1d0a2",
+    "/static/heroes/product-oven-grill-bbq-cleaners-editorial.webp": "6de360d5992c5ee085498ff3c48ff16b1999a9c667c03c49eee675ad0beebcb6",
+    "/static/heroes/product-peptides-nasal-sublingual-editorial.webp": "5e49822d4449319eacf2a303804190c8680193dc0c38e7b36b56bc3c0369e5a9",
+    "/static/heroes/product-permanent-hair-dyes-tints-editorial.webp": "c3d3a71fbfc91877292942fb699c002f3eca6e0eba78d277a30eb48bfe7e636c",
+    "/static/heroes/product-pet-supplements-botanical-herbal-editorial.webp": "0691b2675f59ae7f231673fe0c40809188c51d8ad3bf2c1966cc7ebf5574613a",
+    "/static/heroes/product-pet-supplements-calming-behavioral-editorial.webp": "57c757ced320d7da4a7d3d4906288b7968f297f0038535ed8663c36d11689586"
   },
   "pages": {
     "about": {
@@ -3298,12 +3323,14 @@
       "override_frontmatter": true
     },
     "products/intimate-washes-cleansers": {
-      "hero_image": "/static/heroes/washing-soap-bars-pump-bottles.webp",
-      "hero_image_alt": "Plain soap bars beside an unmarked pump bottle and closed squeeze bottle illustrating intimate washes cleansers product-format context."
+      "hero_image": "/static/heroes/product-intimate-washes-cleansers-editorial.webp",
+      "hero_image_alt": "Unmarked wash bottles and a small dish of gel beside a washcloth.",
+      "override_frontmatter": true
     },
     "products/kitchen-countertop-cleaners": {
-      "hero_image": "/static/heroes/household-cleaner-bottles.webp",
-      "hero_image_alt": "Unmarked spray and squeeze bottles with a folded cloth, stainless-steel panel and ceramic tile illustrating kitchen countertop cleaners product-format context."
+      "hero_image": "/static/heroes/product-kitchen-countertop-cleaners-editorial.webp",
+      "hero_image_alt": "Plain closed cleaner bottles beside a folded cloth.",
+      "override_frontmatter": true
     },
     "products/kombucha-tea-based": {
       "hero_image": "/static/heroes/beverages-beer-tea-juice-water.webp",
@@ -3338,32 +3365,39 @@
       "hero_image_alt": "Spinach, kale, collard greens, romaine and iceberg lettuce illustrating leafy vegetables other product-format context."
     },
     "products/leave-on-hair-preparations": {
-      "hero_image": "/static/heroes/cosmetic-cream-jars-tube.webp",
-      "hero_image_alt": "Two unmarked cosmetic cream jars, a squeeze tube and a dish of white cream illustrating leave on hair preparations product-format context."
+      "hero_image": "/static/heroes/product-leave-on-hair-preparations-editorial.webp",
+      "hero_image_alt": "plain pump hair lotion bottle, a small closed styling cream jar and an unmarked hair spray bottle",
+      "override_frontmatter": true
     },
     "products/leave-on-preparations-other": {
-      "hero_image": "/static/heroes/cosmetic-cream-jars-tube.webp",
-      "hero_image_alt": "Two unmarked cosmetic cream jars, a squeeze tube and a dish of white cream illustrating leave on preparations other product-format context."
+      "hero_image": "/static/heroes/product-leave-on-preparations-other-editorial.webp",
+      "hero_image_alt": "A plain cosmetic tube and open jar beside a folded cloth.",
+      "override_frontmatter": true
     },
     "products/legumes-pulses-other": {
-      "hero_image": "/static/heroes/beans-dry-cooked-baked.webp",
-      "hero_image_alt": "Dry white and red beans, plain cooked beans and baked beans in tomato sauce illustrating legumes pulses other product-format context."
+      "hero_image": "/static/heroes/product-legumes-pulses-other-editorial.webp",
+      "hero_image_alt": "Three small ceramic bowls holding dried lentils, chickpeas and split peas, with a few loose pulses.",
+      "override_frontmatter": true
     },
     "products/lipstick": {
-      "hero_image": "/static/heroes/lip-balms-cosmetic-compacts.webp",
-      "hero_image_alt": "Unmarked lip-balm tubes with pale and rose-tinted tips beside an open cosmetic powder compact illustrating lipstick product-format context."
+      "hero_image": "/static/heroes/product-lipstick-editorial.webp",
+      "hero_image_alt": "plain lipstick with cap removed, a small unmarked gloss tube and a plain lip pencil on a ceramic tray.",
+      "override_frontmatter": true
     },
     "products/makeup-body-paints-bases-fixatives": {
-      "hero_image": "/static/heroes/lip-balms-cosmetic-compacts.webp",
-      "hero_image_alt": "Unmarked lip-balm tubes with pale and rose-tinted tips beside an open cosmetic powder compact illustrating makeup body paints bases fixatives product-format context."
+      "hero_image": "/static/heroes/product-makeup-body-paints-bases-fixatives-editorial.webp",
+      "hero_image_alt": "Small plain body-makeup paint pots beside a plain cosmetic brush and an unmarked fixative spray bottle",
+      "override_frontmatter": true
     },
     "products/makeup-foundation-powders-blush": {
-      "hero_image": "/static/heroes/lip-balms-cosmetic-compacts.webp",
-      "hero_image_alt": "Unmarked lip-balm tubes with pale and rose-tinted tips beside an open cosmetic powder compact illustrating makeup foundation powders blush product-format context."
+      "hero_image": "/static/heroes/product-makeup-foundation-powders-blush-editorial.webp",
+      "hero_image_alt": "plain foundation bottle, open powder compact and muted rose blush compact beside a soft cosmetic brush.",
+      "override_frontmatter": true
     },
     "products/manicuring-preparations-leave-on": {
-      "hero_image": "/static/heroes/nail-polish-unmarked-bottles.webp",
-      "hero_image_alt": "Plain unmarked nail-polish bottles containing burgundy, rose and neutral liquids illustrating manicuring preparations leave on product-format context."
+      "hero_image": "/static/heroes/product-manicuring-preparations-leave-on-editorial.webp",
+      "hero_image_alt": "Plain nail polish bottles, a small cuticle cream jar and a plain basecoat bottle",
+      "override_frontmatter": true
     },
     "products/matcha": {
       "hero_image": "/static/heroes/matcha-green-powder-tea.webp",
@@ -3374,25 +3408,28 @@
       "hero_image_alt": "Five unmarked ceramic bowls of smooth pureed foods illustrating meat and poultry purees product-format context."
     },
     "products/menstrual-cups": {
-      "hero_image": "/static/heroes/feminine-care-unmarked-products.webp",
-      "hero_image_alt": "Plain sanitary pads, tampons and a burgundy menstrual cup illustrating menstrual cups product-format context."
+      "hero_image": "/static/heroes/product-menstrual-cups-editorial.webp",
+      "hero_image_alt": "Two plain flexible silicone menstrual cups in muted neutral colors on a dark ceramic tray, unused.",
+      "override_frontmatter": true
     },
     "products/menstrual-discs": {
       "hero_image": "/static/heroes/menstrual-discs-plain-flexible.webp",
       "hero_image_alt": "Plain flexible menstrual discs with shallow basins and broad soft rims illustrating menstrual discs product-format context."
     },
     "products/menstrual-intimate-products-other": {
-      "hero_image": "/static/heroes/feminine-care-unmarked-products.webp",
-      "hero_image_alt": "Plain sanitary pads, tampons and a burgundy menstrual cup illustrating menstrual intimate products other product-format context."
+      "hero_image": "/static/heroes/product-menstrual-intimate-products-other-editorial.webp",
+      "hero_image_alt": "plain small package of folded absorbent pads beside a neutral silicone menstrual cup, all unused",
+      "override_frontmatter": true
     },
     "products/menstrual-pads": {
-      "hero_image": "/static/heroes/feminine-care-unmarked-products.webp",
-      "hero_image_alt": "Plain sanitary pads, tampons and a burgundy menstrual cup illustrating menstrual pads product-format context."
+      "hero_image": "/static/heroes/product-menstrual-pads-editorial.webp",
+      "hero_image_alt": "Plain unused disposable menstrual pads and a neatly folded reusable fabric pad on a dark work surface",
+      "override_frontmatter": true
     },
     "products/menstrual-tampons": {
-      "hero_image": "/static/heroes/feminine-care-unmarked-products.webp",
-      "hero_image_alt": "Plain sanitary pads, tampons and a burgundy menstrual cup illustrating menstrual tampons product-format context.",
-      "withheld": "Registered image shows sanitary pads, not tampons. Text-only hero until Karen supplies a tampon image (Elon 25 Oct 2026 20:42)."
+      "hero_image": "/static/heroes/product-menstrual-tampons-editorial.webp",
+      "hero_image_alt": "Plain unused cotton tampons beside a simple unmarked applicator and a small plain wrapper with no writing.",
+      "override_frontmatter": true
     },
     "products/milk-and-dairy": {
       "hero_image": "/static/heroes/dairy-butter-protein-powder-milk.webp",
@@ -3408,8 +3445,9 @@
       "override_frontmatter": true
     },
     "products/mixed-meals-prepared-foods": {
-      "hero_image": "/static/heroes/soft-grain-vegetable-food-bowls.webp",
-      "hero_image_alt": "Separate bowls of soft cooked grains with small vegetable and pale meat pieces illustrating mixed meals prepared foods product-format context."
+      "hero_image": "/static/heroes/product-mixed-meals-prepared-foods-editorial.webp",
+      "hero_image_alt": "small plate of plain cooked pasta with vegetables and a ceramic bowl of simple rice and vegetables",
+      "override_frontmatter": true
     },
     "products/mixed-meals-rice-containing": {
       "hero_image": "/static/heroes/product-mixed-meals-rice-containing-editorial.webp",
@@ -3421,8 +3459,9 @@
       "hero_image_alt": "An unmarked mouthwash-style bottle of pale liquid and a separate plain cap-shaped cup illustrating mouthwash oral rinse product-format context."
     },
     "products/mustard-mayo-dressings": {
-      "hero_image": "/static/heroes/condiments-ketchup-mayonnaise-vinaigrette.webp",
-      "hero_image_alt": "Separate dishes of ketchup, mayonnaise and herb-flecked vinaigrette with an unmarked dressing bottle illustrating mustard mayo dressings product-format context."
+      "hero_image": "/static/heroes/product-mustard-mayo-dressings-editorial.webp",
+      "hero_image_alt": "Three small ceramic dishes of yellow mustard, white mayonnaise and pale salad dressing beside plain unmarked jars.",
+      "override_frontmatter": true
     },
     "products/nebula-diffusers": {
       "hero_image": "/static/heroes/nebulizing-diffuser-empty-glass.webp",
@@ -3450,16 +3489,18 @@
       "hero_image_alt": "Cashews, almonds, walnut pieces and pumpkin seeds in a shallow ceramic tray illustrating nuts seeds other product-format context."
     },
     "products/odor-removers-hard-surfaces": {
-      "hero_image": "/static/heroes/household-cleaner-bottles.webp",
-      "hero_image_alt": "Unmarked spray and squeeze bottles with a folded cloth, stainless-steel panel and ceramic tile illustrating odor removers hard surfaces product-format context."
+      "hero_image": "/static/heroes/product-odor-removers-hard-surfaces-editorial.webp",
+      "hero_image_alt": "plain closed hard-surface odor-remover trigger bottle beside a small neutral ceramic tile and a folded cloth.",
+      "override_frontmatter": true
     },
     "products/olive-oil": {
       "hero_image": "/static/heroes/edible-oils-olives-sunflower-seeds.webp",
       "hero_image_alt": "Unmarked bottles and dishes of golden and amber oils, whole olives and sunflower seeds illustrating olive oil product-format context."
     },
     "products/oral-electrolyte-solutions": {
-      "hero_image": "/static/heroes/clear-solution-unmarked-bottle.webp",
-      "hero_image_alt": "A sealed unmarked clear solution bottle and a separate closed vial containing colorless liquid illustrating oral electrolyte solutions product-format context."
+      "hero_image": "/static/heroes/product-oral-electrolyte-solutions-editorial.webp",
+      "hero_image_alt": "clear glass holding pale translucent oral hydration liquid beside a plain closed bottle and a small unmarked cup",
+      "override_frontmatter": true
     },
     "products/oral-irrigators-water-flossers": {
       "hero_image": "/static/heroes/oral-irrigator-reservoir-tips.webp",
@@ -3470,12 +3511,14 @@
       "hero_image_alt": "An unmarked oral-care tube, toothbrush, plain tablets and a clear removable appliance tray illustrating oral products other product-format context."
     },
     "products/other-grain-products": {
-      "hero_image": "/static/heroes/pasta-noodles-quinoa-grains.webp",
-      "hero_image_alt": "Plain noodles, egg noodles, pasta, whole wheat pasta and quinoa illustrating other grain products product-format context."
+      "hero_image": "/static/heroes/product-other-grain-products-editorial.webp",
+      "hero_image_alt": "Small ceramic bowls holding rolled oats, millet grains, quinoa and barley, all on a dark tray.",
+      "override_frontmatter": true
     },
     "products/oven-grill-bbq-cleaners": {
-      "hero_image": "/static/heroes/household-cleaner-bottles.webp",
-      "hero_image_alt": "Unmarked spray and squeeze bottles with a folded cloth, stainless-steel panel and ceramic tile illustrating oven grill bbq cleaners product-format context."
+      "hero_image": "/static/heroes/product-oven-grill-bbq-cleaners-editorial.webp",
+      "hero_image_alt": "plain capped oven-cleaner spray bottle beside a clean small metal oven rack and a folded cloth",
+      "override_frontmatter": true
     },
     "products/pacifiers-and-sucking-teething-aids": {
       "hero_image": "/static/heroes/product-pacifiers-and-sucking-teething-aids-editorial.webp",
@@ -3503,16 +3546,18 @@
       "hero_image_alt": "Plain sealed injectable-style vials and a capped unused syringe illustrating peptides injectable hormones product-format context."
     },
     "products/peptides-nasal-sublingual": {
-      "hero_image": "/static/heroes/breath-freshener-spray-strips-lozenges.webp",
-      "hero_image_alt": "An unmarked small spray bottle, plain white lozenges and thin translucent strips illustrating peptides nasal sublingual product-format context."
+      "hero_image": "/static/heroes/product-peptides-nasal-sublingual-editorial.webp",
+      "hero_image_alt": "Plain sealed laboratory vials beside an empty glass dish.",
+      "override_frontmatter": true
     },
     "products/period-underwear-reusable-garments": {
       "hero_image": "/static/heroes/period-underwear-plain-folded.webp",
       "hero_image_alt": "Plain burgundy and charcoal reusable underwear garments illustrating period underwear reusable garments product-format context."
     },
     "products/permanent-hair-dyes-tints": {
-      "hero_image": "/static/heroes/washing-soap-bars-pump-bottles.webp",
-      "hero_image_alt": "Plain soap bars beside an unmarked pump bottle and closed squeeze bottle illustrating permanent hair dyes tints product-format context."
+      "hero_image": "/static/heroes/product-permanent-hair-dyes-tints-editorial.webp",
+      "hero_image_alt": "Two plain unmarked hair-color tubes beside a small empty dark mixing bowl and a plain tint brush.",
+      "override_frontmatter": true
     },
     "products/pet-chews-dental": {
       "hero_image": "/static/heroes/pet-chews-treats-plain.webp",
@@ -3547,12 +3592,14 @@
       "hero_image_alt": "An unmarked open milk can, a milk bottle, a glass of milk and a separate dish of cream illustrating pet milk replacers specialty liquids product-format context."
     },
     "products/pet-supplements-botanical-herbal": {
-      "hero_image": "/static/heroes/herbs-fresh-dried-cumin-seeds.webp",
-      "hero_image_alt": "Fresh leafy herbs and delicate dill sprigs beside dishes of dried herbs and slender brown spice seeds illustrating pet supplements botanical herbal product-format context."
+      "hero_image": "/static/heroes/product-pet-supplements-botanical-herbal-editorial.webp",
+      "hero_image_alt": "A small dish of dried botanical supplement powder beside a plain closed container.",
+      "override_frontmatter": true
     },
     "products/pet-supplements-calming-behavioral": {
-      "hero_image": "/static/heroes/supplement-capsules-powder-jars.webp",
-      "hero_image_alt": "Unmarked containers, pale capsules and a separate dish of fine off-white powder illustrating pet supplements calming behavioral product-format context."
+      "hero_image": "/static/heroes/product-pet-supplements-calming-behavioral-editorial.webp",
+      "hero_image_alt": "Plain small pet supplement chew pieces in a dish beside an unmarked closed container.",
+      "override_frontmatter": true
     },
     "products/pet-supplements-functional-blends": {
       "hero_image": "/static/heroes/supplement-capsules-powder-jars.webp",
@@ -9768,6 +9815,16 @@
     "products/gravies": {
       "hero_image": "/static/heroes/product-gravies-editorial.webp",
       "hero_image_alt": "small dark ceramic gravy boat of brown gravy, a shallow dish of pale gravy and a plain spoon.",
+      "override_frontmatter": true
+    },
+    "products/jams-and-jellies": {
+      "hero_image": "/static/heroes/product-jams-and-jellies-editorial.webp",
+      "hero_image_alt": "Two plain open glass jars of dark berry jam and amber fruit jelly, a little jam on a plain spoon.",
+      "override_frontmatter": true
+    },
+    "products/meal-replacement-drinks": {
+      "hero_image": "/static/heroes/product-meal-replacement-drinks-editorial.webp",
+      "hero_image_alt": "plain glass of opaque beige beverage, an unmarked closed beverage bottle and a small plain cup.",
       "override_frontmatter": true
     }
   }
