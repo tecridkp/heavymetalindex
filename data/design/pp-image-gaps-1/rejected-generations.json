@@ -1,0 +1,30 @@
+[
+  {
+    "slug": "dairy-condensed-evaporated",
+    "path": "quartz/static/heroes/product-dairy-condensed-evaporated-editorial.webp",
+    "url": "/static/heroes/product-dairy-condensed-evaporated-editorial.webp",
+    "original": "exec-ca9b13ca-19fc-4eed-9a0a-ab1068f29716.png",
+    "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-ca9b13ca-19fc-4eed-9a0a-ab1068f29716.png",
+    "originalSha256": "36214d69344ce06b5d23bcba3f52df8a77983bede6884405354a337da95b7011",
+    "originalWidth": 2172,
+    "originalHeight": 724,
+    "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: Two plain unmarked milk cans, one opened to reveal pale thick milk, beside a small bowl of condensed milk. Panoramic master at least 2164 by 721 pixels.",
+    "scene": "Two plain unmarked milk cans, one opened to reveal pale thick milk, beside a small bowl of condensed milk.",
+    "width": 2164,
+    "height": 721,
+    "format": "webp",
+    "quality": 85,
+    "sha256": "b82a6192008d7217c19a85fdb20b0fe34b8940507574923bc3780e5c870de068",
+    "bytes": 102980,
+    "creditText": "Heavy Metal Index",
+    "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+    "pages": {
+      "products/dairy-condensed-evaporated": {
+        "hero_image": "/static/heroes/product-dairy-condensed-evaporated-editorial.webp",
+        "hero_image_alt": "Two plain unmarked milk cans, one opened to reveal pale thick milk, beside a small bowl of condensed milk.",
+        "override_frontmatter": true
+      }
+    },
+    "rejection_reason": "Large milk churns do not depict the finished retail canned-milk format."
+  }
+]

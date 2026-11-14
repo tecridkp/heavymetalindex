@@ -1043,225 +1043,325 @@
       "title": "Body/hand leave-on skin care",
       "previous_image": "/static/heroes/cosmetic-cream-jars-tube.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "A plain unmarked tube and small open jar of neutral white cosmetic cream beside a folded soft cloth, representing generic body hand leave on skin care products. No people, readable packaging, claims or results.",
-      "alt": "A plain cosmetic tube and open jar beside a folded cloth."
+      "alt": "A plain cosmetic tube and open jar beside a folded cloth.",
+      "path": "quartz/static/heroes/product-body-hand-leave-on-skin-care-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-62f8523f-6dd5-4901-8ef7-56891beb43ad.png",
+      "batch": 98,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "body-wash-shower-gel",
       "title": "Body wash/shower gel",
       "previous_image": "/static/heroes/washing-soap-bars-pump-bottles.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "Plain unmarked body wash shower gel bottles and a small dish of neutral cleansing gel beside a folded soft washcloth. No people, readable packaging or results.",
-      "alt": "Unmarked wash bottles and a small dish of gel beside a washcloth."
+      "alt": "Unmarked wash bottles and a small dish of gel beside a washcloth.",
+      "path": "quartz/static/heroes/product-body-wash-shower-gel-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-98a1d4ef-ff6d-490a-b992-5208b3fc9f5f.png",
+      "batch": 98,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "breakfast-cereal-non-rice",
       "title": "Breakfast cereal \u2014 non-rice (wheat, oat, corn, mixed-grain)",
       "previous_image": "/static/heroes/oats-porridge-granola-bran-cereals.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "A bowl of oat rings, corn flakes and plain wheat cereal flakes, with a small ceramic milk jug behind.",
-      "alt": "bowl of oat rings, corn flakes and plain wheat cereal flakes, with a small ceramic milk jug behind."
+      "alt": "bowl of oat rings, corn flakes and plain wheat cereal flakes, with a small ceramic milk jug behind.",
+      "path": "quartz/static/heroes/product-breakfast-cereal-non-rice-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-b40c94cf-5fc0-43c8-9197-4acc9b194d2b.png",
+      "batch": 98,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "cannabis-concentrates",
       "title": "Concentrates and extracts",
       "previous_image": "/static/heroes/botanical-extract-wax-dropper-cartridge.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "A small plain dark glass concentrate jar opened to reveal amber waxy plant extract, beside a plain metal tool and a closed jar.",
-      "alt": "small plain dark glass concentrate jar opened to reveal amber waxy plant extract, beside a plain metal tool and a closed jar."
+      "alt": "small plain dark glass concentrate jar opened to reveal amber waxy plant extract, beside a plain metal tool and a closed jar.",
+      "path": "quartz/static/heroes/product-cannabis-concentrates-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-90642525-7c44-43d4-903d-ec031c9bff50.png",
+      "batch": 98,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "cannabis-edibles",
       "title": "Edibles (gummies, baked goods, beverages)",
       "previous_image": "/static/heroes/chocolate-cake-cookies-nut-candy.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "A small ceramic dish of plain gummies beside a simple unmarked baked square and a plain closed food jar. No cannabis leaf symbols or dosage cues.",
-      "alt": "small ceramic dish of plain gummies beside a simple unmarked baked square and a plain closed food jar."
+      "alt": "small ceramic dish of plain gummies beside a simple unmarked baked square and a plain closed food jar.",
+      "path": "quartz/static/heroes/product-cannabis-edibles-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-115f1a17-ceb1-4aa0-8f18-4b55919ca051.png",
+      "batch": 98,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "cannabis-tinctures-oils",
       "title": "Tinctures and sublingual oils",
       "previous_image": "/static/heroes/botanical-extract-wax-dropper-cartridge.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "Two plain amber dropper bottles of botanical oil, one closed and one with its unmarked dropper resting beside it.",
-      "alt": "Two plain amber dropper bottles of botanical oil, one closed and one with its unmarked dropper resting beside it."
+      "alt": "Two plain amber dropper bottles of botanical oil, one closed and one with its unmarked dropper resting beside it.",
+      "path": "quartz/static/heroes/product-cannabis-tinctures-oils-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-40778f47-5588-4dae-a372-243fab38a857.png",
+      "batch": 98,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "cannabis-topicals",
       "title": "Topicals (creams, balms, salves)",
       "previous_image": "/static/heroes/cosmetic-cream-jars-tube.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "A small plain open jar of botanical balm and an unmarked cream tube, a little neutral balm on a dark dish.",
-      "alt": "small plain open jar of botanical balm and an unmarked cream tube, a little neutral balm on a dark dish."
+      "alt": "small plain open jar of botanical balm and an unmarked cream tube, a little neutral balm on a dark dish.",
+      "path": "quartz/static/heroes/product-cannabis-topicals-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-f7fa8a93-be4d-4734-8ca1-863713fea328.png",
+      "batch": 98,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "cannabis-vape-hardware",
       "title": "Vape cartridges and hardware",
       "previous_image": "/static/heroes/botanical-extract-wax-dropper-cartridge.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "A small unused unmarked glass vape cartridge and plain metal cartridge components on a dark ceramic tray, no vapor or use demonstration.",
-      "alt": "small unused unmarked glass vape cartridge and plain metal cartridge components on a dark ceramic tray"
+      "alt": "small unused unmarked glass vape cartridge and plain metal cartridge components on a dark ceramic tray",
+      "path": "quartz/static/heroes/product-cannabis-vape-hardware-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-ee463319-498a-4819-91a3-4d9ea0d2831d.png",
+      "batch": 98,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "carpet-cleaners",
       "title": "Carpet cleaners",
       "previous_image": "/static/heroes/household-cleaner-bottles.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "Two plain unmarked carpet cleaners containers, one trigger bottle and one capped bottle, beside a small folded cleaning cloth. No visible labels, use instructions, chemical mixing, pouring or cleaning-result demonstration.",
-      "alt": "Plain closed cleaner bottles beside a folded cloth."
+      "alt": "Plain closed cleaner bottles beside a folded cloth.",
+      "path": "quartz/static/heroes/product-carpet-cleaners-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-d9be01d0-3384-468b-b4f3-4bac2176015c.png",
+      "batch": 98,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "carpet-spot-removers",
       "title": "Carpet spot removers",
       "previous_image": "/static/heroes/household-cleaner-bottles.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "Two plain unmarked carpet spot removers containers, one trigger bottle and one capped bottle, beside a small folded cleaning cloth. No visible labels, use instructions, chemical mixing, pouring or cleaning-result demonstration.",
-      "alt": "Plain closed cleaner bottles beside a folded cloth."
+      "alt": "Plain closed cleaner bottles beside a folded cloth.",
+      "path": "quartz/static/heroes/product-carpet-spot-removers-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-7a1c2e5a-c154-4648-80ab-afaba1ce3653.png",
+      "batch": 98,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "cereal-meals",
       "title": "Cereal Meals",
       "previous_image": "/static/heroes/oats-porridge-granola-bran-cereals.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "A shallow bowl of finely ground cereal meal, a dish of coarse meal and a plain wooden scoop.",
-      "alt": "shallow bowl of finely ground cereal meal, a dish of coarse meal and a plain wooden scoop."
+      "alt": "shallow bowl of finely ground cereal meal, a dish of coarse meal and a plain wooden scoop.",
+      "path": "quartz/static/heroes/product-cereal-meals-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-0e9b07f5-c2bf-45f6-b284-64c6bdeb51b1.png",
+      "batch": 98,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "cereal-products",
       "title": "Cereal Products",
       "previous_image": "/static/heroes/oats-porridge-granola-bran-cereals.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "A ceramic bowl of plain breakfast cereal flakes, a few simple grain crackers and a small bowl of coarse cereal meal.",
-      "alt": "ceramic bowl of plain breakfast cereal flakes, a few simple grain crackers and a small bowl of coarse cereal meal."
+      "alt": "ceramic bowl of plain breakfast cereal flakes, a few simple grain crackers and a small bowl of coarse cereal meal.",
+      "path": "quartz/static/heroes/product-cereal-products-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-625a0d3b-6876-45e6-9aba-e2af9b3f1990.png",
+      "batch": 98,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "conditioner-adult-rinse-out",
       "title": "Conditioner (general adult, rinse-out)",
       "previous_image": "/static/heroes/washing-soap-bars-pump-bottles.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "Plain unmarked conditioner adult rinse out bottles and a small dish of neutral cleansing gel beside a folded soft washcloth. No people, readable packaging or results.",
-      "alt": "Unmarked wash bottles and a small dish of gel beside a washcloth."
+      "alt": "Unmarked wash bottles and a small dish of gel beside a washcloth.",
+      "path": "quartz/static/heroes/product-conditioner-adult-rinse-out-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-fe2a2f0d-3722-40b9-acc0-c52d398cdb70.png",
+      "batch": 98,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "cooking-oils-other",
       "title": "Other cooking oils (canola, sunflower, coconut, avocado, sesame)",
       "previous_image": "/static/heroes/golden-oil-unmarked-bottle.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "Two plain clear bottles of pale golden cooking oil, a shallow dish holding a little oil and a plain pouring spout.",
-      "alt": "Two plain clear bottles of pale golden cooking oil, a shallow dish holding a little oil and a plain pouring spout."
+      "alt": "Two plain clear bottles of pale golden cooking oil, a shallow dish holding a little oil and a plain pouring spout.",
+      "path": "quartz/static/heroes/product-cooking-oils-other-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-4211b7ab-f1ca-4617-8ca5-7fd105a5a334.png",
+      "batch": 98,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "dairy-cheese",
       "title": "Cheese",
       "previous_image": "/static/heroes/pale-cheeses-block-mozzarella.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "A simple wedge of yellow cheese, a small piece of pale soft cheese and a few plain cheese slices on a dark ceramic board.",
-      "alt": "simple wedge of yellow cheese, a small piece of pale soft cheese and a few plain cheese slices on a dark ceramic board."
+      "alt": "simple wedge of yellow cheese, a small piece of pale soft cheese and a few plain cheese slices on a dark ceramic board.",
+      "path": "quartz/static/heroes/product-dairy-cheese-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-d03ca31d-41a3-4378-952b-37ea6276d4c0.png",
+      "batch": 98,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "dairy-condensed-evaporated",
       "title": "Condensed and evaporated milks",
       "previous_image": "/static/heroes/milk-cream-unmarked-can-bottle.webp",
       "priority": 1,
-      "status": "pending",
-      "scene": "Two plain unmarked milk cans, one opened to reveal pale thick milk, beside a small bowl of condensed milk.",
-      "alt": "Two plain unmarked milk cans, one opened to reveal pale thick milk, beside a small bowl of condensed milk."
+      "status": "done",
+      "scene": "Two small short cylindrical retail food tins with smooth unmarked metal sides and flat round pull-top lids, one tin opened to show evaporated milk, alongside a small ceramic bowl of thick pale condensed milk. Modern pantry product containers only: absolutely no milk churns, milk pails, buckets, handles, farm equipment or large dairy vessels. No text or package markings.",
+      "alt": "Small plain food tins beside a bowl of thick pale condensed milk.",
+      "path": "quartz/static/heroes/product-dairy-condensed-evaporated-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-9977972a-0972-4115-9011-a6d1de57cf70.png",
+      "batch": 98,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "deep-conditioning-treatments-rinse-off",
       "title": "Deep conditioning treatments/hair masks (rinse-off)",
       "previous_image": "/static/heroes/cosmetic-cream-jars-tube.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "Plain unmarked deep conditioning treatments rinse off bottles and a small dish of neutral cleansing gel beside a folded soft washcloth. No people, readable packaging or results.",
-      "alt": "Unmarked wash bottles and a small dish of gel beside a washcloth."
+      "alt": "Unmarked wash bottles and a small dish of gel beside a washcloth.",
+      "path": "quartz/static/heroes/product-deep-conditioning-treatments-rinse-off-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-5ff327de-19ec-4ec3-ab84-1400377a7353.png",
+      "batch": 98,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "degreasers",
       "title": "Degreasers",
       "previous_image": "/static/heroes/household-cleaner-bottles.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "A plain closed trigger bottle beside a metal kitchen utensil and a folded work cloth, no cleaning results or chemical mixing.",
-      "alt": "plain closed trigger bottle beside a metal kitchen utensil and a folded work cloth"
+      "alt": "plain closed trigger bottle beside a metal kitchen utensil and a folded work cloth",
+      "path": "quartz/static/heroes/product-degreasers-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-629d0309-8862-4cc7-9a25-df65ee9805dd.png",
+      "batch": 98,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "dentifrices",
       "title": "Dentifrices (toothpaste, gel, powder, tablets)",
       "previous_image": "/static/heroes/oral-care-tube-tablets-tray.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "A plain toothpaste tube, a small dish of fine white tooth powder and a few plain tooth tablets, no branding.",
-      "alt": "plain toothpaste tube, a small dish of fine white tooth powder and a few plain tooth tablets"
+      "alt": "plain toothpaste tube, a small dish of fine white tooth powder and a few plain tooth tablets",
+      "path": "quartz/static/heroes/product-dentifrices-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-c59e97de-51ab-407a-8c3a-7c9fb6fd72de.png",
+      "batch": 98,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "deodorants",
       "title": "Deodorants (sticks, roll-ons, gels, creams, wipes, sprays)",
       "previous_image": "/static/heroes/antiperspirant-stick-rollon.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "A plain deodorant stick, an unmarked roll-on bottle and a small closed deodorant cream jar, no labels.",
-      "alt": "plain deodorant stick, an unmarked roll-on bottle and a small closed deodorant cream jar"
+      "alt": "plain deodorant stick, an unmarked roll-on bottle and a small closed deodorant cream jar",
+      "path": "quartz/static/heroes/product-deodorants-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-4ccbe371-7af8-4b9f-bb86-86802d0c444f.png",
+      "batch": 98,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "descalers",
       "title": "Descalers",
       "previous_image": "/static/heroes/household-cleaner-bottles.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "A plain capped descaler bottle beside an empty small stainless kettle and a folded cloth, no chemical reaction or mixing.",
-      "alt": "plain capped descaler bottle beside an empty small stainless kettle and a folded cloth"
+      "alt": "plain capped descaler bottle beside an empty small stainless kettle and a folded cloth",
+      "path": "quartz/static/heroes/product-descalers-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-1edfea9c-6399-4cdb-be88-525839f51768.png",
+      "batch": 98,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "dietary-supplements",
       "title": "Dietary Supplements",
       "previous_image": "/static/heroes/supplement-capsules-powder-jars.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "An unmarked closed supplement container beside fine pale supplement powder in a small ceramic bowl beside a plain scoop. No ingredient names, labels, dosage cues, molecular diagrams or health claims.",
-      "alt": "Unmarked supplement container with fine pale supplement powder in a small ceramic bowl beside a plain scoop."
+      "alt": "Unmarked supplement container with fine pale supplement powder in a small ceramic bowl beside a plain scoop.",
+      "path": "quartz/static/heroes/product-dietary-supplements-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-1b5aa215-41d1-42e5-8c14-5de3e1e0a604.png",
+      "batch": 98,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "dish-soaps-manual",
       "title": "Dish soaps (manual dishwashing)",
       "previous_image": "/static/heroes/washing-soap-bars-pump-bottles.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "A plain clear bottle of pale dishwashing liquid beside a simple sponge and a small empty ceramic dish.",
-      "alt": "plain clear bottle of pale dishwashing liquid beside a simple sponge and a small empty ceramic dish."
+      "alt": "plain clear bottle of pale dishwashing liquid beside a simple sponge and a small empty ceramic dish.",
+      "path": "quartz/static/heroes/product-dish-soaps-manual-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-1e1b40cc-d453-4251-81da-cfee922a3f01.png",
+      "batch": 98,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "disinfectants-sanitizers",
       "title": "Disinfectants and sanitizers (EPA-registered antimicrobial sprays, wipes, concentrates)",
       "previous_image": "/static/heroes/household-cleaner-bottles.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "A plain closed trigger bottle and an open plain household wipes pack with one white wipe, no microbes, claims or symbols.",
-      "alt": "plain closed trigger bottle and an open plain household wipes pack with one white wipe"
+      "alt": "plain closed trigger bottle and an open plain household wipes pack with one white wipe",
+      "path": "quartz/static/heroes/product-disinfectants-sanitizers-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-cedd3be4-bc43-445c-90d9-5a0e8c3400b6.png",
+      "batch": 98,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "drain-maintainers-cleaners",
       "title": "Drain maintainers/cleaners (including biological-based)",
       "previous_image": "/static/heroes/household-cleaner-bottles.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "A plain opaque closed drain-cleaner bottle with a simple screw cap beside a small capped unmarked container, no pouring or mixing.",
-      "alt": "plain opaque closed drain-cleaner bottle with a simple screw cap beside a small capped unmarked container"
+      "alt": "plain opaque closed drain-cleaner bottle with a simple screw cap beside a small capped unmarked container",
+      "path": "quartz/static/heroes/product-drain-maintainers-cleaners-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-7d464ddd-fb46-4d1f-a54e-9b78dd420080.png",
+      "batch": 98,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "dried-fruit",
@@ -4128,6 +4228,11 @@
     {
       "batch": 2,
       "sha": "9bd72a2de788fb4758055ba2491bc7cbd19ff0d2",
+      "count": 25
+    },
+    {
+      "batch": 3,
+      "sha": "b2fe0db409d734bebe3e18f0dfe06b423ec3b66f",
       "count": 25
     }
   ],

@@ -387,7 +387,32 @@
     "/static/heroes/product-appliance-cleaners-editorial.webp": "271b3dbb151ae207bc9061d9551b24cde5d1b9b046dc9e42bc11f9a36a8eaa1f",
     "/static/heroes/product-automatic-puff-releasers-editorial.webp": "d5c02e8472d7b702dd691ca2328b487fcad962c9c55f47a6e5c8abbda4741351",
     "/static/heroes/product-bathroom-tub-tile-cleaners-editorial.webp": "8eb191c8ec5c318d2b17c3ac1e363c37931f5f821bd2dd5a4da40acbcb1080fc",
-    "/static/heroes/product-bleaching-whitening-additives-editorial.webp": "b1603f18819374ade0bc8d2a418284366a7b244ddc34464236787bd4dcf21821"
+    "/static/heroes/product-bleaching-whitening-additives-editorial.webp": "b1603f18819374ade0bc8d2a418284366a7b244ddc34464236787bd4dcf21821",
+    "/static/heroes/product-body-hand-leave-on-skin-care-editorial.webp": "b085d3d5ea7f6cf3e28b3c619fa13b19227f20d0a127ffa00abe33c842140ed0",
+    "/static/heroes/product-body-wash-shower-gel-editorial.webp": "38a97032b706fa77db924545ccf3999e0b5f17f87442d2e1d17483b5fcf0d377",
+    "/static/heroes/product-breakfast-cereal-non-rice-editorial.webp": "6ac3425f5ad4f7a1c79b3b621e8a7933723de657d2431c8944d7e60fbbd129a6",
+    "/static/heroes/product-cannabis-concentrates-editorial.webp": "a9e1974216ad7b1a4b7332cced9cca8504d862d5e24d4459522fafa6104b36c2",
+    "/static/heroes/product-cannabis-edibles-editorial.webp": "68f27665714260a2848eb7a6d1ce17d581edbf7af189f600b2bafebced711515",
+    "/static/heroes/product-cannabis-tinctures-oils-editorial.webp": "bbba2b4d63c70abaf60cba05d0781f7a9608a0dd1a03b1fda7fc97355d76e837",
+    "/static/heroes/product-cannabis-topicals-editorial.webp": "96b398c6f799c84a94fce7adfb21fa6d2589d4e0323a26c655233560979aaecc",
+    "/static/heroes/product-cannabis-vape-hardware-editorial.webp": "6b32cc4249e9e5bb6415c359b0c914e5ac959314e419460c99c98a9f9461a123",
+    "/static/heroes/product-carpet-cleaners-editorial.webp": "f7995f13f65eeb4e578d1fe021ac8ec2b4d9b135186a0f141e88f15392cd8794",
+    "/static/heroes/product-carpet-spot-removers-editorial.webp": "2530ffa30f7fc44a05efbe812b34488e946369d923ed7c8869d991a574feb277",
+    "/static/heroes/product-cereal-meals-editorial.webp": "e4e6cab5a9149fa56dc962e8be370d1cbf5fc81146aec97fddfff3175cfe722c",
+    "/static/heroes/product-cereal-products-editorial.webp": "6b3f87a4ab0b03e40497e22157022565ba268ba7448ad3ad809aa2e8ed5195f3",
+    "/static/heroes/product-conditioner-adult-rinse-out-editorial.webp": "3646fe4509ae2ef00ae437b1db2d9be8b9105b8b58e29a6838c4fc0df11f0733",
+    "/static/heroes/product-cooking-oils-other-editorial.webp": "10793c69b438b73627a5d2a174e741ce9ba726482f835c63ac15cfbc3a60bc99",
+    "/static/heroes/product-dairy-cheese-editorial.webp": "a1756fa60475bc037a667fe4016e302e7d94062eea5f472b3535dd476e9841cf",
+    "/static/heroes/product-dairy-condensed-evaporated-editorial.webp": "07d1eb90894324661554172bb45f3403c16bfd04a7f73cede440380b6190b2f1",
+    "/static/heroes/product-deep-conditioning-treatments-rinse-off-editorial.webp": "db3086da6e87b6aadb611cad45b03e82dc9d6d7ea38033241639fd6d8608ff86",
+    "/static/heroes/product-degreasers-editorial.webp": "0edcef7ade8c20b51a805e717580d55e1bbd204bf4e1b31dc121fd5544794b3c",
+    "/static/heroes/product-dentifrices-editorial.webp": "b71f842471e11cc7abf6a1a43f3ffb8d671440ecb88272a3a7e88db8528a02e4",
+    "/static/heroes/product-deodorants-editorial.webp": "6c254c900ad91670dd181007dc0d3ab75baec50e77c225b9e8f984d1e9d4bf17",
+    "/static/heroes/product-descalers-editorial.webp": "bb9f170f1ce1e1767a7e1174c71eff6cf0ed9435e2936227062635d693a08445",
+    "/static/heroes/product-dietary-supplements-editorial.webp": "2dff11e15e340300dedb32b1944f1cc67437a905c4207c694e42ef1bfa55cc44",
+    "/static/heroes/product-dish-soaps-manual-editorial.webp": "cbb27865ad8fc822898a157df8060effe198c422ae4d8ce4b04017a057866630",
+    "/static/heroes/product-disinfectants-sanitizers-editorial.webp": "0f698eefbe80186579f0e3f407b01daae58ed1cdbb541224dc14886c5c7f115d",
+    "/static/heroes/product-drain-maintainers-cleaners-editorial.webp": "99c7c26c17ab87fd27ca277c6f8e13f6f9fd383a058e101068be470d31265809"
   },
   "pages": {
     "about": {
@@ -2437,12 +2462,14 @@
       "override_frontmatter": true
     },
     "products/body-hand-leave-on-skin-care": {
-      "hero_image": "/static/heroes/cosmetic-cream-jars-tube.webp",
-      "hero_image_alt": "Two unmarked cosmetic cream jars, a squeeze tube and a dish of white cream illustrating body hand leave on skin care product-format context."
+      "hero_image": "/static/heroes/product-body-hand-leave-on-skin-care-editorial.webp",
+      "hero_image_alt": "A plain cosmetic tube and open jar beside a folded cloth.",
+      "override_frontmatter": true
     },
     "products/body-wash-shower-gel": {
-      "hero_image": "/static/heroes/washing-soap-bars-pump-bottles.webp",
-      "hero_image_alt": "Plain soap bars beside an unmarked pump bottle and closed squeeze bottle illustrating body wash shower gel product-format context."
+      "hero_image": "/static/heroes/product-body-wash-shower-gel-editorial.webp",
+      "hero_image_alt": "Unmarked wash bottles and a small dish of gel beside a washcloth.",
+      "override_frontmatter": true
     },
     "products/bottled-drinking-water": {
       "hero_image": "/static/heroes/antimony-water-polyester.webp",
@@ -2457,8 +2484,9 @@
       "hero_image_alt": "Wheat ears and grain, wheat flour, white bread and whole wheat bread illustrating bread and baked goods product-format context."
     },
     "products/breakfast-cereal-non-rice": {
-      "hero_image": "/static/heroes/oats-porridge-granola-bran-cereals.webp",
-      "hero_image_alt": "Rolled oats, oatmeal, granola, oat rings and bran cereal with raisins illustrating breakfast cereal non rice product-format context."
+      "hero_image": "/static/heroes/product-breakfast-cereal-non-rice-editorial.webp",
+      "hero_image_alt": "bowl of oat rings, corn flakes and plain wheat cereal flakes, with a small ceramic milk jug behind.",
+      "override_frontmatter": true
     },
     "products/breakfast-cereal-rice-based": {
       "hero_image": "/static/heroes/crisped-rice-cereal-grains.webp",
@@ -2477,12 +2505,14 @@
       "hero_image_alt": "A butter block, an unmarked jar of fine pale powder and a glass of milk illustrating butter and ghee product-format context."
     },
     "products/cannabis-concentrates": {
-      "hero_image": "/static/heroes/botanical-extract-wax-dropper-cartridge.webp",
-      "hero_image_alt": "A jar of amber botanical concentrate, an unmarked dropper bottle and a separate unused cartridge illustrating cannabis concentrates product-format context."
+      "hero_image": "/static/heroes/product-cannabis-concentrates-editorial.webp",
+      "hero_image_alt": "small plain dark glass concentrate jar opened to reveal amber waxy plant extract, beside a plain metal tool and a closed jar.",
+      "override_frontmatter": true
     },
     "products/cannabis-edibles": {
-      "hero_image": "/static/heroes/chocolate-cake-cookies-nut-candy.webp",
-      "hero_image_alt": "A slice of iced chocolate cake, chocolate-chip cookies and cut chocolate nut candy illustrating cannabis edibles product-format context."
+      "hero_image": "/static/heroes/product-cannabis-edibles-editorial.webp",
+      "hero_image_alt": "small ceramic dish of plain gummies beside a simple unmarked baked square and a plain closed food jar.",
+      "override_frontmatter": true
     },
     "products/cannabis-flower": {
       "hero_image": "/static/heroes/cannabis-dried-flower-unmarked-bottle.webp",
@@ -2493,16 +2523,19 @@
       "hero_image_alt": "Dried cannabis flower buds beside a closed unmarked amber jar illustrating cannabis products product-format context."
     },
     "products/cannabis-tinctures-oils": {
-      "hero_image": "/static/heroes/botanical-extract-wax-dropper-cartridge.webp",
-      "hero_image_alt": "A jar of amber botanical concentrate, an unmarked dropper bottle and a separate unused cartridge illustrating cannabis tinctures oils product-format context."
+      "hero_image": "/static/heroes/product-cannabis-tinctures-oils-editorial.webp",
+      "hero_image_alt": "Two plain amber dropper bottles of botanical oil, one closed and one with its unmarked dropper resting beside it.",
+      "override_frontmatter": true
     },
     "products/cannabis-topicals": {
-      "hero_image": "/static/heroes/cosmetic-cream-jars-tube.webp",
-      "hero_image_alt": "Two unmarked cosmetic cream jars, a squeeze tube and a dish of white cream illustrating cannabis topicals product-format context."
+      "hero_image": "/static/heroes/product-cannabis-topicals-editorial.webp",
+      "hero_image_alt": "small plain open jar of botanical balm and an unmarked cream tube, a little neutral balm on a dark dish.",
+      "override_frontmatter": true
     },
     "products/cannabis-vape-hardware": {
-      "hero_image": "/static/heroes/botanical-extract-wax-dropper-cartridge.webp",
-      "hero_image_alt": "A jar of amber botanical concentrate, an unmarked dropper bottle and a separate unused cartridge illustrating cannabis vape hardware product-format context."
+      "hero_image": "/static/heroes/product-cannabis-vape-hardware-editorial.webp",
+      "hero_image_alt": "small unused unmarked glass vape cartridge and plain metal cartridge components on a dark ceramic tray",
+      "override_frontmatter": true
     },
     "products/canned-foods-general": {
       "hero_image": "/static/heroes/canned-vegetables-corn-green-beans-mushrooms.webp",
@@ -2525,12 +2558,14 @@
       "hero_image_alt": "An empty charcoal and burgundy child car seat with a shoulder harness and buckles illustrating car seats product-format context."
     },
     "products/carpet-cleaners": {
-      "hero_image": "/static/heroes/household-cleaner-bottles.webp",
-      "hero_image_alt": "Unmarked spray and squeeze bottles with a folded cloth, stainless-steel panel and ceramic tile illustrating carpet cleaners product-format context."
+      "hero_image": "/static/heroes/product-carpet-cleaners-editorial.webp",
+      "hero_image_alt": "Plain closed cleaner bottles beside a folded cloth.",
+      "override_frontmatter": true
     },
     "products/carpet-spot-removers": {
-      "hero_image": "/static/heroes/household-cleaner-bottles.webp",
-      "hero_image_alt": "Unmarked spray and squeeze bottles with a folded cloth, stainless-steel panel and ceramic tile illustrating carpet spot removers product-format context."
+      "hero_image": "/static/heroes/product-carpet-spot-removers-editorial.webp",
+      "hero_image_alt": "Plain closed cleaner bottles beside a folded cloth.",
+      "override_frontmatter": true
     },
     "products/cashews": {
       "hero_image": "/static/heroes/nuts-seeds-cashews-almonds-walnuts.webp",
@@ -2541,12 +2576,14 @@
       "hero_image_alt": "An unmarked bottle, a glass of amber beer, a tea cup, orange juice, water and barley grains illustrating category 5 beverages product-format context."
     },
     "products/cereal-meals": {
-      "hero_image": "/static/heroes/oats-porridge-granola-bran-cereals.webp",
-      "hero_image_alt": "Rolled oats, oatmeal, granola, oat rings and bran cereal with raisins illustrating cereal meals product-format context."
+      "hero_image": "/static/heroes/product-cereal-meals-editorial.webp",
+      "hero_image_alt": "shallow bowl of finely ground cereal meal, a dish of coarse meal and a plain wooden scoop.",
+      "override_frontmatter": true
     },
     "products/cereal-products": {
-      "hero_image": "/static/heroes/oats-porridge-granola-bran-cereals.webp",
-      "hero_image_alt": "Rolled oats, oatmeal, granola, oat rings and bran cereal with raisins illustrating cereal products product-format context."
+      "hero_image": "/static/heroes/product-cereal-products-editorial.webp",
+      "hero_image_alt": "ceramic bowl of plain breakfast cereal flakes, a few simple grain crackers and a small bowl of coarse cereal meal.",
+      "override_frontmatter": true
     },
     "products/children-personal-care": {
       "hero_image": "/static/heroes/product-children-personal-care-editorial.webp",
@@ -2603,16 +2640,18 @@
       "hero_image_alt": "Separate dishes of ketchup, mayonnaise and herb-flecked vinaigrette with an unmarked dressing bottle illustrating condiments general product-format context."
     },
     "products/conditioner-adult-rinse-out": {
-      "hero_image": "/static/heroes/washing-soap-bars-pump-bottles.webp",
-      "hero_image_alt": "Plain soap bars beside an unmarked pump bottle and closed squeeze bottle illustrating conditioner adult rinse out product-format context."
+      "hero_image": "/static/heroes/product-conditioner-adult-rinse-out-editorial.webp",
+      "hero_image_alt": "Unmarked wash bottles and a small dish of gel beside a washcloth.",
+      "override_frontmatter": true
     },
     "products/confectionery-candy": {
       "hero_image": "/static/heroes/fruit-ice-pop-jelly-hard-candy.webp",
       "hero_image_alt": "An unwrapped fruit ice pop, small jelly-candy cubes and separate amber and red hard candies illustrating confectionery candy product-format context."
     },
     "products/cooking-oils-other": {
-      "hero_image": "/static/heroes/golden-oil-unmarked-bottle.webp",
-      "hero_image_alt": "Golden edible oil in an unmarked glass bottle and a shallow dish illustrating cooking oils other product-format context."
+      "hero_image": "/static/heroes/product-cooking-oils-other-editorial.webp",
+      "hero_image_alt": "Two plain clear bottles of pale golden cooking oil, a shallow dish holding a little oil and a plain pouring spout.",
+      "override_frontmatter": true
     },
     "products/cookware-ceramic-coated": {
       "hero_image": "/static/heroes/cookware-coated-pans.webp",
@@ -2643,12 +2682,14 @@
       "hero_image_alt": "Separate rectangular wood and pale plastic cutting boards illustrating cutting boards product-format context."
     },
     "products/dairy-cheese": {
-      "hero_image": "/static/heroes/pale-cheeses-block-mozzarella.webp",
-      "hero_image_alt": "A pale semi-firm cheese block and slices beside a cut white mozzarella ball illustrating dairy cheese product-format context."
+      "hero_image": "/static/heroes/product-dairy-cheese-editorial.webp",
+      "hero_image_alt": "simple wedge of yellow cheese, a small piece of pale soft cheese and a few plain cheese slices on a dark ceramic board.",
+      "override_frontmatter": true
     },
     "products/dairy-condensed-evaporated": {
-      "hero_image": "/static/heroes/milk-cream-unmarked-can-bottle.webp",
-      "hero_image_alt": "An unmarked open milk can, a milk bottle, a glass of milk and a separate dish of cream illustrating dairy condensed evaporated product-format context."
+      "hero_image": "/static/heroes/product-dairy-condensed-evaporated-editorial.webp",
+      "hero_image_alt": "Small plain food tins beside a bowl of thick pale condensed milk.",
+      "override_frontmatter": true
     },
     "products/dairy-cream": {
       "hero_image": "/static/heroes/milk-cream-unmarked-can-bottle.webp",
@@ -2675,28 +2716,33 @@
       "hero_image_alt": "Separate dishes of smooth white fresh dairy, a frozen white swirl and pale ice-cream scoops illustrating dairy yogurt cultured product-format context."
     },
     "products/deep-conditioning-treatments-rinse-off": {
-      "hero_image": "/static/heroes/cosmetic-cream-jars-tube.webp",
-      "hero_image_alt": "Two unmarked cosmetic cream jars, a squeeze tube and a dish of white cream illustrating deep conditioning treatments rinse off product-format context."
+      "hero_image": "/static/heroes/product-deep-conditioning-treatments-rinse-off-editorial.webp",
+      "hero_image_alt": "Unmarked wash bottles and a small dish of gel beside a washcloth.",
+      "override_frontmatter": true
     },
     "products/degreasers": {
-      "hero_image": "/static/heroes/household-cleaner-bottles.webp",
-      "hero_image_alt": "Unmarked spray and squeeze bottles with a folded cloth, stainless-steel panel and ceramic tile illustrating degreasers product-format context."
+      "hero_image": "/static/heroes/product-degreasers-editorial.webp",
+      "hero_image_alt": "plain closed trigger bottle beside a metal kitchen utensil and a folded work cloth",
+      "override_frontmatter": true
     },
     "products/dentifrices": {
-      "hero_image": "/static/heroes/oral-care-tube-tablets-tray.webp",
-      "hero_image_alt": "An unmarked oral-care tube, toothbrush, plain tablets and a clear removable appliance tray illustrating dentifrices product-format context."
+      "hero_image": "/static/heroes/product-dentifrices-editorial.webp",
+      "hero_image_alt": "plain toothpaste tube, a small dish of fine white tooth powder and a few plain tooth tablets",
+      "override_frontmatter": true
     },
     "products/denture-orthodontic-care": {
       "hero_image": "/static/heroes/oral-care-tube-tablets-tray.webp",
       "hero_image_alt": "An unmarked oral-care tube, toothbrush, plain tablets and a clear removable appliance tray illustrating denture orthodontic care product-format context."
     },
     "products/deodorants": {
-      "hero_image": "/static/heroes/antiperspirant-stick-rollon.webp",
-      "hero_image_alt": "An unmarked underarm stick container and a roll-on bottle with its roller ball visible illustrating deodorants product-format context."
+      "hero_image": "/static/heroes/product-deodorants-editorial.webp",
+      "hero_image_alt": "plain deodorant stick, an unmarked roll-on bottle and a small closed deodorant cream jar",
+      "override_frontmatter": true
     },
     "products/descalers": {
-      "hero_image": "/static/heroes/household-cleaner-bottles.webp",
-      "hero_image_alt": "Unmarked spray and squeeze bottles with a folded cloth, stainless-steel panel and ceramic tile illustrating descalers product-format context."
+      "hero_image": "/static/heroes/product-descalers-editorial.webp",
+      "hero_image_alt": "plain capped descaler bottle beside an empty small stainless kettle and a folded cloth",
+      "override_frontmatter": true
     },
     "products/diaper-cream-non-zno": {
       "hero_image": "/static/heroes/product-diaper-cream-non-zno-editorial.webp",
@@ -2714,24 +2760,28 @@
       "override_frontmatter": true
     },
     "products/dietary-supplements": {
-      "hero_image": "/static/heroes/supplement-capsules-powder-jars.webp",
-      "hero_image_alt": "Unmarked containers, pale capsules and a separate dish of fine off-white powder illustrating dietary supplements product-format context."
+      "hero_image": "/static/heroes/product-dietary-supplements-editorial.webp",
+      "hero_image_alt": "Unmarked supplement container with fine pale supplement powder in a small ceramic bowl beside a plain scoop.",
+      "override_frontmatter": true
     },
     "products/dish-soaps-manual": {
-      "hero_image": "/static/heroes/washing-soap-bars-pump-bottles.webp",
-      "hero_image_alt": "Plain soap bars beside an unmarked pump bottle and closed squeeze bottle illustrating dish soaps manual product-format context."
+      "hero_image": "/static/heroes/product-dish-soaps-manual-editorial.webp",
+      "hero_image_alt": "plain clear bottle of pale dishwashing liquid beside a simple sponge and a small empty ceramic dish.",
+      "override_frontmatter": true
     },
     "products/disinfectants-sanitizers": {
-      "hero_image": "/static/heroes/household-cleaner-bottles.webp",
-      "hero_image_alt": "Unmarked spray and squeeze bottles with a folded cloth, stainless-steel panel and ceramic tile illustrating disinfectants sanitizers product-format context."
+      "hero_image": "/static/heroes/product-disinfectants-sanitizers-editorial.webp",
+      "hero_image_alt": "plain closed trigger bottle and an open plain household wipes pack with one white wipe",
+      "override_frontmatter": true
     },
     "products/douches-vaginal-irrigation": {
       "hero_image": "/static/heroes/irrigation-bottle-nozzle-unmarked.webp",
       "hero_image_alt": "An unmarked squeeze bottle and a separate capped irrigation-nozzle attachment illustrating douches vaginal irrigation product-format context."
     },
     "products/drain-maintainers-cleaners": {
-      "hero_image": "/static/heroes/household-cleaner-bottles.webp",
-      "hero_image_alt": "Unmarked spray and squeeze bottles with a folded cloth, stainless-steel panel and ceramic tile illustrating drain maintainers cleaners product-format context."
+      "hero_image": "/static/heroes/product-drain-maintainers-cleaners-editorial.webp",
+      "hero_image_alt": "plain opaque closed drain-cleaner bottle with a simple screw cap beside a small capped unmarked container",
+      "override_frontmatter": true
     },
     "products/dried-fruit": {
       "hero_image": "/static/heroes/berries-grapes-raisins.webp",
