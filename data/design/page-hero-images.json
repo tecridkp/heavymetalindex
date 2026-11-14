@@ -312,7 +312,32 @@
     "/static/heroes/tungsten-ore-rods.webp": "e26b31537a4659e114d7197f2afd3b5492c09480a2c0a5067fad2e3dc34328e7",
     "/static/heroes/water-lentils-duckweed.webp": "b32cf3ce551695ef667f94a5bf1dad67837dbc1c74cf26a6c2632028d7cc0be6",
     "/static/heroes/yttrium-xenotime-ceramics.webp": "23f4f0f6ec31e142cfebfa3e62c1d7631dec672ce29f47b702d080df1624d718",
-    "/static/heroes/zirconium-zircon-ceramics.webp": "b6dea1d31b8c921bed5e9d9d0cd72600d15645caf1b246608f9b2e5133f477e3"
+    "/static/heroes/zirconium-zircon-ceramics.webp": "b6dea1d31b8c921bed5e9d9d0cd72600d15645caf1b246608f9b2e5133f477e3",
+    "/static/heroes/product-baby-cereals-dry-rice-based-editorial.webp": "e6dc1e889fbe035ec40c4aecf2aa7a7a1354a4ef254452ceb303cf88d6e59b6e",
+    "/static/heroes/product-baby-cereals-dry-non-rice-editorial.webp": "849884f9d0af132c129f75e085cdc064df40777e6bf34a65f43d5c9ad6c6c052",
+    "/static/heroes/product-baby-food-editorial.webp": "e7ce5c7616c162b1f3c6ed34ada67fd6a639818162651afe9fc9d1f73129851b",
+    "/static/heroes/product-baby-lotion-cream-editorial.webp": "f421569930982faa1e2fbf5a24b2ad560aa0f72f170f2f0d025d4e1a7a0efee6",
+    "/static/heroes/product-baby-oil-editorial.webp": "7750fce413d3d4d2ac6f2a6aa362a701409e0535c6569c4b180ad5e7120044b9",
+    "/static/heroes/product-baby-powder-cornstarch-editorial.webp": "52b4d50d3f90fbcfd6320e02623f3056e6da46090deb33eb11c8e6428c7914f9",
+    "/static/heroes/product-baby-shampoo-body-wash-editorial.webp": "5d59437d498d02869b52dae8075d9daffacab6c50250b69dc60190456175ae47",
+    "/static/heroes/product-baby-sunscreen-chemical-editorial.webp": "69526c31e9b1612f29b799ab1f0e0e9e860c56b46a4265187d9a14a7a2ec4037",
+    "/static/heroes/product-baby-sunscreen-mineral-editorial.webp": "a677127b9e173108a9ae4a1782c943f05cf7cdac500a8d8f26ababe8a988694d",
+    "/static/heroes/product-baby-talcum-powder-editorial.webp": "1b5a6d91e6f7b17ca5d77b8403620df12b113b511febee5c8ac55d9ff5ed5937",
+    "/static/heroes/product-baby-wipes-editorial.webp": "f321217c126d28e7ac847241255b35b278717ad53aa360f8e125794be9cc0fbf",
+    "/static/heroes/product-blankets-and-sleep-sacks-editorial.webp": "540c4db3f9ebe620b81a592a8ccf4331be1f79189bddffd18197b73e6e20866a",
+    "/static/heroes/product-children-personal-care-editorial.webp": "418abd69a09fbeccabf26a4a1e416ede534b0a881e5bfc48e190a38bf5ecba35",
+    "/static/heroes/product-childrens-jewelry-editorial.webp": "a47336b4b5246987006e32699e8bbcdd319e0c511dadd0f4c670ac624bb5af72",
+    "/static/heroes/product-childrens-lip-balm-mineral-bearing-editorial.webp": "d0c3b6c4546d3c45ec4da0181e27861ab63d7d85f594a58bffb7973bc45c7371",
+    "/static/heroes/product-childrens-lip-balm-plain-editorial.webp": "fc02a74077c92016a6d9404cdca67a23d68f86b19870880597db1658208e2587",
+    "/static/heroes/product-childrens-makeup-editorial.webp": "b68373a4bf2bb941953bc5f3c3d3436c26663a84ad41f400634faccc68c393c0",
+    "/static/heroes/product-childrens-nail-polish-editorial.webp": "44277f51567ee1c32ce6d5b3406897f6989a6e99d3c869858d5939e8b174d07e",
+    "/static/heroes/product-diaper-cream-non-zno-editorial.webp": "a798d128b7e6381c2332bfe4372cf78d9a0ae6285e8d0c875c24c8767ca1343e",
+    "/static/heroes/product-diaper-cream-zno-editorial.webp": "01cc8cbc10b8c54af64e4948231091535aeb71f497a415ef50e402fdd8da51ed",
+    "/static/heroes/product-diapers-and-components-editorial.webp": "97270451388b37e95c50b96a40fd05a37cf17c871928242c102a7ce90f73a5b3",
+    "/static/heroes/product-fish-containing-baby-foods-editorial.webp": "263aa9b3e22555913d4e86331e37e42e3a5dcfa15bd10232e2cd61a8aa4877e7",
+    "/static/heroes/product-infant-and-child-foods-master-editorial.webp": "36509c3f45036c00d5297d7cbda3cabf1757a2c2865f40ec00b7724ceead08cf",
+    "/static/heroes/product-infant-bottle-nipples-editorial.webp": "0c7bbd6c9845c5021a989280139263e9d5f482ebf9ddac13783bc5205af56c74",
+    "/static/heroes/product-infant-bottles-editorial.webp": "ae25171484bdb0e18e0ac5e216cfdba3298d52bccb44edda2e8fbac4a3ec4b03"
   },
   "pages": {
     "about": {
@@ -2268,48 +2293,48 @@
       "hero_image_alt": "An unmarked air-product dispenser beside closed refill containers and a sealed refill pod illustrating automatic puff releasers product-format context."
     },
     "products/baby-cereals-dry-non-rice": {
-      "hero_image": "/static/heroes/infant-cereal-rice-oats-porridge.webp",
-      "hero_image_alt": "Dry rice and oat cereals, rice grains, rolled oats and smooth porridge illustrating baby Cereals / Grain Products, Dry (Non-Rice) product-format context."
+      "hero_image": "/static/heroes/product-baby-cereals-dry-non-rice-editorial.webp",
+      "hero_image_alt": "Dry infant cereal flakes in a bowl and spoon beside an unmarked container."
     },
     "products/baby-cereals-dry-rice-based": {
-      "hero_image": "/static/heroes/arsenic-rice-water-soil.webp",
-      "hero_image_alt": "Uncooked rice in a shallow ceramic dish, scattered rice grains, a clear glass of water and dark soil illustrating rice-based dry baby cereal product-format context."
+      "hero_image": "/static/heroes/product-baby-cereals-dry-rice-based-editorial.webp",
+      "hero_image_alt": "Dry rice cereal flakes in a ceramic bowl and spoon beside an open unmarked container."
     },
     "products/baby-food": {
-      "hero_image": "/static/heroes/infant-food-purees-unmarked-bowls.webp",
-      "hero_image_alt": "Five unmarked ceramic bowls of smooth pureed foods illustrating baby food product-format context."
+      "hero_image": "/static/heroes/product-baby-food-editorial.webp",
+      "hero_image_alt": "Three bowls of smooth purees and a small feeding spoon."
     },
     "products/baby-lotion-cream": {
-      "hero_image": "/static/heroes/cosmetic-cream-jars-tube.webp",
-      "hero_image_alt": "Two unmarked cosmetic cream jars, a squeeze tube and a dish of white cream illustrating baby lotion cream product-format context."
+      "hero_image": "/static/heroes/product-baby-lotion-cream-editorial.webp",
+      "hero_image_alt": "Unmarked lotion bottle and open cream jar beside a soft washcloth."
     },
     "products/baby-oil": {
-      "hero_image": "/static/heroes/golden-oil-unmarked-bottle.webp",
-      "hero_image_alt": "Golden edible oil in an unmarked glass bottle and a shallow dish illustrating baby oil product-format context."
+      "hero_image": "/static/heroes/product-baby-oil-editorial.webp",
+      "hero_image_alt": "A clear bottle and small dish of pale golden oil beside a folded cloth."
     },
     "products/baby-powder-cornstarch": {
-      "hero_image": "/static/heroes/baking-powder-unmarked-jar.webp",
-      "hero_image_alt": "An unmarked glass jar and ceramic dish of fine white powder with a plain metal spoon illustrating baby powder cornstarch product-format context."
+      "hero_image": "/static/heroes/product-baby-powder-cornstarch-editorial.webp",
+      "hero_image_alt": "An unmarked powder shaker and shallow dish of fine white powder beside a cloth."
     },
     "products/baby-shampoo-body-wash": {
-      "hero_image": "/static/heroes/washing-soap-bars-pump-bottles.webp",
-      "hero_image_alt": "Plain soap bars beside an unmarked pump bottle and closed squeeze bottle illustrating baby shampoo body wash product-format context."
+      "hero_image": "/static/heroes/product-baby-shampoo-body-wash-editorial.webp",
+      "hero_image_alt": "Plain wash bottles, a small dish of clear gel and a folded washcloth."
     },
     "products/baby-sunscreen-chemical": {
-      "hero_image": "/static/heroes/cosmetic-cream-jars-tube.webp",
-      "hero_image_alt": "Two unmarked cosmetic cream jars, a squeeze tube and a dish of white cream illustrating baby sunscreen chemical product-format context."
+      "hero_image": "/static/heroes/product-baby-sunscreen-chemical-editorial.webp",
+      "hero_image_alt": "An unmarked sunscreen tube and lotion dab beside a small fabric sunhat."
     },
     "products/baby-sunscreen-mineral": {
-      "hero_image": "/static/heroes/cosmetic-cream-jars-tube.webp",
-      "hero_image_alt": "Two unmarked cosmetic cream jars, a squeeze tube and a dish of white cream illustrating baby sunscreen mineral product-format context."
+      "hero_image": "/static/heroes/product-baby-sunscreen-mineral-editorial.webp",
+      "hero_image_alt": "Unmarked sunscreen tube and open cream jar beside a folded sunhat."
     },
     "products/baby-talcum-powder": {
-      "hero_image": "/static/heroes/baking-powder-unmarked-jar.webp",
-      "hero_image_alt": "An unmarked glass jar and ceramic dish of fine white powder with a plain metal spoon illustrating baby talcum powder product-format context."
+      "hero_image": "/static/heroes/product-baby-talcum-powder-editorial.webp",
+      "hero_image_alt": "An unmarked powder shaker and a shallow dish of fine white powder."
     },
     "products/baby-wipes": {
-      "hero_image": "/static/heroes/baby-wipes-open-pack-nonwoven-sheets.webp",
-      "hero_image_alt": "An unmarked open baby-wipes pack and folded white wipes on a dark ceramic tray illustrating baby-wipes product context."
+      "hero_image": "/static/heroes/product-baby-wipes-editorial.webp",
+      "hero_image_alt": "An open plain wipes pack with white nonwoven wipes."
     },
     "products/bakeware": {
       "hero_image": "/static/heroes/bakeware-metal-ceramic.webp",
@@ -2336,8 +2361,8 @@
       "hero_image_alt": "Plain oatmeal and burgundy fabric bibs with rounded neck openings and simple fasteners illustrating bibs product-format context."
     },
     "products/blankets-and-sleep-sacks": {
-      "hero_image": "/static/heroes/blankets-sleep-sack-fabric.webp",
-      "hero_image_alt": "A folded oatmeal blanket and a plain burgundy sleep sack with a neck opening and closed fastener illustrating blankets and sleep sacks product-format context."
+      "hero_image": "/static/heroes/product-blankets-and-sleep-sacks-editorial.webp",
+      "hero_image_alt": "A folded infant blanket and an empty cream fabric sleeping sack."
     },
     "products/bleaching-whitening-additives": {
       "hero_image": "/static/heroes/household-cleaner-bottles.webp",
@@ -2456,28 +2481,28 @@
       "hero_image_alt": "Rolled oats, oatmeal, granola, oat rings and bran cereal with raisins illustrating cereal products product-format context."
     },
     "products/children-personal-care": {
-      "hero_image": "/static/heroes/cosmetic-cream-jars-tube.webp",
-      "hero_image_alt": "Two unmarked cosmetic cream jars, a squeeze tube and a dish of white cream illustrating children personal care product-format context."
+      "hero_image": "/static/heroes/product-children-personal-care-editorial.webp",
+      "hero_image_alt": "Unmarked wash bottle and cream tube with a soap bar and washcloth."
     },
     "products/childrens-jewelry": {
-      "hero_image": "/static/heroes/small-jewelry-unmarked-metal.webp",
-      "hero_image_alt": "Plain small metal bracelets, a chain necklace and unmarked pendants illustrating childrens jewelry product-format context."
+      "hero_image": "/static/heroes/product-childrens-jewelry-editorial.webp",
+      "hero_image_alt": "Small bead bracelets and a pendant necklace on a dark dish."
     },
     "products/childrens-lip-balm-mineral-bearing": {
-      "hero_image": "/static/heroes/lip-balms-cosmetic-compacts.webp",
-      "hero_image_alt": "Unmarked lip-balm tubes with pale and rose-tinted tips beside an open cosmetic powder compact illustrating childrens lip balm mineral bearing product-format context."
+      "hero_image": "/static/heroes/product-childrens-lip-balm-mineral-bearing-editorial.webp",
+      "hero_image_alt": "Plain lip balm tubes with one pale balm stick exposed."
     },
     "products/childrens-lip-balm-plain": {
-      "hero_image": "/static/heroes/lip-balms-cosmetic-compacts.webp",
-      "hero_image_alt": "Unmarked lip-balm tubes with pale and rose-tinted tips beside an open cosmetic powder compact illustrating childrens lip balm plain product-format context."
+      "hero_image": "/static/heroes/product-childrens-lip-balm-plain-editorial.webp",
+      "hero_image_alt": "An open lip balm tin beside a plain capped tube."
     },
     "products/childrens-makeup": {
-      "hero_image": "/static/heroes/lip-balms-cosmetic-compacts.webp",
-      "hero_image_alt": "Unmarked lip-balm tubes with pale and rose-tinted tips beside an open cosmetic powder compact illustrating childrens makeup product-format context."
+      "hero_image": "/static/heroes/product-childrens-makeup-editorial.webp",
+      "hero_image_alt": "Small cosmetic compacts, a brush and a plain balm tube."
     },
     "products/childrens-nail-polish": {
-      "hero_image": "/static/heroes/nail-polish-unmarked-bottles.webp",
-      "hero_image_alt": "Plain unmarked nail-polish bottles containing burgundy, rose and neutral liquids illustrating childrens nail polish product-format context."
+      "hero_image": "/static/heroes/product-childrens-nail-polish-editorial.webp",
+      "hero_image_alt": "Small unmarked nail polish bottles with a polish brush."
     },
     "products/chocolate": {
       "hero_image": "/static/heroes/cadmium-cocoa-grains-crops.webp",
@@ -2600,16 +2625,16 @@
       "hero_image_alt": "Unmarked spray and squeeze bottles with a folded cloth, stainless-steel panel and ceramic tile illustrating descalers product-format context."
     },
     "products/diaper-cream-non-zno": {
-      "hero_image": "/static/heroes/cosmetic-cream-jars-tube.webp",
-      "hero_image_alt": "Two unmarked cosmetic cream jars, a squeeze tube and a dish of white cream illustrating diaper cream non zno product-format context."
+      "hero_image": "/static/heroes/product-diaper-cream-non-zno-editorial.webp",
+      "hero_image_alt": "An unmarked ointment jar and tube beside a folded diaper."
     },
     "products/diaper-cream-zno": {
-      "hero_image": "/static/heroes/cosmetic-cream-jars-tube.webp",
-      "hero_image_alt": "Two unmarked cosmetic cream jars, a squeeze tube and a dish of white cream illustrating diaper cream zno product-format context."
+      "hero_image": "/static/heroes/product-diaper-cream-zno-editorial.webp",
+      "hero_image_alt": "An open jar of thick white cream and a plain tube beside a cloth diaper."
     },
     "products/diapers-and-components": {
-      "hero_image": "/static/heroes/diapers-plain-folded.webp",
-      "hero_image_alt": "Plain disposable diapers with simple fastening tabs illustrating diapers and components product-format context."
+      "hero_image": "/static/heroes/product-diapers-and-components-editorial.webp",
+      "hero_image_alt": "Plain disposable diapers beside white absorbent material."
     },
     "products/dietary-supplements": {
       "hero_image": "/static/heroes/supplement-capsules-powder-jars.webp",
@@ -2712,8 +2737,8 @@
       "hero_image_alt": "An unmarked filter cartridge, open empty housing and a dish of granular dark filter medium illustrating filter media and housings product-format context."
     },
     "products/fish-containing-baby-foods": {
-      "hero_image": "/static/heroes/infant-food-purees-unmarked-bowls.webp",
-      "hero_image_alt": "Five unmarked ceramic bowls of smooth pureed foods illustrating fish containing baby foods product-format context."
+      "hero_image": "/static/heroes/product-fish-containing-baby-foods-editorial.webp",
+      "hero_image_alt": "A bowl and spoon of smooth pale puree beside a plain jar."
     },
     "products/fish-freshwater": {
       "hero_image": "/static/heroes/catfish-whole-fillet.webp",
@@ -2908,16 +2933,16 @@
       "hero_image_alt": "Unmarked glass laboratory vessels, a closed notebook, sampling spoon and empty specimen dish illustrating the product category directory research context."
     },
     "products/infant-and-child-foods-master": {
-      "hero_image": "/static/heroes/infant-food-purees-unmarked-bowls.webp",
-      "hero_image_alt": "Five unmarked ceramic bowls of smooth pureed foods illustrating infant and child foods master product-format context."
+      "hero_image": "/static/heroes/product-infant-and-child-foods-master-editorial.webp",
+      "hero_image_alt": "Small bowls of puree and porridge beside a plain jar and feeding spoon."
     },
     "products/infant-bottle-nipples": {
-      "hero_image": "/static/heroes/feeding-bottles-nipples-spouts.webp",
-      "hero_image_alt": "Unmarked feeding bottles beside separate plain bottle nipples and spouts illustrating infant bottle nipples product-format context."
+      "hero_image": "/static/heroes/product-infant-bottle-nipples-editorial.webp",
+      "hero_image_alt": "Silicone bottle nipples and a plain collar ring on a dark tray."
     },
     "products/infant-bottles": {
-      "hero_image": "/static/heroes/feeding-bottles-nipples-spouts.webp",
-      "hero_image_alt": "Unmarked feeding bottles beside separate plain bottle nipples and spouts illustrating infant bottles product-format context."
+      "hero_image": "/static/heroes/product-infant-bottles-editorial.webp",
+      "hero_image_alt": "Two clear unmarked feeding bottles with silicone nipples."
     },
     "products/infant-cereal": {
       "hero_image": "/static/heroes/infant-cereal-rice-oats-porridge.webp",

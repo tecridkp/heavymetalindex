@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "checked": 25,
+  "checks": [
+    "actual HeroBand SSR uses registered product src and alt despite old frontmatter",
+    "locked Rice hero unchanged",
+    "non-product hero frontmatter remains authoritative"
+  ],
+  "previewDirectory": "/Users/kmfp/ops/wt/hmi-pp-images/data/design/pp-image-gaps-1/preview"
+}

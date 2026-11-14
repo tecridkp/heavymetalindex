@@ -1,0 +1,3259 @@
+{
+  "order": "PP-IMAGE-GAPS-CODEX-1",
+  "base": "0fb8d5b5b",
+  "retirement_document_commit": "c1abdcd2b",
+  "retired_exclusions": [
+    "apple-pie",
+    "barbecue-sauce",
+    "beef-product",
+    "beer",
+    "bran-cereal-with-raisins",
+    "brownie",
+    "butter-crackers",
+    "cereal-bars",
+    "cheese-crackers",
+    "cheese-pizza",
+    "chicken-nuggets",
+    "chicken-potpie",
+    "chili-con-carne-with-beans",
+    "chocolate-cake",
+    "chocolate-chip-cookies",
+    "chocolate-nut-candy",
+    "chocolate-syrup",
+    "cinnamon-roll",
+    "coffee",
+    "corn-flakes",
+    "cosmetic-clay",
+    "cranberry-juice-cocktail",
+    "crisped-rice-cereal",
+    "custard",
+    "dairy-milk-camel",
+    "doughnut",
+    "eggs-product",
+    "french-fries",
+    "graham-crackers",
+    "hard-candy",
+    "ice-cream",
+    "ketchup",
+    "mayonnaise",
+    "milkshake",
+    "oat-ring-cereal",
+    "olive-oil",
+    "pancakes",
+    "peanut-butter",
+    "peanuts",
+    "popcorn",
+    "potato-chips",
+    "poultry-product",
+    "pretzels",
+    "protein-powder",
+    "pumpkin-pie",
+    "ramen-soup",
+    "ranch-dressing",
+    "red-wine",
+    "rice-noodles",
+    "salami",
+    "salsa",
+    "salt",
+    "sandwich-cookies",
+    "sunflower-seeds",
+    "toaster-pastry",
+    "tortilla-chips",
+    "vegetable-soup",
+    "veggie-burger",
+    "vinegar",
+    "vodka",
+    "white-cake",
+    "white-wine"
+  ],
+  "held_exclusions": [
+    "cashews",
+    "cereal-based-infant-formula",
+    "chocolate",
+    "fruit-juice-not-canned",
+    "fruit-purees",
+    "honey",
+    "infant-rice-cereal",
+    "meat-and-poultry-purees",
+    "milk-and-dairy",
+    "non-root-vegetable-purees",
+    "rice-bulk-grain",
+    "root-vegetable-purees",
+    "seafood",
+    "shellfish",
+    "spices",
+    "spinach",
+    "tea",
+    "vegetable-juices"
+  ],
+  "inventory_note": "Optional PRODUCT-INVENTORY.csv absent; shared identity counted across full hero registry. All product-category files inspected; current retired flags and PR #767 excluded. Priority after infant/child uses a subject-token mismatch heuristic, then all other shared images. Pixel review remains required.",
+  "queue": [
+    {
+      "slug": "baby-cereals-dry-non-rice",
+      "title": "Baby Cereals / Grain Products, Dry (Non-Rice)",
+      "previous_image": "/static/heroes/infant-cereal-rice-oats-porridge.webp",
+      "priority": 0,
+      "status": "done",
+      "path": "quartz/static/heroes/product-baby-cereals-dry-non-rice-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-197c5830-dcef-479d-a9c1-0a2f0181bd03.png",
+      "batch": 95,
+      "alt": "Dry infant cereal flakes in a bowl and spoon beside an unmarked container.",
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
+    },
+    {
+      "slug": "baby-cereals-dry-rice-based",
+      "title": "Baby Cereals / Grain Products, Dry (Rice-Based)",
+      "previous_image": "/static/heroes/arsenic-rice-water-soil.webp",
+      "priority": 0,
+      "status": "done",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-e3b84175-a6c0-402d-b53d-4270259cc458.png",
+      "path": "quartz/static/heroes/product-baby-cereals-dry-rice-based-editorial.webp",
+      "batch": 95,
+      "alt": "Dry rice cereal flakes in a ceramic bowl and spoon beside an open unmarked container.",
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
+    },
+    {
+      "slug": "baby-food",
+      "title": "Baby Food",
+      "previous_image": "/static/heroes/infant-food-purees-unmarked-bowls.webp",
+      "priority": 0,
+      "status": "done",
+      "path": "quartz/static/heroes/product-baby-food-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-911537d7-4446-4856-9dcc-0b7f8a38fbf0.png",
+      "batch": 95,
+      "alt": "Three bowls of smooth purees and a small feeding spoon.",
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
+    },
+    {
+      "slug": "baby-lotion-cream",
+      "title": "Baby Lotion / Baby Cream",
+      "previous_image": "/static/heroes/cosmetic-cream-jars-tube.webp",
+      "priority": 0,
+      "status": "done",
+      "path": "quartz/static/heroes/product-baby-lotion-cream-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-4ba97d5d-981c-42e1-b835-158af4df2170.png",
+      "batch": 95,
+      "alt": "Unmarked lotion bottle and open cream jar beside a soft washcloth.",
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
+    },
+    {
+      "slug": "baby-oil",
+      "title": "Baby Oil",
+      "previous_image": "/static/heroes/golden-oil-unmarked-bottle.webp",
+      "priority": 0,
+      "status": "done",
+      "path": "quartz/static/heroes/product-baby-oil-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-f796c80c-06b8-4754-8a72-dc50e680b942.png",
+      "batch": 95,
+      "alt": "A clear bottle and small dish of pale golden oil beside a folded cloth.",
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
+    },
+    {
+      "slug": "baby-powder-cornstarch",
+      "title": "Baby Powder, Cornstarch-Based",
+      "previous_image": "/static/heroes/baking-powder-unmarked-jar.webp",
+      "priority": 0,
+      "status": "done",
+      "path": "quartz/static/heroes/product-baby-powder-cornstarch-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-81c703c5-25af-402b-9094-70690d622d4d.png",
+      "batch": 95,
+      "alt": "An unmarked powder shaker and shallow dish of fine white powder beside a cloth.",
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
+    },
+    {
+      "slug": "baby-shampoo-body-wash",
+      "title": "Baby Shampoo / Baby Body Wash",
+      "previous_image": "/static/heroes/washing-soap-bars-pump-bottles.webp",
+      "priority": 0,
+      "status": "done",
+      "path": "quartz/static/heroes/product-baby-shampoo-body-wash-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-a1184a74-9312-4533-b718-0147fc3a1665.png",
+      "batch": 95,
+      "alt": "Plain wash bottles, a small dish of clear gel and a folded washcloth.",
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
+    },
+    {
+      "slug": "baby-sunscreen-chemical",
+      "title": "Baby Sunscreen, Chemical",
+      "previous_image": "/static/heroes/cosmetic-cream-jars-tube.webp",
+      "priority": 0,
+      "status": "done",
+      "path": "quartz/static/heroes/product-baby-sunscreen-chemical-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-d4323c5a-a862-410d-9844-4a3f4e8f82e0.png",
+      "batch": 95,
+      "alt": "An unmarked sunscreen tube and lotion dab beside a small fabric sunhat.",
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
+    },
+    {
+      "slug": "baby-sunscreen-mineral",
+      "title": "Baby Sunscreen, Mineral (ZnO + TiO2)",
+      "previous_image": "/static/heroes/cosmetic-cream-jars-tube.webp",
+      "priority": 0,
+      "status": "done",
+      "path": "quartz/static/heroes/product-baby-sunscreen-mineral-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-1f4f5cdf-9a62-451e-82af-286d0707d32d.png",
+      "batch": 95,
+      "alt": "Unmarked sunscreen tube and open cream jar beside a folded sunhat.",
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
+    },
+    {
+      "slug": "baby-talcum-powder",
+      "title": "Baby Talcum Powder",
+      "previous_image": "/static/heroes/baking-powder-unmarked-jar.webp",
+      "priority": 0,
+      "status": "done",
+      "path": "quartz/static/heroes/product-baby-talcum-powder-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-2810e84d-9185-4534-8069-4097c35b4751.png",
+      "batch": 95,
+      "alt": "An unmarked powder shaker and a shallow dish of fine white powder.",
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
+    },
+    {
+      "slug": "baby-wipes",
+      "title": "Baby wipes",
+      "previous_image": "/static/heroes/baby-wipes-open-pack-nonwoven-sheets.webp",
+      "priority": 0,
+      "status": "done",
+      "path": "quartz/static/heroes/product-baby-wipes-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-e1a5176d-c6a8-4cf7-b096-f5a1b36372fa.png",
+      "batch": 95,
+      "alt": "An open plain wipes pack with white nonwoven wipes.",
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
+    },
+    {
+      "slug": "blankets-and-sleep-sacks",
+      "title": "Blankets and sleep sacks",
+      "previous_image": "/static/heroes/blankets-sleep-sack-fabric.webp",
+      "priority": 0,
+      "status": "done",
+      "path": "quartz/static/heroes/product-blankets-and-sleep-sacks-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-041d9596-8367-4401-9f07-ff9f163a0ce6.png",
+      "batch": 95,
+      "alt": "A folded infant blanket and an empty cream fabric sleeping sack.",
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
+    },
+    {
+      "slug": "children-personal-care",
+      "title": "Children Personal Care (HMT&C Category 2 master)",
+      "previous_image": "/static/heroes/cosmetic-cream-jars-tube.webp",
+      "priority": 0,
+      "status": "done",
+      "path": "quartz/static/heroes/product-children-personal-care-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-4965b6a5-2229-4ef8-a1e5-a5c54725b2bf.png",
+      "batch": 95,
+      "alt": "Unmarked wash bottle and cream tube with a soap bar and washcloth.",
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
+    },
+    {
+      "slug": "childrens-jewelry",
+      "title": "Children's Jewelry",
+      "previous_image": "/static/heroes/small-jewelry-unmarked-metal.webp",
+      "priority": 0,
+      "status": "done",
+      "path": "quartz/static/heroes/product-childrens-jewelry-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-c29f6be4-428d-4552-96ff-4471ac243188.png",
+      "batch": 95,
+      "alt": "Small bead bracelets and a pendant necklace on a dark dish.",
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
+    },
+    {
+      "slug": "childrens-lip-balm-mineral-bearing",
+      "title": "Children's Lip Balm, Mineral-Bearing (tinted or SPF)",
+      "previous_image": "/static/heroes/lip-balms-cosmetic-compacts.webp",
+      "priority": 0,
+      "status": "done",
+      "path": "quartz/static/heroes/product-childrens-lip-balm-mineral-bearing-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-942f3276-736e-47d7-bc5a-462677769203.png",
+      "batch": 95,
+      "alt": "Plain lip balm tubes with one pale balm stick exposed.",
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
+    },
+    {
+      "slug": "childrens-lip-balm-plain",
+      "title": "Children's Lip Balm, Plain (uncolored, no SPF)",
+      "previous_image": "/static/heroes/lip-balms-cosmetic-compacts.webp",
+      "priority": 0,
+      "status": "done",
+      "path": "quartz/static/heroes/product-childrens-lip-balm-plain-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-c0b4f013-4ff6-4603-b48d-6a71b93b2805.png",
+      "batch": 95,
+      "alt": "An open lip balm tin beside a plain capped tube.",
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
+    },
+    {
+      "slug": "childrens-makeup",
+      "title": "Children's Makeup (ages 0-5)",
+      "previous_image": "/static/heroes/lip-balms-cosmetic-compacts.webp",
+      "priority": 0,
+      "status": "done",
+      "path": "quartz/static/heroes/product-childrens-makeup-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-abb42b5f-d6d3-45b4-9149-540100a831ed.png",
+      "batch": 95,
+      "alt": "Small cosmetic compacts, a brush and a plain balm tube.",
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
+    },
+    {
+      "slug": "childrens-nail-polish",
+      "title": "Children's Nail Polish (ages 0-5)",
+      "previous_image": "/static/heroes/nail-polish-unmarked-bottles.webp",
+      "priority": 0,
+      "status": "done",
+      "path": "quartz/static/heroes/product-childrens-nail-polish-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-63f09d23-5e08-4fb4-a98b-518e177c1d18.png",
+      "batch": 95,
+      "alt": "Small unmarked nail polish bottles with a polish brush.",
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
+    },
+    {
+      "slug": "diaper-cream-non-zno",
+      "title": "Diaper Cream, Non-ZnO",
+      "previous_image": "/static/heroes/cosmetic-cream-jars-tube.webp",
+      "priority": 0,
+      "status": "done",
+      "path": "quartz/static/heroes/product-diaper-cream-non-zno-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-73efb90c-4f0a-4d6e-8f7e-73bbafd46f93.png",
+      "batch": 95,
+      "alt": "An unmarked ointment jar and tube beside a folded diaper.",
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
+    },
+    {
+      "slug": "diaper-cream-zno",
+      "title": "Diaper Cream, ZnO-Based",
+      "previous_image": "/static/heroes/cosmetic-cream-jars-tube.webp",
+      "priority": 0,
+      "status": "done",
+      "path": "quartz/static/heroes/product-diaper-cream-zno-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-4ee87d68-a9ac-46ff-b85e-b2d5fc136c2f.png",
+      "batch": 95,
+      "alt": "An open jar of thick white cream and a plain tube beside a cloth diaper.",
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
+    },
+    {
+      "slug": "diapers-and-components",
+      "title": "Diapers and diaper components",
+      "previous_image": "/static/heroes/diapers-plain-folded.webp",
+      "priority": 0,
+      "status": "done",
+      "path": "quartz/static/heroes/product-diapers-and-components-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-41864959-768c-4c1b-ba3a-015943913b9d.png",
+      "batch": 95,
+      "alt": "Plain disposable diapers beside white absorbent material.",
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
+    },
+    {
+      "slug": "fish-containing-baby-foods",
+      "title": "Fish-Containing Baby Foods",
+      "previous_image": "/static/heroes/infant-food-purees-unmarked-bowls.webp",
+      "priority": 0,
+      "status": "done",
+      "path": "quartz/static/heroes/product-fish-containing-baby-foods-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-83f1c80a-1862-4c0d-97a4-bc1a85d6f06a.png",
+      "batch": 95,
+      "alt": "A bowl and spoon of smooth pale puree beside a plain jar.",
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
+    },
+    {
+      "slug": "infant-and-child-foods-master",
+      "title": "Infant And Child Foods Master",
+      "previous_image": "/static/heroes/infant-food-purees-unmarked-bowls.webp",
+      "priority": 0,
+      "status": "done",
+      "path": "quartz/static/heroes/product-infant-and-child-foods-master-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-b97c1816-f5ca-4d23-b8c4-d09bb2b98d72.png",
+      "batch": 95,
+      "alt": "Small bowls of puree and porridge beside a plain jar and feeding spoon.",
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
+    },
+    {
+      "slug": "infant-bottle-nipples",
+      "title": "Bottle nipples and spouts",
+      "previous_image": "/static/heroes/feeding-bottles-nipples-spouts.webp",
+      "priority": 0,
+      "status": "done",
+      "path": "quartz/static/heroes/product-infant-bottle-nipples-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-256c096b-b1a2-458a-ac5b-e7b8f60128f1.png",
+      "batch": 95,
+      "alt": "Silicone bottle nipples and a plain collar ring on a dark tray.",
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
+    },
+    {
+      "slug": "infant-bottles",
+      "title": "Bottles (plastic, glass, stainless steel)",
+      "previous_image": "/static/heroes/feeding-bottles-nipples-spouts.webp",
+      "priority": 0,
+      "status": "done",
+      "path": "quartz/static/heroes/product-infant-bottles-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-545fa88f-219a-4def-a1c1-d7a72d7d65d6.png",
+      "batch": 95,
+      "alt": "Two clear unmarked feeding bottles with silicone nipples.",
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
+    },
+    {
+      "slug": "infant-cereal",
+      "title": "Infant Cereal",
+      "previous_image": "/static/heroes/infant-cereal-rice-oats-porridge.webp",
+      "priority": 0,
+      "status": "pending"
+    },
+    {
+      "slug": "infant-clothing",
+      "title": "Clothing (onesies, pajamas, outerwear)",
+      "previous_image": "/static/heroes/infant-clothing-folded-plain.webp",
+      "priority": 0,
+      "status": "pending"
+    },
+    {
+      "slug": "infant-food-fruits",
+      "title": "Infant Food Fruits",
+      "previous_image": "/static/heroes/infant-food-purees-unmarked-bowls.webp",
+      "priority": 0,
+      "status": "pending"
+    },
+    {
+      "slug": "infant-food-general",
+      "title": "Infant Food General",
+      "previous_image": "/static/heroes/infant-food-purees-unmarked-bowls.webp",
+      "priority": 0,
+      "status": "pending"
+    },
+    {
+      "slug": "infant-food-powder",
+      "title": "Infant Food Powder",
+      "previous_image": "/static/heroes/infant-formula-powder-unmarked-container.webp",
+      "priority": 0,
+      "status": "pending"
+    },
+    {
+      "slug": "infant-food-puree",
+      "title": "Infant Food Puree",
+      "previous_image": "/static/heroes/infant-food-purees-unmarked-bowls.webp",
+      "priority": 0,
+      "status": "pending"
+    },
+    {
+      "slug": "infant-food-puree-fish",
+      "title": "Infant Food Puree Fish",
+      "previous_image": "/static/heroes/infant-food-purees-unmarked-bowls.webp",
+      "priority": 0,
+      "status": "pending"
+    },
+    {
+      "slug": "infant-food-puree-fruit",
+      "title": "Infant Food Puree Fruit",
+      "previous_image": "/static/heroes/infant-food-purees-unmarked-bowls.webp",
+      "priority": 0,
+      "status": "pending"
+    },
+    {
+      "slug": "infant-food-puree-mixed-meat",
+      "title": "Infant Food Puree Mixed Meat",
+      "previous_image": "/static/heroes/infant-food-purees-unmarked-bowls.webp",
+      "priority": 0,
+      "status": "pending"
+    },
+    {
+      "slug": "infant-food-puree-poultry",
+      "title": "Infant Food Puree Poultry",
+      "previous_image": "/static/heroes/infant-food-purees-unmarked-bowls.webp",
+      "priority": 0,
+      "status": "pending"
+    },
+    {
+      "slug": "infant-food-puree-vegetable",
+      "title": "Infant Food Puree Vegetable",
+      "previous_image": "/static/heroes/infant-food-purees-unmarked-bowls.webp",
+      "priority": 0,
+      "status": "pending"
+    },
+    {
+      "slug": "infant-food-ready-to-eat",
+      "title": "Infant Food Ready To Eat",
+      "previous_image": "/static/heroes/infant-food-purees-unmarked-bowls.webp",
+      "priority": 0,
+      "status": "pending"
+    },
+    {
+      "slug": "infant-food-storage-items",
+      "title": "Infant food-storage items (milk storage bags/containers)",
+      "previous_image": "/static/heroes/food-storage-containers-lids-pouch.webp",
+      "priority": 0,
+      "status": "pending"
+    },
+    {
+      "slug": "infant-food-vegetables",
+      "title": "Infant Food Vegetables",
+      "previous_image": "/static/heroes/infant-food-purees-unmarked-bowls.webp",
+      "priority": 0,
+      "status": "pending"
+    },
+    {
+      "slug": "infant-formula",
+      "title": "Infant Formula",
+      "previous_image": "/static/heroes/infant-formula-powder-unmarked-container.webp",
+      "priority": 0,
+      "status": "pending"
+    },
+    {
+      "slug": "infant-formula-concentrated-liquid-non-soy",
+      "title": "Infant Formula, Concentrated Liquid (Non-Soy)",
+      "previous_image": "/static/heroes/liquid-formula-closed-unmarked-bottles.webp",
+      "priority": 0,
+      "status": "pending"
+    },
+    {
+      "slug": "infant-formula-concentrated-liquid-soy-based",
+      "title": "Infant Formula, Concentrated Liquid (Soy-Based)",
+      "previous_image": "/static/heroes/liquid-formula-closed-unmarked-bottles.webp",
+      "priority": 0,
+      "status": "pending"
+    },
+    {
+      "slug": "infant-formula-dairy",
+      "title": "Infant Formula Dairy",
+      "previous_image": "/static/heroes/infant-formula-powder-unmarked-container.webp",
+      "priority": 0,
+      "status": "pending"
+    },
+    {
+      "slug": "infant-formula-dairy-free",
+      "title": "Infant Formula Dairy Free",
+      "previous_image": "/static/heroes/soy-formula-powder-liquid-context.webp",
+      "priority": 0,
+      "status": "pending"
+    },
+    {
+      "slug": "infant-formula-powder",
+      "title": "Infant Formula Powder",
+      "previous_image": "/static/heroes/infant-formula-powder-unmarked-container.webp",
+      "priority": 0,
+      "status": "pending"
+    },
+    {
+      "slug": "infant-formula-powder-dairy",
+      "title": "Infant Formula Powder Dairy",
+      "previous_image": "/static/heroes/infant-formula-powder-unmarked-container.webp",
+      "priority": 0,
+      "status": "pending"
+    },
+    {
+      "slug": "infant-formula-powder-non-soy",
+      "title": "Infant formula, non-soy (cow's milk and goat's milk powders; ready-to-feed limited)",
+      "previous_image": "/static/heroes/infant-formula-powder-unmarked-container.webp",
+      "priority": 0,
+      "status": "pending"
+    },
+    {
+      "slug": "infant-formula-powder-soy",
+      "title": "Infant Formula Powder Soy",
+      "previous_image": "/static/heroes/soy-formula-powder-liquid-context.webp",
+      "priority": 0,
+      "status": "pending"
+    },
+    {
+      "slug": "infant-formula-powder-soy-based",
+      "title": "Infant Formula, Powder (Soy-Based)",
+      "previous_image": "/static/heroes/soy-formula-powder-liquid-context.webp",
+      "priority": 0,
+      "status": "pending"
+    },
+    {
+      "slug": "infant-formula-rtf-dairy",
+      "title": "Infant Formula Rtf Dairy",
+      "previous_image": "/static/heroes/liquid-formula-closed-unmarked-bottles.webp",
+      "priority": 0,
+      "status": "pending"
+    },
+    {
+      "slug": "infant-formula-rtf-liquid-non-soy",
+      "title": "Infant Formula, RTF Liquid (Non-Soy)",
+      "previous_image": "/static/heroes/liquid-formula-closed-unmarked-bottles.webp",
+      "priority": 0,
+      "status": "pending"
+    },
+    {
+      "slug": "infant-formula-rtf-liquid-soy-based",
+      "title": "Infant Formula, RTF Liquid (Soy-Based)",
+      "previous_image": "/static/heroes/soy-formula-powder-liquid-context.webp",
+      "priority": 0,
+      "status": "pending"
+    },
+    {
+      "slug": "infant-formula-rtf-soy",
+      "title": "Infant Formula Rtf Soy",
+      "previous_image": "/static/heroes/soy-formula-powder-liquid-context.webp",
+      "priority": 0,
+      "status": "pending"
+    },
+    {
+      "slug": "infant-formula-stage1",
+      "title": "Infant Formula Stage 1",
+      "previous_image": "/static/heroes/liquid-formula-closed-unmarked-bottles.webp",
+      "priority": 0,
+      "status": "pending"
+    },
+    {
+      "slug": "infant-juice",
+      "title": "Infant Juice",
+      "previous_image": "/static/heroes/citrus-oranges-tangerines-grapefruit-juice.webp",
+      "priority": 0,
+      "status": "pending"
+    },
+    {
+      "slug": "infant-porridges-dairy",
+      "title": "Infant Porridges Dairy",
+      "previous_image": "/static/heroes/infant-cereal-rice-oats-porridge.webp",
+      "priority": 0,
+      "status": "pending"
+    },
+    {
+      "slug": "infant-porridges-dairy-free",
+      "title": "Infant Porridges Dairy Free",
+      "previous_image": "/static/heroes/infant-cereal-rice-oats-porridge.webp",
+      "priority": 0,
+      "status": "pending"
+    },
+    {
+      "slug": "infant-solid-foods-mixed",
+      "title": "Infant Solid Foods Mixed",
+      "previous_image": "/static/heroes/soft-grain-vegetable-food-bowls.webp",
+      "priority": 0,
+      "status": "pending"
+    },
+    {
+      "slug": "mixed-meals-non-rice",
+      "title": "Mixed Meals, Non-Rice",
+      "previous_image": "/static/heroes/chili-beans-ground-beef.webp",
+      "priority": 0,
+      "status": "pending"
+    },
+    {
+      "slug": "mixed-meals-rice-containing",
+      "title": "Mixed Meals, Rice-Containing",
+      "previous_image": "/static/heroes/soft-grain-vegetable-food-bowls.webp",
+      "priority": 0,
+      "status": "pending"
+    },
+    {
+      "slug": "nutritional-beverage-child",
+      "title": "Nutritional Beverage Child",
+      "previous_image": "/static/heroes/shake-unmarked-bottle-glass.webp",
+      "priority": 0,
+      "status": "pending"
+    },
+    {
+      "slug": "pacifiers-and-sucking-teething-aids",
+      "title": "Pacifiers and sucking/teething aids",
+      "previous_image": "/static/heroes/pacifier-teething-ring-plain.webp",
+      "priority": 0,
+      "status": "pending"
+    },
+    {
+      "slug": "teething-and-snacks-non-rice",
+      "title": "Teething & Snacks (Non-Rice)",
+      "previous_image": "/static/heroes/cereal-granola-bars-oats.webp",
+      "priority": 0,
+      "status": "pending"
+    },
+    {
+      "slug": "teething-and-snacks-rice-based",
+      "title": "Teething & Snacks (Rice-Based)",
+      "previous_image": "/static/heroes/rice-grain-flour-noodles-cakes.webp",
+      "priority": 0,
+      "status": "pending"
+    },
+    {
+      "slug": "teething-toys-teethers",
+      "title": "Teething toys/teethers",
+      "previous_image": "/static/heroes/pacifier-teething-ring-plain.webp",
+      "priority": 0,
+      "status": "pending"
+    },
+    {
+      "slug": "toy-pacifiers",
+      "title": "Toy pacifiers (toy-designated)",
+      "previous_image": "/static/heroes/pacifier-teething-ring-plain.webp",
+      "priority": 0,
+      "status": "pending"
+    },
+    {
+      "slug": "toys-stroller-carriage",
+      "title": "Stroller/carriage toys",
+      "previous_image": "/static/heroes/rattle-squeeze-bell-clip-toys.webp",
+      "priority": 0,
+      "status": "pending"
+    },
+    {
+      "slug": "all-purpose-cleaners",
+      "title": "All-purpose cleaners",
+      "previous_image": "/static/heroes/household-cleaner-bottles.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "anti-wrinkle-wrinkle-release-products",
+      "title": "Anti-wrinkle/wrinkle-release products",
+      "previous_image": "/static/heroes/laundry-fabric-spray-sheets.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "appliance-cleaners",
+      "title": "Appliance cleaners (including stainless steel cleaners)",
+      "previous_image": "/static/heroes/household-cleaner-bottles.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "automatic-puff-releasers",
+      "title": "Automatic puff releasers",
+      "previous_image": "/static/heroes/air-dispenser-refill-bottles.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "bathroom-tub-tile-cleaners",
+      "title": "Bathroom/tub/tile cleaners",
+      "previous_image": "/static/heroes/household-cleaner-bottles.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "bleaching-whitening-additives",
+      "title": "Bleaching/whitening additives",
+      "previous_image": "/static/heroes/household-cleaner-bottles.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "body-hand-leave-on-skin-care",
+      "title": "Body/hand leave-on skin care",
+      "previous_image": "/static/heroes/cosmetic-cream-jars-tube.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "body-wash-shower-gel",
+      "title": "Body wash/shower gel",
+      "previous_image": "/static/heroes/washing-soap-bars-pump-bottles.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "breakfast-cereal-non-rice",
+      "title": "Breakfast cereal \u2014 non-rice (wheat, oat, corn, mixed-grain)",
+      "previous_image": "/static/heroes/oats-porridge-granola-bran-cereals.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "cannabis-concentrates",
+      "title": "Concentrates and extracts",
+      "previous_image": "/static/heroes/botanical-extract-wax-dropper-cartridge.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "cannabis-edibles",
+      "title": "Edibles (gummies, baked goods, beverages)",
+      "previous_image": "/static/heroes/chocolate-cake-cookies-nut-candy.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "cannabis-tinctures-oils",
+      "title": "Tinctures and sublingual oils",
+      "previous_image": "/static/heroes/botanical-extract-wax-dropper-cartridge.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "cannabis-topicals",
+      "title": "Topicals (creams, balms, salves)",
+      "previous_image": "/static/heroes/cosmetic-cream-jars-tube.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "cannabis-vape-hardware",
+      "title": "Vape cartridges and hardware",
+      "previous_image": "/static/heroes/botanical-extract-wax-dropper-cartridge.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "carpet-cleaners",
+      "title": "Carpet cleaners",
+      "previous_image": "/static/heroes/household-cleaner-bottles.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "carpet-spot-removers",
+      "title": "Carpet spot removers",
+      "previous_image": "/static/heroes/household-cleaner-bottles.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "cereal-meals",
+      "title": "Cereal Meals",
+      "previous_image": "/static/heroes/oats-porridge-granola-bran-cereals.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "cereal-products",
+      "title": "Cereal Products",
+      "previous_image": "/static/heroes/oats-porridge-granola-bran-cereals.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "conditioner-adult-rinse-out",
+      "title": "Conditioner (general adult, rinse-out)",
+      "previous_image": "/static/heroes/washing-soap-bars-pump-bottles.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "cooking-oils-other",
+      "title": "Other cooking oils (canola, sunflower, coconut, avocado, sesame)",
+      "previous_image": "/static/heroes/golden-oil-unmarked-bottle.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "dairy-cheese",
+      "title": "Cheese",
+      "previous_image": "/static/heroes/pale-cheeses-block-mozzarella.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "dairy-condensed-evaporated",
+      "title": "Condensed and evaporated milks",
+      "previous_image": "/static/heroes/milk-cream-unmarked-can-bottle.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "deep-conditioning-treatments-rinse-off",
+      "title": "Deep conditioning treatments/hair masks (rinse-off)",
+      "previous_image": "/static/heroes/cosmetic-cream-jars-tube.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "degreasers",
+      "title": "Degreasers",
+      "previous_image": "/static/heroes/household-cleaner-bottles.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "dentifrices",
+      "title": "Dentifrices (toothpaste, gel, powder, tablets)",
+      "previous_image": "/static/heroes/oral-care-tube-tablets-tray.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "deodorants",
+      "title": "Deodorants (sticks, roll-ons, gels, creams, wipes, sprays)",
+      "previous_image": "/static/heroes/antiperspirant-stick-rollon.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "descalers",
+      "title": "Descalers",
+      "previous_image": "/static/heroes/household-cleaner-bottles.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "dietary-supplements",
+      "title": "Dietary Supplements",
+      "previous_image": "/static/heroes/supplement-capsules-powder-jars.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "dish-soaps-manual",
+      "title": "Dish soaps (manual dishwashing)",
+      "previous_image": "/static/heroes/washing-soap-bars-pump-bottles.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "disinfectants-sanitizers",
+      "title": "Disinfectants and sanitizers (EPA-registered antimicrobial sprays, wipes, concentrates)",
+      "previous_image": "/static/heroes/household-cleaner-bottles.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "drain-maintainers-cleaners",
+      "title": "Drain maintainers/cleaners (including biological-based)",
+      "previous_image": "/static/heroes/household-cleaner-bottles.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "dried-fruit",
+      "title": "Dried Fruit",
+      "previous_image": "/static/heroes/berries-grapes-raisins.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "dusting-talc-powders-adult",
+      "title": "Dusting/talc powders (adult)",
+      "previous_image": "/static/heroes/baking-powder-unmarked-jar.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "exfoliants-scrubs",
+      "title": "Exfoliants/scrubs (body, facial)",
+      "previous_image": "/static/heroes/cosmetic-cream-jars-tube.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "face-neck-leave-on-skin-care",
+      "title": "Face/neck leave-on skin care (moisturizers, serums, night creams, leave-on masks)",
+      "previous_image": "/static/heroes/cosmetic-cream-jars-tube.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "face-paint",
+      "title": "Face Paint",
+      "previous_image": "/static/heroes/art-craft-unmarked-materials.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "facial-cleansers",
+      "title": "Facial cleansers (foaming, cream, gel, oil, micellar)",
+      "previous_image": "/static/heroes/washing-soap-bars-pump-bottles.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "feminine-deodorants",
+      "title": "Feminine deodorants (leave-on and rinse-off)",
+      "previous_image": "/static/heroes/washing-soap-bars-pump-bottles.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "fish-freshwater",
+      "title": "Fish \u2014 freshwater (tilapia, catfish, trout)",
+      "previous_image": "/static/heroes/catfish-whole-fillet.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "fish-marine-non-predatory",
+      "title": "Fish \u2014 marine, non-predatory (sardines, anchovies, salmon, cod)",
+      "previous_image": "/static/heroes/salmon-fillet-portions.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "fish-marine-predatory",
+      "title": "Fish \u2014 marine, predatory (tuna, swordfish, shark, king mackerel)",
+      "previous_image": "/static/heroes/billfish-steak-portions.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "fish-sauce",
+      "title": "Fish sauce",
+      "previous_image": "/static/heroes/amber-liquid-condiment-bottle.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "flavored-waters",
+      "title": "flavored waters",
+      "previous_image": "/static/heroes/carbonated-water-flavoring-vials.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "floor-cleaners-hard-surface",
+      "title": "Floor cleaners (hard surface)",
+      "previous_image": "/static/heroes/household-cleaner-bottles.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "floor-finishes-strippers",
+      "title": "Floor finishes & strippers (if included in HMTc scope)",
+      "previous_image": "/static/heroes/household-cleaner-bottles.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "food-packaging-plastic-tubs",
+      "title": "Plastic tubs",
+      "previous_image": "/static/heroes/food-storage-containers-lids-pouch.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "fresh-fish",
+      "title": "Fresh Fish",
+      "previous_image": "/static/heroes/salmon-fillet-portions.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "fruit-juices-non-apple",
+      "title": "fruit juices non apple",
+      "previous_image": "/static/heroes/citrus-oranges-tangerines-grapefruit-juice.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "game-meats",
+      "title": "Game meats (venison, bison, rabbit)",
+      "previous_image": "/static/heroes/beef-raw-cuts.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "glucose-solutions",
+      "title": "Glucose Solutions",
+      "previous_image": "/static/heroes/clear-solution-unmarked-bottle.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "grain-based-snacks",
+      "title": "Grain-based snacks (crackers, biscuits, cookies, popcorn, pretzels) \u2014 non-rice clean counterpart to rice-snacks",
+      "previous_image": "/static/heroes/biscuits.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "gravies",
+      "title": "Gravies",
+      "previous_image": "/static/heroes/broccoli-soup-brown-gravy.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "gummies-jellies",
+      "title": "Gummies and jelly sweets",
+      "previous_image": "/static/heroes/fruit-ice-pop-jelly-hard-candy.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "hair-dye-rinse-off",
+      "title": "Hair dye/color rinses (rinse-off after processing)",
+      "previous_image": "/static/heroes/washing-soap-bars-pump-bottles.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "hair-removal-products",
+      "title": "Hair removal products (depilatory creams)",
+      "previous_image": "/static/heroes/cosmetic-cream-jars-tube.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "instant-air-refreshment-sprays",
+      "title": "Instant air refreshment sprays (aerosol cans, trigger sprays)",
+      "previous_image": "/static/heroes/household-cleaner-bottles.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "intimate-washes-cleansers",
+      "title": "Intimate washes/cleansers",
+      "previous_image": "/static/heroes/washing-soap-bars-pump-bottles.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "jams-and-jellies",
+      "title": "Jams and jellies",
+      "previous_image": "/static/heroes/grape-juice-jelly-gelatin-dessert.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "kitchen-countertop-cleaners",
+      "title": "Kitchen/countertop cleaners",
+      "previous_image": "/static/heroes/household-cleaner-bottles.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "leave-on-hair-preparations",
+      "title": "Leave-on hair preparations (leave-in conditioners, tonics/dressings, styling aids, hair sprays, color sprays)",
+      "previous_image": "/static/heroes/cosmetic-cream-jars-tube.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "leave-on-preparations-other",
+      "title": "Other leave-on preparations (case-by-case)",
+      "previous_image": "/static/heroes/cosmetic-cream-jars-tube.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "legumes-pulses-other",
+      "title": "Legumes and Pulses, Other",
+      "previous_image": "/static/heroes/beans-dry-cooked-baked.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "lipstick",
+      "title": "Lip products (lipstick, gloss, lip liner, adult lip balm)",
+      "previous_image": "/static/heroes/lip-balms-cosmetic-compacts.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "makeup-body-paints-bases-fixatives",
+      "title": "Makeup \u2014 body/leg paints, bases, fixatives (including airbrush)",
+      "previous_image": "/static/heroes/lip-balms-cosmetic-compacts.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "makeup-foundation-powders-blush",
+      "title": "Makeup \u2014 foundation, powders, blush/rouge",
+      "previous_image": "/static/heroes/lip-balms-cosmetic-compacts.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "manicuring-preparations-leave-on",
+      "title": "Manicuring preparations that remain on nails/skin (basecoats, polishes/enamels, cuticle softeners/creams)",
+      "previous_image": "/static/heroes/nail-polish-unmarked-bottles.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "meal-replacement-drinks",
+      "title": "Meal-replacement drinks",
+      "previous_image": "/static/heroes/shake-unmarked-bottle-glass.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "menstrual-cups",
+      "title": "Menstrual cups (silicone/latex/other polymers)",
+      "previous_image": "/static/heroes/feminine-care-unmarked-products.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "menstrual-intimate-products-other",
+      "title": "Other menstrual/intimate products (case-by-case)",
+      "previous_image": "/static/heroes/feminine-care-unmarked-products.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "menstrual-pads",
+      "title": "Menstrual pads (disposable, panty liners, intralabial pads, reusable menstrual pads)",
+      "previous_image": "/static/heroes/feminine-care-unmarked-products.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "menstrual-tampons",
+      "title": "Menstrual tampons (scented/unscented; applicator tested as distinct component)",
+      "previous_image": "/static/heroes/feminine-care-unmarked-products.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "mixed-meals-prepared-foods",
+      "title": "Mixed Meals / Prepared Foods",
+      "previous_image": "/static/heroes/soft-grain-vegetable-food-bowls.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "mustard-mayo-dressings",
+      "title": "Mustard, mayonnaise, dressings",
+      "previous_image": "/static/heroes/condiments-ketchup-mayonnaise-vinaigrette.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "non-soy-protein-source",
+      "title": "Non-soy protein sources",
+      "previous_image": "/static/heroes/eggs-whole-cracked-boiled.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "odor-removers-hard-surfaces",
+      "title": "Odor removers for hard surfaces",
+      "previous_image": "/static/heroes/household-cleaner-bottles.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "oral-electrolyte-solutions",
+      "title": "Oral Electrolyte Solutions",
+      "previous_image": "/static/heroes/clear-solution-unmarked-bottle.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "other-grain-products",
+      "title": "Other grain products (oat, millet, quinoa, barley)",
+      "previous_image": "/static/heroes/pasta-noodles-quinoa-grains.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "oven-grill-bbq-cleaners",
+      "title": "Oven/grill/BBQ cleaners",
+      "previous_image": "/static/heroes/household-cleaner-bottles.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "peptides-nasal-sublingual",
+      "title": "Nasal/sublingual/troche gray-market peptide preparations (mucosal route)",
+      "previous_image": "/static/heroes/breath-freshener-spray-strips-lozenges.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "permanent-hair-dyes-tints",
+      "title": "Permanent hair dyes/tints (remain in hair after application)",
+      "previous_image": "/static/heroes/washing-soap-bars-pump-bottles.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "pet-supplements-botanical-herbal",
+      "title": "Botanical/herbal blends",
+      "previous_image": "/static/heroes/herbs-fresh-dried-cumin-seeds.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "pet-supplements-calming-behavioral",
+      "title": "Calming/behavioral supplements",
+      "previous_image": "/static/heroes/supplement-capsules-powder-jars.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "pet-supplements-functional-blends",
+      "title": "Joint/skin/coat functional blends",
+      "previous_image": "/static/heroes/supplement-capsules-powder-jars.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "pet-supplements-oils",
+      "title": "Oils (omega-3, fish oil, coconut oil)",
+      "previous_image": "/static/heroes/golden-oil-unmarked-bottle.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "pet-supplements-other",
+      "title": "Other pet ingestibles (case-by-case)",
+      "previous_image": "/static/heroes/supplement-capsules-powder-jars.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "pet-supplements-probiotics-digestive",
+      "title": "Probiotics/digestive aids",
+      "previous_image": "/static/heroes/supplement-capsules-powder-jars.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "pet-supplements-vitamin-mineral",
+      "title": "Vitamin/mineral supplements",
+      "previous_image": "/static/heroes/supplement-capsules-powder-jars.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "plant-based-meat-alternatives",
+      "title": "Plant-based meat alternatives (burgers, sausages, nuggets; pea/soy/wheat-protein base)",
+      "previous_image": "/static/heroes/vegetable-burger-patty.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "pre-treaters-stain-removers",
+      "title": "Pre-treaters (spray/gel/stick) and stand-alone stain/spot removers",
+      "previous_image": "/static/heroes/laundry-fabric-spray-sheets.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "processed-meats",
+      "title": "Processed meats (sausage, deli meat, bacon, hot dogs)",
+      "previous_image": "/static/heroes/bologna-luncheon-meat-slices.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "puddings-and-gelatin-desserts",
+      "title": "Puddings and gelatin desserts",
+      "previous_image": "/static/heroes/chocolate-milk-pudding-syrup.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "research-chem-raw-powders",
+      "title": "Raw AAS / peptide powders (pre-formulation)",
+      "previous_image": "/static/heroes/baking-powder-unmarked-jar.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "research-chemicals-peptides-sarms",
+      "title": "Research Chemicals, Peptides & SARMs (HMTc Category 26 master)",
+      "previous_image": "/static/heroes/injectable-vials-closed-syringe.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "rinse-aids",
+      "title": "Rinse aids",
+      "previous_image": "/static/heroes/dishwasher-tablets-powder.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "rinse-off-preparations-other",
+      "title": "Other rinse-off preparations (case-by-case)",
+      "previous_image": "/static/heroes/washing-soap-bars-pump-bottles.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "sarms-oral",
+      "title": "Oral SARMs",
+      "previous_image": "/static/heroes/supplement-capsules-powder-jars.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "sensor-puff-releasers",
+      "title": "Sensor puff releasers",
+      "previous_image": "/static/heroes/air-dispenser-refill-bottles.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "shampoo-adult",
+      "title": "Shampoo (general adult)",
+      "previous_image": "/static/heroes/washing-soap-bars-pump-bottles.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "snacks-general",
+      "title": "Snacks, General",
+      "previous_image": "/static/heroes/baked-foods-biscuits-crackers-muffin-brownie-crumbs.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "soups-broths-stocks",
+      "title": "Soups, broths, and stocks (canned, dry-mix, bouillon, RTD carton)",
+      "previous_image": "/static/heroes/chicken-broth-noodle-soup.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "soy-products",
+      "title": "Soy Products",
+      "previous_image": "/static/heroes/soybeans-tofu-powder-sauce.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "sun-suntan-mineral",
+      "title": "Sun/suntan products, mineral UV filters (dirty sibling of r10 chemical)",
+      "previous_image": "/static/heroes/cosmetic-cream-jars-tube.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "sun-suntan-products",
+      "title": "Sun/suntan products (including spray, self-tan, airbrush)",
+      "previous_image": "/static/heroes/cosmetic-cream-jars-tube.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "supplements-amino-acids-isolates",
+      "title": "Ingredient class \u2014 amino acids & isolates",
+      "previous_image": "/static/heroes/supplement-capsules-powder-jars.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "supplements-enzymes",
+      "title": "Ingredient class \u2014 enzymes",
+      "previous_image": "/static/heroes/supplement-capsules-powder-jars.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "supplements-greens-superfood",
+      "title": "Ingredient class \u2014 greens/superfood blends (Pb/Cd/iAs hyperaccumulator)",
+      "previous_image": "/static/heroes/matcha-green-powder-tea.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "supplements-mushroom-fungal",
+      "title": "Ingredient class \u2014 mushroom/fungal extracts (lion's mane, reishi, cordyceps, chaga)",
+      "previous_image": "/static/heroes/mushrooms-fresh-button-oyster.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "supplements-oral-solids-capsules",
+      "title": "Oral solids: capsules",
+      "previous_image": "/static/heroes/solid-supplement-tablets-softgels-gummies.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "supplements-oral-solids-effervescent",
+      "title": "Oral solids: effervescent tablets",
+      "previous_image": "/static/heroes/solid-supplement-tablets-softgels-gummies.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "supplements-oral-solids-lozenges",
+      "title": "Oral solids: lozenges",
+      "previous_image": "/static/heroes/solid-supplement-tablets-softgels-gummies.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "supplements-oral-solids-powders",
+      "title": "Oral solids: powders (bulk tubs, sachets, stick packs)",
+      "previous_image": "/static/heroes/supplement-capsules-powder-jars.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "supplements-probiotics",
+      "title": "Ingredient class \u2014 live microbials/probiotics",
+      "previous_image": "/static/heroes/supplement-capsules-powder-jars.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "supplements-teas-labeled",
+      "title": "Food-like forms: teas (when labeled as supplement)",
+      "previous_image": "/static/heroes/matcha-green-powder-tea.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "supplements-vitamin-mineral",
+      "title": "Ingredient class \u2014 vitamin/mineral (single, multi-mineral, multi-vitamin/mineral)",
+      "previous_image": "/static/heroes/supplement-capsules-powder-jars.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "syrups-maple-agave-molasses",
+      "title": "Tree and plant syrups (maple, agave, molasses)",
+      "previous_image": "/static/heroes/pancakes-amber-syrup.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "toilet-bowl-cleaners",
+      "title": "Toilet bowl cleaners",
+      "previous_image": "/static/heroes/household-cleaner-bottles.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "tongue-cleaners-scrapers",
+      "title": "Tongue cleaners/scrapers",
+      "previous_image": "/static/heroes/oral-tools-scraper-brush-tube.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "toothbrushes",
+      "title": "Toothbrushes (manual, electric heads)",
+      "previous_image": "/static/heroes/oral-tools-scraper-brush-tube.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "toothpaste",
+      "title": "Toothpaste (Cat 2)",
+      "previous_image": "/static/heroes/oral-tools-scraper-brush-tube.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "toys-battery-electronic",
+      "title": "Battery-operated/electronic toys",
+      "previous_image": "/static/heroes/toy-balls-balloons-car-marbles.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "toys-crafts-other",
+      "title": "Other toys/crafts (case-by-case)",
+      "previous_image": "/static/heroes/art-craft-unmarked-materials.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "toys-painted",
+      "title": "General toys with paint/surface coatings",
+      "previous_image": "/static/heroes/toy-balls-balloons-car-marbles.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "toys-stuffed-bean-bag",
+      "title": "Stuffed toys and bean bag-type toys",
+      "previous_image": "/static/heroes/fibrous-craft-soft-toy-materials.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "toys-substrate-materials",
+      "title": "Toy substrate materials (accessible plastics/metals/woods/rubbers)",
+      "previous_image": "/static/heroes/toy-balls-balloons-car-marbles.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "toys-with-magnets",
+      "title": "Toys with magnets",
+      "previous_image": "/static/heroes/magnet-blocks-elastic-toy.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "vacuum-cleaner-fragrance-additives",
+      "title": "Vacuum cleaner fragrance additives",
+      "previous_image": "/static/heroes/potpourri-plain-sachet.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "vitamin-mineral-premix",
+      "title": "Vitamin and mineral premix",
+      "previous_image": "/static/heroes/baking-powder-unmarked-jar.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "water-filters",
+      "title": "Water filters",
+      "previous_image": "/static/heroes/filter-cartridge-housing-media.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "whitening-products",
+      "title": "Whitening products (strips/gels/powders/pens)",
+      "previous_image": "/static/heroes/oral-care-tube-tablets-tray.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "window-glass-mirror-cleaners",
+      "title": "Window/glass/mirror cleaners",
+      "previous_image": "/static/heroes/household-cleaner-bottles.webp",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "slug": "aas-injectable",
+      "title": "Injectable anabolic-androgenic steroids (AAS)",
+      "previous_image": "/static/heroes/injectable-vials-closed-syringe.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "air-product-refill-materials",
+      "title": "Replacement/refill materials for any dispensing system (oil refills, gel refills, spray refills)",
+      "previous_image": "/static/heroes/air-dispenser-refill-bottles.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "anti-static-products",
+      "title": "Anti-static products (liquid and sheets)",
+      "previous_image": "/static/heroes/laundry-fabric-spray-sheets.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "antiperspirant",
+      "title": "Antiperspirant (Al-salt, dirty sibling of r9 deodorant)",
+      "previous_image": "/static/heroes/antiperspirant-stick-rollon.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "art-craft-materials",
+      "title": "Art & craft materials (paints, markers, crayons, colored pencils, inks, adhesives/glues, modeling clay, putties/gels/slimes, glitter/pigments, jewelry/craft kits)",
+      "previous_image": "/static/heroes/art-craft-unmarked-materials.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "automatic-dishwasher-detergents",
+      "title": "Automatic dishwasher detergents",
+      "previous_image": "/static/heroes/dishwasher-tablets-powder.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "bakeware",
+      "title": "Bakeware",
+      "previous_image": "/static/heroes/bakeware-metal-ceramic.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "bar-bath-soap",
+      "title": "Bar/bath soap (body-cleansing bars, toilet soap; medicated/skin-lightening bars cross-link advisory)",
+      "previous_image": "/static/heroes/washing-soap-bars-pump-bottles.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "bottled-drinking-water",
+      "title": "Bottled drinking water (purified, spring, artesian)",
+      "previous_image": "/static/heroes/antimony-water-polyester.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "bread-and-baked-goods",
+      "title": "Bread and baked goods",
+      "previous_image": "/static/heroes/wheat-grain-flour-bread.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "breakfast-cereal-rice-based",
+      "title": "Breakfast cereal \u2014 rice-based (puffed rice, rice flakes, crisped rice)",
+      "previous_image": "/static/heroes/crisped-rice-cereal-grains.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "breakfast-cereals",
+      "title": "Breakfast Cereals",
+      "previous_image": "/static/heroes/oats-porridge-granola-bran-cereals.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "breath-fresheners",
+      "title": "Breath fresheners (sprays/strips/lozenges)",
+      "previous_image": "/static/heroes/breath-freshener-spray-strips-lozenges.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "broccoli-cheese-soup",
+      "title": "Broccoli cheese soup",
+      "previous_image": "/static/heroes/broccoli-soup-brown-gravy.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "butter-and-ghee",
+      "title": "Butter and ghee",
+      "previous_image": "/static/heroes/dairy-butter-protein-powder-milk.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "cannabis-flower",
+      "title": "Cannabis flower / dried herb",
+      "previous_image": "/static/heroes/cannabis-dried-flower-unmarked-bottle.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "cannabis-products",
+      "title": "Cannabis, Hemp & CBD Products (HMTc Category 25 master)",
+      "previous_image": "/static/heroes/cannabis-dried-flower-unmarked-bottle.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "canned-foods-general",
+      "title": "Canned Foods, General",
+      "previous_image": "/static/heroes/canned-vegetables-corn-green-beans-mushrooms.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "canned-meats",
+      "title": "Canned meats (with tin flag)",
+      "previous_image": "/static/heroes/canned-meat-unmarked-tin.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "canned-seafood",
+      "title": "Canned seafood (with tin flag)",
+      "previous_image": "/static/heroes/canned-spaghetti-tuna.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "chicken-broth",
+      "title": "Chicken broth",
+      "previous_image": "/static/heroes/chicken-broth-noodle-soup.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "chicken-noodle-soup",
+      "title": "Chicken noodle soup",
+      "previous_image": "/static/heroes/chicken-broth-noodle-soup.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "cleaning-wipes-household",
+      "title": "Cleaning wipes (household surface wipes)",
+      "previous_image": "/static/heroes/wipes-unmarked-pack.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "cocoa-beverage-mixes",
+      "title": "Cocoa/hot-chocolate beverage mixes and malted drink powders",
+      "previous_image": "/static/heroes/cocoa-beverage-powder-cup.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "condiments-general",
+      "title": "Condiments (hot sauce, soy sauce, mustard, ketchup, mayonnaise, salsa)",
+      "previous_image": "/static/heroes/condiments-ketchup-mayonnaise-vinaigrette.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "confectionery-candy",
+      "title": "Candy and confectionery (hard candy, caramels, imported/ethnic sweets)",
+      "previous_image": "/static/heroes/fruit-ice-pop-jelly-hard-candy.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "cookware-ceramic-coated",
+      "title": "Ceramic-coated cookware",
+      "previous_image": "/static/heroes/cookware-coated-pans.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "cookware-metal-alloy",
+      "title": "Metal and alloy cookware (cast iron, stainless steel, aluminum)",
+      "previous_image": "/static/heroes/cookware-stainless-castiron-copper.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "cookware-nonstick-coated",
+      "title": "Nonstick-coated cookware",
+      "previous_image": "/static/heroes/cookware-coated-pans.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "cookware-specialty-alloy",
+      "title": "Specialty alloy cookware (copper, carbon steel)",
+      "previous_image": "/static/heroes/cookware-stainless-castiron-copper.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "cream-of-mushroom-soup",
+      "title": "Cream of mushroom soup",
+      "previous_image": "/static/heroes/cream-soups-mushroom-potato.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "cream-of-potato-soup",
+      "title": "Cream of potato soup",
+      "previous_image": "/static/heroes/cream-soups-mushroom-potato.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "cultivated-mushrooms",
+      "title": "Mushrooms \u2014 cultivated (button, cremini, portobello, oyster)",
+      "previous_image": "/static/heroes/mushrooms-fresh-button-oyster.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "dairy-cream",
+      "title": "Cream",
+      "previous_image": "/static/heroes/milk-cream-unmarked-can-bottle.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "dairy-milk-cow",
+      "title": "Liquid milk \u2014 cow",
+      "previous_image": "/static/heroes/milk-cream-unmarked-can-bottle.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "dairy-milk-goat-sheep",
+      "title": "Liquid milk \u2014 goat / sheep / other ruminant",
+      "previous_image": "/static/heroes/milk-cream-unmarked-can-bottle.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "dairy-milk-powders",
+      "title": "Milk powders (whole, skim, specialty)",
+      "previous_image": "/static/heroes/dairy-butter-protein-powder-milk.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "dairy-yogurt-cultured",
+      "title": "Yogurt and cultured dairy",
+      "previous_image": "/static/heroes/fresh-frozen-dairy-desserts.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "denture-orthodontic-care",
+      "title": "Denture and orthodontic-appliance care (adhesives, cleaning tablets/solutions)",
+      "previous_image": "/static/heroes/oral-care-tube-tablets-tray.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "distilled-spirits",
+      "title": "Distilled spirits",
+      "previous_image": "/static/heroes/spirits-clear-amber-unmarked.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "dusting-powder-cornstarch-adult",
+      "title": "Dusting powder, cornstarch base (clean sibling of r2 talc)",
+      "previous_image": "/static/heroes/baking-powder-unmarked-jar.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "eye-makeup",
+      "title": "Eye makeup (liners, shadows, mascara, brow products, false lash adhesives, lash/eyebrow serums)",
+      "previous_image": "/static/heroes/eye-cosmetics-compact-pencil.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "fabric-contact-combination-products",
+      "title": "Combination products serving multiple functions",
+      "previous_image": "/static/heroes/laundry-fabric-spray-sheets.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "fabric-contact-products-other",
+      "title": "Other fabric-contact home products (case-by-case)",
+      "previous_image": "/static/heroes/laundry-fabric-spray-sheets.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "fabric-protectants",
+      "title": "Fabric protectants (excluding waterproofing/flame-retardant per GS-48 boundaries)",
+      "previous_image": "/static/heroes/laundry-fabric-spray-sheets.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "fabric-refresher-products",
+      "title": "Fabric refresher products",
+      "previous_image": "/static/heroes/laundry-fabric-spray-sheets.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "fabric-softeners",
+      "title": "Fabric softeners (liquids and sheets)",
+      "previous_image": "/static/heroes/laundry-fabric-spray-sheets.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "feminine-wipes",
+      "title": "Feminine wipes/towelettes",
+      "previous_image": "/static/heroes/wipes-unmarked-pack.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "fermented-beverages-non-tea-based",
+      "title": "fermented beverages non tea based",
+      "previous_image": "/static/heroes/beverages-beer-tea-juice-water.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "filter-media-and-housings",
+      "title": "Filter media and housings",
+      "previous_image": "/static/heroes/filter-cartridge-housing-media.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "flour-non-rice",
+      "title": "Flour (wheat, corn, other)",
+      "previous_image": "/static/heroes/wheat-grain-flour-bread.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "food-packaging-cans-lids",
+      "title": "Cans/lids",
+      "previous_image": "/static/heroes/food-packaging-cans-jars-caps.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "food-packaging-caps-closures",
+      "title": "Caps/closures",
+      "previous_image": "/static/heroes/food-packaging-cans-jars-caps.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "food-packaging-flexible-pouches-films",
+      "title": "Flexible pouches/films",
+      "previous_image": "/static/heroes/food-packaging-pouch-film-foil-carton.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "food-packaging-foils-wraps",
+      "title": "Foils/wraps",
+      "previous_image": "/static/heroes/food-packaging-pouch-film-foil-carton.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "food-packaging-glass-jars",
+      "title": "Glass jars",
+      "previous_image": "/static/heroes/food-packaging-cans-jars-caps.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "food-packaging-paperboard-cartons",
+      "title": "Paperboard cartons",
+      "previous_image": "/static/heroes/food-packaging-pouch-film-foil-carton.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "food-prep-blender-jars",
+      "title": "Blender jars",
+      "previous_image": "/static/heroes/blender-processor-empty-jars.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "food-prep-processor-bowls",
+      "title": "Food processor bowls",
+      "previous_image": "/static/heroes/blender-processor-empty-jars.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "food-storage-glass-containers",
+      "title": "Glass food storage containers",
+      "previous_image": "/static/heroes/food-storage-containers-lids-pouch.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "food-storage-lids-gaskets",
+      "title": "Lids/gaskets",
+      "previous_image": "/static/heroes/food-storage-containers-lids-pouch.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "food-storage-plastic-containers",
+      "title": "Plastic food storage containers",
+      "previous_image": "/static/heroes/food-storage-containers-lids-pouch.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "food-storage-silicone",
+      "title": "Silicone food storage",
+      "previous_image": "/static/heroes/food-storage-containers-lids-pouch.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "fragrance-preparations",
+      "title": "Fragrance preparations (perfumes, colognes, body sprays)",
+      "previous_image": "/static/heroes/fragrance-unmarked-atomizer-bottles.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "fresh-fruit",
+      "title": "Fresh Fruit",
+      "previous_image": "/static/heroes/orchard-fruit-apples-pears-stone-fruit.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "frozen-desserts",
+      "title": "Frozen desserts",
+      "previous_image": "/static/heroes/fresh-frozen-dairy-desserts.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "fruit-juices-apple-containing",
+      "title": "fruit juices apple containing",
+      "previous_image": "/static/heroes/apple-juice-pie-applesauce.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "fruit-snacks",
+      "title": "Fruit Snacks",
+      "previous_image": "/static/heroes/fruit-ice-pop-jelly-hard-candy.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "gel-diffusers",
+      "title": "Gel diffusers",
+      "previous_image": "/static/heroes/gel-oil-fragrance-diffusers.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "hand-soap",
+      "title": "Hand soap (liquid and bar)",
+      "previous_image": "/static/heroes/washing-soap-bars-pump-bottles.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "heated-oil-diffusers",
+      "title": "Heated oil diffusers",
+      "previous_image": "/static/heroes/gel-oil-fragrance-diffusers.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "herbal-botanical-infusions",
+      "title": "herbal botanical infusions",
+      "previous_image": "/static/heroes/tea-infusions.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "home-air-emission-products-other",
+      "title": "Other home-air emission products (case-by-case, inhalation prioritized)",
+      "previous_image": "/static/heroes/air-dispenser-refill-bottles.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "hot-chili-sauces",
+      "title": "Hot sauce and chili sauces",
+      "previous_image": "/static/heroes/hot-chili-sauce-peppers.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "household-specialty-cleaners-other",
+      "title": "Other household specialty cleaners (by functional use-case)",
+      "previous_image": "/static/heroes/household-cleaner-bottles.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "kombucha-tea-based",
+      "title": "kombucha tea based",
+      "previous_image": "/static/heroes/beverages-beer-tea-juice-water.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "lamb-mutton",
+      "title": "Lamb/mutton",
+      "previous_image": "/static/heroes/lamb-chops-bone-in.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "laundry-detergent-boosters-additives",
+      "title": "Laundry detergent boosters/additives",
+      "previous_image": "/static/heroes/laundry-fabric-spray-sheets.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "laundry-detergents",
+      "title": "Laundry detergents (liquid, powder, pods/sheets, delicates)",
+      "previous_image": "/static/heroes/laundry-fabric-spray-sheets.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "laundry-prewash-products",
+      "title": "Laundry prewash products",
+      "previous_image": "/static/heroes/laundry-fabric-spray-sheets.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "laundry-starch-sizing-fabric-finish",
+      "title": "Laundry starch/sizing/fabric finish products",
+      "previous_image": "/static/heroes/laundry-fabric-spray-sheets.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "leafy-vegetables-other",
+      "title": "Leafy / Green Vegetables, Other",
+      "previous_image": "/static/heroes/leafy-greens-spinach-kale-lettuce.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "matcha",
+      "title": "matcha",
+      "previous_image": "/static/heroes/matcha-green-powder-tea.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "mineral-water",
+      "title": "Mineral water",
+      "previous_image": "/static/heroes/antimony-water-polyester.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "non-root-vegetables",
+      "title": "Non-Root Vegetables",
+      "previous_image": "/static/heroes/garden-vegetables-tomato-cucumber-asparagus.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "nut-seed-butters-other",
+      "title": "Nut and Seed Butters, Other",
+      "previous_image": "/static/heroes/nut-seed-butters-almond-sunflower.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "nuts-seeds-other",
+      "title": "Nuts and Seeds, Other",
+      "previous_image": "/static/heroes/nuts-seeds-cashews-almonds-walnuts.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "oral-products-other",
+      "title": "Other oral products (case-by-case)",
+      "previous_image": "/static/heroes/oral-care-tube-tablets-tray.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "pasta-rice-based",
+      "title": "Pasta (rice-based)",
+      "previous_image": "/static/heroes/rice-grain-flour-noodles-cakes.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "pasta-wheat-based",
+      "title": "Pasta (wheat-based)",
+      "previous_image": "/static/heroes/pasta-noodles-quinoa-grains.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "peptides-injectable-hormones",
+      "title": "Injectable peptide hormones (GLP-1 analogs, GH secretagogues, synthetic peptides)",
+      "previous_image": "/static/heroes/injectable-vials-closed-syringe.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "pet-chews-dental",
+      "title": "Pet chews (including dental chews)",
+      "previous_image": "/static/heroes/pet-chews-treats-plain.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "pet-food-canned-wet",
+      "title": "Complete & balanced canned/wet",
+      "previous_image": "/static/heroes/pet-food-kibble-wet-food.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "pet-food-dry-kibble",
+      "title": "Complete & balanced dry (kibble)",
+      "previous_image": "/static/heroes/pet-food-kibble-wet-food.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "pet-food-fish-marine-protein",
+      "title": "Fish-based / marine-protein complete diets (iAs/MeHg/tHg-dirty matrix)",
+      "previous_image": "/static/heroes/pet-food-kibble-wet-food.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "pet-food-freeze-dried",
+      "title": "Freeze-dried/dehydrated pet foods (including freeze-dried raw)",
+      "previous_image": "/static/heroes/pet-food-raw-freeze-dried-broth.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "pet-food-raw",
+      "title": "Raw pet foods (frozen/chilled raw diets)",
+      "previous_image": "/static/heroes/pet-food-raw-freeze-dried-broth.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "pet-food-semi-moist",
+      "title": "Semi-moist pet foods",
+      "previous_image": "/static/heroes/pet-food-kibble-wet-food.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "pet-milk-replacers-specialty-liquids",
+      "title": "Milk replacers and specialty pet liquids",
+      "previous_image": "/static/heroes/milk-cream-unmarked-can-bottle.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "pet-toppers-mixers-broths",
+      "title": "Toppers/mixers/broths",
+      "previous_image": "/static/heroes/pet-food-raw-freeze-dried-broth.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "pet-treats-snacks",
+      "title": "Pet treats/snacks",
+      "previous_image": "/static/heroes/pet-chews-treats-plain.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "plant-based-beverages",
+      "title": "Plant-based beverages",
+      "previous_image": "/static/heroes/almond-plant-beverage.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "plant-milks-non-soy-non-rice",
+      "title": "plant milks non soy non rice",
+      "previous_image": "/static/heroes/almond-plant-beverage.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "plant-milks-soy-based",
+      "title": "plant milks soy based",
+      "previous_image": "/static/heroes/soy-plant-beverage.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "pork-product",
+      "title": "Pork",
+      "previous_image": "/static/heroes/pork-chops-bacon-slices.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "potpourri-sachets",
+      "title": "Potpourri/sachets",
+      "previous_image": "/static/heroes/potpourri-plain-sachet.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "ready-to-feed-formula",
+      "title": "Ready-to-feed infant formula",
+      "previous_image": "/static/heroes/liquid-formula-closed-unmarked-bottles.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "refined-sugar",
+      "title": "Refined sugars (cane, beet, brown)",
+      "previous_image": "/static/heroes/white-sugar-granules.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "rice-beverages-rice-milk",
+      "title": "Rice beverages (rice milk)",
+      "previous_image": "/static/heroes/rice-plant-beverage.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "rice-grain-syrup",
+      "title": "Rice and grain syrups",
+      "previous_image": "/static/heroes/pancakes-amber-syrup.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "rice-puffs",
+      "title": "Rice Puffs",
+      "previous_image": "/static/heroes/rice-grain-flour-noodles-cakes.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "rice-snacks-crackers",
+      "title": "Rice snacks/crackers",
+      "previous_image": "/static/heroes/rice-grain-flour-noodles-cakes.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "root-tuber-vegetables",
+      "title": "Root and Tuber Vegetables",
+      "previous_image": "/static/heroes/root-vegetables-carrots-beets-potatoes.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "scented-candles",
+      "title": "Scented candles",
+      "previous_image": "/static/heroes/candles-wax-blocks-unlit.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "scented-wax-blocks-melts",
+      "title": "Scented wax blocks/wax melts",
+      "previous_image": "/static/heroes/candles-wax-blocks-unlit.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "seaweed-kelp-foods",
+      "title": "Seaweed/kelp foods (nori, wakame, kombu, dulse \u2014 as food products)",
+      "previous_image": "/static/heroes/seaweed-dried-marine.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "shaving-cream-gel-foam",
+      "title": "Shaving cream/gel/foam",
+      "previous_image": "/static/heroes/cosmetic-cream-jars-tube.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "soft-drinks-carbonated-beverages",
+      "title": "soft drinks carbonated beverages",
+      "previous_image": "/static/heroes/cola-dark-carbonated-drink.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "soy-sauce-fermented",
+      "title": "Soy sauce and fermented sauces",
+      "previous_image": "/static/heroes/soybeans-tofu-powder-sauce.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "sparkling-carbonated-water",
+      "title": "Sparkling/carbonated water (unflavored)",
+      "previous_image": "/static/heroes/carbonated-water-flavoring-vials.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "sports-energy-drinks",
+      "title": "sports energy drinks",
+      "previous_image": "/static/heroes/energy-drink-unmarked-can-glass.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "sunflower-seed-butter",
+      "title": "Sunflower Seed Butter",
+      "previous_image": "/static/heroes/nut-seed-butters-almond-sunflower.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "supplements-algae-seaweed-based",
+      "title": "Ingredient class \u2014 algae/seaweed-based",
+      "previous_image": "/static/heroes/seaweed-dried-marine.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "supplements-bars-labeled",
+      "title": "Food-like forms: bars (when labeled as supplement)",
+      "previous_image": "/static/heroes/cereal-granola-bars-oats.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "supplements-botanicals-herbs",
+      "title": "Ingredient class \u2014 botanicals/herbs/traditional formulas",
+      "previous_image": "/static/heroes/herbs-fresh-dried-cumin-seeds.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "supplements-clay-mineral-earth",
+      "title": "Ingredient class \u2014 clay/mineral/earth-derived (bentonite, diatomaceous earth, zeolite, shilajit) \u2014 Pb/As dirty",
+      "previous_image": "/static/heroes/mineral-earth-powders-unmarked.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "supplements-oil-based",
+      "title": "Ingredient class \u2014 oil-based supplements (fish oil/omega-3 and similar)",
+      "previous_image": "/static/heroes/golden-oil-unmarked-bottle.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "supplements-oral-liquids-droppers",
+      "title": "Oral liquids: droppers",
+      "previous_image": "/static/heroes/oral-liquid-supplement-bottle-formats.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "supplements-oral-liquids-shots",
+      "title": "Oral liquids: liquid shots",
+      "previous_image": "/static/heroes/oral-liquid-supplement-bottle-formats.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "supplements-oral-liquids-syrups",
+      "title": "Oral liquids: syrups",
+      "previous_image": "/static/heroes/oral-liquid-supplement-bottle-formats.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "supplements-oral-liquids-tinctures",
+      "title": "Oral liquids: tinctures/drops",
+      "previous_image": "/static/heroes/oral-liquid-supplement-bottle-formats.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "supplements-oral-solids-gummies",
+      "title": "Oral solids: gummies/chewables",
+      "previous_image": "/static/heroes/solid-supplement-tablets-softgels-gummies.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "supplements-oral-solids-softgels",
+      "title": "Oral solids: softgels/gelcaps",
+      "previous_image": "/static/heroes/solid-supplement-tablets-softgels-gummies.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "supplements-oral-solids-tablets",
+      "title": "Oral solids: tablets/caplets",
+      "previous_image": "/static/heroes/solid-supplement-tablets-softgels-gummies.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "supplements-protein-collagen-powders",
+      "title": "Ingredient class \u2014 protein/collagen powders",
+      "previous_image": "/static/heroes/dairy-butter-protein-powder-milk.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "tableware-ceramicware",
+      "title": "Ceramicware",
+      "previous_image": "/static/heroes/tableware-ceramic-glass-metal-plastic.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "tableware-decorative-decals-coatings",
+      "title": "Decorative decals/coatings on tableware",
+      "previous_image": "/static/heroes/tableware-ceramic-glass-metal-plastic.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "tableware-glassware",
+      "title": "Glassware",
+      "previous_image": "/static/heroes/tableware-ceramic-glass-metal-plastic.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "tableware-metal-bottles-tumblers",
+      "title": "Metal bottles/tumblers",
+      "previous_image": "/static/heroes/tableware-ceramic-glass-metal-plastic.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "tableware-plastic-drinkware",
+      "title": "Plastic drinkware",
+      "previous_image": "/static/heroes/tableware-ceramic-glass-metal-plastic.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "tattoo-inks",
+      "title": "Tattoo inks (permanent and temporary)",
+      "previous_image": "/static/heroes/tattoo-ink-unmarked-bottles.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "tomato-condiments",
+      "title": "Tomato condiments (ketchup, salsa)",
+      "previous_image": "/static/heroes/condiments-ketchup-mayonnaise-vinaigrette.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "tomato-soup",
+      "title": "Tomato soup",
+      "previous_image": "/static/heroes/tomato-paste-soup.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "toys-balloons",
+      "title": "Balloons",
+      "previous_image": "/static/heroes/toy-balls-balloons-car-marbles.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "toys-balls",
+      "title": "Balls",
+      "previous_image": "/static/heroes/toy-balls-balloons-car-marbles.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "toys-marbles",
+      "title": "Marbles",
+      "previous_image": "/static/heroes/toy-balls-balloons-car-marbles.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "toys-pompoms-fibrous-craft",
+      "title": "Pompoms and similar small fibrous craft items",
+      "previous_image": "/static/heroes/fibrous-craft-soft-toy-materials.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "toys-rattles",
+      "title": "Rattles",
+      "previous_image": "/static/heroes/rattle-squeeze-bell-clip-toys.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "toys-sound-producing",
+      "title": "Sound-producing toys",
+      "previous_image": "/static/heroes/rattle-squeeze-bell-clip-toys.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "toys-squeeze",
+      "title": "Squeeze toys",
+      "previous_image": "/static/heroes/rattle-squeeze-bell-clip-toys.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "toys-stuffing-materials",
+      "title": "Stuffing materials",
+      "previous_image": "/static/heroes/fibrous-craft-soft-toy-materials.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "toys-yo-yo-elastic-tether",
+      "title": "Yo-yo elastic tether toys",
+      "previous_image": "/static/heroes/magnet-blocks-elastic-toy.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "traditional-eye-cosmetics",
+      "title": "Traditional/imported eye cosmetics (kohl, surma, kajal) \u2014 extreme-Pb platform",
+      "previous_image": "/static/heroes/eye-cosmetics-compact-pencil.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "true-tea-camellia-sinensis",
+      "title": "true tea camellia sinensis",
+      "previous_image": "/static/heroes/matcha-green-powder-tea.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "utensils-metal",
+      "title": "Metal utensils",
+      "previous_image": "/static/heroes/kitchen-utensils-metal-silicone.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "utensils-plastic-silicone-tools",
+      "title": "Plastic/silicone tools",
+      "previous_image": "/static/heroes/kitchen-utensils-metal-silicone.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "vegetable-beef-soup",
+      "title": "Vegetable beef soup",
+      "previous_image": "/static/heroes/vegetable-beef-soups.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "vegetable-juices-non-root",
+      "title": "vegetable juices non root",
+      "previous_image": "/static/heroes/vegetable-juice-tomato-carrot.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "vegetable-juices-root-vegetable-containing",
+      "title": "vegetable juices root vegetable containing",
+      "previous_image": "/static/heroes/vegetable-juice-tomato-carrot.webp",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "slug": "wild-mushrooms",
+      "title": "Wild Mushrooms",
+      "previous_image": "/static/heroes/mushrooms.webp",
+      "priority": 2,
+      "status": "pending"
+    }
+  ],
+  "skipped": [
+    {
+      "slug": "apple-pie",
+      "reason": "retired-pr-767"
+    },
+    {
+      "slug": "barbecue-sauce",
+      "reason": "retired-pr-767"
+    },
+    {
+      "slug": "bathing-soaps",
+      "reason": "retired-or-draft"
+    },
+    {
+      "slug": "beef-product",
+      "reason": "retired-pr-767"
+    },
+    {
+      "slug": "beer",
+      "reason": "retired-pr-767"
+    },
+    {
+      "slug": "bibs",
+      "reason": "already-own-image"
+    },
+    {
+      "slug": "biscuits",
+      "reason": "retired-or-draft"
+    },
+    {
+      "slug": "bouillon-seasoning-blends",
+      "reason": "already-own-image"
+    },
+    {
+      "slug": "bran-cereal-with-raisins",
+      "reason": "retired-pr-767"
+    },
+    {
+      "slug": "brownie",
+      "reason": "retired-pr-767"
+    },
+    {
+      "slug": "butter-crackers",
+      "reason": "retired-pr-767"
+    },
+    {
+      "slug": "canned-fish",
+      "reason": "retired-or-draft"
+    },
+    {
+      "slug": "canned-fruit",
+      "reason": "retired-or-draft"
+    },
+    {
+      "slug": "canned-mushrooms",
+      "reason": "retired-or-draft"
+    },
+    {
+      "slug": "canned-tomatoes",
+      "reason": "retired-or-draft"
+    },
+    {
+      "slug": "canned-vegetables",
+      "reason": "retired-or-draft"
+    },
+    {
+      "slug": "capillary-reed-wood-diffusers",
+      "reason": "already-own-image"
+    },
+    {
+      "slug": "car-seats",
+      "reason": "already-own-image"
+    },
+    {
+      "slug": "cashews",
+      "reason": "held"
+    },
+    {
+      "slug": "category-5-beverages",
+      "reason": "not-product-category"
+    },
+    {
+      "slug": "cereal-bars",
+      "reason": "retired-pr-767"
+    },
+    {
+      "slug": "cereal-based-infant-formula",
+      "reason": "held"
+    },
+    {
+      "slug": "cheese-crackers",
+      "reason": "retired-pr-767"
+    },
+    {
+      "slug": "cheese-pizza",
+      "reason": "retired-pr-767"
+    },
+    {
+      "slug": "chicken-nuggets",
+      "reason": "retired-pr-767"
+    },
+    {
+      "slug": "chicken-potpie",
+      "reason": "retired-pr-767"
+    },
+    {
+      "slug": "chili-con-carne-with-beans",
+      "reason": "retired-pr-767"
+    },
+    {
+      "slug": "chocolate-cake",
+      "reason": "retired-pr-767"
+    },
+    {
+      "slug": "chocolate-chip-cookies",
+      "reason": "retired-pr-767"
+    },
+    {
+      "slug": "chocolate-nut-candy",
+      "reason": "retired-pr-767"
+    },
+    {
+      "slug": "chocolate-syrup",
+      "reason": "retired-pr-767"
+    },
+    {
+      "slug": "chocolate",
+      "reason": "held"
+    },
+    {
+      "slug": "cinnamon-roll",
+      "reason": "retired-pr-767"
+    },
+    {
+      "slug": "clam-chowder",
+      "reason": "already-own-image"
+    },
+    {
+      "slug": "clasps-fasteners-infant-products",
+      "reason": "already-own-image"
+    },
+    {
+      "slug": "coffee",
+      "reason": "retired-pr-767"
+    },
+    {
+      "slug": "corn-flakes",
+      "reason": "retired-pr-767"
+    },
+    {
+      "slug": "cosmetic-clay",
+      "reason": "retired-pr-767"
+    },
+    {
+      "slug": "cranberry-juice-cocktail",
+      "reason": "retired-pr-767"
+    },
+    {
+      "slug": "cribs-and-bassinets",
+      "reason": "already-own-image"
+    },
+    {
+      "slug": "crisped-rice-cereal",
+      "reason": "retired-pr-767"
+    },
+    {
+      "slug": "custard",
+      "reason": "retired-pr-767"
+    },
+    {
+      "slug": "cutting-boards",
+      "reason": "already-own-image"
+    },
+    {
+      "slug": "dairy-milk-camel",
+      "reason": "retired-pr-767"
+    },
+    {
+      "slug": "douches-vaginal-irrigation",
+      "reason": "already-own-image"
+    },
+    {
+      "slug": "doughnut",
+      "reason": "retired-pr-767"
+    },
+    {
+      "slug": "eggs-product",
+      "reason": "retired-pr-767"
+    },
+    {
+      "slug": "electric-plug-in-evaporators",
+      "reason": "already-own-image"
+    },
+    {
+      "slug": "feeding-accessories-child-sized",
+      "reason": "already-own-image"
+    },
+    {
+      "slug": "floss-interdental-cleaners",
+      "reason": "already-own-image"
+    },
+    {
+      "slug": "food-prep-kettle-interiors",
+      "reason": "already-own-image"
+    },
+    {
+      "slug": "french-fries",
+      "reason": "retired-pr-767"
+    },
+    {
+      "slug": "fruit-juice-not-canned",
+      "reason": "held"
+    },
+    {
+      "slug": "fruit-purees",
+      "reason": "held"
+    },
+    {
+      "slug": "graham-crackers",
+      "reason": "retired-pr-767"
+    },
+    {
+      "slug": "hard-candy",
+      "reason": "retired-pr-767"
+    },
+    {
+      "slug": "high-chairs-and-booster-seats",
+      "reason": "already-own-image"
+    },
+    {
+      "slug": "honey",
+      "reason": "held"
+    },
+    {
+      "slug": "ice-cream",
+      "reason": "retired-pr-767"
+    },
+    {
+      "slug": "incense-sticks-cones",
+      "reason": "already-own-image"
+    },
+    {
+      "slug": "index",
+      "reason": "not-product-category"
+    },
+    {
+      "slug": "infant-rice-cereal",
+      "reason": "held"
+    },
+    {
+      "slug": "ketchup",
+      "reason": "retired-pr-767"
+    },
+    {
+      "slug": "kombucha-and-fermented-beverages",
+      "reason": "already-own-image"
+    },
+    {
+      "slug": "lead-benchmark-context",
+      "reason": "not-product-category"
+    },
+    {
+      "slug": "margarine-and-spreads",
+      "reason": "already-own-image"
+    },
+    {
+      "slug": "mayonnaise",
+      "reason": "retired-pr-767"
+    },
+    {
+      "slug": "meat-and-poultry-purees",
+      "reason": "held"
+    },
+    {
+      "slug": "menstrual-discs",
+      "reason": "already-own-image"
+    },
+    {
+      "slug": "milk-and-dairy",
+      "reason": "held"
+    },
+    {
+      "slug": "milkshake",
+      "reason": "retired-pr-767"
+    },
+    {
+      "slug": "miso",
+      "reason": "already-own-image"
+    },
+    {
+      "slug": "mouthwash-oral-rinse",
+      "reason": "already-own-image"
+    },
+    {
+      "slug": "mushrooms",
+      "reason": "retired-or-draft"
+    },
+    {
+      "slug": "nail-polish",
+      "reason": "retired-or-draft"
+    },
+    {
+      "slug": "nebula-diffusers",
+      "reason": "already-own-image"
+    },
+    {
+      "slug": "non-dairy-creamer",
+      "reason": "already-own-image"
+    },
+    {
+      "slug": "non-root-vegetable-purees",
+      "reason": "held"
+    },
+    {
+      "slug": "oat-ring-cereal",
+      "reason": "retired-pr-767"
+    },
+    {
+      "slug": "olive-oil",
+      "reason": "retired-pr-767"
+    },
+    {
+      "slug": "oral-irrigators-water-flossers",
+      "reason": "already-own-image"
+    },
+    {
+      "slug": "pancakes",
+      "reason": "retired-pr-767"
+    },
+    {
+      "slug": "peanut-butter",
+      "reason": "retired-pr-767"
+    },
+    {
+      "slug": "peanuts",
+      "reason": "retired-pr-767"
+    },
+    {
+      "slug": "period-underwear-reusable-garments",
+      "reason": "already-own-image"
+    },
+    {
+      "slug": "pickled-fermented-vegetables",
+      "reason": "already-own-image"
+    },
+    {
+      "slug": "pickled-mushrooms",
+      "reason": "retired-or-draft"
+    },
+    {
+      "slug": "piercing-post-assemblies",
+      "reason": "not-product-category"
+    },
+    {
+      "slug": "plant-milks-rice-based",
+      "reason": "retired-or-draft"
+    },
+    {
+      "slug": "play-yards-and-gates",
+      "reason": "already-own-image"
+    },
+    {
+      "slug": "popcorn",
+      "reason": "retired-pr-767"
+    },
+    {
+      "slug": "potato-chips",
+      "reason": "retired-pr-767"
+    },
+    {
+      "slug": "poultry-product",
+      "reason": "retired-pr-767"
+    },
+    {
+      "slug": "pretzels",
+      "reason": "retired-pr-767"
+    },
+    {
+      "slug": "protein-powder",
+      "reason": "retired-pr-767"
+    },
+    {
+      "slug": "pumpkin-pie",
+      "reason": "retired-pr-767"
+    },
+    {
+      "slug": "ramen-soup",
+      "reason": "retired-pr-767"
+    },
+    {
+      "slug": "ranch-dressing",
+      "reason": "retired-pr-767"
+    },
+    {
+      "slug": "red-wine",
+      "reason": "retired-pr-767"
+    },
+    {
+      "slug": "regulatory-crosswalk-field-findings",
+      "reason": "not-product-category"
+    },
+    {
+      "slug": "rice-bulk-grain",
+      "reason": "held"
+    },
+    {
+      "slug": "rice-noodles",
+      "reason": "retired-pr-767"
+    },
+    {
+      "slug": "root-vegetable-purees",
+      "reason": "held"
+    },
+    {
+      "slug": "salami",
+      "reason": "retired-pr-767"
+    },
+    {
+      "slug": "salsa",
+      "reason": "retired-pr-767"
+    },
+    {
+      "slug": "salt",
+      "reason": "retired-pr-767"
+    },
+    {
+      "slug": "sandwich-cookies",
+      "reason": "retired-pr-767"
+    },
+    {
+      "slug": "seafood",
+      "reason": "held"
+    },
+    {
+      "slug": "shellfish",
+      "reason": "held"
+    },
+    {
+      "slug": "sippy-cups-toddler-drinkware",
+      "reason": "already-own-image"
+    },
+    {
+      "slug": "skin-lightening-cream",
+      "reason": "retired-or-draft"
+    },
+    {
+      "slug": "snack-bars-energy-bars",
+      "reason": "retired-or-draft"
+    },
+    {
+      "slug": "snacks-crackers-biscuits",
+      "reason": "retired-or-draft"
+    },
+    {
+      "slug": "spices",
+      "reason": "held"
+    },
+    {
+      "slug": "spinach",
+      "reason": "held"
+    },
+    {
+      "slug": "strollers",
+      "reason": "already-own-image"
+    },
+    {
+      "slug": "sunflower-seeds",
+      "reason": "retired-pr-767"
+    },
+    {
+      "slug": "swings-and-bouncers",
+      "reason": "already-own-image"
+    },
+    {
+      "slug": "tea-infusions",
+      "reason": "retired-or-draft"
+    },
+    {
+      "slug": "tea",
+      "reason": "held"
+    },
+    {
+      "slug": "toaster-pastry",
+      "reason": "retired-pr-767"
+    },
+    {
+      "slug": "tomato-paste",
+      "reason": "retired-or-draft"
+    },
+    {
+      "slug": "tomato-sauce",
+      "reason": "retired-or-draft"
+    },
+    {
+      "slug": "tortilla-chips",
+      "reason": "retired-pr-767"
+    },
+    {
+      "slug": "toy-chests",
+      "reason": "already-own-image"
+    },
+    {
+      "slug": "toys-attached-cribs-playpens",
+      "reason": "already-own-image"
+    },
+    {
+      "slug": "toys-projectile-guns",
+      "reason": "already-own-image"
+    },
+    {
+      "slug": "vegetable-juices",
+      "reason": "held"
+    },
+    {
+      "slug": "vegetable-soup",
+      "reason": "retired-pr-767"
+    },
+    {
+      "slug": "veggie-burger",
+      "reason": "retired-pr-767"
+    },
+    {
+      "slug": "vinegar",
+      "reason": "retired-pr-767"
+    },
+    {
+      "slug": "vodka",
+      "reason": "retired-pr-767"
+    },
+    {
+      "slug": "walkers",
+      "reason": "already-own-image"
+    },
+    {
+      "slug": "white-cake",
+      "reason": "retired-pr-767"
+    },
+    {
+      "slug": "white-wine",
+      "reason": "retired-pr-767"
+    }
+  ],
+  "commits": []
+}

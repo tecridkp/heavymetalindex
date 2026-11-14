@@ -1,0 +1,663 @@
+{
+  "order": "PP-IMAGE-GAPS-CODEX-1",
+  "batch": 95,
+  "generationDate": "2026-11-14",
+  "generator": "Codex built-in image_gen tool",
+  "styleDocument": "docs/IMAGE-STYLE.md",
+  "commonPrompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene:",
+  "interpretation": "Conceptual editorial still lifes; not photographs of tested samples or analytical evidence.",
+  "assets": [
+    {
+      "slug": "baby-cereals-dry-rice-based",
+      "path": "quartz/static/heroes/product-baby-cereals-dry-rice-based-editorial.webp",
+      "url": "/static/heroes/product-baby-cereals-dry-rice-based-editorial.webp",
+      "original": "exec-e3b84175-a6c0-402d-b53d-4270259cc458.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-e3b84175-a6c0-402d-b53d-4270259cc458.png",
+      "originalSha256": "538507b6eb7e8a9ce8521fa155751acd737d364ac4d3867a9dcbd24fa1d13177",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: Dry finely milled rice-based infant cereal flakes in a small plain ceramic bowl, a simple unmarked spoon holding a little dry cereal, and an open plain unmarked cereal container in soft focus behind the bowl. Generic product category illustration, no readable packaging, logos or markings. Keep all objects within the center-right, with ample dark empty space on the left. Generate a high-resolution panoramic master suitable for a 2164 by 721 pixel export.",
+      "scene": "Dry finely milled rice-based infant cereal flakes in a small plain ceramic bowl, a simple unmarked spoon holding a little dry cereal, and an open plain unmarked cereal container in soft focus behind the bowl. Generic product category illustration, no readable packaging, logos or markings. Keep all objects within the center-right, with ample dark empty space on the left. Generate a high-resolution panoramic master suitable for a 2164 by 721 pixel export.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "e6dc1e889fbe035ec40c4aecf2aa7a7a1354a4ef254452ceb303cf88d6e59b6e",
+      "bytes": 73206,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/baby-cereals-dry-rice-based": {
+          "hero_image": "/static/heroes/product-baby-cereals-dry-rice-based-editorial.webp",
+          "hero_image_alt": "Dry rice cereal flakes in a ceramic bowl and spoon beside an open unmarked container."
+        }
+      }
+    },
+    {
+      "slug": "baby-cereals-dry-non-rice",
+      "path": "quartz/static/heroes/product-baby-cereals-dry-non-rice-editorial.webp",
+      "url": "/static/heroes/product-baby-cereals-dry-non-rice-editorial.webp",
+      "original": "exec-197c5830-dcef-479d-a9c1-0a2f0181bd03.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-197c5830-dcef-479d-a9c1-0a2f0181bd03.png",
+      "originalSha256": "4ae9ecc1ef31883fc031e950aa5040d92cb148660c3b99ca28606c0463375d9e",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: Dry oat-based infant cereal flakes in a small ceramic bowl and a little on a plain spoon, with a plain open cereal container behind. No rice grains. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "Dry oat-based infant cereal flakes in a small ceramic bowl and a little on a plain spoon, with a plain open cereal container behind. No rice grains.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "849884f9d0af132c129f75e085cdc064df40777e6bf34a65f43d5c9ad6c6c052",
+      "bytes": 100774,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/baby-cereals-dry-non-rice": {
+          "hero_image": "/static/heroes/product-baby-cereals-dry-non-rice-editorial.webp",
+          "hero_image_alt": "Dry infant cereal flakes in a bowl and spoon beside an unmarked container."
+        }
+      }
+    },
+    {
+      "slug": "baby-food",
+      "path": "quartz/static/heroes/product-baby-food-editorial.webp",
+      "url": "/static/heroes/product-baby-food-editorial.webp",
+      "original": "exec-911537d7-4446-4856-9dcc-0b7f8a38fbf0.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-911537d7-4446-4856-9dcc-0b7f8a38fbf0.png",
+      "originalSha256": "3bc41f49afd042fe3c31dd5e56932f83b957e5bbdf7220da75458de03e1ba4a2",
+      "originalWidth": 2171,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: Three small ceramic bowls of smooth generic infant purees in muted orange, pale cream and green, with a small feeding spoon. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "Three small ceramic bowls of smooth generic infant purees in muted orange, pale cream and green, with a small feeding spoon.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "e7ce5c7616c162b1f3c6ed34ada67fd6a639818162651afe9fc9d1f73129851b",
+      "bytes": 93758,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/baby-food": {
+          "hero_image": "/static/heroes/product-baby-food-editorial.webp",
+          "hero_image_alt": "Three bowls of smooth purees and a small feeding spoon."
+        }
+      }
+    },
+    {
+      "slug": "baby-lotion-cream",
+      "path": "quartz/static/heroes/product-baby-lotion-cream-editorial.webp",
+      "url": "/static/heroes/product-baby-lotion-cream-editorial.webp",
+      "original": "exec-4ba97d5d-981c-42e1-b835-158af4df2170.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-4ba97d5d-981c-42e1-b835-158af4df2170.png",
+      "originalSha256": "7e87aabf3105f21316acc0df90c83ecac6766ec8d6d4603c822c8a06a76785ef",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: A plain pump bottle, a small open cream jar with a smooth white cream swirl, and a folded soft baby washcloth. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "A plain pump bottle, a small open cream jar with a smooth white cream swirl, and a folded soft baby washcloth.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "f421569930982faa1e2fbf5a24b2ad560aa0f72f170f2f0d025d4e1a7a0efee6",
+      "bytes": 56890,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/baby-lotion-cream": {
+          "hero_image": "/static/heroes/product-baby-lotion-cream-editorial.webp",
+          "hero_image_alt": "Unmarked lotion bottle and open cream jar beside a soft washcloth."
+        }
+      }
+    },
+    {
+      "slug": "baby-oil",
+      "path": "quartz/static/heroes/product-baby-oil-editorial.webp",
+      "url": "/static/heroes/product-baby-oil-editorial.webp",
+      "original": "exec-f796c80c-06b8-4754-8a72-dc50e680b942.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-f796c80c-06b8-4754-8a72-dc50e680b942.png",
+      "originalSha256": "226199e1363c8a2cb017de5bfe3766c4a66252a2587fe3211f9b4628774e5e65",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: A small clear unmarked capped bottle of pale golden baby oil, a shallow clear dish holding a little oil and a soft folded cloth. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "A small clear unmarked capped bottle of pale golden baby oil, a shallow clear dish holding a little oil and a soft folded cloth.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "7750fce413d3d4d2ac6f2a6aa362a701409e0535c6569c4b180ad5e7120044b9",
+      "bytes": 72276,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/baby-oil": {
+          "hero_image": "/static/heroes/product-baby-oil-editorial.webp",
+          "hero_image_alt": "A clear bottle and small dish of pale golden oil beside a folded cloth."
+        }
+      }
+    },
+    {
+      "slug": "baby-powder-cornstarch",
+      "path": "quartz/static/heroes/product-baby-powder-cornstarch-editorial.webp",
+      "url": "/static/heroes/product-baby-powder-cornstarch-editorial.webp",
+      "original": "exec-81c703c5-25af-402b-9094-70690d622d4d.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-81c703c5-25af-402b-9094-70690d622d4d.png",
+      "originalSha256": "e9db3a605025533248d77cb9fc5538adb99721a68549aaa62cfb868a5f97d705",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: A plain unmarked baby powder shaker lying beside a shallow ceramic dish of fine white cornstarch powder, a soft folded cloth. No food packaging. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "A plain unmarked baby powder shaker lying beside a shallow ceramic dish of fine white cornstarch powder, a soft folded cloth. No food packaging.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "52b4d50d3f90fbcfd6320e02623f3056e6da46090deb33eb11c8e6428c7914f9",
+      "bytes": 126600,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/baby-powder-cornstarch": {
+          "hero_image": "/static/heroes/product-baby-powder-cornstarch-editorial.webp",
+          "hero_image_alt": "An unmarked powder shaker and shallow dish of fine white powder beside a cloth."
+        }
+      }
+    },
+    {
+      "slug": "baby-shampoo-body-wash",
+      "path": "quartz/static/heroes/product-baby-shampoo-body-wash-editorial.webp",
+      "url": "/static/heroes/product-baby-shampoo-body-wash-editorial.webp",
+      "original": "exec-a1184a74-9312-4533-b718-0147fc3a1665.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-a1184a74-9312-4533-b718-0147fc3a1665.png",
+      "originalSha256": "8aa9796b6a7bc01981ae7dd10d2abe900d85fb6a8ef93897f5b7e59f3791584a",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: Two small plain unmarked baby wash bottles with pump and flip-top caps, a little clear gel in a dish, and a soft folded washcloth. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "Two small plain unmarked baby wash bottles with pump and flip-top caps, a little clear gel in a dish, and a soft folded washcloth.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "5d59437d498d02869b52dae8075d9daffacab6c50250b69dc60190456175ae47",
+      "bytes": 62280,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/baby-shampoo-body-wash": {
+          "hero_image": "/static/heroes/product-baby-shampoo-body-wash-editorial.webp",
+          "hero_image_alt": "Plain wash bottles, a small dish of clear gel and a folded washcloth."
+        }
+      }
+    },
+    {
+      "slug": "baby-sunscreen-chemical",
+      "path": "quartz/static/heroes/product-baby-sunscreen-chemical-editorial.webp",
+      "url": "/static/heroes/product-baby-sunscreen-chemical-editorial.webp",
+      "original": "exec-d4323c5a-a862-410d-9844-4a3f4e8f82e0.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-d4323c5a-a862-410d-9844-4a3f4e8f82e0.png",
+      "originalSha256": "fd5e6fc6ae2b5b895b2666fa3b771fed3ab445c5270a1e6664252072521eaf40",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: A small plain opaque sunscreen squeeze tube with its cap beside it, a dab of white lotion on a dark ceramic dish, a soft baby sunhat behind. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "A small plain opaque sunscreen squeeze tube with its cap beside it, a dab of white lotion on a dark ceramic dish, a soft baby sunhat behind.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "69526c31e9b1612f29b799ab1f0e0e9e860c56b46a4265187d9a14a7a2ec4037",
+      "bytes": 92516,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/baby-sunscreen-chemical": {
+          "hero_image": "/static/heroes/product-baby-sunscreen-chemical-editorial.webp",
+          "hero_image_alt": "An unmarked sunscreen tube and lotion dab beside a small fabric sunhat."
+        }
+      }
+    },
+    {
+      "slug": "baby-sunscreen-mineral",
+      "path": "quartz/static/heroes/product-baby-sunscreen-mineral-editorial.webp",
+      "url": "/static/heroes/product-baby-sunscreen-mineral-editorial.webp",
+      "original": "exec-1f4f5cdf-9a62-451e-82af-286d0707d32d.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-1f4f5cdf-9a62-451e-82af-286d0707d32d.png",
+      "originalSha256": "e2751e4323c4ce971e45f700c77d2d6274b84dfc1e71afbcb90f6c4ef572133f",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: Two small plain unmarked sunscreen containers, one tube and one open jar with thick white cream, beside a folded soft fabric baby sunhat. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "Two small plain unmarked sunscreen containers, one tube and one open jar with thick white cream, beside a folded soft fabric baby sunhat.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "a677127b9e173108a9ae4a1782c943f05cf7cdac500a8d8f26ababe8a988694d",
+      "bytes": 71686,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/baby-sunscreen-mineral": {
+          "hero_image": "/static/heroes/product-baby-sunscreen-mineral-editorial.webp",
+          "hero_image_alt": "Unmarked sunscreen tube and open cream jar beside a folded sunhat."
+        }
+      }
+    },
+    {
+      "slug": "baby-talcum-powder",
+      "path": "quartz/static/heroes/product-baby-talcum-powder-editorial.webp",
+      "url": "/static/heroes/product-baby-talcum-powder-editorial.webp",
+      "original": "exec-2810e84d-9185-4534-8069-4097c35b4751.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-2810e84d-9185-4534-8069-4097c35b4751.png",
+      "originalSha256": "60878b94d7eab4065b881df80296fff67879090c3db7f31fef2397e06c051ce3",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: A plain unmarked perforated powder shaker and a shallow dark ceramic dish of fine white talcum powder with a small scattered dusting, a folded neutral cloth. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "A plain unmarked perforated powder shaker and a shallow dark ceramic dish of fine white talcum powder with a small scattered dusting, a folded neutral cloth.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "1b5a6d91e6f7b17ca5d77b8403620df12b113b511febee5c8ac55d9ff5ed5937",
+      "bytes": 102080,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/baby-talcum-powder": {
+          "hero_image": "/static/heroes/product-baby-talcum-powder-editorial.webp",
+          "hero_image_alt": "An unmarked powder shaker and a shallow dish of fine white powder."
+        }
+      }
+    },
+    {
+      "slug": "baby-wipes",
+      "path": "quartz/static/heroes/product-baby-wipes-editorial.webp",
+      "url": "/static/heroes/product-baby-wipes-editorial.webp",
+      "original": "exec-e1a5176d-c6a8-4cf7-b096-f5a1b36372fa.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-e1a5176d-c6a8-4cf7-b096-f5a1b36372fa.png",
+      "originalSha256": "d78ad081307466b50d12065815f2c62717c65db31756cc912ec3db18cd5aaa93",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: A small plain unmarked soft pack of baby wipes, one moist white nonwoven wipe drawn through its opening, and two neatly folded wipes beside it. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "A small plain unmarked soft pack of baby wipes, one moist white nonwoven wipe drawn through its opening, and two neatly folded wipes beside it.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "f321217c126d28e7ac847241255b35b278717ad53aa360f8e125794be9cc0fbf",
+      "bytes": 72130,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/baby-wipes": {
+          "hero_image": "/static/heroes/product-baby-wipes-editorial.webp",
+          "hero_image_alt": "An open plain wipes pack with white nonwoven wipes."
+        }
+      }
+    },
+    {
+      "slug": "blankets-and-sleep-sacks",
+      "path": "quartz/static/heroes/product-blankets-and-sleep-sacks-editorial.webp",
+      "url": "/static/heroes/product-blankets-and-sleep-sacks-editorial.webp",
+      "original": "exec-041d9596-8367-4401-9f07-ff9f163a0ce6.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-041d9596-8367-4401-9f07-ff9f163a0ce6.png",
+      "originalSha256": "12c624561622b1b77a7a4501b48e8352a95cfd1bb6ff6fd1dc88a9e8d1459903",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: A folded muted burgundy infant blanket and a small cream fabric sleeping sack laid neatly on the surface, empty, no infant or mannequin. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "A folded muted burgundy infant blanket and a small cream fabric sleeping sack laid neatly on the surface, empty, no infant or mannequin.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "540c4db3f9ebe620b81a592a8ccf4331be1f79189bddffd18197b73e6e20866a",
+      "bytes": 118716,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/blankets-and-sleep-sacks": {
+          "hero_image": "/static/heroes/product-blankets-and-sleep-sacks-editorial.webp",
+          "hero_image_alt": "A folded infant blanket and an empty cream fabric sleeping sack."
+        }
+      }
+    },
+    {
+      "slug": "children-personal-care",
+      "path": "quartz/static/heroes/product-children-personal-care-editorial.webp",
+      "url": "/static/heroes/product-children-personal-care-editorial.webp",
+      "original": "exec-4965b6a5-2229-4ef8-a1e5-a5c54725b2bf.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-4965b6a5-2229-4ef8-a1e5-a5c54725b2bf.png",
+      "originalSha256": "3aa706158a7f8908929dc9b42603f3edc72f15fe52bb77c5985120ee05902d84",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: A small plain shampoo bottle, soap bar, soft washcloth and unmarked cream tube arranged as generic children's personal care products. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "A small plain shampoo bottle, soap bar, soft washcloth and unmarked cream tube arranged as generic children's personal care products.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "418abd69a09fbeccabf26a4a1e416ede534b0a881e5bfc48e190a38bf5ecba35",
+      "bytes": 64606,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/children-personal-care": {
+          "hero_image": "/static/heroes/product-children-personal-care-editorial.webp",
+          "hero_image_alt": "Unmarked wash bottle and cream tube with a soap bar and washcloth."
+        }
+      }
+    },
+    {
+      "slug": "childrens-jewelry",
+      "path": "quartz/static/heroes/product-childrens-jewelry-editorial.webp",
+      "url": "/static/heroes/product-childrens-jewelry-editorial.webp",
+      "original": "exec-c29f6be4-428d-4552-96ff-4471ac243188.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-c29f6be4-428d-4552-96ff-4471ac243188.png",
+      "originalSha256": "479477c5ee5f3461df7263dfceedc7ee36baab3eb49ab14cfe0b7022fe12ab8c",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: Small colorful children's bead bracelets and a simple pendant necklace on a dark ceramic dish, no initials, charms with lettering, or markings. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "Small colorful children's bead bracelets and a simple pendant necklace on a dark ceramic dish, no initials, charms with lettering, or markings.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "a47336b4b5246987006e32699e8bbcdd319e0c511dadd0f4c670ac624bb5af72",
+      "bytes": 108930,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/childrens-jewelry": {
+          "hero_image": "/static/heroes/product-childrens-jewelry-editorial.webp",
+          "hero_image_alt": "Small bead bracelets and a pendant necklace on a dark dish."
+        }
+      }
+    },
+    {
+      "slug": "childrens-lip-balm-mineral-bearing",
+      "path": "quartz/static/heroes/product-childrens-lip-balm-mineral-bearing-editorial.webp",
+      "url": "/static/heroes/product-childrens-lip-balm-mineral-bearing-editorial.webp",
+      "original": "exec-942f3276-736e-47d7-bc5a-462677769203.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-942f3276-736e-47d7-bc5a-462677769203.png",
+      "originalSha256": "e45d23557a50a4a01699f612708e98449731cf7fb4b1c2a5e605373cbbfd1cca",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: A plain small lip balm stick with its cap removed showing a pale opaque balm, another closed unmarked tube, on a dark ceramic tray. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "A plain small lip balm stick with its cap removed showing a pale opaque balm, another closed unmarked tube, on a dark ceramic tray.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "d0c3b6c4546d3c45ec4da0181e27861ab63d7d85f594a58bffb7973bc45c7371",
+      "bytes": 69386,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/childrens-lip-balm-mineral-bearing": {
+          "hero_image": "/static/heroes/product-childrens-lip-balm-mineral-bearing-editorial.webp",
+          "hero_image_alt": "Plain lip balm tubes with one pale balm stick exposed."
+        }
+      }
+    },
+    {
+      "slug": "childrens-lip-balm-plain",
+      "path": "quartz/static/heroes/product-childrens-lip-balm-plain-editorial.webp",
+      "url": "/static/heroes/product-childrens-lip-balm-plain-editorial.webp",
+      "original": "exec-c0b4f013-4ff6-4603-b48d-6a71b93b2805.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-c0b4f013-4ff6-4603-b48d-6a71b93b2805.png",
+      "originalSha256": "6aaf067720ff6e1e862b926af91c4cef9041bfd7c9acf2f3d39c2e6161b652ae",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: A small plain lip balm tin opened to show a pale balm, and a plain capped lip balm tube beside it on a ceramic tray. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "A small plain lip balm tin opened to show a pale balm, and a plain capped lip balm tube beside it on a ceramic tray.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "fc02a74077c92016a6d9404cdca67a23d68f86b19870880597db1658208e2587",
+      "bytes": 90512,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/childrens-lip-balm-plain": {
+          "hero_image": "/static/heroes/product-childrens-lip-balm-plain-editorial.webp",
+          "hero_image_alt": "An open lip balm tin beside a plain capped tube."
+        }
+      }
+    },
+    {
+      "slug": "childrens-makeup",
+      "path": "quartz/static/heroes/product-childrens-makeup-editorial.webp",
+      "url": "/static/heroes/product-childrens-makeup-editorial.webp",
+      "original": "exec-abb42b5f-d6d3-45b4-9149-540100a831ed.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-abb42b5f-d6d3-45b4-9149-540100a831ed.png",
+      "originalSha256": "116573174d5f4771cc2257acf9e583dbbbc1967f4409cf90ea0154cac360c28f",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: Small plain child-sized cosmetic compacts with muted pink and peach powders, a short brush and an unmarked small balm tube. No sparkles, motifs or brands. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "Small plain child-sized cosmetic compacts with muted pink and peach powders, a short brush and an unmarked small balm tube. No sparkles, motifs or brands.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "b68373a4bf2bb941953bc5f3c3d3436c26663a84ad41f400634faccc68c393c0",
+      "bytes": 66122,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/childrens-makeup": {
+          "hero_image": "/static/heroes/product-childrens-makeup-editorial.webp",
+          "hero_image_alt": "Small cosmetic compacts, a brush and a plain balm tube."
+        }
+      }
+    },
+    {
+      "slug": "childrens-nail-polish",
+      "path": "quartz/static/heroes/product-childrens-nail-polish-editorial.webp",
+      "url": "/static/heroes/product-childrens-nail-polish-editorial.webp",
+      "original": "exec-63f09d23-5e08-4fb4-a98b-518e177c1d18.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-63f09d23-5e08-4fb4-a98b-518e177c1d18.png",
+      "originalSha256": "1dd32db0d24d4dc3950bff25f380d29629c3270b020a3666480392f912a67c1a",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: Three small unmarked nail polish bottles in muted pink, pale cream and burgundy, one bottle opened with its brush beside it. No hands. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "Three small unmarked nail polish bottles in muted pink, pale cream and burgundy, one bottle opened with its brush beside it. No hands.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "44277f51567ee1c32ce6d5b3406897f6989a6e99d3c869858d5939e8b174d07e",
+      "bytes": 61818,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/childrens-nail-polish": {
+          "hero_image": "/static/heroes/product-childrens-nail-polish-editorial.webp",
+          "hero_image_alt": "Small unmarked nail polish bottles with a polish brush."
+        }
+      }
+    },
+    {
+      "slug": "diaper-cream-non-zno",
+      "path": "quartz/static/heroes/product-diaper-cream-non-zno-editorial.webp",
+      "url": "/static/heroes/product-diaper-cream-non-zno-editorial.webp",
+      "original": "exec-73efb90c-4f0a-4d6e-8f7e-73bbafd46f93.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-73efb90c-4f0a-4d6e-8f7e-73bbafd46f93.png",
+      "originalSha256": "8904f70e360d7f8945071c97771c684453f53065d7c47a524d996844a9ddd190",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: A small open plain jar of pale translucent diaper ointment and an unmarked squeeze tube, a folded diaper behind. Do not show ingredient labels. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "A small open plain jar of pale translucent diaper ointment and an unmarked squeeze tube, a folded diaper behind. Do not show ingredient labels.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "a798d128b7e6381c2332bfe4372cf78d9a0ae6285e8d0c875c24c8767ca1343e",
+      "bytes": 65192,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/diaper-cream-non-zno": {
+          "hero_image": "/static/heroes/product-diaper-cream-non-zno-editorial.webp",
+          "hero_image_alt": "An unmarked ointment jar and tube beside a folded diaper."
+        }
+      }
+    },
+    {
+      "slug": "diaper-cream-zno",
+      "path": "quartz/static/heroes/product-diaper-cream-zno-editorial.webp",
+      "url": "/static/heroes/product-diaper-cream-zno-editorial.webp",
+      "original": "exec-4ee87d68-a9ac-46ff-b85e-b2d5fc136c2f.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-4ee87d68-a9ac-46ff-b85e-b2d5fc136c2f.png",
+      "originalSha256": "bb81a8bc0000ebd7d826971f09cc211fe72d10b50f18081a4ceaacccbe712620",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: A small plain open jar showing thick opaque white diaper cream, an unmarked tube and a neatly folded cloth diaper behind. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "A small plain open jar showing thick opaque white diaper cream, an unmarked tube and a neatly folded cloth diaper behind.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "01cc8cbc10b8c54af64e4948231091535aeb71f497a415ef50e402fdd8da51ed",
+      "bytes": 77648,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/diaper-cream-zno": {
+          "hero_image": "/static/heroes/product-diaper-cream-zno-editorial.webp",
+          "hero_image_alt": "An open jar of thick white cream and a plain tube beside a cloth diaper."
+        }
+      }
+    },
+    {
+      "slug": "diapers-and-components",
+      "path": "quartz/static/heroes/product-diapers-and-components-editorial.webp",
+      "url": "/static/heroes/product-diapers-and-components-editorial.webp",
+      "original": "exec-41864959-768c-4c1b-ba3a-015943913b9d.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-41864959-768c-4c1b-ba3a-015943913b9d.png",
+      "originalSha256": "a15215fde81cdbc082e9136cdd142dc8eb3d5f3082c4de858868c7b93afee6e8",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: Two plain disposable diapers, one opened and one folded, alongside a small stack of soft white absorbent material and a simple elastic tab. No baby. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "Two plain disposable diapers, one opened and one folded, alongside a small stack of soft white absorbent material and a simple elastic tab. No baby.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "97270451388b37e95c50b96a40fd05a37cf17c871928242c102a7ce90f73a5b3",
+      "bytes": 114464,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/diapers-and-components": {
+          "hero_image": "/static/heroes/product-diapers-and-components-editorial.webp",
+          "hero_image_alt": "Plain disposable diapers beside white absorbent material."
+        }
+      }
+    },
+    {
+      "slug": "fish-containing-baby-foods",
+      "path": "quartz/static/heroes/product-fish-containing-baby-foods-editorial.webp",
+      "url": "/static/heroes/product-fish-containing-baby-foods-editorial.webp",
+      "original": "exec-83f1c80a-1862-4c0d-97a4-bc1a85d6f06a.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-83f1c80a-1862-4c0d-97a4-bc1a85d6f06a.png",
+      "originalSha256": "438064c7fcbaf3268b763b2e95a0ddf2cd2c05af234ae24eb83b5cba60ad263b",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: A small ceramic bowl of smooth pale infant puree and a little on a feeding spoon, beside a sealed plain baby-food jar; generic puree appearance without identifiable fish species. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "A small ceramic bowl of smooth pale infant puree and a little on a feeding spoon, beside a sealed plain baby-food jar; generic puree appearance without identifiable fish species.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "263aa9b3e22555913d4e86331e37e42e3a5dcfa15bd10232e2cd61a8aa4877e7",
+      "bytes": 101732,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/fish-containing-baby-foods": {
+          "hero_image": "/static/heroes/product-fish-containing-baby-foods-editorial.webp",
+          "hero_image_alt": "A bowl and spoon of smooth pale puree beside a plain jar."
+        }
+      }
+    },
+    {
+      "slug": "infant-and-child-foods-master",
+      "path": "quartz/static/heroes/product-infant-and-child-foods-master-editorial.webp",
+      "url": "/static/heroes/product-infant-and-child-foods-master-editorial.webp",
+      "original": "exec-b97c1816-f5ca-4d23-b8c4-d09bb2b98d72.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-b97c1816-f5ca-4d23-b8c4-d09bb2b98d72.png",
+      "originalSha256": "7bfa92f3ed5e874386b906e9170b7a4765ccd1d8742190bbe99a3021d8af4354",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: A compact still life of small bowls of generic infant puree and soft porridge, a plain food jar and a small feeding spoon. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "A compact still life of small bowls of generic infant puree and soft porridge, a plain food jar and a small feeding spoon.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "36509c3f45036c00d5297d7cbda3cabf1757a2c2865f40ec00b7724ceead08cf",
+      "bytes": 94154,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/infant-and-child-foods-master": {
+          "hero_image": "/static/heroes/product-infant-and-child-foods-master-editorial.webp",
+          "hero_image_alt": "Small bowls of puree and porridge beside a plain jar and feeding spoon."
+        }
+      }
+    },
+    {
+      "slug": "infant-bottle-nipples",
+      "path": "quartz/static/heroes/product-infant-bottle-nipples-editorial.webp",
+      "url": "/static/heroes/product-infant-bottle-nipples-editorial.webp",
+      "original": "exec-256c096b-b1a2-458a-ac5b-e7b8f60128f1.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-256c096b-b1a2-458a-ac5b-e7b8f60128f1.png",
+      "originalSha256": "bab0e0a71927530961c7b29e4e26951038ee3e71c2cf2cbbb402d7da07383d53",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: Three clean unmarked silicone feeding bottle nipples in different simple shapes on a shallow dark ceramic tray, one plain collar ring beside them. No bottle or measurements. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "Three clean unmarked silicone feeding bottle nipples in different simple shapes on a shallow dark ceramic tray, one plain collar ring beside them. No bottle or measurements.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "0c7bbd6c9845c5021a989280139263e9d5f482ebf9ddac13783bc5205af56c74",
+      "bytes": 78276,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/infant-bottle-nipples": {
+          "hero_image": "/static/heroes/product-infant-bottle-nipples-editorial.webp",
+          "hero_image_alt": "Silicone bottle nipples and a plain collar ring on a dark tray."
+        }
+      }
+    },
+    {
+      "slug": "infant-bottles",
+      "path": "quartz/static/heroes/product-infant-bottles-editorial.webp",
+      "url": "/static/heroes/product-infant-bottles-editorial.webp",
+      "original": "exec-545fa88f-219a-4def-a1c1-d7a72d7d65d6.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-545fa88f-219a-4def-a1c1-d7a72d7d65d6.png",
+      "originalSha256": "86bba645d424b4a9fbe909524ce244cb56c3e4b4b0d82c33ba0690362355cbd0",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: Two empty clear infant feeding bottles with plain collars and silicone nipples, no volume markings, text or logos; one detached cap beside them. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "Two empty clear infant feeding bottles with plain collars and silicone nipples, no volume markings, text or logos; one detached cap beside them.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "ae25171484bdb0e18e0ac5e216cfdba3298d52bccb44edda2e8fbac4a3ec4b03",
+      "bytes": 66556,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/infant-bottles": {
+          "hero_image": "/static/heroes/product-infant-bottles-editorial.webp",
+          "hero_image_alt": "Two clear unmarked feeding bottles with silicone nipples."
+        }
+      }
+    }
+  ],
+  "pageCount": 25,
+  "uniqueNewAssetCount": 25
+}
