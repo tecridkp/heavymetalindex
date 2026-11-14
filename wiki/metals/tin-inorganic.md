@@ -6,7 +6,7 @@ name: Tin, inorganic
 species: [Sn2+, Sn4+, SnCl2, SnCl4]
 audience: [regulator, brand-qa, food-safety, educator, researcher]
 microbiome_relevance: low
-sources: 14
+sources: 17
 wiki_doi: null
 updated: 2026-11-06
 status: populated

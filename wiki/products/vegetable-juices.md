@@ -15,7 +15,7 @@ typical_ingredients: []
 applicable_regulations:
   - fda2022_draft_pb_other_juice_20
 literature_scope: thin
-sources: 3
+sources: 1
 updated: 2026-11-04
 evidence_scope: broad-context
 ---
@@ -76,13 +76,11 @@ Works cited in this page's text, in first-appearance order. See [Sources](#sourc
 <!-- BEGIN: hmi-source-legend -->
 ## Sources
 
-<p class="hmi-table-note">Sources catalogued for this page. The last column says how each source is used here.</p>
+<p class="hmi-table-note">Source records associated with this topic. Inclusion does not establish that every finding applies to this product or ingredient. References above identify works cited in the text.</p>
 
 | # | Citation | Year | Type | Used on this page for |
 | --- | --- | ---: | --- | --- |
-| 1 | [[sources/fda2022-draft-lead-juice\|FDA 2022]]. *Draft Guidance for Industry: Action Levels for Lead in Juice*, FDA Draft Guidance for Industry | 2022 | Government guidance | FDA April 2022 draft guidance proposing 20 µg/kg lead for single-strength juices other than apple juice, covering vegetable juices; regulatory context only, not finalized |
-| 2 | [[sources/fda2004-juice-haccp-lead\|FDA 2004]]. *Juice HACCP Hazards and Controls Guidance, First Edition*, FDA Guidance for Industry | 2004 | Government guidance | FDA Juice HACCP guidance establishing 50 µg/kg lead hazard control level for ready-to-drink juice products; regulatory context for juice processing lead pathway |
-| 3 | [[sources/weldegebriel2025-ethiopia-packaged-fruit-juice-metals\|Weldegebriel et al. 2025]]. *Toxic metal contamination and health risk assessment of packaged fruit juices for children in Gondar city, Ethiopia*, Scientific Reports 15:36868 | 2025 | Peer-reviewed | Cd, Pb, Cr, and Ni concentrations in 80 packaged Ethiopian fruit juices across five packaging types (tetra pack, glass, carton, plastic, canned); used as cross-format broad context for juice class contamination levels and packaging effects only; not a vegetable juice survey |
+| 1 | [[sources/weldegebriel2025-ethiopia-packaged-fruit-juice-metals\|Weldegebriel et al. 2025]]. *Toxic metal contamination and health risk assessment of packaged fruit juices for children in Gondar city, Ethiopia*, Scientific Reports 15:36868 | 2025 | Peer-reviewed | Cd, Pb, Cr, and Ni concentrations in 80 packaged Ethiopian fruit juices across five packaging types (tetra pack, glass, carton, plastic, canned); used as cross-format broad context for juice class contamination levels and packaging effects only; not a vegetable juice survey |
 <!-- END: hmi-source-legend -->
 
 <!-- BEGIN: hmi-page-history -->

@@ -12,7 +12,7 @@ redirect_target_pending: false
 audience: [regulator, educator, consumer]
 wiki_doi: null
 updated: 2026-05-16
-sources: 12
+sources: 16
 ---
 
 # Skin Lightening Cream — RETIRED (out of HMTc scope)
@@ -92,7 +92,7 @@ Works cited in this page's text, in first-appearance order. See [Sources](#sourc
 <!-- BEGIN: hmi-source-legend -->
 ## Sources
 
-_Auto-generated from source-page frontmatter, with the "Used on this page for" column populated by per-page synthesis._
+<p class="hmi-table-note">Source records associated with this topic. Inclusion does not establish that every finding applies to this product or ingredient. References above identify works cited in the text.</p>
 
 | # | Citation | Year | Type | Used on this page for |
 | --- | --- | ---: | --- | --- |
@@ -100,16 +100,18 @@ _Auto-generated from source-page frontmatter, with the "Used on this page for" c
 | 2 | [[sources/haji2025-creams-foundations-toxic-elements\|Haji et al. 2025]]. *Hidden Toxic Elements in Creams and Foundations*, Journal of Biomedical Research & Environmental Sciences 6(2): 197-203 | 2025 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
 | 3 | [[sources/jitareanu2025-heavy-metals-cosmetics-overview\|Jităreanu et al. 2025]]. *An Overview of Heavy Metals in Cosmetic Products and Their Toxicological Impact*, Applied Sciences 15: 12883 | 2025 | Review | Contribution to this topic remains under review; see the source record for its reported scope. |
 | 4 | [[sources/oviri2024-nigeria-bathing-soaps-metals\|Oviri et al. 2024]]. *Assessment of the concentrations and human exposure to heavy metals in bathing soaps in Nigeria*, FUDMA Journal of Sciences 8(3 Special Issue): 422-430 | 2024 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
-| 5 | [[sources/dauda2023-cosmetics-heavy-metals\|Dauda et al. 2023]]. *Harmful effects of heavy metals in cosmetics*, World Journal of Advanced Engineering Technology and Sciences | 2023 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
-| 6 | [[sources/attard2022-heavy-metals-cosmetics-review\|Attard et al. 2022]]. *Heavy Metals in Cosmetics*, Environmental Impact and Remediation of Heavy Metals (IntechOpen book chapter) | 2022 | Review | Contribution to this topic remains under review; see the source record for its reported scope. |
-| 7 | [[sources/agustina2021-whitening-creams-pb-cd\|Agustina et al. 2021]]. *Analysis of Lead (Pb) and Cadmium (Cd) in Whitening Creams using Atomic Absorption Spectroscopy*, Indonesian Journal of Chemistry and Environment | 2021 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
-| 8 | [[sources/arshad2020-heavy-metals-cosmetic-products-pakistan\|Arshad et al. 2020]]. *Evaluation of heavy metals in cosmetic products and their health risk assessment*, Saudi Pharmaceutical Journal 28(7):779-790 | 2020 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
-| 9 | [[sources/ricketts2020-mercury-skin-lightening-jamaica\|Ricketts et al. 2020]]. *Mercury Exposure Associated with Use of Skin Lightening Products in Jamaica*, Journal of Health & Pollution 10(26): 200601 | 2020 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
-| 10 | [[sources/aldayel2018-facial-cosmetics-saudi-arabia\|Aldayel et al. 2018]]. *Heavy Metals Concentration in Facial Cosmetics*, Natural Products Chemistry & Research 6(1): 1000303 | 2018 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
-| 11 | [[sources/omenka2016-personal-care-products-ibadan\|Omenka et al. 2016]]. *Heavy metal content of selected personal care products (PCPs) available in Ibadan, Nigeria and their toxic effects*, Toxicology Reports 3:628-635 | 2016 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
-| 12 | [[sources/wecf2016-women-and-chemicals-scoping-report\|Caterbow et al. 2016]]. *Women and Chemicals: The impact of hazardous chemicals on women — A thought starter based on an experts' workshop*, Women in Europe for a Common Future (WECF) / Women International for a Common Future (WICF), in cooperation with UNEP (Geneva expert workshop 2014; publication completed mid-2015; ©2016 WECF) | 2016 | NGO report | Contribution to this topic remains under review; see the source record for its reported scope. |
-| 13 | [[sources/sahu2014-cosmetics-metals-india\|Sahu et al. 2014]]. *Heavy Metals in Cosmetics*, Centre for Science and Environment Pollution Monitoring Laboratory report PML/PR-45/2014 | 2014 | Nonprofit | Contribution to this topic remains under review; see the source record for its reported scope. |
-
+| 5 | [[sources/bamidele2023-ilorin-skin-lightening-mercury-arsenic\|Bamidele et al. 2023]]. *Quality assessment of hydroquinone, mercury, and arsenic in skin-lightening cosmetics marketed in Ilorin, Nigeria*, Scientific Reports (2023) 13:20992 | 2023 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 6 | [[sources/dauda2023-cosmetics-heavy-metals\|Dauda et al. 2023]]. *Harmful effects of heavy metals in cosmetics*, World Journal of Advanced Engineering Technology and Sciences | 2023 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 7 | [[sources/attard2022-heavy-metals-cosmetics-review\|Attard et al. 2022]]. *Heavy Metals in Cosmetics*, Environmental Impact and Remediation of Heavy Metals (IntechOpen book chapter) | 2022 | Review | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 8 | [[sources/agustina2021-whitening-creams-pb-cd\|Agustina et al. 2021]]. *Analysis of Lead (Pb) and Cadmium (Cd) in Whitening Creams using Atomic Absorption Spectroscopy*, Indonesian Journal of Chemistry and Environment | 2021 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 9 | [[sources/arshad2020-heavy-metals-cosmetic-products-pakistan\|Arshad et al. 2020]]. *Evaluation of heavy metals in cosmetic products and their health risk assessment*, Saudi Pharmaceutical Journal 28(7):779-790 | 2020 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 10 | [[sources/ricketts2020-mercury-skin-lightening-jamaica\|Ricketts et al. 2020]]. *Mercury Exposure Associated with Use of Skin Lightening Products in Jamaica*, Journal of Health & Pollution 10(26): 200601 | 2020 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 11 | [[sources/aldayel2018-facial-cosmetics-saudi-arabia\|Aldayel et al. 2018]]. *Heavy Metals Concentration in Facial Cosmetics*, Natural Products Chemistry & Research 6(1): 1000303 | 2018 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 12 | [[sources/iwegbue2016-facial-cosmetics-nigeria\|Iwegbue et al. 2016]]. *Concentrations and exposure risks of some metals in facial cosmetics in Nigeria*, Toxicology Reports 3:464-472 | 2016 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 13 | [[sources/omenka2016-personal-care-products-ibadan\|Omenka et al. 2016]]. *Heavy metal content of selected personal care products (PCPs) available in Ibadan, Nigeria and their toxic effects*, Toxicology Reports 3:628-635 | 2016 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 14 | [[sources/sani2016-cosmetics-kano-nigeria\|Sani et al. 2016]]. *Determination of some heavy metals in selected cosmetic products sold in Kano metropolis, Nigeria*, Toxicology Reports 3:866-872 | 2016 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 15 | [[sources/wecf2016-women-and-chemicals-scoping-report\|Caterbow et al. 2016]]. *Women and Chemicals: The impact of hazardous chemicals on women — A thought starter based on an experts' workshop*, Women in Europe for a Common Future (WECF) / Women International for a Common Future (WICF), in cooperation with UNEP (Geneva expert workshop 2014; publication completed mid-2015; ©2016 WECF) | 2016 | NGO report | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 16 | [[sources/sahu2014-cosmetics-metals-india\|Sahu et al. 2014]]. *Heavy Metals in Cosmetics*, Centre for Science and Environment Pollution Monitoring Laboratory report PML/PR-45/2014 | 2014 | Nonprofit | Contribution to this topic remains under review; see the source record for its reported scope. |
 <!-- END: hmi-source-legend -->
 
 <!-- BEGIN: hmi-page-history -->

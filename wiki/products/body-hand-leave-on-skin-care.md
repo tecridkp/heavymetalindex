@@ -24,7 +24,7 @@ audience: [regulator, educator, brand-legal, brand-qa, retailer-compliance]
 products_status: scaffold
 splits_locked: false
 literature_scope: cited
-sources: 15
+sources: 16
 wiki_doi: null
 updated: 2026-10-15
 hero_image: /static/heroes/cosmetic-cream-jars-tube.webp
@@ -148,7 +148,7 @@ Works cited in this page's text, in first-appearance order. See [Sources](#sourc
 <!-- BEGIN: hmi-source-legend -->
 ## Sources
 
-<p class="hmi-table-note">Sources catalogued for this page. The last column says how each source is used here.</p>
+<p class="hmi-table-note">Source records associated with this topic. Inclusion does not establish that every finding applies to this product or ingredient. References above identify works cited in the text.</p>
 
 | # | Citation | Year | Type | Used on this page for |
 | --- | --- | ---: | --- | --- |
@@ -167,6 +167,7 @@ Works cited in this page's text, in first-appearance order. See [Sources](#sourc
 | 13 | [[sources/us-epa-2011-efh-chapter17-consumer-products\|U.S. Environmental Protection Agency, 2011]]. *Exposure Factors Handbook: 2011 Edition — Chapter 17, Consumer Products*, U.S. Environmental Protection Agency, EPA/600/R-09/052F | 2011 | Government report | Chapter 17 of the U.S. EPA's 2011 Exposure Factors Handbook (EFH) compiles consumer-product use and exposure data — frequency of... |
 | 14 | [[sources/tjandraatmadja2010-csiro-household-products-nutrients-elements\|Tjandraatmadja et al. 2010]]. *Sources of contaminants in domestic wastewater: nutrients and additional elements from household products*, CSIRO Water for a Healthy Country National Research Flagship Report (Smart Water Fund Round 3 — Project 5), February 2010 (ISSN 1835-095X) | 2010 | Industry | AU Sb, Cr, Co, Mo, Se occurrence in One hundred and fifty-six household and personal-care products purchased from major supermarkets in Melbourne, Australia between February and... (n=156) |
 | 15 | [[sources/ecetoc1992-tr045-ni-co-cr-consumer-products\|European Chemical Industry Ecology 1992]]. *Nickel, Cobalt and Chromium in Consumer Products: Allergic Contact Dermatitis*, ECETOC Technical Report No. 45, Brussels, March 1992 (ISSN 0773-8072-45) | 1992 | Industry | EU/US/IL Ni, Co, Cr, Cr-VI occurrence in Literature-review compilation of nickel, cobalt and chromium concentrations measured in consumer products by 28 published studies (1956-1990) and... |
+| 16 | [[sources/derry1983-zinc-oxide-ointment-absorption\|Derry et al. 1983]]. *A Study of the Percutaneous Absorption from Topically Applied Zinc Oxide Ointment*, Pages 131-135 as printed. Download line reads pen.sagepub.com. Journal title and year are not printed in the extracted text. | 1983 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
 <!-- END: hmi-source-legend -->
 
 <!-- BEGIN: hmi-page-history -->

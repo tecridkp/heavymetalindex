@@ -16,7 +16,7 @@ audience: [regulator, educator, brand-legal, brand-qa, retailer-compliance]
 products_status: scaffold
 splits_locked: false
 literature_scope: none
-sources: 0
+sources: 1
 wiki_doi: null
 updated: 2026-06-09
 hero_image: /static/heroes/pancakes-amber-syrup.webp
@@ -34,12 +34,16 @@ hero_image_alt: "A stack of plain pancakes beside an unmarked bottle and dish of
 
 No sources are catalogued for this row yet.
 
+<!-- BEGIN: hmi-source-legend -->
 ## Sources
 
-<!-- BEGIN: source-legend -->
-<!-- END: source-legend -->
+<p class="hmi-table-note">Source records associated with this topic. Inclusion does not establish that every finding applies to this product or ingredient. References above identify works cited in the text.</p>
 
-<!-- BEGIN: hmi-page-history -->
+| # | Citation | Year | Type | Used on this page for |
+| --- | --- | ---: | --- | --- |
+| 1 | [[sources/holtcamp2012-organic-brown-rice-syrup-arsenic-news\|Holtcamp 2012]]. *Suspect Sweetener: Arsenic Detected in Organic Brown Rice Syrup*, Environmental Health Perspectives 120(5): A204 | 2012 | News | Contribution to this topic remains under review; see the source record for its reported scope. |
+<!-- END: hmi-source-legend -->
+
 ## Update history
 
 The five most recent substantive edits to this page, classified major (evidence or structure moved), correction (a published value or statement was wrong and has been fixed), or minor (narrative rewritten without changing the underlying evidence). Each description is derived from what the edit did to this page; the linked commit is the authoritative record, routine regeneration passes are excluded, and the full version history lives in [git](https://github.com/paleofoundation/heavymetalindex). When DOI minting comes online (see [[../docs/schemas/index.md|schema docs]]), each entry below will also link to a version-pinned DataCite DOI.

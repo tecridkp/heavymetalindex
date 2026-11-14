@@ -11,7 +11,7 @@ microbiome_relevance: low
 wikibiome_crosswalk: []
 wiki_doi: null
 updated: 2026-11-06
-sources: 18
+sources: 17
 quick_read:
   summary: "Lanthanum is a rare earth element used as a crop-quality input, as an oral phosphate binder in kidney disease, and in water treatment materials; no cited study reports lanthanum in harvested foods."
   points:

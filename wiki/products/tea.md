@@ -11,7 +11,7 @@ applicable_regulations: []
 audience: [regulator, educator, consumer, app]
 wiki_doi: null
 updated: 2026-05-14
-sources: 31
+sources: 32
 created_by: autonomy_v0
 created_from: routing_unresolved
 created_routed_sources: 2
@@ -69,7 +69,7 @@ No row-specific public recall or enforcement synthesis has been promoted for Tea
 <!-- BEGIN: hmi-source-legend -->
 ## Sources
 
-_Auto-generated from source-page frontmatter, with the "Used on this page for" column populated by per-page synthesis._
+<p class="hmi-table-note">Source records associated with this topic. Inclusion does not establish that every finding applies to this product or ingredient. References above identify works cited in the text.</p>
 
 | # | Citation | Year | Type | Used on this page for |
 | --- | --- | ---: | --- | --- |
@@ -87,7 +87,7 @@ _Auto-generated from source-page frontmatter, with the "Used on this page for" c
 | 12 | [[sources/peng2023-al-fluoride-tea-stress\|Peng et al. 2023]]. *Aluminum and Fluoride Stresses Altered Organic Acid and Secondary Metabolism in Tea (Camellia sinensis) Plants: Influences on Plant Tolerance, Tea Quality and Safety*, International Journal of Molecular Sciences | 2023 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
 | 13 | [[sources/usda-fas2023-china-gb-2762-2022-translation\|USDA 2023]]. *China Releases the Standard for Maximum Levels of Contaminants in Foods (USDA FAS GAIN Report CH2023-0040, unofficial translation of GB 2762-2022)*, USDA Foreign Agricultural Service, Global Agricultural Information Network (GAIN), Report Number CH2023-0040 | 2023 | Regulation | Contribution to this topic remains under review; see the source record for its reported scope. |
 | 14 | [[sources/abraheem2022-tea-coffee-lead-cadmium\|Mohammad et al. 2022]]. *Determination of Lead and Cadmium Concentration in Different Samples of Tea and Coffee Circulating in the Libyan Market*, International Journal of Science and Research | 2022 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
-| 15 | [[sources/kowalczyk2022-efsa-antimony-teas\|Kowalczyk et al. 2022]]. *Risk assessment of rare earth elements, antimony, barium, boron, lithium, tellurium, thallium and vanadium in teas*, EFSA Journal 20(S1):e200410 | 2022 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 15 | [[sources/kowalczyk2022-efsa-antimony-teas\|Kowalczyk et al. 2022]]. *Risk assessment of rare earth elements, antimony, barium, boron, lithium, tellurium, thallium and vanadium in teas*, EFSA Journal 2022;20(S1):e200410 | 2022 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
 | 16 | [[sources/yao2022-tieguanyin-tea-heavy-metals\|Qinghua et al. 2022]]. *Prediction and Health Risk Assessment of Copper, Lead, Cadmium, Chromium, and Nickel in Tieguanyin Tea: A Case Study from Fujian, China*, Foods | 2022 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
 | 17 | [[sources/kowalska2021-metals-herbs-spices-tea-coffee-poland\|Kowalska 2021]]. *The Safety Assessment of Toxic Metals in Commonly Used Herbs, Spices, Tea, and Coffee in Poland*, International Journal of Environmental Research and Public Health | 2021 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
 | 18 | [[sources/yao2021-tieguanyin-white-tea-heavy-metals\|Qinghua et al. 2021]]. *Dietary risk assessment of fluoride, lead, chromium, and cadmium through consumption of Tieguanyin tea and white tea*, Food Science and Technology (Campinas) | 2021 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
@@ -104,7 +104,6 @@ _Auto-generated from source-page frontmatter, with the "Used on this page for" c
 | 29 | [[sources/stahl2017-aluminum-food-contact-part1\|Stahl et al. 2017]]. *Migration of aluminum from food contact materials to food - a health risk for consumers? Part I of III: exposure to aluminum, release of aluminum, tolerable weekly intake (TWI), toxicological effects of aluminum, study design, and methods*, Environmental Sciences Europe | 2017 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
 | 30 | [[sources/efsa2015-nickel-food-water\|EFSA 2015]]. *Scientific Opinion on the risks to public health related to the presence of nickel in food and drinking water*, EFSA Journal 2015;13(2):4002, 202 pp. | 2015 | Government report | Contribution to this topic remains under review; see the source record for its reported scope. |
 | 31 | [[sources/li2015-green-tea-jiangxi-al-heavy-metals\|Li et al. 2015]]. *A comparison of the potential health risk of aluminum and heavy metals in tea leaves and tea infusion of commercially available green tea in Jiangxi, China*, Environmental Monitoring and Assessment | 2015 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
-
 <!-- END: hmi-source-legend -->
 
 <!-- BEGIN: hmi-page-history -->

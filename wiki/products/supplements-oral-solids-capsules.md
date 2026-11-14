@@ -15,7 +15,7 @@ audience: [regulator, educator, brand-legal, brand-qa, retailer-compliance]
 products_status: scaffold
 splits_locked: false
 literature_scope: thin
-sources: 2
+sources: 3
 wiki_doi: null
 updated: 2026-05-17
 hero_image: /static/heroes/solid-supplement-tablets-softgels-gummies.webp
@@ -106,12 +106,13 @@ HMT&C certification thresholds for this row are developed under the certificatio
 <!-- BEGIN: hmi-source-legend -->
 ## Sources
 
-<p class="hmi-table-note">Sources catalogued for this page. The last column says how each source is used here.</p>
+<p class="hmi-table-note">Source records associated with this topic. Inclusion does not establish that every finding applies to this product or ingredient. References above identify works cited in the text.</p>
 
 | # | Citation | Year | Type | Used on this page for |
 | --- | --- | ---: | --- | --- |
-| 1 | [[sources/falandysz2020-yunnan-fungi-mercury\|Falandysz et al. 2020]]. *Mercury in traditionally foraged species of fungi (macromycetes) from the karst area across Yunnan province in China*, Applied Microbiology and Biotechnology | 2020 | Peer-reviewed | CN tHg occurrence in Composite samples from 42 traditionally foraged or medicinal fungal species collected at 23 sites across Yunnan province, China,... |
-| 2 | [[sources/al-dhabi2013-spirulina-products-metals\|Al-Dhabi 2013]]. *Heavy metal analysis in commercial Spirulina products for human consumption*, Saudi Journal of Biological Sciences | 2013 | Peer-reviewed | AU/US/JP Ni, Zn, tHg, Pt, Mg, Mn occurrence in Twenty-five commercially available Spirulina dietary supplements in tablet (n = 16) and capsule (n = 9) forms, with... (n=25) |
+| 1 | [[sources/oltulu2023-turkey-food-supplements-metals\|Ç et al. 2023]]. *DETERMINATION OF TOXIC METALS IN SOME FOOD SUPPLEMENTS BY ICP-MS*, J. Fac. Pharm. Ankara / Ankara Ecz. Fak. Derg., 48(1): 86-96 | 2023 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 2 | [[sources/falandysz2020-yunnan-fungi-mercury\|Falandysz et al. 2020]]. *Mercury in traditionally foraged species of fungi (macromycetes) from the karst area across Yunnan province in China*, Applied Microbiology and Biotechnology | 2020 | Peer-reviewed | CN tHg occurrence in Composite samples from 42 traditionally foraged or medicinal fungal species collected at 23 sites across Yunnan province, China,... |
+| 3 | [[sources/al-dhabi2013-spirulina-products-metals\|Al-Dhabi 2013]]. *Heavy metal analysis in commercial Spirulina products for human consumption*, Saudi Journal of Biological Sciences | 2013 | Peer-reviewed | AU/US/JP Ni, Zn, tHg, Pt, Mg, Mn occurrence in Twenty-five commercially available Spirulina dietary supplements in tablet (n = 16) and capsule (n = 9) forms, with... (n=25) |
 <!-- END: hmi-source-legend -->
 
 <!-- BEGIN: hmi-page-history -->

@@ -16,7 +16,7 @@ audience: [regulator, educator, brand-legal, brand-qa, retailer-compliance]
 products_status: scaffold
 splits_locked: false
 literature_scope: thin
-sources: 1
+sources: 4
 wiki_doi: null
 updated: 2026-11-05
 hero_image: /static/heroes/white-sugar-granules.webp
@@ -118,12 +118,19 @@ Works cited in this page's text, in first-appearance order. See [Sources](#sourc
 2. [[sources/alcivar2024-ecuador-sugarcane-panela-cadmium-lead|Alcivar et al. 2024: Contamination by Cadmium and Lead in Sugarcane and Its Derived Products in Ecuador]]<span class="hmi-ref-meta">Alcívar M, Vinueza E, Pernía B, Álvarez-Montero X, Gallardo A · Agriculture 2024, 14, 2121 · 2024 · [10.3390/agriculture14122121](https://doi.org/10.3390/agriculture14122121)</span><span class="hmi-ref-tag">Peer-reviewed survey</span>
 <!-- END: hmi-page-references -->
 
+<!-- BEGIN: hmi-source-legend -->
 ## Sources
 
-<!-- BEGIN: source-legend -->
-<!-- END: source-legend -->
+<p class="hmi-table-note">Source records associated with this topic. Inclusion does not establish that every finding applies to this product or ingredient. References above identify works cited in the text.</p>
 
-<!-- BEGIN: hmi-page-history -->
+| # | Citation | Year | Type | Used on this page for |
+| --- | --- | ---: | --- | --- |
+| 1 | [[sources/milani2025-rapadura-ncs-metals-latin-america\|Milani et al. 2025]]. *Inorganic Contaminants in Rapadura from Latin America*, Foods 2025, 14, 3285 | 2025 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 2 | [[sources/alcivar2024-ecuador-sugarcane-panela-cadmium-lead\|Alcívar et al. 2024]]. *Contamination by Cadmium and Lead in Sugarcane and Its Derived Products in Ecuador*, Agriculture 2024, 14, 2121 | 2024 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 3 | [[sources/bekele2024-ethiopia-white-sugar-metals\|Bekele 2024]]. *Determination of Selected Toxic Heavy Metals and Analysis of Proximate Composition in White Sugar Manufactured from the Omo Kuraz Sugar Factory in Ethiopia*, Research Square (preprint, posted 29 February 2024) | 2024 | Preprint | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 4 | [[sources/grembecka2012-poland-confectionery-sugar-cocoa-chocolate-minerals\|Grembecka et al. 2012]]. *Differentiation of Confectionery Products Based on Mineral Composition*, Food Analytical Methods 2012, 5: 250-259 | 2012 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+<!-- END: hmi-source-legend -->
+
 ## Update history
 
 The five most recent substantive edits to this page, classified major (evidence or structure moved), correction (a published value or statement was wrong and has been fixed), or minor (narrative rewritten without changing the underlying evidence). Each description is derived from what the edit did to this page; the linked commit is the authoritative record, routine regeneration passes are excluded, and the full version history lives in [git](https://github.com/paleofoundation/heavymetalindex). When DOI minting comes online (see [[../docs/schemas/index.md|schema docs]]), each entry below will also link to a version-pinned DataCite DOI.

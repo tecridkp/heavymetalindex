@@ -110,6 +110,7 @@ contamination_profile:
     basis: null
     notes: null
 literature_scope: thin
+sources: 1
 updated: 2026-10-15
 evidence_scope: navigation-only
 ---

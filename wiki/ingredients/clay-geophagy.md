@@ -8,7 +8,7 @@ aliases: [kaolin, ayilo, calabash chalk, ndom, nzu, mabele, craie, poto, argile]
 category: unclassified
 provisional_scaffold: false
 literature_scope: thin
-sources: 5
+sources: 17
 updated: 2026-11-04
 evidence_coverage: partial
 hmtc_standard: []
@@ -292,21 +292,27 @@ Arsenic speciation (inorganic versus organic) has not been performed on any geop
 
 The prevalence data (48.4% in Ho municipality; 30-80% cited by Medical University of Vienna) are not drawn from representative national samples; they may not generalize beyond the specific communities and clinical settings studied.
 
+<!-- BEGIN: hmi-source-legend -->
 ## Sources
 
-1. Bonglaisin JN, Kunsoan NB, Bonny P, Matchawe C, Tata BN, Nkeunen G, Mbofung CM. Geophagia: Benefits and potential toxicity to human -- A review. Front Public Health. 2022;10:893831. doi:10.3389/fpubh.2022.893831. [[sources/bonglaisin2022-geophagia-benefits-toxicity-review|[1]]]
+<p class="hmi-table-note">Source records associated with this topic. Inclusion does not establish that every finding applies to this product or ingredient. References above identify works cited in the text.</p>
 
-2. Davies TC. Current status of research and gaps in knowledge of geophagic practices in Africa. Front Nutr. 2023;9:1084589. doi:10.3389/fnut.2022.1084589. [[sources/davies2023-geophagy-africa-research-gaps|[2]]]
+| # | Citation | Year | Type | Used on this page for |
+| --- | --- | ---: | --- | --- |
+| 1 | [[sources/lawluvi2026-maternal-geophagy-ghana\|Lawluvi et al. 2026]]. *Maternal geophagy in Ghana: a mini review of toxicological, microbial, nutritional, and radiological exposure pathways.*, Frontiers in Public Health 2026;14:1782963 | 2026 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 2 | [[sources/vulla2026-geophagy-pregnancy-ssa-review\|Vulla et al. 2026]]. *Geophagy During Pregnancy in Sub-Saharan Africa: A Review of Cultural Practices and Health Implications.*, Scientifica (2026) 9219293 | 2026 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 3 | [[sources/mafe2025-calabash-chalk-geophagia-review\|Mafe et al. 2025]]. *Geophagia among pregnant women: evaluating the microbiological and toxicological safety of calabash chalk and its implications on maternal health*, Environmental Geochemistry and Health (2025) 47:347 | 2025 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 4 | [[sources/mensah2025-kumasi-geophagic-clays-nir\|Mensah et al. 2025]]. *Potential Human Health Risks From Ingestion and Dermal Exposure to Geophagic Clays: Applications of Multivariate Analyses (MVA) and Near-Infrared (NIR) Spectroscopy*, Journal of Chemistry, Volume 2025, Article ID 2167390, 28 pages | 2025 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 5 | [[sources/rukondo2024-tanzania-geophagic-soils-metals\|Rukondo et al. 2024]]. *Mineral composition and heavy metal risk assesment of selected geophagic soils from Tanzania*, Toxicology Reports 12 (2024) 534-541 | 2024 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 6 | [[sources/davies2023-geophagy-africa-research-gaps\|Davies 2023]]. *Current status of research and gaps in knowledge of geophagic practices in Africa*, Frontiers in Nutrition | 2023 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 7 | [[sources/mouri2023-limpopo-geophagic-materials-metals\|Mouri et al. 2023]]. *Geochemical composition and potential health risks of geophagic materials: an example from a rural area in the Limpopo Province of South Africa*, Environmental Geochemistry and Health (2023) 45:6305-6322 | 2023 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 8 | [[sources/bonglaisin2022-geophagia-benefits-toxicity-review\|Bonglaisin et al. 2022]]. *Geophagia: Benefits and potential toxicity to human (a review)*, Frontiers in Public Health | 2022 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 9 | [[sources/asowata2021-uteh-uzalla-geophagic-clay\|Asowata 2021]]. *Geophagic clay around Uteh-Uzalla near Benin: mineral and trace elements compositions and possible health implications*, SN Applied Sciences (2021) 3:569 | 2021 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 10 | [[sources/kortei2020-clay-pica-risk-ghana-ho\|Kortei et al. 2020]]. *Potential health risk assessment of toxic metals contamination in clay eaten as pica (geophagia) among pregnant women of Ho in the Volta Region of Ghana*, BMC Pregnancy and Childbirth 20 (2020) 160 | 2020 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 11 | [[sources/oyebanjo2020-nigeria-geophagic-kaolinitic-clays\|Oyebanjo et al. 2020]]. *Health Risk Evaluation of Trace Elements in Geophagic Kaolinitic Clays within Eastern Dahomey and Niger Delta Basins, Nigeria*, International Journal of Environmental Research and Public Health 2020, 17, 4813 | 2020 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 12 | [[sources/kortei2019-kaolin-minerals-microbes-ghana-ho\|Kortei et al. 2019]]. *Elemental minerals and microbial compositions as well as knowledge and perceptions regarding kaolin (clay) consumption by pregnant women in the Ho municipality of Ghana*, The Pan African Medical Journal | 2019 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 13 | [[sources/coulibaly2018-cote-divoire-clays-digestion\|Coulibaly et al. 2018]]. *Reactivity of Clays Consummated in Côte d'Ivoire in Digestive Conditions: Bioavailability of Mineral Elements*, Asian Journal of Applied Sciences, Volume 06, Issue 05, October 2018, pp. 321-332 | 2018 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 14 | [[sources/nkansah2016-kumasi-geophagic-white-clay\|Nkansah et al. 2016]]. *Heavy metal content and potential health risk of geophagic white clay from the Kumasi Metropolis in Ghana*, Toxicology Reports 3 (2016) 644-651 | 2016 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 15 | [[sources/ijeoma2014-onitsha-edible-clays-metals\|Ijeoma et al. 2014]]. *Assessment of Heavy Metals in Edible Clays Sold in Onitsha Metropolis of Anambra State, Nigeria*, British Journal of Applied Science & Technology 4(14): 2114-2124, 2014 | 2014 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+<!-- END: hmi-source-legend -->
 
-3. Kortei NK, Annor I, Aboagye G, Manaphraim NYB, Koryo-Dabrah A, Awude E, Essuman EK, Alidu HW, Tettey CO, Awadzi B. Elemental minerals and microbial compositions as well as knowledge and perceptions regarding kaolin (clay) consumption by pregnant women in the Ho municipality of Ghana. Pan Afr Med J. 2019;34:113. doi:10.11604/pamj.2019.34.113.17394. [[sources/kortei2019-kaolin-minerals-microbes-ghana-ho|[3]]]
-
-4. Lawluvi D, Glover ET, Agyei-Yeboah C, Nkrumah B. Maternal geophagy in Ghana: heavy metal exposure and health risks during pregnancy. Front Public Health. 2026;14:1782963. doi:10.3389/fpubh.2026.1782963. [[sources/lawluvi2026-maternal-geophagy-ghana|[4]]]
-
-5. Chigona A, Mapanda F, Benhura C, et al. Human health risks associated with the consumption of wild foods and geophagic material along the Great Dyke and surrounding areas in Zimbabwe. Int J Environ Res Public Health. 2026;23:957. doi:10.3390/ijerph23080957. [[sources/chigona2026-great-dyke-wild-foods-geophagy|[5]]]
-
-[^1]: [[sources/bonglaisin2022-geophagia-benefits-toxicity-review]]
-[^2]: [[sources/davies2023-geophagy-africa-research-gaps]]
-[^3]: [[sources/kortei2019-kaolin-minerals-microbes-ghana-ho]]
-
-<!-- BEGIN: source-legend -->
-<!-- END: source-legend -->

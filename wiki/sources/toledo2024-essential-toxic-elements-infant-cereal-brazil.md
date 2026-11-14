@@ -21,8 +21,8 @@ data_paths:
   - raw/external-fetch/2026-05-09/toledo2024-essential-toxic-elements-infant-cereal-brazil.jats.xml
 near_duplicates: []
 metals: [Ag, Al, tAs, iAs, B, Ba, Cd, Co, Cr, Cu, Mn, Ni, Pb, Se, Sr, Zn]
-ingredients: ["[[ingredients/rice]]", "[[ingredients/corn]]", "[[ingredients/oat]]", "[[ingredients/wheat]]", "[[ingredients/non-rice-grains]]", "[[ingredients/infant-cereal-ingredients]]", "[[ingredients/infant-oat-cereal]]"]
-products: ["[[products/baby-cereals-dry-rice-based]]", "[[products/baby-cereals-dry-non-rice]]"]
+ingredients: ["[[ingredients/rice]]", "[[ingredients/corn]]", "[[ingredients/oat]]", "[[ingredients/wheat]]", "[[ingredients/non-rice-grains]]", "[[ingredients/infant-cereal-ingredients]]", "[[ingredients/infant-oat-cereal]]", "[[ingredients/infant-rice-cereal]]"]
+products: ["[[products/baby-cereals-dry-rice-based]]", "[[products/baby-cereals-dry-non-rice]]", "[[products/infant-cereal]]"]
 matrices: [rice-cereal, cereal-grain, dietary-intake]
 jurisdictions: [BR]
 sample_n: 18

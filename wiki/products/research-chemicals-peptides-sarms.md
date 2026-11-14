@@ -64,14 +64,14 @@ Works cited in this page's text, in first-appearance order. This is not the full
 <!-- BEGIN: hmi-source-legend -->
 ## Sources
 
-_Sources catalogued for this page. The last column says how each source is used here._
+<p class="hmi-table-note">Source records associated with this topic. Inclusion does not establish that every finding applies to this product or ingredient. References above identify works cited in the text.</p>
 
 | # | Citation | Year | Type | Used on this page for |
 | --- | --- | ---: | --- | --- |
-| 1 | [[sources/craven2025-aas-heavy-metals-australia\|Craven et al. 2025]]. *Lead Astray? The Hidden Contaminants in Australian Anabolic–Androgenic Steroid Market and Their Potential Health Impact*, Drug and Alcohol Review | 2025 | Peer-reviewed | AU Pb, Cd, tAs, Al, Cr, Ni occurrence in 28 illicit anabolic–androgenic steroid (AAS) products anonymously donated by people who use AAS in Australia (reportedly purchased 2022–2024):... (n=28) |
-| 2 | [[sources/janvier2018-falsified-peptides-elemental-impurities\|Janvier et al. 2018]]. *Impurity profiling of the most frequently encountered falsified polypeptide drugs on the Belgian market*, Talanta | 2018 | Peer-reviewed | BE iAs, tAs, Pb, Cd occurrence in 27 falsified/unregulated polypeptide drug preparations acquired as 'research chemicals' from three suspected illegal internet pharmacies and delivered to... (n=27) |
-| 3 | [[sources/ucalgary2026-cpt-pearl-unauthorized-injectable-peptides\|University of Calgary Clinical 2026]]. *Clinical Pharmacology & Toxicology Pearl of the Week — Unauthorized Injectable Peptides*, CPT Pearl of the Week (Alberta Health Services / University of Calgary Cumming School of Medicine) | 2026 | Government report | Contribution to this topic remains under review; see the source record for its reported scope. |
-| 4 | [[sources/ema2025-synthetic-peptides-elemental-impurities\|EMA 2025]]. *Guideline on the Development and Manufacture of Synthetic Peptides*, European Medicines Agency | 2025 | Regulatory guideline | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 1 | [[sources/ucalgary2026-cpt-pearl-unauthorized-injectable-peptides\|University of Calgary Clinical 2026]]. *Clinical Pharmacology & Toxicology Pearl of the Week — Unauthorized Injectable Peptides*, CPT Pearl of the Week (Alberta Health Services / University of Calgary Cumming School of Medicine) | 2026 | Government report | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 2 | [[sources/craven2025-aas-heavy-metals-australia\|Craven et al. 2025]]. *Lead Astray? The Hidden Contaminants in Australian Anabolic–Androgenic Steroid Market and Their Potential Health Impact*, Drug and Alcohol Review | 2025 | Peer-reviewed | AU Pb, Cd, tAs, Al, Cr, Ni occurrence in 28 illicit anabolic–androgenic steroid (AAS) products anonymously donated by people who use AAS in Australia (reportedly purchased 2022–2024):... (n=28) |
+| 3 | [[sources/ema2025-synthetic-peptides-elemental-impurities\|EMA 2025]]. *Guideline on the Development and Manufacture of Synthetic Peptides*, European Medicines Agency | 2025 | Regulatory guideline | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 4 | [[sources/janvier2018-falsified-peptides-elemental-impurities\|Janvier et al. 2018]]. *Impurity profiling of the most frequently encountered falsified polypeptide drugs on the Belgian market*, Talanta | 2018 | Peer-reviewed | BE iAs, tAs, Pb, Cd occurrence in 27 falsified/unregulated polypeptide drug preparations acquired as 'research chemicals' from three suspected illegal internet pharmacies and delivered to... (n=27) |
 <!-- END: hmi-source-legend -->
 
 <!-- BEGIN: hmi-page-history -->

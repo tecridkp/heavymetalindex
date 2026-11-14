@@ -16,7 +16,7 @@ audience: [regulator, educator, brand-legal, brand-qa, retailer-compliance]
 products_status: scaffold
 splits_locked: false
 literature_scope: none
-sources: 0
+sources: 6
 wiki_doi: null
 updated: 2026-06-08
 hero_image: /static/heroes/botanical-extract-wax-dropper-cartridge.webp
@@ -34,12 +34,21 @@ hero_image_alt: "A jar of amber botanical concentrate, an unmarked dropper bottl
 
 No sources are catalogued for this row yet.
 
+<!-- BEGIN: hmi-source-legend -->
 ## Sources
 
-<!-- BEGIN: source-legend -->
-<!-- END: source-legend -->
+<p class="hmi-table-note">Source records associated with this topic. Inclusion does not establish that every finding applies to this product or ingredient. References above identify works cited in the text.</p>
 
-<!-- BEGIN: hmi-page-history -->
+| # | Citation | Year | Type | Used on this page for |
+| --- | --- | ---: | --- | --- |
+| 1 | [[sources/fiering2026-canada-cannabis-inflorescence-metals\|Fiering et al. 2026]]. *Comparative analysis of metals, pesticides, mycotoxins, microbial contaminants and THC potency in illegal and regulated cannabis inflorescences in Canada*, Journal of Cannabis Research | 2026 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 2 | [[sources/thomas2026-cannabis-vape-aerosol-metal-analysis\|Thomas et al. 2026]]. *Procedural Challenges in the Analysis of Toxic Metals in Electronic Cannabinoid Delivery System Aerosols Produced for Vaping Cannabinoids*, Journal of Testing and Evaluation | 2026 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 3 | [[sources/achuthan2025-canada-dried-cannabis-risk-assessment\|Achuthan et al. 2025]]. *Risk assessment of metals measured in regulated Canadian dried cannabis and cannabis vaping products: case study and perspectives*, Frontiers in Toxicology | 2025 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 4 | [[sources/gaur2025-cannabis-vapes-metals-scoping-review\|Gaur et al. 2025]]. *Heavy Metals in Cannabis Vapes and Their Health Implications: A Scoping Review*, The Scientific World Journal | 2025 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 5 | [[sources/gidal2024-cbd-products-labeling-contamination\|Gidal et al. 2024]]. *Product labeling accuracy and contamination analysis of commercially available cannabidiol product samples*, Frontiers in Pharmacology, 15:1335441 | 2024 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 6 | [[sources/mallampati2021-cannabis-vape-aerosol-metals\|Mallampati et al. 2021]]. *Strategies for Nonpolar Aerosol Collection and Heavy Metals Analysis of Inhaled Cannabis Products*, ACS Omega | 2021 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+<!-- END: hmi-source-legend -->
+
 ## Update history
 
 The five most recent substantive edits to this page, classified major (evidence or structure moved), correction (a published value or statement was wrong and has been fixed), or minor (narrative rewritten without changing the underlying evidence). Each description is derived from what the edit did to this page; the linked commit is the authoritative record, routine regeneration passes are excluded, and the full version history lives in [git](https://github.com/paleofoundation/heavymetalindex). When DOI minting comes online (see [[../docs/schemas/index.md|schema docs]]), each entry below will also link to a version-pinned DataCite DOI.

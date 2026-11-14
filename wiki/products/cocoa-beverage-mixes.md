@@ -15,7 +15,7 @@ audience: [regulator, educator, brand-legal, brand-qa, retailer-compliance]
 products_status: scaffold
 splits_locked: false
 literature_scope: none
-sources: 0
+sources: 3
 wiki_doi: null
 updated: 2026-10-14
 hero_image: /static/heroes/cocoa-beverage-powder-cup.webp
@@ -36,12 +36,18 @@ For the question of which dark chocolate brands have the lowest lead and cadmium
 
 No sources are catalogued for this row yet.
 
+<!-- BEGIN: hmi-source-legend -->
 ## Sources
 
-<!-- BEGIN: source-legend -->
-<!-- END: source-legend -->
+<p class="hmi-table-note">Source records associated with this topic. Inclusion does not establish that every finding applies to this product or ingredient. References above identify works cited in the text.</p>
 
-<!-- BEGIN: hmi-page-history -->
+| # | Citation | Year | Type | Used on this page for |
+| --- | --- | ---: | --- | --- |
+| 1 | [[sources/kithure2023-nairobi-cocoa-products-lead\|Kithure et al. 2023]]. *Determination of Heavy Metals in Cocoa Products Consumed in Nairobi County Kenya*, International Journal of Latest Technology in Engineering, Management & Applied Science (IJLTEMAS) 2023, 12(7): 97-104 | 2023 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 2 | [[sources/sanchezsoledispa2021-guayaquil-powdered-chocolate-metals\|Sánchez-Soledispa et al. 2021]]. *Estudio de Línea Base de las Concentraciones de Metales Pesados en Chocolate en Polvo Comercializado en Guayaquil, Ecuador*, Investigatio No. 16, March 2021, pp. 62-77 | 2021 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 3 | [[sources/grembecka2012-poland-confectionery-sugar-cocoa-chocolate-minerals\|Grembecka et al. 2012]]. *Differentiation of Confectionery Products Based on Mineral Composition*, Food Analytical Methods 2012, 5: 250-259 | 2012 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+<!-- END: hmi-source-legend -->
+
 ## Update history
 
 The five most recent substantive edits to this page, classified major (evidence or structure moved), correction (a published value or statement was wrong and has been fixed), or minor (narrative rewritten without changing the underlying evidence). Each description is derived from what the edit did to this page; the linked commit is the authoritative record, routine regeneration passes are excluded, and the full version history lives in [git](https://github.com/paleofoundation/heavymetalindex). When DOI minting comes online (see [[../docs/schemas/index.md|schema docs]]), each entry below will also link to a version-pinned DataCite DOI.

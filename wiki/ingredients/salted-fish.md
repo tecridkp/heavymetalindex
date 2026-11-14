@@ -441,7 +441,6 @@ Works cited in this page's text, in first-appearance order.
 | 4 | [[sources/hasselberg2020-processed-small-fish-ghana-metals\|Hasselberg et al. 2020]]. *Composition of nutrients, heavy metals, polycyclic aromatic hydrocarbons and microbiological quality in processed small indigenous fish species from Ghana: Implications for food security* | 2020 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
 | 5 | [[sources/alghabshi2018-oman-salted-dry-fish-metals\|Aliya et al. 2018]]. *Microbiological, chemical and nutritional quality and safety of salted cured fishery products from traditional dry fish processing plants in the Sultanate of Oman*, Food Research 2(3): 279-286 (June 2018) | 2018 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
 | 6 | [[sources/marin2018-valencia-foodstuffs-metals\|Marín et al. 2018]]. *Assessment of metal levels in foodstuffs from the Region of Valencia (Spain)*, Toxicology Reports 5 (2018) 654-670 | 2018 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
-| 7 | [[sources/makroum2026-marine-fish-damietta-cooking-effects\|Makroum et al. 2026]]. *Health hazard assessment and cooking effects on toxic metals in marine fish*, Scientific Reports | 2026 | Peer-reviewed | Parent-matrix evidence: As, Hg, Pb, Cd cooking effects in marine fish muscle (not measured in salted fish) |
 <!-- END: hmi-source-legend -->
 
 ## Update history

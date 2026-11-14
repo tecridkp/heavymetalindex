@@ -139,7 +139,7 @@ Works cited in this page's text, in first-appearance order. See [Sources](#sourc
 <!-- BEGIN: hmi-source-legend -->
 ## Sources
 
-<p class="hmi-table-note">Sources catalogued for this page. The last column says how each source is used here.</p>
+<p class="hmi-table-note">Source records associated with this topic. Inclusion does not establish that every finding applies to this product or ingredient. References above identify works cited in the text.</p>
 
 | # | Citation | Year | Type | Used on this page for |
 | --- | --- | ---: | --- | --- |
@@ -150,8 +150,8 @@ Works cited in this page's text, in first-appearance order. See [Sources](#sourc
 | 5 | [[sources/yashim2020-hair-dyes-metals-nigeria\|Yashim et al. 2020]]. *Evaluation of Heavy Metals Level in Hair Dyes and their Potential Health Risk*, Nigerian Research Journal of Chemical Sciences 8(2):241-251 | 2020 | Peer-reviewed | NG Pb, Cr, Cd, Ni, Cu occurrence in Twenty-five samples of each of four hair-dye product forms purchased from different locations in Samaru market, Zaria, Nigeria;... (n=100) |
 | 6 | [[sources/us-epa-2011-efh-chapter17-consumer-products\|U.S. Environmental Protection Agency, 2011]]. *Exposure Factors Handbook: 2011 Edition — Chapter 17, Consumer Products*, U.S. Environmental Protection Agency, EPA/600/R-09/052F | 2011 | Government report | Chapter 17 of the U.S. EPA's 2011 Exposure Factors Handbook (EFH) compiles consumer-product use and exposure data — frequency of... |
 | 7 | [[sources/tjandraatmadja2010-csiro-household-products-nutrients-elements\|Tjandraatmadja et al. 2010]]. *Sources of contaminants in domestic wastewater: nutrients and additional elements from household products*, CSIRO Water for a Healthy Country National Research Flagship Report (Smart Water Fund Round 3 — Project 5), February 2010 (ISSN 1835-095X) | 2010 | Industry | AU Sb, Cr, Co, Mo, Se occurrence in One hundred and fifty-six household and personal-care products purchased from major supermarkets in Melbourne, Australia between February and... (n=156) |
-| 8 | [[sources/ecetoc1992-tr045-ni-co-cr-consumer-products\|European Chemical Industry Ecology 1992]]. *Nickel, Cobalt and Chromium in Consumer Products: Allergic Contact Dermatitis*, ECETOC Technical Report No. 45, Brussels, March 1992 (ISSN 0773-8072-45) | 1992 | Industry | EU/US/IL Ni, Co, Cr, Cr-VI occurrence in Literature-review compilation of nickel, cobalt and chromium concentrations measured in consumer products by 28 published studies (1956-1990) and... |
-| 9 | [[sources/eu-2009-1223-cosmetic-products-regulation\|Parliament et al. 2009]]. *Regulation (EC) No 1223/2009 of the European Parliament and of the Council of 30 November 2009 on cosmetic products (recast)*, Official Journal of the European Union, L 342, 22.12.2009, p. 59-209 | 2009 | Regulation | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 8 | [[sources/eu-2009-1223-cosmetic-products-regulation\|Parliament et al. 2009]]. *Regulation (EC) No 1223/2009 of the European Parliament and of the Council of 30 November 2009 on cosmetic products (recast)*, Official Journal of the European Union, L 342, 22.12.2009, p. 59-209 | 2009 | Regulation | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 9 | [[sources/ecetoc1992-tr045-ni-co-cr-consumer-products\|European Chemical Industry Ecology 1992]]. *Nickel, Cobalt and Chromium in Consumer Products: Allergic Contact Dermatitis*, ECETOC Technical Report No. 45, Brussels, March 1992 (ISSN 0773-8072-45) | 1992 | Industry | EU/US/IL Ni, Co, Cr, Cr-VI occurrence in Literature-review compilation of nickel, cobalt and chromium concentrations measured in consumer products by 28 published studies (1956-1990) and... |
 <!-- END: hmi-source-legend -->
 
 <!-- BEGIN: hmi-page-history -->

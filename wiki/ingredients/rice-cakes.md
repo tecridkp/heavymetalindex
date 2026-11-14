@@ -94,7 +94,7 @@ hmtc_standard_source: category-default:3
 hmtc_panel: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr, iAs]
 evidence_coverage_missing: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr, iAs]
 updated: 2026-10-14
-sources: 5
+sources: 6
 hero_image: /static/heroes/rice-grain-flour-noodles-cakes.webp
 quick_read:
   summary: "Rice cakes retain arsenic from their source grain, while the cited finished-product measurements describe rice crackers rather than every rice-cake format."
@@ -121,7 +121,7 @@ hero_image_alt: "Rice grain, rice flour, rice noodles, puffed rice and rice cake
   </ul>
 </div>
 
-This page draws on evidence from [[sources/fsa2016-infant-food-formula-metals-survey|UK Food Standards Agency]] and [[sources/eu-2023-915-contaminants-maximum-levels|European Commission]], together with 3 peer-reviewed studies. The complete citation list is at the bottom of the page.
+This page draws on evidence from [[sources/fsa2016-infant-food-formula-metals-survey|UK Food Standards Agency]] and [[sources/eu-2023-915-contaminants-maximum-levels|European Commission]], together with peer-reviewed studies and government survey data including the 2009-2010 Canadian Children's Food Project, the 2006 UK Total Diet Study, and Belgian FASFC monitoring. The complete citation list is at the bottom of the page.
 <!-- END: hmi-opening -->
 
 ## Overview
@@ -133,6 +133,10 @@ FSA/Fera measured this ingredient or non-infant-specific food composite in Table
 Rice cakes are produced by puffing or compressing whole or milled rice under heat and pressure, yielding a product that is essentially concentrated rice with minimal water content. The metal contamination profile of rice cakes is driven by the same pathway that makes all rice-derived products high-priority for inorganic arsenic (iAs) surveillance: rice (Oryza sativa) is uniquely efficient at accumulating iAs from paddy soil water, through the same silicon uptake transporter system the plant uses to acquire silicon as a structural nutrient. In flooded paddy conditions, soil reduction converts insoluble arsenate to soluble arsenite, which becomes highly bioavailable to rice roots. The grain accumulates both iAs (the toxicologically relevant species) and total arsenic in concentrations that substantially exceed those found in other staple cereals grown under non-flooded conditions. Because rice cakes are made from rice with minimal dilution by other ingredients, they concentrate this arsenic load into a small-volume, low-moisture product. Unlike some grain products where refining (for example, removal of the bran in white rice) reduces iAs content, the puffing or compression step in rice cake manufacture does not remove arsenic; indeed, the low moisture content of the finished product means that metal concentrations on a wet-weight basis are proportionally higher than in cooked rice. Rice cakes marketed specifically to infants and young children are of particular regulatory and public health concern because infants have higher per-kilogram-body-weight dietary exposure and developing nervous systems that are more susceptible to iAs neurotoxicity. The relevant canonical page for the rice primary commodity is [[ingredients/rice]].
 
 ## Heavy metal contamination profile
+
+The National Food Institute at the Technical University of Denmark 2012 to 2013 monitoring report [[sources/dtu2015-chemical-contaminants-food-monitoring-2012-2013]] tabulates both inorganic arsenic and total arsenic in rice cake (puffed) variants, including organic rice cake (puffed) and rice cake (puffed) with quinoa. Those rows are exact for puffed rice cakes.
+
+Jung et al. (2017) [[sources/jung2017-iAs-infant-rice-snacks-korea]] report inorganic arsenic in infant rice powders and rice snacks from Korea. Those products are a closest matrix for rice cakes; they are not labelled rice cakes in the paper.
 
 Per-analyte snapshot derived from the machine-readable `contamination_profile` in the frontmatter above. `data gap` indicates the literature has been reviewed for this commodity-analyte combination and no usable occurrence data was found (a finding, not a placeholder). The Key sources column shows the top 2-3 contributing sources by year and sample size, with numbered wikilink aliases.
 
@@ -148,6 +152,12 @@ Per-analyte snapshot derived from the machine-readable `contamination_profile` i
 | Cr | data gap | — | — | — |
 | Sn | data gap | — | — | — |
 | U | data gap | — | — | — |
+
+The 2009-2010 Canadian Children's Food Project (CFIA) [[sources/cfia2009-2010-childrens-food-project]] surveyed metals in foods consumed by Canadian children. Within the cereals and grains product type (n=252), the survey tested 14 rice snack samples described as rice crisps, cakes, squares, pudding, crackers, and rice beverage. Rice-snack-only analyte figures are not tabulated separately in the report; the values below are for the full cereals-and-grains aggregate and should not be read as rice-cake measurements. For that aggregate: aluminum was detected in 231 of 252 samples (0.048 to 1,451 ppm, mean 35.565 ppm); total arsenic in 200 of 252 (0.011 to 0.505 ppm, mean 0.057 ppm); nickel in 248 of 252 (0.014 to 2.387 ppm, mean 0.221 ppm); and tin in 24 of 252 (0.021 to 0.964 ppm, mean 0.262 ppm). These are the broadest available figures from the CFIA survey for grains including rice snacks; they serve as population context, not direct rice-cake estimates.
+
+The 2006 UK Total Diet Study [[sources/fsa2009-uk-tds-metals-2006]] measured metals in 20 food groups prepared as consumed. The Miscellaneous Cereals food group, which is a composite that includes cakes, biscuits, breakfast cereals, flour, and rice, had the highest aluminum concentration of all 20 food groups at 17.5 mg/kg (17,500 ppb). Inorganic arsenic in the Miscellaneous Cereals group was 0.012 mg/kg (12 ppb). These are TDS composite values across a broad cereal and grain category and are not specific to rice cakes or puffed rice products.
+
+The Belgian Federal Agency for the Safety of the Food Chain (FASFC) Scientific Committee Advice 21-2020 [[sources/favv2020-scicom-advies-21-metals]] reviewed monitoring data on metals in Belgian food. A statistically significant decreasing trend in total arsenic concentrations in rice was observed between 2010 and 2018. Inorganic arsenic was frequently detected in rice and rice crackers in the Belgian dataset. A statistically significant increasing trend in total arsenic in breakfast cereals was observed between 2016 and 2018. The advice recommends continued inorganic arsenic monitoring in rice products, including rice-based snacks.
 
 ## Routing
 
@@ -216,21 +226,24 @@ Works cited in this page's text, in first-appearance order. This is not the full
 2. [[sources/signes-pastor2016-inorganic-arsenic-rice-products-infants|Inorganic arsenic in rice-based products for infants and young children]]<span class="hmi-ref-meta">Signes-Pastor AJ, Carey M, and Meharg AA · Food Chemistry 191:128-134 · 2016 · [doi.org/10.1016/j.foodchem.2014.11.078](https://doi.org/10.1016/j.foodchem.2014.11.078)</span><span class="hmi-ref-tag">Peer-reviewed</span>
 4. [[sources/goli2021-the-effect-of-chelating-agents-including-potassium-tartrate|The effect of chelating agents including potassium tartrate and citrate on the maximum reduction of lead and cadmium during soaking and cooking from some different varieties of rice available in Iran]]<span class="hmi-ref-meta">Karimi Z and Goli M · Food Science & Nutrition · 2021 · [doi.org/10.1002/fsn3.2473](https://doi.org/10.1002/fsn3.2473)</span><span class="hmi-ref-tag">Peer-reviewed</span>
 5. [[sources/carey2015-rice-arsenic-percolating-cooking|Rethinking Rice Preparation for Highly Efficient Removal of Inorganic Arsenic Using Percolating Cooking Water]]<span class="hmi-ref-meta">Carey M, Jiujin X, Gomes Farias J, Meharg AA · PLOS ONE · 2015 · [doi.org/10.1371/journal.pone.0131608](https://doi.org/10.1371/journal.pone.0131608)</span><span class="hmi-ref-tag">Peer-reviewed</span>
+6. [[sources/cfia2009-2010-childrens-food-project|2009-2010 Canadian Children's Food Project]]<span class="hmi-ref-meta">Canadian Food Inspection Agency · Health Canada / Canadian Food Inspection Agency · 2009–2010 · [inspection.canada.ca](https://inspection.canada.ca)</span><span class="hmi-ref-tag">Government</span>
+7. [[sources/fsa2009-uk-tds-metals-2006|2006 UK Total Diet Study: Metals and Other Elements]]<span class="hmi-ref-meta">Food Standards Agency / Central Science Laboratory · UK Food Standards Agency · 2009 · [www.food.gov.uk](https://www.food.gov.uk)</span><span class="hmi-ref-tag">Government</span>
+8. [[sources/favv2020-scicom-advies-21-metals|Scientific Committee Advice 21-2020 on metals in food]]<span class="hmi-ref-meta">Belgian Federal Agency for the Safety of the Food Chain (FASFC) Scientific Committee · FASFC · 2020 · [www.favv-afsca.be](https://www.favv-afsca.be)</span><span class="hmi-ref-tag">Government</span>
 <!-- END: hmi-page-references -->
 
 <!-- BEGIN: hmi-source-legend -->
 ## Sources
 
-<p class="hmi-table-note">Sources catalogued for this page. The last column says how each source is used here.</p>
+<p class="hmi-table-note">Source records associated with this topic. Inclusion does not establish that every finding applies to this product or ingredient. References above identify works cited in the text.</p>
 
 | # | Citation | Year | Type | Used on this page for |
 | --- | --- | ---: | --- | --- |
 | 1 | [[sources/us-house-subcommittee2021-baby-foods-tainted-heavy-metals\|U.S. House of Representatives, 2021]]. *Baby Foods Are Tainted with Dangerous Levels of Arsenic, Lead, Cadmium, and Mercury*, Staff Report | 2021 | Gray literature | US iAs, tAs, Pb, Cd, tHg occurrence in Internal company testing records (ingredient pre-shipment tests and finished-product tests) subpoenaed from seven major US baby-food manufacturers covering... |
-| 2 | [[sources/signes-pastor2017-infant-arsenic-rice-weaning\|Signes-Pastor et al. 2017]]. *Levels of infants' urinary arsenic metabolites related to formula feeding and weaning with rice products exceeding the EU inorganic arsenic standard*, PLOS ONE | 2017 | Peer-reviewed | GB/EU iAs occurrence in 79 Belfast infants with pre-weaning urine samples (20 breastfed, 27 mixed fed, 32 formula fed), an 11-infant paired... (n=79) |
-| 3 | [[sources/signes-pastor2016-inorganic-arsenic-rice-products-infants\|Signes-Pastor et al. 2016]]. *Inorganic arsenic in rice-based products for infants and young children*, Food Chemistry 191:128-134 | 2016 | Peer-reviewed | iAs in rice cakes sold in UK and Spain by HPLC-ICP-MS; rice cakes are a high-iAs infant snack category (EU limit 0.1 mg/kg applies); key primary data for rice-cake iAs profile |
-| 4 | [[sources/meharg2008-rice-arsenic-literature-review\|Meharg et al. 2008]]. *Levels of arsenic in rice - literature review*, Food Standards Agency contract C101045 | 2008 | Government report | UK tAs, iAs occurrence in Food Standards Agency-commissioned literature review and secondary tabulation of published, FSA, and University of Aberdeen rice arsenic data,... |
-| 5 | [[sources/goli2021-the-effect-of-chelating-agents-including-potassium-tartrate\|Karimi and Goli 2021]]. *The effect of chelating agents including potassium tartrate and citrate on the maximum reduction of lead and cadmium during soaking and cooking from some different varieties of rice available in Iran*, Food Science & Nutrition | 2021 | Peer-reviewed | Parent-matrix evidence: Pb, Cd reduction by chelating agents during soaking and cooking of rice grain (not measured in rice cakes) |
-| 6 | [[sources/carey2015-rice-arsenic-percolating-cooking\|Carey et al. 2015]]. *Rethinking Rice Preparation for Highly Efficient Removal of Inorganic Arsenic Using Percolating Cooking Water*, PLOS ONE | 2015 | Peer-reviewed | Parent-matrix evidence: iAs reduction by high water ratio and percolating cooking of rice grain (not measured in rice cakes) |
+| 2 | [[sources/guillod-magnin2018-swiss-toddler-rice-arsenic-species\|Guillod-Magnin et al. 2018]]. *Arsenic species in rice and rice-based products consumed by toddlers in Switzerland*, Food Additives & Contaminants: Part A, 35(6): 1164-1178 | 2018 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 3 | [[sources/signes-pastor2017-infant-arsenic-rice-weaning\|Signes-Pastor et al. 2017]]. *Levels of infants' urinary arsenic metabolites related to formula feeding and weaning with rice products exceeding the EU inorganic arsenic standard*, PLOS ONE | 2017 | Peer-reviewed | GB/EU iAs occurrence in 79 Belfast infants with pre-weaning urine samples (20 breastfed, 27 mixed fed, 32 formula fed), an 11-infant paired... (n=79) |
+| 4 | [[sources/signes-pastor2016-inorganic-arsenic-rice-products-infants\|Signes-Pastor et al. 2016]]. *Inorganic arsenic in rice-based products for infants and young children*, Food Chemistry 191:128-134 | 2016 | Peer-reviewed | iAs in rice cakes sold in UK and Spain by HPLC-ICP-MS; rice cakes are a high-iAs infant snack category (EU limit 0.1 mg/kg applies); key primary data for rice-cake iAs profile |
+| 5 | [[sources/dtu2015-chemical-contaminants-food-monitoring-2012-2013\|Petersen et al. 2015]]. *Chemical contaminants. Food monitoring 2012-2013*, National Food Institute, Technical University of Denmark | 2015 | Government report | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 6 | [[sources/meharg2008-rice-arsenic-literature-review\|Meharg et al. 2008]]. *Levels of arsenic in rice - literature review*, Food Standards Agency contract C101045 | 2008 | Government report | UK tAs, iAs occurrence in Food Standards Agency-commissioned literature review and secondary tabulation of published, FSA, and University of Aberdeen rice arsenic data,... |
 <!-- END: hmi-source-legend -->
 
 <!-- BEGIN: hmi-page-history -->

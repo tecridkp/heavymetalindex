@@ -104,7 +104,7 @@ used_in_products: []
 audience: ["regulator","educator","consumer","app"]
 literature_scope: cited
 updated: "2026-10-15"
-sources: 1
+sources: 2
 last_full_resynthesis: null
 hero_image: /static/heroes/beans-dry-cooked-baked.webp
 hero_image_alt: "Dry white and red beans, plain cooked beans and baked beans in tomato sauce illustrating white beans ingredient context."
@@ -196,11 +196,12 @@ Works cited in this page's text, in first-appearance order. See [Sources](#sourc
 <!-- BEGIN: hmi-source-legend -->
 ## Sources
 
-<p class="hmi-table-note">Sources catalogued for this page. The last column says how each source is used here.</p>
+<p class="hmi-table-note">Source records associated with this topic. Inclusion does not establish that every finding applies to this product or ingredient. References above identify works cited in the text.</p>
 
 | # | Citation | Year | Type | Used on this page for |
 | --- | --- | ---: | --- | --- |
-| 1 | [[sources/fda2022-tds-elements-fy2018-fy2020\|FDA 2022]]. *FY2018-FY2020 TDS Elements Analytical Results*, FDA Total Diet Study | 2022 | Government dataset | US-FDA Pb, Cd, tAs, iAs, tHg, Ni, Cr, U, Sb occurrence in 3276 prepared food, beverage and water composites across 307 TDS foods, FY2018-FY2020 US collections (n=3276) |
+| 1 | [[sources/hajara2026-bauchi-soya-white-red-beans-metals\|Hajara et al. 2026]]. *Comparative Assessment of Heavy Metal Concentrations in Soya Beans, White Beans, and Red Beans Sold in Gamawa Local Government Area, Bauchi State, Nigeria*, International Journal of Research and Innovation in Social Science (IJRISS), Volume X Issue VIII, August 2026, pp. 8555-8562 | 2026 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 2 | [[sources/fda2022-tds-elements-fy2018-fy2020\|FDA 2022]]. *FY2018-FY2020 TDS Elements Analytical Results*, FDA Total Diet Study | 2022 | Government dataset | US-FDA Pb, Cd, tAs, iAs, tHg, Ni, Cr, U, Sb occurrence in 3276 prepared food, beverage and water composites across 307 TDS foods, FY2018-FY2020 US collections (n=3276) |
 <!-- END: hmi-source-legend -->
 
 <!-- BEGIN: hmi-fda-tds-occurrence -->

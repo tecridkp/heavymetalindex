@@ -16,7 +16,7 @@ audience: [regulator, educator, brand-legal, brand-qa, retailer-compliance]
 products_status: populated
 splits_locked: false
 literature_scope: cited
-sources: 1
+sources: 3
 wiki_doi: null
 updated: 2026-11-05
 hero_image: /static/heroes/fruit-ice-pop-jelly-hard-candy.webp
@@ -150,11 +150,13 @@ Works cited in this page's text, in first-appearance order. See [Sources](#sourc
 <!-- BEGIN: hmi-source-legend -->
 ## Sources
 
-<p class="hmi-table-note">Sources catalogued for this page. The last column says how each source is used here.</p>
+<p class="hmi-table-note">Source records associated with this topic. Inclusion does not establish that every finding applies to this product or ingredient. References above identify works cited in the text.</p>
 
 | # | Citation | Year | Type | Used on this page for |
 | --- | --- | ---: | --- | --- |
-| 1 | [[sources/prattay2024-dhaka-candies-chocolates-wrappers-metals\|Prattay et al. 2024]]. *Microbiological Analysis and Content of Heavy Metals in Different Candies, Chocolates, and Their Wrappers in Bangladesh*, International Journal of Food Science 2024, Article ID 4536475 | 2024 | Peer-reviewed | BD Pb, Cd, Ni, Cr occurrence in 27 candy brands (hard candy and toffee) and 9 chocolate brands purchased in Dhaka City, Bangladesh; AAS; no certified reference material; no detection limits reported (n=27 candy + 9 chocolate) |
+| 1 | [[sources/maharjan2024-kathmandu-chocolates-cd-ni-pb\|Maharjan et al. 2024]]. *Evaluation of heavy metals in different brands of chocolates marketed in Kathmandu, Nepal, and their associated health risks*, Journal of Nepal Chemical Society 44(1):47-61 | 2024 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 2 | [[sources/prattay2024-dhaka-candies-chocolates-wrappers-metals\|Prattay et al. 2024]]. *Microbiological Analysis and Content of Heavy Metals in Different Candies, Chocolates, and Their Wrappers in Bangladesh*, International Journal of Food Science 2024, Article ID 4536475, 13 pages | 2024 | Peer-reviewed | BD Pb, Cd, Ni, Cr occurrence in 27 candy brands (hard candy and toffee) and 9 chocolate brands purchased in Dhaka City, Bangladesh; AAS; no certified reference material; no detection limits reported (n=27 candy + 9 chocolate) |
+| 3 | [[sources/shkhaier2017-baghdad-chocolates-candies-cd-ni-pb\|Shkhaier 2017]]. *Cadmium , nickel and lead in chocolates and candies from Baghdad markets in Iraq.*, Al Mustansiriyah Journal of Pharmaceutical Sciences (AJPS) 2017, 17(1): 204-211 | 2017 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
 <!-- END: hmi-source-legend -->
 
 <!-- BEGIN: hmi-page-history -->

@@ -16,7 +16,7 @@ raw_path: "raw/manual-fetch/seasonal-geographic-variance/auto-fetched/auto-soft-
 raw_sha256: 579ce1a5c2ce6ec128ed4647dbef6f2d46852b0f18f61769889e357214f31bec
 near_duplicates: []
 metals: [Pb, Cd, Fe, Cu, Cr]
-ingredients: []
+ingredients: ["[[ingredients/cola]]"]
 products: ["[[products/soft-drinks-carbonated-beverages]]"]
 matrices: [carbonated-soft-drink, fruit-flavoured-soft-drink]
 jurisdictions: [SD]

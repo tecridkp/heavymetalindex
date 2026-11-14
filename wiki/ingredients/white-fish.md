@@ -99,7 +99,7 @@ hmtc_standard_source: category-default:6
 hmtc_panel: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
 evidence_coverage_missing: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
 updated: 2026-05-13
-sources: 4
+sources: 8
 hero_image: /static/heroes/cod-whitefish-fillets.webp
 quick_read:
   summary: "White fish metal profiles vary with species, size, age, harvest waters, and aquaculture conditions."
@@ -215,14 +215,18 @@ Works cited in this page's text, in first-appearance order. This is not the full
 <!-- BEGIN: hmi-source-legend -->
 ## Sources
 
-<p class="hmi-table-note">Sources catalogued for this page. The last column says how each source is used here.</p>
+<p class="hmi-table-note">Source records associated with this topic. Inclusion does not establish that every finding applies to this product or ingredient. References above identify works cited in the text.</p>
 
 | # | Citation | Year | Type | Used on this page for |
 | --- | --- | ---: | --- | --- |
 | 1 | [[sources/macdonald2025-fss-uk-fishery-contaminants-review\|MacDonald et al. 2025]]. *Occurrence of chemical contaminants in wild-caught fishery products of relevance to Scottish and wider UK Fishing Waters: A Review*, Fera Science Ltd report to Food Standards Scotland (Report FR/002826) | 2025 | Agency report | GB/EU tHg, MeHg, Cd, Pb, tAs, iAs, Ni, Cr occurrence in Narrative + tabular review of chemical contaminants in wild-caught and smoked fish, shellfish, crustaceans, and cephalopods from Scottish... (n=192) |
-| 2 | [[sources/ospar2022-metals-fish-shellfish-sediment\|Larsen et al. 2022]]. *Status and Trend for Heavy Metals (Mercury, Cadmium and Lead) in Fish, Shellfish and Sediment*, OSPAR Commission, Quality Status Report 2023 Common Indicator Assessment | 2022 | Government report | EU/BE/DK Pb, Cd, tHg, Cu, Zn, Cr, Ni, tAs, Co, Ag, Sn occurrence in Aggregated CEMP monitoring data from 603 to 647 biota monitoring sites and 393 to 401 sediment monitoring sites... |
-| 3 | [[sources/naess2020-norwegian-seafood-metals\|Naess et al. 2020]]. *Mercury, lead, arsenic, and cadmium in Norwegian seafood products and consumer exposure*, Food Additives & Contaminants: Part B | 2020 | Peer-reviewed | NO tHg, Pb, tAs, Cd occurrence in Market-representative commercially available seafood products collected in Norway in 2015, 2017, and 2018; each analytical sample was a... (n=84) |
-| 4 | [[sources/helcom2017-core-indicator-metals-baltic\|HELCOM et al. 2017]]. *Metals (lead, cadmium and mercury) — HELCOM core indicator report*, HELCOM Core Indicator Report (HOLAS II component), ISSN 2343-2543 | 2017 | Government report | EU/DE/DK Pb, Cd, tHg occurrence in Aggregated monitoring data from the HELCOM COMBINE database (held at ICES) for the assessment period 2011-2015, with all... |
+| 2 | [[sources/jensen2024-fish-bone-minerals-bioaccessibility\|Jensen et al. 2024]]. *Content and Bioaccessibility of Minerals and Proteins in Fish-Bone Containing Side-Streams from Seafood Industries*, Marine Drugs | 2024 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 3 | [[sources/mendoza2023-calapan-tilapia-parts-metals\|Mendoza et al. 2023]]. *Detection of Heavy Metals, Their Distribution in Tilapia spp., and Health Risks Assessment*, Toxics 2023, 11(3), 286 | 2023 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 4 | [[sources/ospar2022-metals-fish-shellfish-sediment\|Larsen et al. 2022]]. *Status and Trend for Heavy Metals (Mercury, Cadmium and Lead) in Fish, Shellfish and Sediment*, OSPAR Commission, Quality Status Report 2023 Common Indicator Assessment | 2022 | Government report | EU/BE/DK Pb, Cd, tHg, Cu, Zn, Cr, Ni, tAs, Co, Ag, Sn occurrence in Aggregated CEMP monitoring data from 603 to 647 biota monitoring sites and 393 to 401 sediment monitoring sites... |
+| 5 | [[sources/ozuni2022-albania-european-hake-cadmium\|Ozuni et al. 2022]]. *Monitoring of Heavy Metals Concentration in European Hake*, The Eurasia Proceedings of Health, Environment and Life Sciences (EPHELS) 6: 6-10 (ICGeHeS 2022) | 2022 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 6 | [[sources/naess2020-norwegian-seafood-metals\|Naess et al. 2020]]. *Mercury, lead, arsenic, and cadmium in Norwegian seafood products and consumer exposure*, Food Additives & Contaminants: Part B | 2020 | Peer-reviewed | NO tHg, Pb, tAs, Cd occurrence in Market-representative commercially available seafood products collected in Norway in 2015, 2017, and 2018; each analytical sample was a... (n=84) |
+| 7 | [[sources/helcom2017-core-indicator-metals-baltic\|HELCOM et al. 2017]]. *Metals (lead, cadmium and mercury) — HELCOM core indicator report*, HELCOM Core Indicator Report (HOLAS II component), ISSN 2343-2543 | 2017 | Government report | EU/DE/DK Pb, Cd, tHg occurrence in Aggregated monitoring data from the HELCOM COMBINE database (held at ICES) for the assessment period 2011-2015, with all... |
+| 8 | [[sources/kingsley2016-bodo-river-tilapia-metals\|Regina et al. 2016]]. *Assessment of Lead, Arsenic and Cadmium in Tilapia Guineensis and Sarotherodon Melanotheron Found in Bodo River*, International Journal of Oceanography & Aquaculture 2016, 1(1): 000102 | 2016 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
 <!-- END: hmi-source-legend -->
 
 ## Page history

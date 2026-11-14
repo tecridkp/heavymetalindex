@@ -24,7 +24,7 @@ audience: [regulator, educator, brand-legal, brand-qa, retailer-compliance]
 products_status: scaffold
 splits_locked: false
 literature_scope: cited
-sources: 6
+sources: 7
 wiki_doi: null
 updated: 2026-10-15
 hero_image: /static/heroes/art-craft-unmarked-materials.webp
@@ -146,7 +146,7 @@ Works cited in this page's text, in first-appearance order. See [Sources](#sourc
 <!-- BEGIN: hmi-source-legend -->
 ## Sources
 
-<p class="hmi-table-note">Sources catalogued for this page. The last column says how each source is used here.</p>
+<p class="hmi-table-note">Source records associated with this topic. Inclusion does not establish that every finding applies to this product or ingredient. References above identify works cited in the text.</p>
 
 | # | Citation | Year | Type | Used on this page for |
 | --- | --- | ---: | --- | --- |
@@ -156,6 +156,7 @@ Works cited in this page's text, in first-appearance order. See [Sources](#sourc
 | 4 | [[sources/jalal2020-modeling-clay-metals\|Jalal et al. 2020]]. *Estimation of Some Metals in Children's Colorful Modeling Clay Sold in the Markets of Erbil City, Kurdistan Region, Iraq*, ZANCO Journal of Pure and Applied Sciences 32(5):134-145 | 2020 | Peer-reviewed | IQ/EU Cd, Cr, Cu, Ni occurrence in 54 colorful modeling-clay samples from nine brands purchased in Erbil city markets, Kurdistan Region, Iraq, during January 2018 (n=54) |
 | 5 | [[sources/trumbull2017-wa-childrens-seasonal-products-2014-2015\|Trumbull et al. 2017]]. *Children's Seasonal Products Report 2014-2015*, Washington State Department of Ecology, Hazardous Waste and Toxics Reduction Program, Publication 16-04-029 (January 2017) | 2017 | Regulatory | US-WA/US Sb, tAs, Cd, Co, Pb, tHg, Mo occurrence in 189 component samples submitted for laboratory metals analysis, sub-sampled (by XRF prioritisation) from 6,878 individual components separated from... (n=189) |
 | 6 | [[sources/ul2012-chemicals-childrens-toys\|UL 2012]]. *Chemicals in Children's Toys: Addressing Stricter Limits and Environmental Concerns*, UL LLC White Paper (UL Environment), 8 pp. | 2012 | Industry | US/EU Pb, Cd, tHg, Cr, Cr-VI, Ni, Al, Sb occurrence in No primary contamination measurements. UL LLC marketing white paper introducing UL 172, the voluntary UL Standard for Sustainability... |
+| 7 | [[sources/kawamura2006-harmful-elements-baby-toys\|Kawamura et al. 2006]]. *Contents of Eight Harmful Elements in Baby Toys and Their Migration Tests*, Journal of the Food Hygienic Society of Japan (Shokuhin Eiseigaku Zasshi) 47(2):51-57 | 2006 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
 <!-- END: hmi-source-legend -->
 
 <!-- BEGIN: hmi-page-history -->

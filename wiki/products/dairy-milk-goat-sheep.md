@@ -25,7 +25,7 @@ audience: [regulator, educator, brand-legal, brand-qa, retailer-compliance]
 products_status: scaffold
 splits_locked: false
 literature_scope: cited
-sources: 1
+sources: 16
 wiki_doi: null
 updated: 2026-10-15
 hero_image: /static/heroes/milk-cream-unmarked-can-bottle.webp
@@ -83,11 +83,26 @@ Works cited in this page's text, in first-appearance order. See [Sources](#sourc
 <!-- BEGIN: hmi-source-legend -->
 ## Sources
 
-<p class="hmi-table-note">Sources catalogued for this page. The last column says how each source is used here.</p>
+<p class="hmi-table-note">Source records associated with this topic. Inclusion does not establish that every finding applies to this product or ingredient. References above identify works cited in the text.</p>
 
 | # | Citation | Year | Type | Used on this page for |
 | --- | --- | ---: | --- | --- |
-| 1 | [[sources/arellano2023-dairy-products-arsenic-argentina\|Arellano et al. 2023]]. *Arsenic risk assessment through dairy products ingestion*, Arsenic in the Environment: Bridging Science to Practice for Sustainable Development | 2023 | Conference proceedings | AR tAs occurrence in Raw bovine, caprine, and ovine milk from 37 farms in Cordoba and Buenos Aires provinces, plus market commercial... (n=157) |
+| 1 | [[sources/marcus2026-organic-conventional-dairy-icpms\|Marcus et al. 2026]]. *From Farm to Retail: Decoding the Elemental Landscape of Milk and Dairy Products Across Organic and Conventional Production Systems Using ICP-MS*, Toxics 2026, 14, 124 | 2026 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 2 | [[sources/soryal2026-egypt-desert-goat-ewe-camel-milk\|Soryal et al. 2026]]. *Mineral pollution of goat, ewe, and camel's milk in different desert regions of Egypt*, Research Square preprint (posted 18 May 2026) | 2026 | Preprint | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 3 | [[sources/saleh2025-kirkuk-milk-lead-cadmium\|Saleh 2025]]. *Analysis of Heavy Metals Levels in Milk and Dairy Products and Assessing the Associated Health Risks*, SAR Journal of Medical Biochemistry 6(2): 31-39 | 2025 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 4 | [[sources/yang2025-xinjiang-camel-milk-minerals\|Yang et al. 2025]]. *Geographical Variation in the Mineral Profiles of Camel Milk from Xinjiang: Implications for Nutritional Value and Species Identification*, Agriculture 2025, 15(20), 2120 | 2025 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 5 | [[sources/almasiova2024-slovakia-sheep-milk-whey-cheese-elements\|Almášiová et al. 2024]]. *Toxic Elements in Sheep Milk, Whey, and Cheese from the Environmentally Burdened Area in Eastern Slovakia and Health Risk Assessment with Different Scenarios of Their Consumption*, Toxics 12 (2024) 467 | 2024 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 6 | [[sources/almashiova2023-goat-milk-whey-cheese-yogurt-slovakia\|Almashiova et al. 2023]]. *Chemical elements content in goat milk, whey, cheese and yogurt from an ecological and conventional farm in Slovakia*, Journal of Central European Agriculture 2023, 24(1): 43-52 | 2023 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 7 | [[sources/arellano2023-dairy-products-arsenic-argentina\|Arellano et al. 2023]]. *Arsenic risk assessment through dairy products ingestion*, Arsenic in the Environment: Bridging Science to Practice for Sustainable Development | 2023 | Conference proceedings | AR tAs occurrence in Raw bovine, caprine, and ovine milk from 37 farms in Cordoba and Buenos Aires provinces, plus market commercial... (n=157) |
+| 8 | [[sources/korac2023-sarajevo-cow-sheep-goat-milk-metals\|Korać et al. 2023]]. *Content of Metals in Cow, Sheep and Goat Milk Samples*, Bulletin of the Chemists and Technologists of Bosnia and Herzegovina (Glasnik hemičara i tehnologa Bosne i Hercegovine) 60:1-6 | 2023 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 9 | [[sources/shar2021-pakistan-milk-cadmium-lead\|Shar et al. 2021]]. *Assessing the risk of heavy metals contamination in milk from Pakistan*, International Journal of Science and Research Archive, 2021, 03(01), 107-113 | 2021 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 10 | [[sources/kilicaltun2020-sheep-milk-dairy-products-elements\|Kılıç et al. 2020]]. *ESSENTIAL ELEMENTS AND HEAVY METAL LEVELS IN SHEEP MILK AND ITS DAIRY PRODUCTS*, Middle East Journal of Science (2020) 6(2):94-103 | 2020 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 11 | [[sources/batool2019-pakistan-camel-cow-milk-metals\|Batool et al. 2019]]. *Comparative study of nutritional status, minerals and heavy metal contents in tetra pack branded milk samples with fresh milk from selected milk producing animals*, International Journal of Biosciences 15(1):162-168 | 2019 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 12 | [[sources/ahmad2017-kpk-camel-cattle-buffalo-goat-milk-metals\|Ahmad et al. 2017]]. *Atomic Absorption Spectrophotometery Detection of Heavy Metals in Milk of Camel, Cattle, Buffalo and Goat from Various Areas of Khyber- Pakhtunkhwa (KPK), Pakistan*, Journal of Analytical & Bioanalytical Techniques 2017, 8(3): 367 | 2017 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 13 | [[sources/soltan2017-saudi-camel-sheep-milk-elements\|Soltan et al. 2017]]. *Effect of the environmental factors on some element contents in camel and sheep milks: A comparative study between Qassim and Riyadh regions, KSA*, International Research Journal of Public and Environmental Health 4(8):184-192 | 2017 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 14 | [[sources/meena2016-mewat-wastewater-buffalo-cow-goat-milk-metals\|Meena et al. 2016]]. *Human health risk assessment for heavy metals via intake of contaminated milk and milk products*, Journal of Applied and Natural Science 8(3): 1603-1610 | 2016 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 15 | [[sources/antunovic2012-organic-goat-milk-lactation-metals\|Antunović et al. 2012]]. *Changes of heavy metal concentrations in goats milk during lactation stage in organic breeding*, Bulgarian Journal of Agricultural Science 18(2), 2012, 166-170 | 2012 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 16 | [[sources/antunovic2005-croatia-ewe-milk-lactation-metals\|Antunović et al. 2005]]. *Concentrations of selected toxic elements (cadmium, lead, mercury and arsenic) in ewe milk in dependence on lactation stage*, Czech Journal of Animal Science 50 (8): 369-375 | 2005 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
 <!-- END: hmi-source-legend -->
 
 <!-- BEGIN: hmi-page-history -->

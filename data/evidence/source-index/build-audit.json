@@ -1,9 +1,9 @@
 {
   "scope": "Public source catalogue; citation placement is separate from scientific appraisal",
-  "source_records": 2590,
-  "pages": 796,
-  "verified_citation_edges": 3866,
-  "discovery_edges": 25153,
+  "source_records": 3914,
+  "pages": 862,
+  "verified_citation_edges": 7157,
+  "discovery_edges": 24500,
   "excluded": [
     {
       "source": "authors1981-arsenic-uptake-toxicity-detoxification-and",
@@ -327,10 +327,6 @@
     },
     {
       "source": "authors2015-topoisomerases-by-organomercury",
-      "reason": "Author metadata needs verification"
-    },
-    {
-      "source": "authors2015-toxic-trace-elements-in-meat-and-meat-products",
       "reason": "Author metadata needs verification"
     },
     {
@@ -1742,10 +1738,6 @@
       "reason": "Author metadata needs verification"
     },
     {
-      "source": "authors2024-alina-florina-serb-1-marius-georgescu-2-3",
-      "reason": "Author metadata needs verification"
-    },
-    {
       "source": "authors2024-allalgua-et-al-age-and-growth-of-the",
       "reason": "Author metadata needs verification"
     },
@@ -2218,10 +2210,6 @@
       "reason": "Author metadata needs verification"
     },
     {
-      "source": "authors2025-current-research-in-toxicology-9-2025-100268",
-      "reason": "Author metadata needs verification"
-    },
-    {
       "source": "authors2025-damaging-effects-of-arsenic-stress",
       "reason": "Author metadata needs verification"
     },
@@ -2335,10 +2323,6 @@
     },
     {
       "source": "authors2025-human-exposure-to-arsenic-and-toxic",
-      "reason": "Author metadata needs verification"
-    },
-    {
-      "source": "authors2025-identifying-studies-evaluating-susceptibility-factors-for-chemical",
       "reason": "Author metadata needs verification"
     },
     {
@@ -3084,10 +3068,734 @@
   ],
   "unresolved_citations": [
     {
+      "source": "authors2026-fruit-consumption-as-a-gut-health-improving-strategy",
+      "page": "metals/arsenic-inorganic"
+    },
+    {
+      "source": "authors2026-arsenic-in-chinese-crayfish-speciation-analysis-cooking",
+      "page": "metals/arsenic-inorganic"
+    },
+    {
       "source": "fda-ias-rice-cereal-2020",
       "page": "metals/arsenic"
     },
     {
+      "source": "authors2024-rare-earth-and-platinum-group-elements-in-environmental",
+      "page": "metals/palladium"
+    },
+    {
+      "source": "who-gdwq-2022-fourth-edition",
+      "page": "metals/uranium"
+    },
+    {
+      "source": "authors2020-dots-from-ethanolic-shallot-extract-for-chromium",
+      "page": "ingredients/apple-juice"
+    },
+    {
+      "source": "authors2022-compounds-that-can-be-further-valorized-in-the",
+      "page": "ingredients/apple-juice"
+    },
+    {
+      "source": "authors2017-levels-dietary-intake-and-health-risk-of-potentially",
+      "page": "ingredients/apple"
+    },
+    {
+      "source": "authors2021-keywords-meat-heavy-metal-toxic-elements-health-risk",
+      "page": "ingredients/beef"
+    },
+    {
+      "source": "authors2025-evaluation-of-concentrations-and-health-risk-assessment-of",
+      "page": "ingredients/bread"
+    },
+    {
+      "source": "takanashi2018-aluminum-baking-powder-japan",
+      "page": "ingredients/bread"
+    },
+    {
+      "source": "authors2021-total-and-bioaccessible-heavy-metals-in-cabbage",
+      "page": "ingredients/cabbage"
+    },
+    {
+      "source": "authors2025-detection-of-heavy-metals-concentration-in-vegetables-and",
+      "page": "ingredients/cabbage"
+    },
+    {
+      "source": "authors2025-ecological-risk-and-bioaccumulation-of-heavy-metals-in",
+      "page": "ingredients/cabbage"
+    },
+    {
+      "source": "authors2014-determination-of-pb-lead-cd-cadmium-cr",
+      "page": "ingredients/camellia-sinensis"
+    },
+    {
+      "source": "authors2022-validation-of-determination-by-icp-oes-method-of",
+      "page": "ingredients/canned-tuna"
+    },
+    {
+      "source": "authors1990-variability-of-mercury-concentrations-across-species-brand",
+      "page": "ingredients/canned-tuna"
+    },
+    {
+      "source": "authors2025-heavy-metals-in-soils-and-selected-root",
+      "page": "ingredients/carrot"
+    },
+    {
+      "source": "authors2025-assessment-of-heavy-metal-contamination-in-soils-and",
+      "page": "ingredients/carrot"
+    },
+    {
+      "source": "authors2025-ecological-risk-and-bioaccumulation-of-heavy-metals-in",
+      "page": "ingredients/carrot"
+    },
+    {
+      "source": "authors2025-type-original-research",
+      "page": "ingredients/carrot"
+    },
+    {
+      "source": "authors2025-supplements-targeting-the-general-population-excluding-infants-and",
+      "page": "ingredients/carrot"
+    },
+    {
+      "source": "authors2023-health-risk-assessment-for-human-exposure-to-heavy",
+      "page": "ingredients/cassava"
+    },
+    {
+      "source": "authors2025-heavy-metals-in-soils-and-selected-root",
+      "page": "ingredients/celery"
+    },
+    {
+      "source": "authors2021-keywords-meat-heavy-metal-toxic-elements-health-risk",
+      "page": "ingredients/chicken"
+    },
+    {
+      "source": "authors2017-arsenic-residues-in-broiler-meat-and-excreta-at",
+      "page": "ingredients/chicken"
+    },
+    {
+      "source": "authors2025-instrumentation-for-monitoring-toxic-elements-in-food-matrices",
+      "page": "ingredients/cinnamon"
+    },
+    {
+      "source": "authors2012-transfer-factor-of-heavy-metals-from-agricultural-soil",
+      "page": "ingredients/clementines-tangerines"
+    },
+    {
+      "source": "authors2017-levels-dietary-intake-and-health-risk-of-potentially",
+      "page": "ingredients/clementines-tangerines"
+    },
+    {
+      "source": "efsa-aluminum-afc-2008",
+      "page": "ingredients/cocoa"
+    },
+    {
+      "source": "authors2009-cd-cr-cu-mn-y-pb-en-diferentes",
+      "page": "ingredients/corn-oil"
+    },
+    {
+      "source": "authors2024-detection-of-heavy-metals-in-some-edible",
+      "page": "ingredients/corn"
+    },
+    {
+      "source": "authors2025-instrumentation-for-monitoring-toxic-elements-in-food-matrices",
+      "page": "ingredients/dried-herbs"
+    },
+    {
+      "source": "authors2020-recently-the-levels-of-heavy-metals-in-medicinal",
+      "page": "ingredients/dried-herbs"
+    },
+    {
+      "source": "authors2026-assessed-the-risks-and-benefits-of-selenium-se",
+      "page": "ingredients/eggs"
+    },
+    {
+      "source": "authors2020-pcbs-and-heavy-metals-in-farmed-escaped-and",
+      "page": "ingredients/fish"
+    },
+    {
+      "source": "authors2022-validation-of-determination-by-icp-oes-method-of",
+      "page": "ingredients/fish"
+    },
+    {
+      "source": "authors1990-variability-of-mercury-concentrations-across-species-brand",
+      "page": "ingredients/fish"
+    },
+    {
+      "source": "authors2020-iodine-and-mercury-content-in-raw-boiled",
+      "page": "ingredients/fish"
+    },
+    {
+      "source": "authors2022-dietary-intake-of-toxic-heavy-metals-with-major",
+      "page": "ingredients/fish"
+    },
+    {
+      "source": "authors2013-a-study-on-total-mercury-and-methylmercury-in",
+      "page": "ingredients/fish"
+    },
+    {
+      "source": "authors2019-bluefin-tuna-thunnus-thynnus-l-muscle",
+      "page": "ingredients/fish"
+    },
+    {
+      "source": "authors2021-levels-of-mercury-methylmercury-and-selenium-in-fish",
+      "page": "ingredients/fish"
+    },
+    {
+      "source": "authors2023-simultaneous-speciation-analysis-of-hg-and-se-in",
+      "page": "ingredients/fish"
+    },
+    {
+      "source": "authors1982-total-mercury-concentrations-in-muscles",
+      "page": "ingredients/fish"
+    },
+    {
+      "source": "authors2025-species-specific-mercury-speciation-in-billfishes-and-its",
+      "page": "ingredients/fish"
+    },
+    {
+      "source": "authors2022-determination-of-mercury-methylmercury-and-selenium",
+      "page": "ingredients/fish"
+    },
+    {
+      "source": "authors2026-global-patterns-of-mercury-speciation-and-biomagnification-in",
+      "page": "ingredients/fish"
+    },
+    {
+      "source": "authors2025-nutrients-in-commercial-fish-species",
+      "page": "ingredients/fish"
+    },
+    {
+      "source": "authors2026-human-health-risk-benefit-assessment-of-metal-loid",
+      "page": "ingredients/fish"
+    },
+    {
+      "source": "authors2020-mercury-intake-via-consumption-of-imported-atlantic-mackerel",
+      "page": "ingredients/fish"
+    },
+    {
+      "source": "authors2022-total-mercury-and-fatty-acids-in-selected-fish",
+      "page": "ingredients/fish"
+    },
+    {
+      "source": "authors2026-mercury-speciation-in-fish-tissue-and-methylmercury-risk",
+      "page": "ingredients/fish"
+    },
+    {
+      "source": "authors2021-methylmercury-determination-in-freshwater-biota",
+      "page": "ingredients/fish"
+    },
+    {
+      "source": "authors2025-setac-europe-35-th-annual-meeting",
+      "page": "ingredients/fish"
+    },
+    {
+      "source": "authors2016-concentration-of-mercury-in-muscles",
+      "page": "ingredients/fish"
+    },
+    {
+      "source": "authors2025-bioaccumulation-of-mercury-cadmium-lead-and-arsenic",
+      "page": "ingredients/fish"
+    },
+    {
+      "source": "authors2022-health-risk-assessment-attributed-to-consumption-of-fish",
+      "page": "ingredients/fish"
+    },
+    {
+      "source": "authors2024-assessing-human-risks-and-benefits-associated-with-mercury",
+      "page": "ingredients/fish"
+    },
+    {
+      "source": "authors2025-diet-shifts-drive-mercury-bioaccumulation-and-distribution-in",
+      "page": "ingredients/fish"
+    },
+    {
+      "source": "authors2025-content-of-heavy-metals-in-the-muscle-tissue",
+      "page": "ingredients/fish"
+    },
+    {
+      "source": "authors2023-mercury-in-selected-abiotic-and-biotic-elements-in",
+      "page": "ingredients/fish"
+    },
+    {
+      "source": "authors2026-tissue-specific-mercury-bioaccumulation-and-probabilistic",
+      "page": "ingredients/fish"
+    },
+    {
+      "source": "authors2020-dataset-of-concentrations-of-mercury-and",
+      "page": "ingredients/fish"
+    },
+    {
+      "source": "authors2023-health-risk-assessment-for-human-exposure-to-heavy",
+      "page": "ingredients/fish"
+    },
+    {
+      "source": "authors2026-total-mercury-thg-methylmercury-mehg-cad-cant-declining",
+      "page": "ingredients/fish"
+    },
+    {
+      "source": "authors2024-computational-toxicology-and-exposure-great-lakes-toxicology-and",
+      "page": "ingredients/fish"
+    },
+    {
+      "source": "authors2009-methylmercury-burdens-of",
+      "page": "ingredients/fish"
+    },
+    {
+      "source": "authors2025-contrasting-levels-of-mercury",
+      "page": "ingredients/fish"
+    },
+    {
+      "source": "authors2026-assessed-the-risks-and-benefits-of-selenium-se",
+      "page": "ingredients/fish"
+    },
+    {
+      "source": "authors2025-a-novel-approach-to-estimate-mercury-exposure-risks",
+      "page": "ingredients/fish"
+    },
+    {
+      "source": "authors2023-development-of-methylmercury-analysis-by-ultra-high-performance",
+      "page": "ingredients/fish"
+    },
+    {
+      "source": "authors2023-ecological-and-human-health-risk-assessment-of-heavy",
+      "page": "ingredients/fish"
+    },
+    {
+      "source": "authors2021-international-journal-of-fisheries-and-aquatic-studies-2021",
+      "page": "ingredients/fish"
+    },
+    {
+      "source": "authors2025-comparison-of-proximate-body-composition-and-heavy-metals",
+      "page": "ingredients/fish"
+    },
+    {
+      "source": "authors2023-of-the-safety-of-fish-products-in-the",
+      "page": "ingredients/fish"
+    },
+    {
+      "source": "authors2020-scientific-research-publishing-inc-ous-compounds-pahs-tphs",
+      "page": "ingredients/fish"
+    },
+    {
+      "source": "authors2025-evaluation-of-concentrations-and-health-risk-assessment-of",
+      "page": "ingredients/fish"
+    },
+    {
+      "source": "authors2019-bioaccumulation-of-heavy-metals-in-some",
+      "page": "ingredients/fish"
+    },
+    {
+      "source": "authors2015-variability-in-levels-of-heavy-metals-in-water",
+      "page": "ingredients/fish"
+    },
+    {
+      "source": "authors2026-fish-safe-weekly-consumption-guidance",
+      "page": "ingredients/fish"
+    },
+    {
+      "source": "authors2023-chemical-speciation-of-arsenic-and-chromium-in",
+      "page": "ingredients/fish"
+    },
+    {
+      "source": "authors2019-total-arsenic-and-arsenic-species-determination-in",
+      "page": "ingredients/fish"
+    },
+    {
+      "source": "authors2018-founder-federal-scientific-center",
+      "page": "ingredients/fish"
+    },
+    {
+      "source": "authors2022-arsenic-contamination-in-soil-vegetable-groundwater-and-riverine",
+      "page": "ingredients/fish"
+    },
+    {
+      "source": "authors2021-the-effect-of-cooking-on-methylmercury-arsenic-and",
+      "page": "ingredients/fish"
+    },
+    {
+      "source": "authors2024-new-insight-into-mercury-removal-from-fish-meat",
+      "page": "ingredients/fish"
+    },
+    {
+      "source": "authors2021-the-toxicological-risk-assessment-of-dermal-exposure-of",
+      "page": "ingredients/fresh-herbs"
+    },
+    {
+      "source": "authors2025-content-of-heavy-metals-in-the-muscle-tissue",
+      "page": "ingredients/freshwater-fish"
+    },
+    {
+      "source": "authors2025-comparison-of-proximate-body-composition-and-heavy-metals",
+      "page": "ingredients/freshwater-fish"
+    },
+    {
+      "source": "authors2022-health-risk-assessment-attributed-to-consumption-of-fish",
+      "page": "ingredients/freshwater-fish"
+    },
+    {
+      "source": "authors2026-fish-safe-weekly-consumption-guidance",
+      "page": "ingredients/freshwater-fish"
+    },
+    {
+      "source": "authors2019-total-arsenic-and-arsenic-species-determination-in",
+      "page": "ingredients/freshwater-fish"
+    },
+    {
+      "source": "authors2022-arsenic-contamination-in-soil-vegetable-groundwater-and-riverine",
+      "page": "ingredients/freshwater-fish"
+    },
+    {
+      "source": "authors2016-concentration-of-mercury-in-muscles",
+      "page": "ingredients/freshwater-fish"
+    },
+    {
+      "source": "authors2022-total-mercury-and-fatty-acids-in-selected-fish",
+      "page": "ingredients/freshwater-fish"
+    },
+    {
+      "source": "authors2023-mercury-in-selected-abiotic-and-biotic-elements-in",
+      "page": "ingredients/freshwater-fish"
+    },
+    {
+      "source": "authors2024-assessing-human-risks-and-benefits-associated-with-mercury",
+      "page": "ingredients/freshwater-fish"
+    },
+    {
+      "source": "authors2024-computational-toxicology-and-exposure-great-lakes-toxicology-and",
+      "page": "ingredients/freshwater-fish"
+    },
+    {
+      "source": "authors2025-a-novel-approach-to-estimate-mercury-exposure-risks",
+      "page": "ingredients/freshwater-fish"
+    },
+    {
+      "source": "authors2026-assessed-the-risks-and-benefits-of-selenium-se",
+      "page": "ingredients/freshwater-fish"
+    },
+    {
+      "source": "authors2026-tissue-specific-mercury-bioaccumulation-and-probabilistic",
+      "page": "ingredients/freshwater-fish"
+    },
+    {
+      "source": "authors2009-methylmercury-burdens-of",
+      "page": "ingredients/freshwater-fish"
+    },
+    {
+      "source": "authors2020-dataset-of-concentrations-of-mercury-and",
+      "page": "ingredients/freshwater-fish"
+    },
+    {
+      "source": "authors2025-the-icp-ms-study-on-the-release-of",
+      "page": "ingredients/grapes"
+    },
+    {
+      "source": "authors2017-levels-dietary-intake-and-health-risk-of-potentially",
+      "page": "ingredients/guava"
+    },
+    {
+      "source": "authors2025-instrumentation-for-monitoring-toxic-elements-in-food-matrices",
+      "page": "ingredients/herbs-and-spices"
+    },
+    {
+      "source": "authors2018-toxic-metals-like-arsenic-cadmium-and-lead-as",
+      "page": "ingredients/high-fructose-corn-syrup"
+    },
+    {
+      "source": "chuchu2013-aluminum-in-infant-formulas",
+      "page": "ingredients/infant-formula-powder"
+    },
+    {
+      "source": "authors2023-determination-of-heavy-metal-ions-in-infant-milk",
+      "page": "ingredients/infant-formula-powder"
+    },
+    {
+      "source": "redgrove2019-prescription-infant-formulas-aluminum",
+      "page": "ingredients/infant-formula-powder"
+    },
+    {
+      "source": "authors2024-title-detection-of-titanium-nanoparticles-in-human-animal",
+      "page": "ingredients/infant-formula-powder"
+    },
+    {
+      "source": "authors2025-heavy-metals-in-soils-and-selected-root",
+      "page": "ingredients/leafy-greens"
+    },
+    {
+      "source": "authors2025-detection-of-heavy-metals-concentration-in-vegetables-and",
+      "page": "ingredients/leafy-greens"
+    },
+    {
+      "source": "authors2025-ecological-risk-and-bioaccumulation-of-heavy-metals-in",
+      "page": "ingredients/leafy-greens"
+    },
+    {
+      "source": "authors2021-total-and-bioaccessible-heavy-metals-in-cabbage",
+      "page": "ingredients/leafy-greens"
+    },
+    {
+      "source": "authors2023-accumulation-characteristics-and-evaluation-of-heavy-metals-in",
+      "page": "ingredients/leafy-greens"
+    },
+    {
+      "source": "authors2025-assessment-of-heavy-metal-contamination-in-soils-and",
+      "page": "ingredients/leafy-greens"
+    },
+    {
+      "source": "authors2022-compared-to-the-chemical-fertilizer-in-organic-fertilizer",
+      "page": "ingredients/leafy-greens"
+    },
+    {
+      "source": "authors2026-assessed-the-risks-and-benefits-of-selenium-se",
+      "page": "ingredients/leafy-greens"
+    },
+    {
+      "source": "authors2024-detection-of-heavy-metals-in-some-edible",
+      "page": "ingredients/legumes"
+    },
+    {
+      "source": "authors2012-transfer-factor-of-heavy-metals-from-agricultural-soil",
+      "page": "ingredients/legumes"
+    },
+    {
+      "source": "authors2021-keywords-meat-heavy-metal-toxic-elements-health-risk",
+      "page": "ingredients/meat"
+    },
+    {
+      "source": "authors2025-evaluation-of-concentrations-and-health-risk-assessment-of",
+      "page": "ingredients/meat"
+    },
+    {
+      "source": "authors2025-contamination-levels-in-120-food-samples-collected-from",
+      "page": "ingredients/meat"
+    },
+    {
+      "source": "takanashi2018-aluminum-baking-powder-japan",
+      "page": "ingredients/meat"
+    },
+    {
+      "source": "authors2024-contamination-of-milk-with-some-heavy-metals-in",
+      "page": "ingredients/milk-and-dairy"
+    },
+    {
+      "source": "authors2025-the-icp-ms-study-on-the-release-of",
+      "page": "ingredients/milk-and-dairy"
+    },
+    {
+      "source": "authors2025-evaluation-of-concentrations-and-health-risk-assessment-of",
+      "page": "ingredients/milk-and-dairy"
+    },
+    {
+      "source": "authors2020-dots-from-ethanolic-shallot-extract-for-chromium",
+      "page": "ingredients/milk-and-dairy"
+    },
+    {
+      "source": "authors2024-title-detection-of-titanium-nanoparticles-in-human-animal",
+      "page": "ingredients/milk-and-dairy"
+    },
+    {
+      "source": "authors2024-detection-of-heavy-metals-in-some-edible",
+      "page": "ingredients/non-rice-grains"
+    },
+    {
+      "source": "authors2024-nutritional-deficiencies-however-factors-like-antinutrients-influence-",
+      "page": "ingredients/non-rice-grains"
+    },
+    {
+      "source": "authors2025-evaluation-of-concentrations-and-health-risk-assessment-of",
+      "page": "ingredients/oat"
+    },
+    {
+      "source": "authors2009-cd-cr-cu-mn-y-pb-en-diferentes",
+      "page": "ingredients/olive-oil"
+    },
+    {
+      "source": "authors2025-heavy-metals-in-soils-and-selected-root",
+      "page": "ingredients/parsley"
+    },
+    {
+      "source": "cot2013-uk-aluminum-infant-diet",
+      "page": "ingredients/pasta"
+    },
+    {
+      "source": "authors2012-transfer-factor-of-heavy-metals-from-agricultural-soil",
+      "page": "ingredients/pear"
+    },
+    {
+      "source": "authors2023-health-risk-assessment-for-human-exposure-to-heavy",
+      "page": "ingredients/plantain"
+    },
+    {
+      "source": "authors2025-detection-of-heavy-metals-concentration-in-vegetables-and",
+      "page": "ingredients/potatoes"
+    },
+    {
+      "source": "authors2017-levels-dietary-intake-and-health-risk-of-potentially",
+      "page": "ingredients/potatoes"
+    },
+    {
+      "source": "authors2025-instrumentation-for-monitoring-toxic-elements-in-food-matrices",
+      "page": "ingredients/potatoes"
+    },
+    {
+      "source": "authors2022-effect-of-rice-husk-on-arsenic-accumulation-in",
+      "page": "ingredients/potatoes"
+    },
+    {
+      "source": "authors2022-arsenic-contamination-in-soil-vegetable-groundwater-and-riverine",
+      "page": "ingredients/potatoes"
+    },
+    {
+      "source": "authors2016-a-comparative-study-of-the-content-of-heavy",
+      "page": "ingredients/rapeseed-oil"
+    },
+    {
+      "source": "authors2002-estimating-inorganic-arsenic-exposure-from-u-s-rice",
+      "page": "ingredients/rice"
+    },
+    {
+      "source": "authors2026-fruit-consumption-as-a-gut-health-improving-strategy",
+      "page": "ingredients/rice"
+    },
+    {
+      "source": "authors2017-levels-dietary-intake-and-health-risk-of-potentially",
+      "page": "ingredients/rice"
+    },
+    {
+      "source": "authors2012-transfer-factor-of-heavy-metals-from-agricultural-soil",
+      "page": "ingredients/rice"
+    },
+    {
+      "source": "authors2016-total-arsenic-cadmium-and-lead-determination-in",
+      "page": "ingredients/rice"
+    },
+    {
+      "source": "authors2022-arsenic-contamination-in-soil-vegetable-groundwater-and-riverine",
+      "page": "ingredients/rice"
+    },
+    {
+      "source": "authors2024-assessment-of-arsenic-concentration-in-rice-and-risk",
+      "page": "ingredients/rice"
+    },
+    {
+      "source": "authors2024-detection-of-heavy-metals-in-some-edible",
+      "page": "ingredients/rice"
+    },
+    {
+      "source": "authors2025-distinct-demethylation-pathways-of-rice-and-fish-derived",
+      "page": "ingredients/rice"
+    },
+    {
+      "source": "authors2018-founder-federal-scientific-center",
+      "page": "ingredients/seaweed"
+    },
+    {
+      "source": "authors2025-low-mercury-content-in-seychelles",
+      "page": "ingredients/seaweed"
+    },
+    {
+      "source": "authors2021-journal-of-nutrition-fasting-and-health",
+      "page": "ingredients/sesame-oil"
+    },
+    {
+      "source": "authors2025-seasonal-patterns-of-mercury-bioaccumulation-in-lobsters",
+      "page": "ingredients/shellfish"
+    },
+    {
+      "source": "authors2026-assessed-the-risks-and-benefits-of-selenium-se",
+      "page": "ingredients/shellfish"
+    },
+    {
+      "source": "authors2025-concentrations-in-commonly-consumed-seafood-species",
+      "page": "ingredients/shellfish"
+    },
+    {
+      "source": "authors2016-a-comparative-study-of-the-content-of-heavy",
+      "page": "ingredients/soy"
+    },
+    {
+      "source": "authors2016-a-comparative-study-of-the-content-of-heavy",
+      "page": "ingredients/soybean-oil"
+    },
+    {
+      "source": "authors2025-instrumentation-for-monitoring-toxic-elements-in-food-matrices",
+      "page": "ingredients/spices"
+    },
+    {
+      "source": "authors2025-ecological-risk-and-bioaccumulation-of-heavy-metals-in",
+      "page": "ingredients/spinach"
+    },
+    {
+      "source": "authors2025-assessment-of-heavy-metal-contamination-in-soils-and",
+      "page": "ingredients/spinach"
+    },
+    {
+      "source": "authors2022-compared-to-the-chemical-fertilizer-in-organic-fertilizer",
+      "page": "ingredients/spinach"
+    },
+    {
+      "source": "authors2022-chromium-through-cr-stressed-life-sciences-faculty-of",
+      "page": "ingredients/spinach"
+    },
+    {
+      "source": "authors2026-muhammad-shoaib-rana-gel-alleviates-chromium",
+      "page": "ingredients/spinach"
+    },
+    {
+      "source": "authors2009-cd-cr-cu-mn-y-pb-en-diferentes",
+      "page": "ingredients/sunflower-oil"
+    },
+    {
+      "source": "authors2020-healthy-eating-patterns-should-include-a-variety-of",
+      "page": "ingredients/sunflower-seeds"
+    },
+    {
+      "source": "authors2025-leading-to-comparisons-with-the-common",
+      "page": "ingredients/sweet-potato"
+    },
+    {
+      "source": "authors2015-reclaimed-water-through-field-trials-on-the-content",
+      "page": "ingredients/tomato"
+    },
+    {
+      "source": "authors2025-detection-of-heavy-metals-concentration-in-vegetables-and",
+      "page": "ingredients/tomato"
+    },
+    {
+      "source": "authors2017-levels-dietary-intake-and-health-risk-of-potentially",
+      "page": "ingredients/tomato"
+    },
+    {
+      "source": "authors2023-determination-of-heavy-metals-concentrations-in-soil-and",
+      "page": "ingredients/tomato"
+    },
+    {
+      "source": "authors2007-or-posting-on-open-internet-sites-your-personal",
+      "page": "ingredients/tomato"
+    },
+    {
+      "source": "bfr2020-aluminum-faq-consumer-products",
+      "page": "ingredients/tomato"
+    },
+    {
+      "source": "authors2020-healthy-eating-patterns-should-include-a-variety-of",
+      "page": "ingredients/watermelon"
+    },
+    {
+      "source": "authors2018-toxic-metals-like-arsenic-cadmium-and-lead-as",
+      "page": "ingredients/wheat"
+    },
+    {
+      "source": "authors2023-mercury-speciation-in-selenium-enriched-wheat",
+      "page": "ingredients/wheat"
+    },
+    {
+      "source": "authors2012-transfer-factor-of-heavy-metals-from-agricultural-soil",
+      "page": "ingredients/winter-squash"
+    },
+    {
+      "source": "authors2025-evaluation-of-concentrations-and-health-risk-assessment-of",
+      "page": "ingredients/yogurt"
+    },
+    {
       "source": "fera2014-fsa-metals-infant-foods-formula",
       "page": "products/baby-cereals-dry-non-rice"
     },
@@ -3101,6 +3809,10 @@
     },
     {
       "source": "price2023-baby-food-lead-biokinetic-models",
+      "page": "products/baby-cereals-dry-non-rice"
+    },
+    {
+      "source": "trace2025-trace-element-intake-dairy-free",
       "page": "products/baby-cereals-dry-non-rice"
     },
     {
@@ -3146,6 +3858,30 @@
     {
       "source": "price2023-baby-food-lead-biokinetic-models",
       "page": "products/fruit-purees"
+    },
+    {
+      "source": "igweze2020-nigeria-infant-formula-al-as-hg",
+      "page": "products/infant-food-powder"
+    },
+    {
+      "source": "mgbemena2026-nigeria-baby-milk-infant-formula",
+      "page": "products/infant-food-powder"
+    },
+    {
+      "source": "toledo2024-brazil-infant-cereal-elements-risk",
+      "page": "products/infant-food-powder"
+    },
+    {
+      "source": "rahati2025-iran-infant-formula-baby-food-monte-carlo",
+      "page": "products/infant-food-powder"
+    },
+    {
+      "source": "chronchol2026-poland-dairy-free-infant-porridges",
+      "page": "products/infant-food-powder"
+    },
+    {
+      "source": "nyasardzi2025-ghana-baby-foods-safety-risk",
+      "page": "products/infant-food-powder"
     },
     {
       "source": "fda2026-infant-formula-product-testing-results",
@@ -3234,6 +3970,50 @@
     {
       "source": "index",
       "page": "mitigation/index"
+    },
+    {
+      "source": "efsa2024-inorganic-arsenic-update",
+      "page": "methodology/dose-response"
+    },
+    {
+      "source": "desai2024-atsdr-simulation",
+      "page": "methodology/dose-response"
+    },
+    {
+      "source": "satarug2025-cadmium-risk-assessment",
+      "page": "methodology/dose-response"
+    },
+    {
+      "source": "hayashi2024-urinary-cadmium-bmd",
+      "page": "methodology/dose-response"
+    },
+    {
+      "source": "depretis2025-bmd-case-control",
+      "page": "methodology/dose-response"
+    },
+    {
+      "source": "mak2025-cadmium-addendum",
+      "page": "methodology/dose-response"
+    },
+    {
+      "source": "chen2026-rice-cadmium-china",
+      "page": "methodology/dose-response"
+    },
+    {
+      "source": "efsa2024-organoarsenic",
+      "page": "methodology/dose-response"
+    },
+    {
+      "source": "yang2025-lead-hypertension",
+      "page": "methodology/dose-response"
+    },
+    {
+      "source": "bian2026-arsenic-lipids",
+      "page": "methodology/dose-response"
+    },
+    {
+      "source": "yin2026-mixture-statistics",
+      "page": "methodology/dose-response"
     }
   ],
   "canonical_issues": []

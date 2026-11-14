@@ -6,7 +6,7 @@ name: Palladium
 species: [Pd, palladium-compounds, palladium-ions]
 audience: [regulator, educator, researcher]
 microbiome_relevance: unknown
-sources: 32
+sources: 34
 wiki_doi: null
 updated: 2026-11-06
 status: populated

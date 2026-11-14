@@ -116,7 +116,7 @@ hmtc_standard_source: category-default:4
 hmtc_panel: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
 evidence_coverage_missing: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
 updated: 2026-05-13
-sources: 2
+sources: 5
 hero_image: /static/heroes/apple-juice-pie-applesauce.webp
 quick_read:
   summary: "Applesauce inherits metals from apples and added ingredients, while non-detects in bottled samples do not establish absence."
@@ -143,7 +143,7 @@ hero_image_alt: "A glass of apple juice, a bowl of applesauce, a slice of apple 
   </ul>
 </div>
 
-This page draws on evidence from [[sources/fda2022-tds-elements-fy2018-fy2020|FDA]] and [[sources/fsa2016-infant-food-formula-metals-survey|UK Food Standards Agency]], together with 2 peer-reviewed studies and 2 other cited sources. The complete citation list is at the bottom of the page.
+This page draws on evidence from [[sources/fda2022-tds-elements-fy2018-fy2020|FDA]], [[sources/fsa2016-infant-food-formula-metals-survey|UK Food Standards Agency]], [[sources/cfia2023-childrens-food-project|CFIA 2023]], and [[sources/cfia2009-2010-childrens-food-project|CFIA 2009-2010]], together with 2 peer-reviewed studies and 2 other cited sources. The complete citation list is at the bottom of the page.
 <!-- END: hmi-opening -->
 
 ## Overview
@@ -166,8 +166,8 @@ Per-analyte snapshot derived from the machine-readable `contamination_profile` i
 | tAs | n=1 dataset; composites=3 | ND (<3; source reporting limit) | low | [[sources/fda2022-tds-elements-fy2018-fy2020\|1]] |
 | tHg | n=1 dataset; composites=3 | ND (<1; source reporting limit) | low | [[sources/fda2022-tds-elements-fy2018-fy2020\|1]] |
 | Ni | n=1 dataset; composites=3 | ND (<40; source reporting limit) | low | [[sources/fda2022-tds-elements-fy2018-fy2020\|1]] |
-| Al | data gap | — | — | — |
-| Cr | n=1 dataset; composites=3 | ND (<50; source reporting limit) | low | [[sources/fda2022-tds-elements-fy2018-fy2020\|1]] |
+| Al | n=25 | 79–2360 (mean 541) | low | [[sources/cfia2023-childrens-food-project\|6]] |
+| Cr | n=1 dataset; composites=3; n=25 | ND (<50; source reporting limit); 3 of 25 detected (23–32) | low | [[sources/fda2022-tds-elements-fy2018-fy2020\|1]], [[sources/cfia2023-childrens-food-project\|6]] |
 | Sn | data gap | — | — | — |
 | U | n=1 dataset; composites=3 | ND (<1; source reporting limit) | low | [[sources/fda2022-tds-elements-fy2018-fy2020\|1]] |
 
@@ -205,9 +205,16 @@ FDA measured the prepared foods named below. Each row describes that food and pr
 | 84: Applesauce, bottled | U | 3 | 0 | ND in all composites | 1 |
 <!-- END: hmi-fda-tds-occurrence -->
 
+The March 2025 FSANZ survey of metals in apple juice and other apple products [[sources/fsanz2025-metals-apple-juice-other-apple-products]] reports lead in apple sauce (n=2). Lead was detected in 1 of 2 apple sauce samples at 0.010 mg/kg, equal to the limit of reporting. That apple-sauce row is exact for applesauce, with a very small sample count.
+
+
 ## Ranges by source, region, and variety
 
 The FDA FY2018-FY2020 TDS dataset for bottled applesauce (TDS Food 84, n=3) is the sole quantitative occurrence source in the current corpus ([[sources/fda2022-tds-elements-fy2018-fy2020|FDA 2022]]). All seven analytes measured in that dataset (Cd, Cr, Ni, Pb, U, tAs, tHg) were reported as zero across all three samples, indicating concentrations at or below detection limits under TDS analytical conditions. With n=3, this distribution provides low confidence in the central tendency and cannot characterize the upper tail of the distribution or geographic or varietal variation. Regional variation in apple source (domestic versus imported concentrate) and variety selection (Gala, Fuji, Golden Delicious) may influence metal concentrations but are not resolvable from TDS data alone. Synthesis of ranges will be updated when additional sources with geographic and variety metadata are integrated.
+
+The 2023 CFIA Canadian Children's Food Project ([[sources/cfia2023-childrens-food-project|CFIA 2023]]) measured 18 metals in 25 applesauce products purchased in Ottawa in February 2024. Aluminum was detected in all 25 samples at concentrations ranging from 0.079 to 2.36 ppm (79 to 2360 ppb), with a mean of 0.541 ppm (541 ppb), making this the first quantitative aluminum occurrence dataset specific to retail applesauce. Chromium was detected in 3 of 25 samples at 0.023 to 0.032 ppm (23 to 32 ppb), with a mean detection of 0.029 ppm (29 ppb); the remaining 22 samples were non-detects. Arsenic, cadmium, lead, mercury, nickel, and tin were not detected in any of the 25 samples. These results are on an as-purchased basis using official CFIA survey methods.
+
+The CFIA 2009-2010 Canadian Children's Food Project ([[sources/cfia2009-2010-childrens-food-project|CFIA 2009-2010]]) analyzed 8 applesauce samples (Table 2-1; varieties including unsweetened, flavored, apple-and-cranberry, and cinnamon) as part of a broader "processed fruits and vegetables" product type (n across all subcategories reported in aggregate in Table 3-6). Because the published summary aggregates all processed fruits and vegetables into a single row, applesauce-specific concentration values cannot be extracted from that report. The source is retained in the legend for context but does not contribute applesauce-specific occurrence values to the contamination profile.
 
 ## Processing effects
 
@@ -278,17 +285,22 @@ Works cited in this page's text, in first-appearance order. See [Sources](#sourc
 4. [[sources/troeschel2024-cinnamon-applesauce-lead|Investigation of Lead and Chromium Exposure After Consumption of Contaminated Cinnamon-Containing Applesauce — United States, November 2023–April 2024]]<span class="hmi-ref-meta">Troeschel AN, Buser MC, Winquist A, Ruckart P, Yeh M, Kuai D, et al. · Morbidity and Mortality Weekly Report (MMWR) · 2024 · [doi.org/10.15585/mmwr.mm7414a2](https://doi.org/10.15585/mmwr.mm7414a2)</span><span class="hmi-ref-tag">Government</span>
 5. [[sources/napier2024-wanabana-lead-apple-cinnamon|Childhood Lead Exposure Linked to Apple Cinnamon Fruit Puree Pouches — North Carolina, June 2023–January 2024]]<span class="hmi-ref-meta">Napier MD and et al. · MMWR Morbidity and Mortality Weekly Report · 2024 · [doi.org/10.15585/mmwr.mm7328a2](https://doi.org/10.15585/mmwr.mm7328a2)</span><span class="hmi-ref-tag">Government</span>
 6. [[sources/fsa2016-infant-food-formula-metals-survey|Survey of metals in commercial infant foods, infant formula and non-infant specific foods]]<span class="hmi-ref-meta">Food Standards Agency / Fera Science Ltd · UK Food Standards Agency report FS102048 · 2016 · [www.food.gov.uk](https://www.food.gov.uk/research/chemical-hazards-in-food-and-feed/infant-metals-survey)</span><span class="hmi-ref-tag">Government</span>
+7. [[sources/cfia2023-childrens-food-project|Canadian Children's Food Project — 2023 Survey Results]]<span class="hmi-ref-meta">Canadian Food Inspection Agency · CFIA Canadian Children's Food Project · 2023 · [inspection.canada.ca](https://inspection.canada.ca/food-safety-for-industry/food-chemistry-and-microbiology/food-safety-testing-bulletin-and-reports/2023-canadian-children-s-food-project/eng/1718895390753/1718895391190)</span><span class="hmi-ref-tag">Government</span>
+8. [[sources/cfia2009-2010-childrens-food-project|Canadian Children's Food Project — 2009-2010 Survey Results]]<span class="hmi-ref-meta">Canadian Food Inspection Agency · CFIA Canadian Children's Food Project · 2009–2010 · [inspection.canada.ca](https://inspection.canada.ca/food-safety-for-industry/food-chemistry-and-microbiology/food-safety-testing-bulletin-and-reports/canadian-children-s-food-project/eng/1332688854026/1332688990124)</span><span class="hmi-ref-tag">Government</span>
 <!-- END: hmi-page-references -->
 
 <!-- BEGIN: hmi-source-legend -->
 ## Sources
 
-<p class="hmi-table-note">Sources catalogued for this page. The last column says how each source is used here.</p>
+<p class="hmi-table-note">Source records associated with this topic. Inclusion does not establish that every finding applies to this product or ingredient. References above identify works cited in the text.</p>
 
 | # | Citation | Year | Type | Used on this page for |
 | --- | --- | ---: | --- | --- |
-| 1 | [[sources/troeschel2024-cinnamon-applesauce-lead\|Troeschel et al. 2024]]. *Investigation of Lead and Chromium Exposure After Consumption of Contaminated Cinnamon-Containing Applesauce — United States, November 2023–April 2024*, Morbidity and Mortality Weekly Report (MMWR) | 2024 | Government report | National CDC investigation of 566 lead and chromium poisoning cases tied to cinnamon-containing applesauce with lead chromate identified as the adulterating agent |
-| 2 | [[sources/fda2022-tds-elements-fy2018-fy2020\|FDA 2022]]. *FY2018-FY2020 TDS Elements Analytical Results*, FDA Total Diet Study | 2022 | Government dataset | FDA TDS FY2018–FY2020 Cd, Cr, Ni, Pb, U, tAs, tHg occurrence distributions for Applesauce, bottled (n=3); all analytes reported as zero (BDL) |
+| 1 | [[sources/fsanz2025-metals-apple-juice-other-apple-products\|Zealand 2025]]. *Metals in Apple Juice and other Apple Products. Survey Report, March 2025*, Food Standards Australia New Zealand | 2025 | Government report | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 2 | [[sources/troeschel2024-cinnamon-applesauce-lead\|Troeschel et al. 2024]]. *Investigation of Lead and Chromium Exposure After Consumption of Contaminated Cinnamon-Containing Applesauce — United States, November 2023–April 2024*, Morbidity and Mortality Weekly Report (MMWR) | 2024 | Government report | National CDC investigation of 566 lead and chromium poisoning cases tied to cinnamon-containing applesauce with lead chromate identified as the adulterating agent |
+| 3 | [[sources/cfia2023-childrens-food-project\|CFIA 2023]]. *Children's Food Project - Annual Report 2023*, Canadian Food Inspection Agency | 2023 | Government report | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 4 | [[sources/fda2022-tds-elements-fy2018-fy2020\|FDA 2022]]. *FY2018-FY2020 TDS Elements Analytical Results*, FDA Total Diet Study | 2022 | Government dataset | FDA TDS FY2018–FY2020 Cd, Cr, Ni, Pb, U, tAs, tHg occurrence distributions for Applesauce, bottled (n=3); all analytes reported as zero (BDL) |
+| 5 | [[sources/cfia2009-2010-childrens-food-project\|CFIA 2011]]. *Children's Food Project 2009-2010 Report on Sampling*, Canadian Food Inspection Agency | 2011 | Government report | Contribution to this topic remains under review; see the source record for its reported scope. |
 <!-- END: hmi-source-legend -->
 
 <!-- BEGIN: hmi-page-history -->

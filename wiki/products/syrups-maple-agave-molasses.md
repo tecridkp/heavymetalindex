@@ -129,13 +129,13 @@ Works cited in this page's text, in first-appearance order. Each title links to 
 <!-- BEGIN: hmi-source-legend -->
 ## Sources
 
-<p class="hmi-table-note">Sources catalogued for this page. The last column says how each source is used here.</p>
+<p class="hmi-table-note">Source records associated with this topic. Inclusion does not establish that every finding applies to this product or ingredient. References above identify works cited in the text.</p>
 
 | # | Citation | Year | Type | Used on this page for |
 | --- | --- | ---: | --- | --- |
 | 1 | [[sources/richardson2025-maple-syrup-sap-metals-northeast\|Richardson 2025]]. *Nutrient and Trace Elements in Suburban Sugar Maple (Acer saccharum) Sap, Syrup, and Soils from Massachusetts, Connecticut, New Jersey, and Pennsylvania*, Bulletin of Environmental Contamination and Toxicology | 2025 | Peer-reviewed | US (NE) total arsenic, cadmium, nickel, lead, zinc, copper, chromium, tin, aluminum occurrence in 16 maple syrup batches and 59 sap samples from 4 suburban sites (Amherst MA, West Hartford CT, Roselle NJ, West Scranton PA); sap-to-syrup enrichment factors; equipment contamination mechanisms; risk screening at typical consumption rates (n=16 syrup batches, 59 sap samples) |
-| 2 | [[sources/gajek2026-honey-adulteration-elemental-composition\|Gajek 2026]]. *Analysis of Changes in Selected Physicochemical Parameters and Elemental Composition of Honey as a Result of Adulteration with Sugar Additives*, Foods (Basel) | 2026 | Peer-reviewed | Adjacent-matrix context: elemental profiles of beet molasses and invert syrup as honey adulterants in Poland; toxic elements below LOD in pure honeys; beet molasses cobalt and macromineral content (n=49) |
-| 3 | [[sources/ursache2026-honey-heavy-metals-analytical-review\|Ursache 2026]]. *Analytical Strategies for the Detection of Pesticides, Antibiotics, and Heavy Metals in Honey: Current Advances and Implications for Food Safety*, Foods (Basel) | 2026 | Review | Adjacent-matrix regulatory context: EU lead MRL for honey (0.1 mg/kg); geographic survey of lead and cadmium detections in European honey |
+| 2 | [[sources/grembecka2012-poland-confectionery-sugar-cocoa-chocolate-minerals\|Grembecka et al. 2012]]. *Differentiation of Confectionery Products Based on Mineral Composition*, Food Analytical Methods 2012, 5: 250-259 | 2012 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 3 | [[sources/hassan2010-assiut-honey-molasses-lead-cadmium\|Hassan et al. 2010]]. *Evaluation of Lead, Cadmium and Copper Concentrations in Bee Honey and Edible Molasses*, American Journal of Applied Sciences 7(3): 315-322, 2010 | 2010 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
 <!-- END: hmi-source-legend -->
 
 <!-- BEGIN: hmi-page-history -->

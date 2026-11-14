@@ -16,7 +16,7 @@ audience: [regulator, educator, brand-legal, brand-qa, retailer-compliance]
 products_status: scaffold
 splits_locked: false
 literature_scope: none
-sources: 1
+sources: 7
 wiki_doi: null
 updated: 2026-06-08
 hero_image: /static/heroes/fresh-frozen-dairy-desserts.webp
@@ -57,11 +57,17 @@ Methodology rules for speciation, basis preservation, non-detect handling, and s
 <!-- BEGIN: hmi-source-legend -->
 ## Sources
 
-<p class="hmi-table-note">Sources catalogued for this page. The last column says how each source is used here.</p>
+<p class="hmi-table-note">Source records associated with this topic. Inclusion does not establish that every finding applies to this product or ingredient. References above identify works cited in the text.</p>
 
 | # | Citation | Year | Type | Used on this page for |
 | --- | --- | ---: | --- | --- |
-| 1 | [[sources/abdel-rahman2019-egypt-nonalcoholic-beverages-metals\|Abdel-Rahman et al. 2019]]. *Heavy metals content in some non-alcoholic beverages (carbonated drinks, flavored yogurt drinks, and juice drinks) of the Egyptian markets*, Toxicology Reports | 2019 | Peer-reviewed | EG Cd, Pb, Cr, Ni, Fe, Mn, Cu occurrence in Twelve flavored yogurt drinks, eighteen juice drinks, and twenty-four carbonated drinks collected from Egyptian local markets between January... (n=54) |
+| 1 | [[sources/marcus2026-organic-conventional-dairy-icpms\|Marcus et al. 2026]]. *From Farm to Retail: Decoding the Elemental Landscape of Milk and Dairy Products Across Organic and Conventional Production Systems Using ICP-MS*, Toxics 2026, 14, 124 | 2026 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 2 | [[sources/basaran2025-turkiye-milk-dairy-metals\|Basaran 2025]]. *Occurrence of Potentially Toxic Metals Detected in Milk and Dairy Products in Türkiye: An Assessment in Terms of Human Exposure and Health Risks*, Foods 2025, 14, 2561 | 2025 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 3 | [[sources/souto2025-milk-dairy-metals-review\|Souto et al. 2025]]. *Heavy Metals in Milk and Dairy Products: Safety and Analysis*, Pollutants 2025, 5(3), 29 | 2025 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 4 | [[sources/nguyen2024-vietnam-milk-dairy-cadmium-mercury\|Nguyen et al. 2024]]. *Assessment of Cadmium and Mercury Contamination of Milk and Dairy Products in Vietnam*, Journal of Nutrition and Food Security 9(3):460-468 | 2024 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 5 | [[sources/abdel-rahman2019-egypt-nonalcoholic-beverages-metals\|Abdel-Rahman et al. 2019]]. *Heavy metals content in some non-alcoholic beverages (carbonated drinks, flavored yogurt drinks, and juice drinks) of the Egyptian markets*, Toxicology Reports | 2019 | Peer-reviewed | EG Cd, Pb, Cr, Ni, Fe, Mn, Cu occurrence in Twelve flavored yogurt drinks, eighteen juice drinks, and twenty-four carbonated drinks collected from Egyptian local markets between January... (n=54) |
+| 6 | [[sources/issa2016-alexandria-dairy-products-metals\|Issa et al. 2016]]. *Determination of some metals in the commonly consumed dairy products randomly collected from the market in Alexandria - Egypt, with an emphasis on toxicity, permissible limits and risk assessment*, International Journal of Pharmacology and Toxicology, 4 (2) (2016) 133-137 | 2016 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
+| 7 | [[sources/shariar2014-chittagong-milk-yoghurt-ghee-lead\|Shahriar et al. 2014]]. *Concentration of Copper and Lead in Market Milk and Milk Products of Bangladesh*, International Letters of Chemistry, Physics and Astronomy 27:56-63 | 2014 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
 <!-- END: hmi-source-legend -->
 
 ## Update history

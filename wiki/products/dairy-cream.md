@@ -25,7 +25,7 @@ audience: [regulator, educator, brand-legal, brand-qa, retailer-compliance]
 products_status: scaffold
 splits_locked: false
 literature_scope: cited
-sources: 9
+sources: 4
 wiki_doi: null
 updated: 2026-11-05
 hero_image: /static/heroes/milk-cream-unmarked-can-bottle.webp
@@ -121,19 +121,14 @@ Works cited in this page's text, in first-appearance order. See [Sources](#sourc
 <!-- BEGIN: hmi-source-legend -->
 ## Sources
 
-<p class="hmi-table-note">Sources catalogued for this page. The last column says how each source is used here.</p>
+<p class="hmi-table-note">Source records associated with this topic. Inclusion does not establish that every finding applies to this product or ingredient. References above identify works cited in the text.</p>
 
 | # | Citation | Year | Type | Used on this page for |
 | --- | --- | ---: | --- | --- |
-| 1 | [[sources/zgavarogea2026-romania-dairy-traceability-cream\|Zgavarogea et al. 2026]]. *Traceability and Health Risk Assessment in the Feed-Animal-Milk Chain*, Foods | 2026 | Peer-reviewed | RO Pb, Cd, Ni in sour cream (n=4) and 9 cheese categories from two Romanian dairy regions, seasonal 2024-2025 (n=88 total) |
-| 2 | [[sources/al-garory2020-basrah-cow-buffalo-dairy-metals\|Al-Garory and Al-Kaabi 2020]]. *Determination of some Heavy Metals Concentration in some Dairy Products from Three Different Regions of Basrah, Iraq*, Basrah Journal of Agricultural Sciences | 2020 | Peer-reviewed | IQ Pb, Cd, Ni, Fe, Cu qualitative trend in cream (Cd and Ni ND) from three Basrah regions (n=90 total including milk, cheese, cream) |
-| 3 | [[sources/hassan2025-milk-products-metal-transfer\|Hassan and Elarnaoutti 2025]]. *Heavy Metals Transfer from Milk into Milk Products*, Turkish Journal of Agriculture - Food Science and Technology | 2025 | Peer-reviewed | EG Pb, Cd, Cu, Zn transfer fractions from milk into cream, skim milk, butter, buttermilk, soft cheese and whey (n=8 milk batches) |
-| 4 | [[sources/chira2026-milk-coagulation-metal-partitioning\|Chira and Amariei 2026]]. *Study on the Effect of Heavy Metal Contamination of Milk on the Coagulation Process*, Foods | 2026 | Peer-reviewed | RO Pb, Cd, Cu partitioning into casein-rich curd versus whey (77-97% curd retention); mechanistic basis for cream as lower-metal fat fraction |
-| 5 | [[sources/pankiewicz2012-thg-dairy-products-poland\|Pankiewicz 2012]]. *Monitoring of total mercury level in selected dairy products from the south-east regions of Poland*, Ecological Chemistry and Engineering A | 2012 | Peer-reviewed | PL total mercury in cream from 6 producers, range 0.01-0.06 µg/kg |
-| 6 | [[sources/basaran2025-turkiye-milk-dairy-metals\|Basaran 2025]]. *Occurrence of Potentially Toxic Metals Detected in Milk and Dairy Products in Türkiye*, Foods | 2025 | Peer-reviewed | TR Al, Cr, Mn, Co, Ni, Cu, As, Cd, Hg, Pb in packaged milk and other dairy (n=66); milk baseline context |
-| 7 | [[sources/good2026-plant-milk-heavy-metals\|Good et al. 2026]]. *Comparative exposure and risk assessment of heavy metals, nutrients, and organochlorine pesticides in cow and plant-based milks*, Scientific Reports | 2026 | Peer-reviewed | US Cr, As, Cd, Pb in 4 brands of cow milk, Houston TX retail; milk baseline context |
-| 8 | [[sources/marcus2026-organic-conventional-dairy-icpms\|Marcus et al. 2026]]. *From Farm to Retail: Decoding the Elemental Landscape of Milk and Dairy Products Across Organic and Conventional Production Systems Using ICP-MS*, Toxics | 2026 | Peer-reviewed | RO Pb, Cd, Hg, As, Cr, Ni, Al, Sn, Cu, Zn in 307 organic and conventional dairy products; milk baseline context |
-| 9 | [[sources/aly2026-egypt-buffalo-milk-metals\|Aly et al. 2026]]. *Heavy metal contamination pathways and health risk assessment in raw buffalo milk from Egyptian dairy environments*, Open Veterinary Journal | 2026 | Peer-reviewed | EG Pb, Cd, Cr, As in composite raw buffalo milk from 3 Giza/Qalyubia farms (n=48); elevated arsenic in periurban Egyptian setting |
+| 1 | [[sources/chira2026-milk-coagulation-metal-partitioning\|Chira et al. 2026]]. *Study on the Effect of Heavy Metal Contamination of Milk on the Coagulation Process*, Foods 15(9):1498 | 2026 | Peer-reviewed | RO Pb, Cd, Cu partitioning into casein-rich curd versus whey (77-97% curd retention); mechanistic basis for cream as lower-metal fat fraction |
+| 2 | [[sources/zgavarogea2026-romania-dairy-traceability-cream\|Zgavarogea et al. 2026]]. *Traceability and Health Risk Assessment in the Feed-Animal-Milk Chain: A Comparative Evaluation of Traditional and Industrial Dairy Systems in Romania*, Foods 2026, 15(16): 2844 | 2026 | Peer-reviewed | RO Pb, Cd, Ni in sour cream (n=4) and 9 cheese categories from two Romanian dairy regions, seasonal 2024-2025 (n=88 total) |
+| 3 | [[sources/hassan2025-milk-products-metal-transfer\|Hassan et al. 2025]]. *Heavy Metals Transfer from Milk into Milk Products*, Turkish Journal of Agriculture - Food Science and Technology, 13(4): 900-906, 2025 | 2025 | Peer-reviewed | EG Pb, Cd, Cu, Zn transfer fractions from milk into cream, skim milk, butter, buttermilk, soft cheese and whey (n=8 milk batches) |
+| 4 | [[sources/al-garory2020-basrah-cow-buffalo-dairy-metals\|Al-Garory et al. 2020]]. *Determination of some Heavy Metals Concentration in some Dairy Products from Three Different Regions of Basrah, Iraq*, Basrah Journal of Agricultural Sciences 33(2):1-13 | 2020 | Peer-reviewed | IQ Pb, Cd, Ni, Fe, Cu qualitative trend in cream (Cd and Ni ND) from three Basrah regions (n=90 total including milk, cheese, cream) |
 <!-- END: hmi-source-legend -->
 
 <!-- BEGIN: hmi-page-history -->

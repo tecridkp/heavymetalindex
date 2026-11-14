@@ -15,7 +15,7 @@ audience: [regulator, educator, brand-legal, brand-qa, retailer-compliance]
 products_status: scaffold
 splits_locked: false
 literature_scope: thin
-sources: 3
+sources: 4
 wiki_doi: null
 updated: 2026-05-17
 hero_image: /static/heroes/art-craft-unmarked-materials.webp
@@ -106,13 +106,14 @@ HMT&C certification thresholds for this row are developed under the certificatio
 <!-- BEGIN: hmi-source-legend -->
 ## Sources
 
-<p class="hmi-table-note">Sources catalogued for this page. The last column says how each source is used here.</p>
+<p class="hmi-table-note">Source records associated with this topic. Inclusion does not establish that every finding applies to this product or ingredient. References above identify works cited in the text.</p>
 
 | # | Citation | Year | Type | Used on this page for |
 | --- | --- | ---: | --- | --- |
 | 1 | [[sources/gautam2024-finger-paints-metals-formaldehyde\|Gautam et al. 2024]]. *Health Risk Assessment: Formaldehyde and Heavy Metals in Finger Paints*, Institute of Environmental Science and Research client report FW24026 for Health New Zealand, National Public Health Service, November 2024 | 2024 | Agency report | NZ/EU/AU tAs, Cd, Cr, Pb, Ni, Al, Cu, Co, Mn, Zn occurrence in No original New Zealand market sampling. ESR/Health New Zealand risk assessment summarizing published finger-paint studies, European Safety Gate/RAPEX... |
 | 2 | [[sources/jalal2020-modeling-clay-metals\|Jalal et al. 2020]]. *Estimation of Some Metals in Children's Colorful Modeling Clay Sold in the Markets of Erbil City, Kurdistan Region, Iraq*, ZANCO Journal of Pure and Applied Sciences 32(5):134-145 | 2020 | Peer-reviewed | IQ/EU Cd, Cr, Cu, Ni occurrence in 54 colorful modeling-clay samples from nine brands purchased in Erbil city markets, Kurdistan Region, Iraq, during January 2018 (n=54) |
 | 3 | [[sources/depa2015-cmr-toys\|Heckmann et al. 2015]]. *CMR Substances in Toys – Market Surveillance and Risk Assessment*, Survey of Chemical Substances in Consumer Products No. 141, 2015. Danish Environmental Protection Agency, Copenhagen. ISBN 978-87-93352-79-7. | 2015 | Regulatory agency report | DK/EU Sn, Al, Pb, Cd, Cr, Ni, Sb, tAs occurrence in Phase 2 chemical analyses: 28 toy products extracted by the Danish EPA's Chemical Inspection Service (CIS) from 30... (n=28) |
+| 4 | [[sources/kawamura2006-harmful-elements-baby-toys\|Kawamura et al. 2006]]. *Contents of Eight Harmful Elements in Baby Toys and Their Migration Tests*, Journal of the Food Hygienic Society of Japan (Shokuhin Eiseigaku Zasshi) 47(2):51-57 | 2006 | Peer-reviewed | Contribution to this topic remains under review; see the source record for its reported scope. |
 <!-- END: hmi-source-legend -->
 
 <!-- BEGIN: hmi-page-history -->
