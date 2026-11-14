@@ -29,7 +29,8 @@
       "pages": {
         "products/baby-cereals-dry-rice-based": {
           "hero_image": "/static/heroes/product-baby-cereals-dry-rice-based-editorial.webp",
-          "hero_image_alt": "Dry rice cereal flakes in a ceramic bowl and spoon beside an open unmarked container."
+          "hero_image_alt": "Dry rice cereal flakes in a ceramic bowl and spoon beside an open unmarked container.",
+          "override_frontmatter": true
         }
       }
     },
@@ -55,7 +56,8 @@
       "pages": {
         "products/baby-cereals-dry-non-rice": {
           "hero_image": "/static/heroes/product-baby-cereals-dry-non-rice-editorial.webp",
-          "hero_image_alt": "Dry infant cereal flakes in a bowl and spoon beside an unmarked container."
+          "hero_image_alt": "Dry infant cereal flakes in a bowl and spoon beside an unmarked container.",
+          "override_frontmatter": true
         }
       }
     },
@@ -81,7 +83,8 @@
       "pages": {
         "products/baby-food": {
           "hero_image": "/static/heroes/product-baby-food-editorial.webp",
-          "hero_image_alt": "Three bowls of smooth purees and a small feeding spoon."
+          "hero_image_alt": "Three bowls of smooth purees and a small feeding spoon.",
+          "override_frontmatter": true
         }
       }
     },
@@ -107,7 +110,8 @@
       "pages": {
         "products/baby-lotion-cream": {
           "hero_image": "/static/heroes/product-baby-lotion-cream-editorial.webp",
-          "hero_image_alt": "Unmarked lotion bottle and open cream jar beside a soft washcloth."
+          "hero_image_alt": "Unmarked lotion bottle and open cream jar beside a soft washcloth.",
+          "override_frontmatter": true
         }
       }
     },
@@ -133,7 +137,8 @@
       "pages": {
         "products/baby-oil": {
           "hero_image": "/static/heroes/product-baby-oil-editorial.webp",
-          "hero_image_alt": "A clear bottle and small dish of pale golden oil beside a folded cloth."
+          "hero_image_alt": "A clear bottle and small dish of pale golden oil beside a folded cloth.",
+          "override_frontmatter": true
         }
       }
     },
@@ -159,7 +164,8 @@
       "pages": {
         "products/baby-powder-cornstarch": {
           "hero_image": "/static/heroes/product-baby-powder-cornstarch-editorial.webp",
-          "hero_image_alt": "An unmarked powder shaker and shallow dish of fine white powder beside a cloth."
+          "hero_image_alt": "An unmarked powder shaker and shallow dish of fine white powder beside a cloth.",
+          "override_frontmatter": true
         }
       }
     },
@@ -185,7 +191,8 @@
       "pages": {
         "products/baby-shampoo-body-wash": {
           "hero_image": "/static/heroes/product-baby-shampoo-body-wash-editorial.webp",
-          "hero_image_alt": "Plain wash bottles, a small dish of clear gel and a folded washcloth."
+          "hero_image_alt": "Plain wash bottles, a small dish of clear gel and a folded washcloth.",
+          "override_frontmatter": true
         }
       }
     },
@@ -211,7 +218,8 @@
       "pages": {
         "products/baby-sunscreen-chemical": {
           "hero_image": "/static/heroes/product-baby-sunscreen-chemical-editorial.webp",
-          "hero_image_alt": "An unmarked sunscreen tube and lotion dab beside a small fabric sunhat."
+          "hero_image_alt": "An unmarked sunscreen tube and lotion dab beside a small fabric sunhat.",
+          "override_frontmatter": true
         }
       }
     },
@@ -237,7 +245,8 @@
       "pages": {
         "products/baby-sunscreen-mineral": {
           "hero_image": "/static/heroes/product-baby-sunscreen-mineral-editorial.webp",
-          "hero_image_alt": "Unmarked sunscreen tube and open cream jar beside a folded sunhat."
+          "hero_image_alt": "Unmarked sunscreen tube and open cream jar beside a folded sunhat.",
+          "override_frontmatter": true
         }
       }
     },
@@ -263,7 +272,8 @@
       "pages": {
         "products/baby-talcum-powder": {
           "hero_image": "/static/heroes/product-baby-talcum-powder-editorial.webp",
-          "hero_image_alt": "An unmarked powder shaker and a shallow dish of fine white powder."
+          "hero_image_alt": "An unmarked powder shaker and a shallow dish of fine white powder.",
+          "override_frontmatter": true
         }
       }
     },
@@ -289,7 +299,8 @@
       "pages": {
         "products/baby-wipes": {
           "hero_image": "/static/heroes/product-baby-wipes-editorial.webp",
-          "hero_image_alt": "An open plain wipes pack with white nonwoven wipes."
+          "hero_image_alt": "An open plain wipes pack with white nonwoven wipes.",
+          "override_frontmatter": true
         }
       }
     },
@@ -315,7 +326,8 @@
       "pages": {
         "products/blankets-and-sleep-sacks": {
           "hero_image": "/static/heroes/product-blankets-and-sleep-sacks-editorial.webp",
-          "hero_image_alt": "A folded infant blanket and an empty cream fabric sleeping sack."
+          "hero_image_alt": "A folded infant blanket and an empty cream fabric sleeping sack.",
+          "override_frontmatter": true
         }
       }
     },
@@ -341,7 +353,8 @@
       "pages": {
         "products/children-personal-care": {
           "hero_image": "/static/heroes/product-children-personal-care-editorial.webp",
-          "hero_image_alt": "Unmarked wash bottle and cream tube with a soap bar and washcloth."
+          "hero_image_alt": "Unmarked wash bottle and cream tube with a soap bar and washcloth.",
+          "override_frontmatter": true
         }
       }
     },
@@ -367,7 +380,8 @@
       "pages": {
         "products/childrens-jewelry": {
           "hero_image": "/static/heroes/product-childrens-jewelry-editorial.webp",
-          "hero_image_alt": "Small bead bracelets and a pendant necklace on a dark dish."
+          "hero_image_alt": "Small bead bracelets and a pendant necklace on a dark dish.",
+          "override_frontmatter": true
         }
       }
     },
@@ -393,7 +407,8 @@
       "pages": {
         "products/childrens-lip-balm-mineral-bearing": {
           "hero_image": "/static/heroes/product-childrens-lip-balm-mineral-bearing-editorial.webp",
-          "hero_image_alt": "Plain lip balm tubes with one pale balm stick exposed."
+          "hero_image_alt": "Plain lip balm tubes with one pale balm stick exposed.",
+          "override_frontmatter": true
         }
       }
     },
@@ -419,7 +434,8 @@
       "pages": {
         "products/childrens-lip-balm-plain": {
           "hero_image": "/static/heroes/product-childrens-lip-balm-plain-editorial.webp",
-          "hero_image_alt": "An open lip balm tin beside a plain capped tube."
+          "hero_image_alt": "An open lip balm tin beside a plain capped tube.",
+          "override_frontmatter": true
         }
       }
     },
@@ -445,7 +461,8 @@
       "pages": {
         "products/childrens-makeup": {
           "hero_image": "/static/heroes/product-childrens-makeup-editorial.webp",
-          "hero_image_alt": "Small cosmetic compacts, a brush and a plain balm tube."
+          "hero_image_alt": "Small cosmetic compacts, a brush and a plain balm tube.",
+          "override_frontmatter": true
         }
       }
     },
@@ -471,7 +488,8 @@
       "pages": {
         "products/childrens-nail-polish": {
           "hero_image": "/static/heroes/product-childrens-nail-polish-editorial.webp",
-          "hero_image_alt": "Small unmarked nail polish bottles with a polish brush."
+          "hero_image_alt": "Small unmarked nail polish bottles with a polish brush.",
+          "override_frontmatter": true
         }
       }
     },
@@ -497,7 +515,8 @@
       "pages": {
         "products/diaper-cream-non-zno": {
           "hero_image": "/static/heroes/product-diaper-cream-non-zno-editorial.webp",
-          "hero_image_alt": "An unmarked ointment jar and tube beside a folded diaper."
+          "hero_image_alt": "An unmarked ointment jar and tube beside a folded diaper.",
+          "override_frontmatter": true
         }
       }
     },
@@ -523,7 +542,8 @@
       "pages": {
         "products/diaper-cream-zno": {
           "hero_image": "/static/heroes/product-diaper-cream-zno-editorial.webp",
-          "hero_image_alt": "An open jar of thick white cream and a plain tube beside a cloth diaper."
+          "hero_image_alt": "An open jar of thick white cream and a plain tube beside a cloth diaper.",
+          "override_frontmatter": true
         }
       }
     },
@@ -549,7 +569,8 @@
       "pages": {
         "products/diapers-and-components": {
           "hero_image": "/static/heroes/product-diapers-and-components-editorial.webp",
-          "hero_image_alt": "Plain disposable diapers beside white absorbent material."
+          "hero_image_alt": "Plain disposable diapers beside white absorbent material.",
+          "override_frontmatter": true
         }
       }
     },
@@ -575,7 +596,8 @@
       "pages": {
         "products/fish-containing-baby-foods": {
           "hero_image": "/static/heroes/product-fish-containing-baby-foods-editorial.webp",
-          "hero_image_alt": "A bowl and spoon of smooth pale puree beside a plain jar."
+          "hero_image_alt": "A bowl and spoon of smooth pale puree beside a plain jar.",
+          "override_frontmatter": true
         }
       }
     },
@@ -601,7 +623,8 @@
       "pages": {
         "products/infant-and-child-foods-master": {
           "hero_image": "/static/heroes/product-infant-and-child-foods-master-editorial.webp",
-          "hero_image_alt": "Small bowls of puree and porridge beside a plain jar and feeding spoon."
+          "hero_image_alt": "Small bowls of puree and porridge beside a plain jar and feeding spoon.",
+          "override_frontmatter": true
         }
       }
     },
@@ -627,7 +650,8 @@
       "pages": {
         "products/infant-bottle-nipples": {
           "hero_image": "/static/heroes/product-infant-bottle-nipples-editorial.webp",
-          "hero_image_alt": "Silicone bottle nipples and a plain collar ring on a dark tray."
+          "hero_image_alt": "Silicone bottle nipples and a plain collar ring on a dark tray.",
+          "override_frontmatter": true
         }
       }
     },
@@ -653,7 +677,8 @@
       "pages": {
         "products/infant-bottles": {
           "hero_image": "/static/heroes/product-infant-bottles-editorial.webp",
-          "hero_image_alt": "Two clear unmarked feeding bottles with silicone nipples."
+          "hero_image_alt": "Two clear unmarked feeding bottles with silicone nipples.",
+          "override_frontmatter": true
         }
       }
     }

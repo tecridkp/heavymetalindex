@@ -16,7 +16,7 @@ for(const x of done){
  const rec=registry.pages['products/'+x.slug];assert.equal(rec.hero_image,'/'+x.path.replace(/^quartz\//,''));assert.equal(rec.hero_image_alt,x.alt);
  const h=hash(x.path);assert.equal(registry.assets[rec.hero_image],h);assert(!hashes.has(h),'Duplicate image bytes');hashes.add(h);
  const info=execFileSync('webpinfo',[x.path],{encoding:'utf8'});assert.match(info,/Canvas size 2164 x 721/);assert.match(info,/No error detected/);assert.match(info,/Alpha: 0/);assert.match(info,/XMP: 1/);
- const metadata=execFileSync('webpmux',['-get','xmp',x.path,'-o','-'],{encoding:'utf8'});assert.match(metadata,/Heavy Metal Index/);assert.match(metadata,/trainedAlgorithmicMedia/);
+ const metadata=execFileSync('webpmux',['-get','xmp',x.path,'-o','-'],{encoding:'utf8',stdio:['ignore','pipe','pipe']});assert.match(metadata,/Heavy Metal Index/);assert.match(metadata,/trainedAlgorithmicMedia/);
  const manifest=JSON.parse(fs.readFileSync(`data/design/image-batch-${x.batch}.json`,'utf8'));const a=manifest.assets.find(a=>a.slug===x.slug);assert.equal(a.sha256,h);assert.equal(a.quality,85);assert.equal(a.prompt.startsWith(manifest.commonPrompt+' '),true);assert.equal(a.originalSha256,hash(a.originalArchive));assert(a.originalWidth>=2164&&a.originalHeight>=721);
  assert(fs.statSync(x.path).size<256000,`Large asset requires review: ${x.slug}`);
 }

@@ -1,0 +1,5 @@
+{
+  "attempt": "cua.createBrowserTab(\"iab\", \"http://127.0.0.1:8779/baby-cereals-dry-rice-based.html\", {visible:false})",
+  "error": "The browser access host is unavailable",
+  "status": "browser-screenshots-unavailable; source masters inspected visually; actual HeroBand SSR source and alt checked"
+}

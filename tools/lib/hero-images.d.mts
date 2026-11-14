@@ -13,4 +13,5 @@ export function heroImageObject(asset: unknown): Record<string, unknown> | undef
 export function pageHeroImage(page: string): {
   hero_image: string
   hero_image_alt?: string
+  override_frontmatter?: boolean
 } | null

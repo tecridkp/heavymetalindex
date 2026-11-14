@@ -294,7 +294,8 @@ export default (() => {
     ] : snapshotRows(fm, section, citedBy, isIndex)
     // Product image assignments live outside prose so parallel article updates
     // cannot overwrite the category's registered artwork or descriptive alt.
-    const registeredHero = section === "products" && !isIndex ? pageHeroImage(String(slug)) : null
+    const productAssignment = section === "products" && !isIndex ? pageHeroImage(String(slug)) : null
+    const registeredHero = productAssignment?.override_frontmatter ? productAssignment : null
     const assignedImage = registeredHero?.hero_image ?? fm.hero_image
     const heroImage = typeof assignedImage === "string" &&
       /^\/static\/heroes\/[a-z0-9-]+\.webp$/.test(assignedImage) ? assignedImage : layout?.image

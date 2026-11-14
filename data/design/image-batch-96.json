@@ -1,0 +1,688 @@
+{
+  "order": "PP-IMAGE-GAPS-CODEX-1",
+  "batch": 96,
+  "generationDate": "2026-11-14",
+  "generator": "Codex built-in image_gen tool",
+  "styleDocument": "docs/IMAGE-STYLE.md",
+  "commonPrompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene:",
+  "interpretation": "Conceptual editorial still lifes; not photographs of tested samples or analytical evidence.",
+  "assets": [
+    {
+      "slug": "infant-cereal",
+      "path": "quartz/static/heroes/product-infant-cereal-editorial.webp",
+      "url": "/static/heroes/product-infant-cereal-editorial.webp",
+      "original": "exec-ceb4073b-05e7-4eb6-ae00-1271ec4fc994.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-ceb4073b-05e7-4eb6-ae00-1271ec4fc994.png",
+      "originalSha256": "e77df4c8a702adb459e38ca911a978c07480da6228a1366c87ade0b338b3b0e3",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: Small ceramic bowl of fine dry infant cereal flakes beside a small bowl of soft prepared porridge and a plain spoon. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "Small ceramic bowl of fine dry infant cereal flakes beside a small bowl of soft prepared porridge and a plain spoon.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "2b796468120308cae57bb87367172a6e70ac4a89bb18bb02501b0718a1634913",
+      "bytes": 107352,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/infant-cereal": {
+          "hero_image": "/static/heroes/product-infant-cereal-editorial.webp",
+          "hero_image_alt": "Dry cereal flakes and prepared porridge in small bowls beside a spoon.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "infant-clothing",
+      "path": "quartz/static/heroes/product-infant-clothing-editorial.webp",
+      "url": "/static/heroes/product-infant-clothing-editorial.webp",
+      "original": "exec-feeae861-3ff7-4577-8f49-8b7de48b12dd.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-feeae861-3ff7-4577-8f49-8b7de48b12dd.png",
+      "originalSha256": "cf54dbfa8bf2a9355a5e89264701eb2d6a1ed4fce50900f86566f3c708b80a08",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: Neatly folded plain infant cotton onesies and soft pajamas in cream and muted burgundy, an empty small outerwear jacket behind; no child or mannequin. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "Neatly folded plain infant cotton onesies and soft pajamas in cream and muted burgundy, an empty small outerwear jacket behind; no child or mannequin.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "2932b61a0854d31c59a1bf100689680bf989a7cf34e36d881e1d4098f86807ce",
+      "bytes": 80560,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/infant-clothing": {
+          "hero_image": "/static/heroes/product-infant-clothing-editorial.webp",
+          "hero_image_alt": "Folded plain infant onesies, pajamas and a small jacket.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "infant-food-fruits",
+      "path": "quartz/static/heroes/product-infant-food-fruits-editorial.webp",
+      "url": "/static/heroes/product-infant-food-fruits-editorial.webp",
+      "original": "exec-11bbbfc8-5f22-450a-8cf9-1214792741c3.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-11bbbfc8-5f22-450a-8cf9-1214792741c3.png",
+      "originalSha256": "7c16302f09a6ed5cfd8fc92ee4987c1e4d892d7c831f0061351ac5bf4501e0e3",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: Two small ceramic bowls of smooth generic infant puree in muted golden and pale peach, a small feeding spoon and one plain closed baby food jar. Generic puree appearance cannot establish its ingredients; no ingredient garnish, whole raw ingredients or species cues. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "Two small ceramic bowls of smooth generic infant puree in muted golden and pale peach, a small feeding spoon and one plain closed baby food jar. Generic puree appearance cannot establish its ingredients; no ingredient garnish, whole raw ingredients or species cues.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "3e60707e5726b5b4cfe5f1d9e6623b4ea47b79b48fa1e202dfc4fb41ccdfbd6d",
+      "bytes": 78248,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/infant-food-fruits": {
+          "hero_image": "/static/heroes/product-infant-food-fruits-editorial.webp",
+          "hero_image_alt": "Small bowls of smooth puree beside a feeding spoon and plain jar.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "infant-food-general",
+      "path": "quartz/static/heroes/product-infant-food-general-editorial.webp",
+      "url": "/static/heroes/product-infant-food-general-editorial.webp",
+      "original": "exec-12e6a91e-917e-4e9e-80e0-8cb87af6af9e.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-12e6a91e-917e-4e9e-80e0-8cb87af6af9e.png",
+      "originalSha256": "60c97632ec893562312bd7d3bb6c66fe0981c5031ac402b42155c10d8e4e497b",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: Two small ceramic bowls of smooth generic infant puree in pale cream and muted warm beige, a small feeding spoon and one plain closed baby food jar. Generic puree appearance cannot establish its ingredients; no ingredient garnish, whole raw ingredients or species cues. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "Two small ceramic bowls of smooth generic infant puree in pale cream and muted warm beige, a small feeding spoon and one plain closed baby food jar. Generic puree appearance cannot establish its ingredients; no ingredient garnish, whole raw ingredients or species cues.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "9c3f7fd805d239381921728b1d885a5f0fc64553e3f0326b4ed0343905bbf65d",
+      "bytes": 79738,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/infant-food-general": {
+          "hero_image": "/static/heroes/product-infant-food-general-editorial.webp",
+          "hero_image_alt": "Small bowls of smooth puree beside a feeding spoon and plain jar.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "infant-food-powder",
+      "path": "quartz/static/heroes/product-infant-food-powder-editorial.webp",
+      "url": "/static/heroes/product-infant-food-powder-editorial.webp",
+      "original": "exec-4ebaf6b3-bc9d-42e0-9baf-7df88c2e3838.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-4ebaf6b3-bc9d-42e0-9baf-7df88c2e3838.png",
+      "originalSha256": "39f057b64cf7a0d7f358c697799a540a33f044fc64344a38d18756e6450200c6",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: Fine pale infant food powder in a plain shallow bowl, a small scoop and an open unmarked container. No ingredient garnish or composition cues. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "Fine pale infant food powder in a plain shallow bowl, a small scoop and an open unmarked container. No ingredient garnish or composition cues.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "b3858479badcb6784b6e90207544bd0b584ef7142340f3f04930295b1c04c246",
+      "bytes": 78182,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/infant-food-powder": {
+          "hero_image": "/static/heroes/product-infant-food-powder-editorial.webp",
+          "hero_image_alt": "A bowl of pale food powder beside a scoop and plain container.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "infant-food-puree",
+      "path": "quartz/static/heroes/product-infant-food-puree-editorial.webp",
+      "url": "/static/heroes/product-infant-food-puree-editorial.webp",
+      "original": "exec-f4e70f0d-059c-4bf6-ac04-5ead6faf18a4.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-f4e70f0d-059c-4bf6-ac04-5ead6faf18a4.png",
+      "originalSha256": "075378678fefeec396c128f5224d51acf48fc508e3287eebb0dbd3ec9c291ddc",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: Two small ceramic bowls of smooth generic infant puree in pale cream and muted warm beige, a small feeding spoon and one plain closed baby food jar. Generic puree appearance cannot establish its ingredients; no ingredient garnish, whole raw ingredients or species cues. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "Two small ceramic bowls of smooth generic infant puree in pale cream and muted warm beige, a small feeding spoon and one plain closed baby food jar. Generic puree appearance cannot establish its ingredients; no ingredient garnish, whole raw ingredients or species cues.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "bf0c7d21a7234c3d5afd874f8be89e0e9da392033e28109a21236e25fc4b6e49",
+      "bytes": 73508,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/infant-food-puree": {
+          "hero_image": "/static/heroes/product-infant-food-puree-editorial.webp",
+          "hero_image_alt": "Small bowls of smooth puree beside a feeding spoon and plain jar.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "infant-food-puree-fruit",
+      "path": "quartz/static/heroes/product-infant-food-puree-fruit-editorial.webp",
+      "url": "/static/heroes/product-infant-food-puree-fruit-editorial.webp",
+      "original": "exec-9a7a7b66-6ea6-4e1e-8b42-50ea728fed56.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-9a7a7b66-6ea6-4e1e-8b42-50ea728fed56.png",
+      "originalSha256": "5101b1827741d0cae4100908f72e2377fc26ee5d2836f54d4e4c2214fcde408b",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: Two small ceramic bowls of smooth generic infant puree in muted golden and pale peach, a small feeding spoon and one plain closed baby food jar. Generic puree appearance cannot establish its ingredients; no ingredient garnish, whole raw ingredients or species cues. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "Two small ceramic bowls of smooth generic infant puree in muted golden and pale peach, a small feeding spoon and one plain closed baby food jar. Generic puree appearance cannot establish its ingredients; no ingredient garnish, whole raw ingredients or species cues.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "aa1562868fbdb801fcf12feff950f642e2527316f0a715883d266c78a140d0d1",
+      "bytes": 79032,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/infant-food-puree-fruit": {
+          "hero_image": "/static/heroes/product-infant-food-puree-fruit-editorial.webp",
+          "hero_image_alt": "Small bowls of smooth puree beside a feeding spoon and plain jar.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "infant-food-puree-mixed-meat",
+      "path": "quartz/static/heroes/product-infant-food-puree-mixed-meat-editorial.webp",
+      "url": "/static/heroes/product-infant-food-puree-mixed-meat-editorial.webp",
+      "original": "exec-3fccf8cf-1ad7-4372-b4da-7bc2cc4adc81.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-3fccf8cf-1ad7-4372-b4da-7bc2cc4adc81.png",
+      "originalSha256": "8d259fa07cf4661425fff40b59f799b4746d31e4203fd94242bf5e34a4cded87",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: Two small ceramic bowls of smooth generic infant puree in pale cream and muted warm beige, a small feeding spoon and one plain closed baby food jar. Generic puree appearance cannot establish its ingredients; no ingredient garnish, whole raw ingredients or species cues. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "Two small ceramic bowls of smooth generic infant puree in pale cream and muted warm beige, a small feeding spoon and one plain closed baby food jar. Generic puree appearance cannot establish its ingredients; no ingredient garnish, whole raw ingredients or species cues.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "124fdce1ccccf001e1577902bc6fdbfc4ba4d7f7f35a25ca9e50ef9ab7fdc7f8",
+      "bytes": 83274,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/infant-food-puree-mixed-meat": {
+          "hero_image": "/static/heroes/product-infant-food-puree-mixed-meat-editorial.webp",
+          "hero_image_alt": "Small bowls of smooth puree beside a feeding spoon and plain jar.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "infant-food-puree-fish",
+      "path": "quartz/static/heroes/product-infant-food-puree-fish-editorial.webp",
+      "url": "/static/heroes/product-infant-food-puree-fish-editorial.webp",
+      "original": "exec-016b4cef-513f-4d7f-9026-9e67e1e89966.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-016b4cef-513f-4d7f-9026-9e67e1e89966.png",
+      "originalSha256": "2ad8c5848d57b0facc908f9be28c5760b17b93d1b6af080227e79ae587759210",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: Two small ceramic bowls of smooth generic infant puree in pale cream and muted warm beige, a small feeding spoon and one plain closed baby food jar. Generic puree appearance cannot establish its ingredients; no ingredient garnish, whole raw ingredients or species cues. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "Two small ceramic bowls of smooth generic infant puree in pale cream and muted warm beige, a small feeding spoon and one plain closed baby food jar. Generic puree appearance cannot establish its ingredients; no ingredient garnish, whole raw ingredients or species cues.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "6f09fc749da5c5d2bb0e324650243f00d3d859c8f359b0c29d787e0a6e2dcddb",
+      "bytes": 70710,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/infant-food-puree-fish": {
+          "hero_image": "/static/heroes/product-infant-food-puree-fish-editorial.webp",
+          "hero_image_alt": "Small bowls of smooth puree beside a feeding spoon and plain jar.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "infant-food-puree-poultry",
+      "path": "quartz/static/heroes/product-infant-food-puree-poultry-editorial.webp",
+      "url": "/static/heroes/product-infant-food-puree-poultry-editorial.webp",
+      "original": "exec-f86636ab-28d7-4d14-a012-58c9e496c8aa.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-f86636ab-28d7-4d14-a012-58c9e496c8aa.png",
+      "originalSha256": "2e0001160e2ab37e7817110e0517cf3e36cda60d447d083868035de90b402e89",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: Two small ceramic bowls of smooth generic infant puree in pale cream and muted warm beige, a small feeding spoon and one plain closed baby food jar. Generic puree appearance cannot establish its ingredients; no ingredient garnish, whole raw ingredients or species cues. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "Two small ceramic bowls of smooth generic infant puree in pale cream and muted warm beige, a small feeding spoon and one plain closed baby food jar. Generic puree appearance cannot establish its ingredients; no ingredient garnish, whole raw ingredients or species cues.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "f67ee56648a9e507966faa87e6f9c39388a85cef2d9c434368ecfe90b076bbda",
+      "bytes": 89684,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/infant-food-puree-poultry": {
+          "hero_image": "/static/heroes/product-infant-food-puree-poultry-editorial.webp",
+          "hero_image_alt": "Small bowls of smooth puree beside a feeding spoon and plain jar.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "infant-food-puree-vegetable",
+      "path": "quartz/static/heroes/product-infant-food-puree-vegetable-editorial.webp",
+      "url": "/static/heroes/product-infant-food-puree-vegetable-editorial.webp",
+      "original": "exec-a2786192-d807-4328-a9ea-c5833a905320.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-a2786192-d807-4328-a9ea-c5833a905320.png",
+      "originalSha256": "b975dcefc9ef5b4aa055cb37817a91672bf0a8232fb937a7de3e352a3b902afd",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: Two small ceramic bowls of smooth generic infant puree in muted green and orange, a small feeding spoon and one plain closed baby food jar. Generic puree appearance cannot establish its ingredients; no ingredient garnish, whole raw ingredients or species cues. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "Two small ceramic bowls of smooth generic infant puree in muted green and orange, a small feeding spoon and one plain closed baby food jar. Generic puree appearance cannot establish its ingredients; no ingredient garnish, whole raw ingredients or species cues.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "811342a810c3e8dfc4ae29ab8cbd7405680a20c9f6a137ea206e8d9d2ca36195",
+      "bytes": 88994,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/infant-food-puree-vegetable": {
+          "hero_image": "/static/heroes/product-infant-food-puree-vegetable-editorial.webp",
+          "hero_image_alt": "Small bowls of smooth puree beside a feeding spoon and plain jar.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "infant-food-ready-to-eat",
+      "path": "quartz/static/heroes/product-infant-food-ready-to-eat-editorial.webp",
+      "url": "/static/heroes/product-infant-food-ready-to-eat-editorial.webp",
+      "original": "exec-4bf9fb93-5c60-47f5-a629-79f34e5b3d2a.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-4bf9fb93-5c60-47f5-a629-79f34e5b3d2a.png",
+      "originalSha256": "48d5e05c4885ca3879ea82cc07a733e23daecbac61208650273c8b7ca09df44a",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: Two small ceramic bowls of smooth generic infant puree in pale cream and muted warm beige, a small feeding spoon and one plain closed baby food jar. Generic puree appearance cannot establish its ingredients; no ingredient garnish, whole raw ingredients or species cues. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "Two small ceramic bowls of smooth generic infant puree in pale cream and muted warm beige, a small feeding spoon and one plain closed baby food jar. Generic puree appearance cannot establish its ingredients; no ingredient garnish, whole raw ingredients or species cues.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "07755d74cfc037a35259beef5949d61db430ebd212650eefb73dba473afd7eb6",
+      "bytes": 69210,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/infant-food-ready-to-eat": {
+          "hero_image": "/static/heroes/product-infant-food-ready-to-eat-editorial.webp",
+          "hero_image_alt": "Small bowls of smooth puree beside a feeding spoon and plain jar.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "infant-food-storage-items",
+      "path": "quartz/static/heroes/product-infant-food-storage-items-editorial.webp",
+      "url": "/static/heroes/product-infant-food-storage-items-editorial.webp",
+      "original": "exec-3413b7c0-ed2c-45c8-9491-081a863d07d6.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-3413b7c0-ed2c-45c8-9491-081a863d07d6.png",
+      "originalSha256": "1f56e413ab591f35507ee3ad75a60cae4495828f0a5cf90dbfe982eaf18b9e3a",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: Empty clear milk storage containers with plain lids and two plain translucent milk storage bags, no volume graduations or writing. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "Empty clear milk storage containers with plain lids and two plain translucent milk storage bags, no volume graduations or writing.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "7bba4adb62f43fecdc44e08b9c55d52e94d77791ff4e1f46a27cb1026e79aca1",
+      "bytes": 69836,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/infant-food-storage-items": {
+          "hero_image": "/static/heroes/product-infant-food-storage-items-editorial.webp",
+          "hero_image_alt": "Empty clear containers and plain translucent storage bags.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "infant-food-vegetables",
+      "path": "quartz/static/heroes/product-infant-food-vegetables-editorial.webp",
+      "url": "/static/heroes/product-infant-food-vegetables-editorial.webp",
+      "original": "exec-6edaa5c3-c359-4691-a2c7-44307c1e7864.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-6edaa5c3-c359-4691-a2c7-44307c1e7864.png",
+      "originalSha256": "71cf6d94de1cf7b48434368bbf1e6f2f6584ccce9e9018e96c9492930268201f",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: Two small ceramic bowls of smooth generic infant puree in muted green and orange, a small feeding spoon and one plain closed baby food jar. Generic puree appearance cannot establish its ingredients; no ingredient garnish, whole raw ingredients or species cues. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "Two small ceramic bowls of smooth generic infant puree in muted green and orange, a small feeding spoon and one plain closed baby food jar. Generic puree appearance cannot establish its ingredients; no ingredient garnish, whole raw ingredients or species cues.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "7854abbeede5145707f3bb80ae3dc3feb43ed133a5a10e092b537d403c28f7da",
+      "bytes": 92676,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/infant-food-vegetables": {
+          "hero_image": "/static/heroes/product-infant-food-vegetables-editorial.webp",
+          "hero_image_alt": "Small bowls of smooth puree beside a feeding spoon and plain jar.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "infant-formula",
+      "path": "quartz/static/heroes/product-infant-formula-editorial.webp",
+      "url": "/static/heroes/product-infant-formula-editorial.webp",
+      "original": "exec-58ccdcfd-a080-4ef3-9cf3-b4edd94aaa95.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-58ccdcfd-a080-4ef3-9cf3-b4edd94aaa95.png",
+      "originalSha256": "f34b8a18cdb7140538a010b1151eacb9d28d631e3fe86dbe0d2025f9ee396dfe",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: An open plain unmarked formula container holding fine pale powder, a simple scoop of powder and a shallow ceramic dish of powder. Keep prepared formula generic, no ingredient garnish or composition cues. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "An open plain unmarked formula container holding fine pale powder, a simple scoop of powder and a shallow ceramic dish of powder. Keep prepared formula generic, no ingredient garnish or composition cues.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "0ec8027bd48abc145524c9eb1d4c8a84c05eb0dee65d8c45dfecc8351ec5cc21",
+      "bytes": 68636,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/infant-formula": {
+          "hero_image": "/static/heroes/product-infant-formula-editorial.webp",
+          "hero_image_alt": "An open unmarked container of pale powder beside a scoop and dish.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "infant-formula-concentrated-liquid-non-soy",
+      "path": "quartz/static/heroes/product-infant-formula-concentrated-liquid-non-soy-editorial.webp",
+      "url": "/static/heroes/product-infant-formula-concentrated-liquid-non-soy-editorial.webp",
+      "original": "exec-1ce69533-db4e-43dc-9397-653d5f3c28e2.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-1ce69533-db4e-43dc-9397-653d5f3c28e2.png",
+      "originalSha256": "fbbfd19936c1f732d316b65c1762d8ad938fccd54e6074bd4989a549ffb6a8d3",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: A plain sealed bottle of opaque pale infant formula beside a small clear glass of generic pale liquid and an empty unmarked feeding bottle. No graduations, ingredients, formula-making instructions or composition cues. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "A plain sealed bottle of opaque pale infant formula beside a small clear glass of generic pale liquid and an empty unmarked feeding bottle. No graduations, ingredients, formula-making instructions or composition cues.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "756fe1fa05b96c2fd5fcbbfae7ed5b571a28d760f15b88837a5284f969b26038",
+      "bytes": 48600,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/infant-formula-concentrated-liquid-non-soy": {
+          "hero_image": "/static/heroes/product-infant-formula-concentrated-liquid-non-soy-editorial.webp",
+          "hero_image_alt": "Plain bottles and a small glass of pale formula liquid.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "infant-formula-concentrated-liquid-soy-based",
+      "path": "quartz/static/heroes/product-infant-formula-concentrated-liquid-soy-based-editorial.webp",
+      "url": "/static/heroes/product-infant-formula-concentrated-liquid-soy-based-editorial.webp",
+      "original": "exec-85dfddd5-4f26-43b2-9964-be810e9030a8.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-85dfddd5-4f26-43b2-9964-be810e9030a8.png",
+      "originalSha256": "7c43efebfca3ed156b836b8ce058ff408d8a06fe5b253c0399399b9fcde791f0",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: A plain sealed bottle of opaque pale infant formula beside a small clear glass of generic pale liquid and an empty unmarked feeding bottle. No graduations, ingredients, formula-making instructions or composition cues. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "A plain sealed bottle of opaque pale infant formula beside a small clear glass of generic pale liquid and an empty unmarked feeding bottle. No graduations, ingredients, formula-making instructions or composition cues.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "307854bb2b65fa9d7f132472bfbf0c38e3f376ef41ec69a3d501cbc951117e27",
+      "bytes": 50244,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/infant-formula-concentrated-liquid-soy-based": {
+          "hero_image": "/static/heroes/product-infant-formula-concentrated-liquid-soy-based-editorial.webp",
+          "hero_image_alt": "Plain bottles and a small glass of pale formula liquid.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "infant-formula-dairy",
+      "path": "quartz/static/heroes/product-infant-formula-dairy-editorial.webp",
+      "url": "/static/heroes/product-infant-formula-dairy-editorial.webp",
+      "original": "exec-7ea99f8a-215a-4a30-84f2-543aa006b370.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-7ea99f8a-215a-4a30-84f2-543aa006b370.png",
+      "originalSha256": "e1d1fb8848dec6a544e3a5798c6c03eb3d58f84e663a08489375d10b2b7d11de",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: An open plain unmarked formula container holding fine pale powder, a simple scoop of powder and a shallow ceramic dish of powder. Keep prepared formula generic, no ingredient garnish or composition cues. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "An open plain unmarked formula container holding fine pale powder, a simple scoop of powder and a shallow ceramic dish of powder. Keep prepared formula generic, no ingredient garnish or composition cues.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "c9651d54a0ce90e70d385bd25d456ca13ec6da76822da72b83c28653213ea4fa",
+      "bytes": 65892,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/infant-formula-dairy": {
+          "hero_image": "/static/heroes/product-infant-formula-dairy-editorial.webp",
+          "hero_image_alt": "An open unmarked container of pale powder beside a scoop and dish.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "infant-formula-dairy-free",
+      "path": "quartz/static/heroes/product-infant-formula-dairy-free-editorial.webp",
+      "url": "/static/heroes/product-infant-formula-dairy-free-editorial.webp",
+      "original": "exec-03367926-b16e-4bb4-9e60-39768d6c022a.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-03367926-b16e-4bb4-9e60-39768d6c022a.png",
+      "originalSha256": "7e5b25b1e5c639e851b8bdd8d48cf00b32a311635db8351350df749bd508e48e",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: An open plain unmarked formula container holding fine pale powder, a simple scoop of powder and a shallow ceramic dish of powder. Keep prepared formula generic, no ingredient garnish or composition cues. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "An open plain unmarked formula container holding fine pale powder, a simple scoop of powder and a shallow ceramic dish of powder. Keep prepared formula generic, no ingredient garnish or composition cues.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "5f2162e9dda3ffda1b5cb123840844c1dae7ecd9588a2c8aca472850a974a4af",
+      "bytes": 66170,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/infant-formula-dairy-free": {
+          "hero_image": "/static/heroes/product-infant-formula-dairy-free-editorial.webp",
+          "hero_image_alt": "An open unmarked container of pale powder beside a scoop and dish.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "infant-formula-powder",
+      "path": "quartz/static/heroes/product-infant-formula-powder-editorial.webp",
+      "url": "/static/heroes/product-infant-formula-powder-editorial.webp",
+      "original": "exec-22f768d3-1dbd-489c-94be-c2ae47ef9c73.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-22f768d3-1dbd-489c-94be-c2ae47ef9c73.png",
+      "originalSha256": "cd514abbc3a5e369ca76a9be51d9271875c126725acb931082c27b1aabd399ed",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: An open plain unmarked formula container holding fine pale powder, a simple scoop of powder and a shallow ceramic dish of powder. Keep prepared formula generic, no ingredient garnish or composition cues. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "An open plain unmarked formula container holding fine pale powder, a simple scoop of powder and a shallow ceramic dish of powder. Keep prepared formula generic, no ingredient garnish or composition cues.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "fd1325f8ad5ca269c2b1b33807549af70caee377730e371f5e5ea14ae5892a6a",
+      "bytes": 84976,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/infant-formula-powder": {
+          "hero_image": "/static/heroes/product-infant-formula-powder-editorial.webp",
+          "hero_image_alt": "An open unmarked container of pale powder beside a scoop and dish.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "infant-formula-powder-dairy",
+      "path": "quartz/static/heroes/product-infant-formula-powder-dairy-editorial.webp",
+      "url": "/static/heroes/product-infant-formula-powder-dairy-editorial.webp",
+      "original": "exec-d4ede8e0-c5f9-4723-bead-623f518c926a.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-d4ede8e0-c5f9-4723-bead-623f518c926a.png",
+      "originalSha256": "f5d4a5e8354c3c71722b56218487c791aa62cf68a5fe5be051bfeea64ad87b8c",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: An open plain unmarked formula container holding fine pale powder, a simple scoop of powder and a shallow ceramic dish of powder. Keep prepared formula generic, no ingredient garnish or composition cues. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "An open plain unmarked formula container holding fine pale powder, a simple scoop of powder and a shallow ceramic dish of powder. Keep prepared formula generic, no ingredient garnish or composition cues.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "6d7a01ea46e39dffab017b6fd9d4af3bc7aad1e2d57e7d91a608bea6e8926c5a",
+      "bytes": 80380,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/infant-formula-powder-dairy": {
+          "hero_image": "/static/heroes/product-infant-formula-powder-dairy-editorial.webp",
+          "hero_image_alt": "An open unmarked container of pale powder beside a scoop and dish.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "infant-formula-powder-non-soy",
+      "path": "quartz/static/heroes/product-infant-formula-powder-non-soy-editorial.webp",
+      "url": "/static/heroes/product-infant-formula-powder-non-soy-editorial.webp",
+      "original": "exec-1ac48c3a-1950-4755-97e8-3dcdd6a6a827.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-1ac48c3a-1950-4755-97e8-3dcdd6a6a827.png",
+      "originalSha256": "af95321d3fb0367cdba704c779bd6c09bd6e912ef39b2fec7b750b8232aad264",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: An open plain unmarked formula container holding fine pale powder, a simple scoop of powder and a shallow ceramic dish of powder. Keep prepared formula generic, no ingredient garnish or composition cues. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "An open plain unmarked formula container holding fine pale powder, a simple scoop of powder and a shallow ceramic dish of powder. Keep prepared formula generic, no ingredient garnish or composition cues.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "11a5f757d28b91056d13a6926148b0d93d748ba0a25a064e297bde73b18149a2",
+      "bytes": 98928,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/infant-formula-powder-non-soy": {
+          "hero_image": "/static/heroes/product-infant-formula-powder-non-soy-editorial.webp",
+          "hero_image_alt": "An open unmarked container of pale powder beside a scoop and dish.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "infant-formula-powder-soy",
+      "path": "quartz/static/heroes/product-infant-formula-powder-soy-editorial.webp",
+      "url": "/static/heroes/product-infant-formula-powder-soy-editorial.webp",
+      "original": "exec-4130d426-3351-4dc3-954d-c0cf3cbbdbc1.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-4130d426-3351-4dc3-954d-c0cf3cbbdbc1.png",
+      "originalSha256": "76a24372abfb790e2db72cb29e3ce45297dc28970d0bb3b2acabf335c648b640",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: An open plain unmarked formula container holding fine pale powder, a simple scoop of powder and a shallow ceramic dish of powder. Keep prepared formula generic, no ingredient garnish or composition cues. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "An open plain unmarked formula container holding fine pale powder, a simple scoop of powder and a shallow ceramic dish of powder. Keep prepared formula generic, no ingredient garnish or composition cues.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "3d181b44a93d013a0f3b596f92bdce30207bbb51187baddce80a57c167d3742e",
+      "bytes": 83772,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/infant-formula-powder-soy": {
+          "hero_image": "/static/heroes/product-infant-formula-powder-soy-editorial.webp",
+          "hero_image_alt": "An open unmarked container of pale powder beside a scoop and dish.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "infant-formula-powder-soy-based",
+      "path": "quartz/static/heroes/product-infant-formula-powder-soy-based-editorial.webp",
+      "url": "/static/heroes/product-infant-formula-powder-soy-based-editorial.webp",
+      "original": "exec-087b7be1-b10a-4df2-9839-21fd8d649d84.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-087b7be1-b10a-4df2-9839-21fd8d649d84.png",
+      "originalSha256": "9ee680c55d87da4ac6a9063afa0229778ab59c2da721a38356e2bcf434328b28",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: An open plain unmarked formula container holding fine pale powder, a simple scoop of powder and a shallow ceramic dish of powder. Keep prepared formula generic, no ingredient garnish or composition cues. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "An open plain unmarked formula container holding fine pale powder, a simple scoop of powder and a shallow ceramic dish of powder. Keep prepared formula generic, no ingredient garnish or composition cues.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "808ed7fc4d15cbe2157c8c97660388fd9d062c42664237ce5b8cfb439c0fd196",
+      "bytes": 74014,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/infant-formula-powder-soy-based": {
+          "hero_image": "/static/heroes/product-infant-formula-powder-soy-based-editorial.webp",
+          "hero_image_alt": "An open unmarked container of pale powder beside a scoop and dish.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "infant-formula-rtf-dairy",
+      "path": "quartz/static/heroes/product-infant-formula-rtf-dairy-editorial.webp",
+      "url": "/static/heroes/product-infant-formula-rtf-dairy-editorial.webp",
+      "original": "exec-302b23fc-1d49-4c97-a6bb-67c1bf2c7926.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-302b23fc-1d49-4c97-a6bb-67c1bf2c7926.png",
+      "originalSha256": "9f3147adfab7d38d2bd9a3fb84f23a3d5f84d6a7fad19687b8c75b8e5f18176f",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: A plain sealed bottle of opaque pale infant formula beside a small clear glass of generic pale liquid and an empty unmarked feeding bottle. No graduations, ingredients, formula-making instructions or composition cues. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "A plain sealed bottle of opaque pale infant formula beside a small clear glass of generic pale liquid and an empty unmarked feeding bottle. No graduations, ingredients, formula-making instructions or composition cues.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "77b137cdf20df8359f70f383418b0d0ad06b60f986a627c010e57e78c77d7470",
+      "bytes": 60582,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/infant-formula-rtf-dairy": {
+          "hero_image": "/static/heroes/product-infant-formula-rtf-dairy-editorial.webp",
+          "hero_image_alt": "Plain bottles and a small glass of pale formula liquid.",
+          "override_frontmatter": true
+        }
+      }
+    }
+  ],
+  "pageCount": 25,
+  "uniqueNewAssetCount": 25
+}

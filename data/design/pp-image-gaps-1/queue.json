@@ -393,2324 +393,3088 @@
       "title": "Infant Cereal",
       "previous_image": "/static/heroes/infant-cereal-rice-oats-porridge.webp",
       "priority": 0,
-      "status": "pending"
+      "status": "done",
+      "scene": "Small ceramic bowl of fine dry infant cereal flakes beside a small bowl of soft prepared porridge and a plain spoon.",
+      "alt": "Dry cereal flakes and prepared porridge in small bowls beside a spoon.",
+      "path": "quartz/static/heroes/product-infant-cereal-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-ceb4073b-05e7-4eb6-ae00-1271ec4fc994.png",
+      "batch": 96,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "infant-clothing",
       "title": "Clothing (onesies, pajamas, outerwear)",
       "previous_image": "/static/heroes/infant-clothing-folded-plain.webp",
       "priority": 0,
-      "status": "pending"
+      "status": "done",
+      "scene": "Neatly folded plain infant cotton onesies and soft pajamas in cream and muted burgundy, an empty small outerwear jacket behind; no child or mannequin.",
+      "alt": "Folded plain infant onesies, pajamas and a small jacket.",
+      "path": "quartz/static/heroes/product-infant-clothing-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-feeae861-3ff7-4577-8f49-8b7de48b12dd.png",
+      "batch": 96,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "infant-food-fruits",
       "title": "Infant Food Fruits",
       "previous_image": "/static/heroes/infant-food-purees-unmarked-bowls.webp",
       "priority": 0,
-      "status": "pending"
+      "status": "done",
+      "scene": "Two small ceramic bowls of smooth generic infant puree in muted golden and pale peach, a small feeding spoon and one plain closed baby food jar. Generic puree appearance cannot establish its ingredients; no ingredient garnish, whole raw ingredients or species cues.",
+      "alt": "Small bowls of smooth puree beside a feeding spoon and plain jar.",
+      "path": "quartz/static/heroes/product-infant-food-fruits-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-11bbbfc8-5f22-450a-8cf9-1214792741c3.png",
+      "batch": 96,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "infant-food-general",
       "title": "Infant Food General",
       "previous_image": "/static/heroes/infant-food-purees-unmarked-bowls.webp",
       "priority": 0,
-      "status": "pending"
+      "status": "done",
+      "scene": "Two small ceramic bowls of smooth generic infant puree in pale cream and muted warm beige, a small feeding spoon and one plain closed baby food jar. Generic puree appearance cannot establish its ingredients; no ingredient garnish, whole raw ingredients or species cues.",
+      "alt": "Small bowls of smooth puree beside a feeding spoon and plain jar.",
+      "path": "quartz/static/heroes/product-infant-food-general-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-12e6a91e-917e-4e9e-80e0-8cb87af6af9e.png",
+      "batch": 96,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "infant-food-powder",
       "title": "Infant Food Powder",
       "previous_image": "/static/heroes/infant-formula-powder-unmarked-container.webp",
       "priority": 0,
-      "status": "pending"
+      "status": "done",
+      "scene": "Fine pale infant food powder in a plain shallow bowl, a small scoop and an open unmarked container. No ingredient garnish or composition cues.",
+      "alt": "A bowl of pale food powder beside a scoop and plain container.",
+      "path": "quartz/static/heroes/product-infant-food-powder-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-4ebaf6b3-bc9d-42e0-9baf-7df88c2e3838.png",
+      "batch": 96,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "infant-food-puree",
       "title": "Infant Food Puree",
       "previous_image": "/static/heroes/infant-food-purees-unmarked-bowls.webp",
       "priority": 0,
-      "status": "pending"
+      "status": "done",
+      "scene": "Two small ceramic bowls of smooth generic infant puree in pale cream and muted warm beige, a small feeding spoon and one plain closed baby food jar. Generic puree appearance cannot establish its ingredients; no ingredient garnish, whole raw ingredients or species cues.",
+      "alt": "Small bowls of smooth puree beside a feeding spoon and plain jar.",
+      "path": "quartz/static/heroes/product-infant-food-puree-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-f4e70f0d-059c-4bf6-ac04-5ead6faf18a4.png",
+      "batch": 96,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "infant-food-puree-fish",
       "title": "Infant Food Puree Fish",
       "previous_image": "/static/heroes/infant-food-purees-unmarked-bowls.webp",
       "priority": 0,
-      "status": "pending"
+      "status": "done",
+      "scene": "Two small ceramic bowls of smooth generic infant puree in pale cream and muted warm beige, a small feeding spoon and one plain closed baby food jar. Generic puree appearance cannot establish its ingredients; no ingredient garnish, whole raw ingredients or species cues.",
+      "alt": "Small bowls of smooth puree beside a feeding spoon and plain jar.",
+      "path": "quartz/static/heroes/product-infant-food-puree-fish-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-016b4cef-513f-4d7f-9026-9e67e1e89966.png",
+      "batch": 96,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "infant-food-puree-fruit",
       "title": "Infant Food Puree Fruit",
       "previous_image": "/static/heroes/infant-food-purees-unmarked-bowls.webp",
       "priority": 0,
-      "status": "pending"
+      "status": "done",
+      "scene": "Two small ceramic bowls of smooth generic infant puree in muted golden and pale peach, a small feeding spoon and one plain closed baby food jar. Generic puree appearance cannot establish its ingredients; no ingredient garnish, whole raw ingredients or species cues.",
+      "alt": "Small bowls of smooth puree beside a feeding spoon and plain jar.",
+      "path": "quartz/static/heroes/product-infant-food-puree-fruit-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-9a7a7b66-6ea6-4e1e-8b42-50ea728fed56.png",
+      "batch": 96,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "infant-food-puree-mixed-meat",
       "title": "Infant Food Puree Mixed Meat",
       "previous_image": "/static/heroes/infant-food-purees-unmarked-bowls.webp",
       "priority": 0,
-      "status": "pending"
+      "status": "done",
+      "scene": "Two small ceramic bowls of smooth generic infant puree in pale cream and muted warm beige, a small feeding spoon and one plain closed baby food jar. Generic puree appearance cannot establish its ingredients; no ingredient garnish, whole raw ingredients or species cues.",
+      "alt": "Small bowls of smooth puree beside a feeding spoon and plain jar.",
+      "path": "quartz/static/heroes/product-infant-food-puree-mixed-meat-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-3fccf8cf-1ad7-4372-b4da-7bc2cc4adc81.png",
+      "batch": 96,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "infant-food-puree-poultry",
       "title": "Infant Food Puree Poultry",
       "previous_image": "/static/heroes/infant-food-purees-unmarked-bowls.webp",
       "priority": 0,
-      "status": "pending"
+      "status": "done",
+      "scene": "Two small ceramic bowls of smooth generic infant puree in pale cream and muted warm beige, a small feeding spoon and one plain closed baby food jar. Generic puree appearance cannot establish its ingredients; no ingredient garnish, whole raw ingredients or species cues.",
+      "alt": "Small bowls of smooth puree beside a feeding spoon and plain jar.",
+      "path": "quartz/static/heroes/product-infant-food-puree-poultry-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-f86636ab-28d7-4d14-a012-58c9e496c8aa.png",
+      "batch": 96,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "infant-food-puree-vegetable",
       "title": "Infant Food Puree Vegetable",
       "previous_image": "/static/heroes/infant-food-purees-unmarked-bowls.webp",
       "priority": 0,
-      "status": "pending"
+      "status": "done",
+      "scene": "Two small ceramic bowls of smooth generic infant puree in muted green and orange, a small feeding spoon and one plain closed baby food jar. Generic puree appearance cannot establish its ingredients; no ingredient garnish, whole raw ingredients or species cues.",
+      "alt": "Small bowls of smooth puree beside a feeding spoon and plain jar.",
+      "path": "quartz/static/heroes/product-infant-food-puree-vegetable-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-a2786192-d807-4328-a9ea-c5833a905320.png",
+      "batch": 96,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "infant-food-ready-to-eat",
       "title": "Infant Food Ready To Eat",
       "previous_image": "/static/heroes/infant-food-purees-unmarked-bowls.webp",
       "priority": 0,
-      "status": "pending"
+      "status": "done",
+      "scene": "Two small ceramic bowls of smooth generic infant puree in pale cream and muted warm beige, a small feeding spoon and one plain closed baby food jar. Generic puree appearance cannot establish its ingredients; no ingredient garnish, whole raw ingredients or species cues.",
+      "alt": "Small bowls of smooth puree beside a feeding spoon and plain jar.",
+      "path": "quartz/static/heroes/product-infant-food-ready-to-eat-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-4bf9fb93-5c60-47f5-a629-79f34e5b3d2a.png",
+      "batch": 96,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "infant-food-storage-items",
       "title": "Infant food-storage items (milk storage bags/containers)",
       "previous_image": "/static/heroes/food-storage-containers-lids-pouch.webp",
       "priority": 0,
-      "status": "pending"
+      "status": "done",
+      "scene": "Empty clear milk storage containers with plain lids and two plain translucent milk storage bags, no volume graduations or writing.",
+      "alt": "Empty clear containers and plain translucent storage bags.",
+      "path": "quartz/static/heroes/product-infant-food-storage-items-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-3413b7c0-ed2c-45c8-9491-081a863d07d6.png",
+      "batch": 96,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "infant-food-vegetables",
       "title": "Infant Food Vegetables",
       "previous_image": "/static/heroes/infant-food-purees-unmarked-bowls.webp",
       "priority": 0,
-      "status": "pending"
+      "status": "done",
+      "scene": "Two small ceramic bowls of smooth generic infant puree in muted green and orange, a small feeding spoon and one plain closed baby food jar. Generic puree appearance cannot establish its ingredients; no ingredient garnish, whole raw ingredients or species cues.",
+      "alt": "Small bowls of smooth puree beside a feeding spoon and plain jar.",
+      "path": "quartz/static/heroes/product-infant-food-vegetables-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-6edaa5c3-c359-4691-a2c7-44307c1e7864.png",
+      "batch": 96,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "infant-formula",
       "title": "Infant Formula",
       "previous_image": "/static/heroes/infant-formula-powder-unmarked-container.webp",
       "priority": 0,
-      "status": "pending"
+      "status": "done",
+      "scene": "An open plain unmarked formula container holding fine pale powder, a simple scoop of powder and a shallow ceramic dish of powder. Keep prepared formula generic, no ingredient garnish or composition cues.",
+      "alt": "An open unmarked container of pale powder beside a scoop and dish.",
+      "path": "quartz/static/heroes/product-infant-formula-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-58ccdcfd-a080-4ef3-9cf3-b4edd94aaa95.png",
+      "batch": 96,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "infant-formula-concentrated-liquid-non-soy",
       "title": "Infant Formula, Concentrated Liquid (Non-Soy)",
       "previous_image": "/static/heroes/liquid-formula-closed-unmarked-bottles.webp",
       "priority": 0,
-      "status": "pending"
+      "status": "done",
+      "scene": "A plain sealed bottle of opaque pale infant formula beside a small clear glass of generic pale liquid and an empty unmarked feeding bottle. No graduations, ingredients, formula-making instructions or composition cues.",
+      "alt": "Plain bottles and a small glass of pale formula liquid.",
+      "path": "quartz/static/heroes/product-infant-formula-concentrated-liquid-non-soy-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-1ce69533-db4e-43dc-9397-653d5f3c28e2.png",
+      "batch": 96,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "infant-formula-concentrated-liquid-soy-based",
       "title": "Infant Formula, Concentrated Liquid (Soy-Based)",
       "previous_image": "/static/heroes/liquid-formula-closed-unmarked-bottles.webp",
       "priority": 0,
-      "status": "pending"
+      "status": "done",
+      "scene": "A plain sealed bottle of opaque pale infant formula beside a small clear glass of generic pale liquid and an empty unmarked feeding bottle. No graduations, ingredients, formula-making instructions or composition cues.",
+      "alt": "Plain bottles and a small glass of pale formula liquid.",
+      "path": "quartz/static/heroes/product-infant-formula-concentrated-liquid-soy-based-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-85dfddd5-4f26-43b2-9964-be810e9030a8.png",
+      "batch": 96,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "infant-formula-dairy",
       "title": "Infant Formula Dairy",
       "previous_image": "/static/heroes/infant-formula-powder-unmarked-container.webp",
       "priority": 0,
-      "status": "pending"
+      "status": "done",
+      "scene": "An open plain unmarked formula container holding fine pale powder, a simple scoop of powder and a shallow ceramic dish of powder. Keep prepared formula generic, no ingredient garnish or composition cues.",
+      "alt": "An open unmarked container of pale powder beside a scoop and dish.",
+      "path": "quartz/static/heroes/product-infant-formula-dairy-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-7ea99f8a-215a-4a30-84f2-543aa006b370.png",
+      "batch": 96,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "infant-formula-dairy-free",
       "title": "Infant Formula Dairy Free",
       "previous_image": "/static/heroes/soy-formula-powder-liquid-context.webp",
       "priority": 0,
-      "status": "pending"
+      "status": "done",
+      "scene": "An open plain unmarked formula container holding fine pale powder, a simple scoop of powder and a shallow ceramic dish of powder. Keep prepared formula generic, no ingredient garnish or composition cues.",
+      "alt": "An open unmarked container of pale powder beside a scoop and dish.",
+      "path": "quartz/static/heroes/product-infant-formula-dairy-free-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-03367926-b16e-4bb4-9e60-39768d6c022a.png",
+      "batch": 96,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "infant-formula-powder",
       "title": "Infant Formula Powder",
       "previous_image": "/static/heroes/infant-formula-powder-unmarked-container.webp",
       "priority": 0,
-      "status": "pending"
+      "status": "done",
+      "scene": "An open plain unmarked formula container holding fine pale powder, a simple scoop of powder and a shallow ceramic dish of powder. Keep prepared formula generic, no ingredient garnish or composition cues.",
+      "alt": "An open unmarked container of pale powder beside a scoop and dish.",
+      "path": "quartz/static/heroes/product-infant-formula-powder-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-22f768d3-1dbd-489c-94be-c2ae47ef9c73.png",
+      "batch": 96,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "infant-formula-powder-dairy",
       "title": "Infant Formula Powder Dairy",
       "previous_image": "/static/heroes/infant-formula-powder-unmarked-container.webp",
       "priority": 0,
-      "status": "pending"
+      "status": "done",
+      "scene": "An open plain unmarked formula container holding fine pale powder, a simple scoop of powder and a shallow ceramic dish of powder. Keep prepared formula generic, no ingredient garnish or composition cues.",
+      "alt": "An open unmarked container of pale powder beside a scoop and dish.",
+      "path": "quartz/static/heroes/product-infant-formula-powder-dairy-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-d4ede8e0-c5f9-4723-bead-623f518c926a.png",
+      "batch": 96,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "infant-formula-powder-non-soy",
       "title": "Infant formula, non-soy (cow's milk and goat's milk powders; ready-to-feed limited)",
       "previous_image": "/static/heroes/infant-formula-powder-unmarked-container.webp",
       "priority": 0,
-      "status": "pending"
+      "status": "done",
+      "scene": "An open plain unmarked formula container holding fine pale powder, a simple scoop of powder and a shallow ceramic dish of powder. Keep prepared formula generic, no ingredient garnish or composition cues.",
+      "alt": "An open unmarked container of pale powder beside a scoop and dish.",
+      "path": "quartz/static/heroes/product-infant-formula-powder-non-soy-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-1ac48c3a-1950-4755-97e8-3dcdd6a6a827.png",
+      "batch": 96,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "infant-formula-powder-soy",
       "title": "Infant Formula Powder Soy",
       "previous_image": "/static/heroes/soy-formula-powder-liquid-context.webp",
       "priority": 0,
-      "status": "pending"
+      "status": "done",
+      "scene": "An open plain unmarked formula container holding fine pale powder, a simple scoop of powder and a shallow ceramic dish of powder. Keep prepared formula generic, no ingredient garnish or composition cues.",
+      "alt": "An open unmarked container of pale powder beside a scoop and dish.",
+      "path": "quartz/static/heroes/product-infant-formula-powder-soy-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-4130d426-3351-4dc3-954d-c0cf3cbbdbc1.png",
+      "batch": 96,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "infant-formula-powder-soy-based",
       "title": "Infant Formula, Powder (Soy-Based)",
       "previous_image": "/static/heroes/soy-formula-powder-liquid-context.webp",
       "priority": 0,
-      "status": "pending"
+      "status": "done",
+      "scene": "An open plain unmarked formula container holding fine pale powder, a simple scoop of powder and a shallow ceramic dish of powder. Keep prepared formula generic, no ingredient garnish or composition cues.",
+      "alt": "An open unmarked container of pale powder beside a scoop and dish.",
+      "path": "quartz/static/heroes/product-infant-formula-powder-soy-based-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-087b7be1-b10a-4df2-9839-21fd8d649d84.png",
+      "batch": 96,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "infant-formula-rtf-dairy",
       "title": "Infant Formula Rtf Dairy",
       "previous_image": "/static/heroes/liquid-formula-closed-unmarked-bottles.webp",
       "priority": 0,
-      "status": "pending"
+      "status": "done",
+      "scene": "A plain sealed bottle of opaque pale infant formula beside a small clear glass of generic pale liquid and an empty unmarked feeding bottle. No graduations, ingredients, formula-making instructions or composition cues.",
+      "alt": "Plain bottles and a small glass of pale formula liquid.",
+      "path": "quartz/static/heroes/product-infant-formula-rtf-dairy-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-302b23fc-1d49-4c97-a6bb-67c1bf2c7926.png",
+      "batch": 96,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "infant-formula-rtf-liquid-non-soy",
       "title": "Infant Formula, RTF Liquid (Non-Soy)",
       "previous_image": "/static/heroes/liquid-formula-closed-unmarked-bottles.webp",
       "priority": 0,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A plain sealed bottle of opaque pale infant formula beside a small clear glass of generic pale liquid and an empty unmarked feeding bottle. No graduations, ingredients, formula-making instructions or composition cues.",
+      "alt": "Plain bottles and a small glass of pale formula liquid."
     },
     {
       "slug": "infant-formula-rtf-liquid-soy-based",
       "title": "Infant Formula, RTF Liquid (Soy-Based)",
       "previous_image": "/static/heroes/soy-formula-powder-liquid-context.webp",
       "priority": 0,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A plain sealed bottle of opaque pale infant formula beside a small clear glass of generic pale liquid and an empty unmarked feeding bottle. No graduations, ingredients, formula-making instructions or composition cues.",
+      "alt": "Plain bottles and a small glass of pale formula liquid."
     },
     {
       "slug": "infant-formula-rtf-soy",
       "title": "Infant Formula Rtf Soy",
       "previous_image": "/static/heroes/soy-formula-powder-liquid-context.webp",
       "priority": 0,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A plain sealed bottle of opaque pale infant formula beside a small clear glass of generic pale liquid and an empty unmarked feeding bottle. No graduations, ingredients, formula-making instructions or composition cues.",
+      "alt": "Plain bottles and a small glass of pale formula liquid."
     },
     {
       "slug": "infant-formula-stage1",
       "title": "Infant Formula Stage 1",
       "previous_image": "/static/heroes/liquid-formula-closed-unmarked-bottles.webp",
       "priority": 0,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A plain sealed bottle of opaque pale infant formula beside a small clear glass of generic pale liquid and an empty unmarked feeding bottle. No graduations, ingredients, formula-making instructions or composition cues.",
+      "alt": "Plain bottles and a small glass of pale formula liquid."
     },
     {
       "slug": "infant-juice",
       "title": "Infant Juice",
       "previous_image": "/static/heroes/citrus-oranges-tangerines-grapefruit-juice.webp",
       "priority": 0,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Small plain glass of pale fruit juice beside a small capped unmarked juice bottle and a soft folded cloth. No fruit garnish or composition cue.",
+      "alt": "A small glass of juice beside an unmarked bottle."
     },
     {
       "slug": "infant-porridges-dairy",
       "title": "Infant Porridges Dairy",
       "previous_image": "/static/heroes/infant-cereal-rice-oats-porridge.webp",
       "priority": 0,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A small ceramic bowl of smooth soft pale infant porridge, a little on a plain feeding spoon and a folded cloth. Generic appearance without ingredient garnishes or composition cues.",
+      "alt": "A small bowl of pale porridge beside a feeding spoon."
     },
     {
       "slug": "infant-porridges-dairy-free",
       "title": "Infant Porridges Dairy Free",
       "previous_image": "/static/heroes/infant-cereal-rice-oats-porridge.webp",
       "priority": 0,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A small ceramic bowl of smooth soft pale infant porridge, a little on a plain feeding spoon and a folded cloth. Generic appearance without ingredient garnishes or composition cues.",
+      "alt": "A small bowl of pale porridge beside a feeding spoon."
     },
     {
       "slug": "infant-solid-foods-mixed",
       "title": "Infant Solid Foods Mixed",
       "previous_image": "/static/heroes/soft-grain-vegetable-food-bowls.webp",
       "priority": 0,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A small ceramic bowl of soft cooked grain and finely diced vegetables, a plain child-size spoon and a small empty bowl.",
+      "alt": "A small bowl of soft grains and diced vegetables beside a spoon."
     },
     {
       "slug": "mixed-meals-non-rice",
       "title": "Mixed Meals, Non-Rice",
       "previous_image": "/static/heroes/chili-beans-ground-beef.webp",
       "priority": 0,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A small ceramic bowl of soft cooked pasta and diced vegetables with a small plain spoon; no rice.",
+      "alt": "A small bowl of cooked pasta and diced vegetables."
     },
     {
       "slug": "mixed-meals-rice-containing",
       "title": "Mixed Meals, Rice-Containing",
       "previous_image": "/static/heroes/soft-grain-vegetable-food-bowls.webp",
       "priority": 0,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A small ceramic bowl of cooked rice and finely diced vegetables with a small plain spoon.",
+      "alt": "A small bowl of cooked rice and diced vegetables."
+    },
+    {
+      "slug": "non-soy-protein-source",
+      "title": "Non-soy protein sources",
+      "previous_image": "/static/heroes/eggs-whole-cracked-boiled.webp",
+      "priority": 0,
+      "status": "pending",
+      "scene": "Small ceramic dishes of generic pale protein powders beside plain unmarked closed powder containers. No soybeans or ingredient labels.",
+      "alt": "Small dishes of pale protein powders beside plain containers."
     },
     {
       "slug": "nutritional-beverage-child",
       "title": "Nutritional Beverage Child",
       "previous_image": "/static/heroes/shake-unmarked-bottle-glass.webp",
       "priority": 0,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A small clear glass of opaque pale nutritional beverage beside a plain closed beverage carton without any markings, a small empty cup behind.",
+      "alt": "A glass of pale beverage beside a plain carton and small cup."
     },
     {
       "slug": "pacifiers-and-sucking-teething-aids",
       "title": "Pacifiers and sucking/teething aids",
       "previous_image": "/static/heroes/pacifier-teething-ring-plain.webp",
       "priority": 0,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Two plain silicone pacifiers and a simple muted cream teething ring on a dark ceramic tray. No motifs or lettering.",
+      "alt": "Plain silicone pacifiers and a teething ring on a tray."
+    },
+    {
+      "slug": "ready-to-feed-formula",
+      "title": "Ready-to-feed infant formula",
+      "previous_image": "/static/heroes/liquid-formula-closed-unmarked-bottles.webp",
+      "priority": 0,
+      "status": "pending",
+      "scene": "A plain sealed bottle of opaque pale infant formula beside a small clear glass of generic pale liquid and an empty unmarked feeding bottle. No graduations, ingredients, formula-making instructions or composition cues.",
+      "alt": "Plain bottles and a small glass of pale formula liquid."
     },
     {
       "slug": "teething-and-snacks-non-rice",
       "title": "Teething & Snacks (Non-Rice)",
       "previous_image": "/static/heroes/cereal-granola-bars-oats.webp",
       "priority": 0,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Small plain oat-based teething biscuits and soft dissolvable oat snack pieces in a small ceramic bowl, one biscuit resting on the surface. No packaging or rice.",
+      "alt": "Small teething biscuits and cereal snack pieces in a ceramic bowl."
     },
     {
       "slug": "teething-and-snacks-rice-based",
       "title": "Teething & Snacks (Rice-Based)",
       "previous_image": "/static/heroes/rice-grain-flour-noodles-cakes.webp",
       "priority": 0,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Small plain rice teething wafers and puffed rice snack pieces in a ceramic bowl, one light wafer resting on the surface. No packaging.",
+      "alt": "Light teething wafers and puffed cereal snack pieces in a bowl."
     },
     {
       "slug": "teething-toys-teethers",
       "title": "Teething toys/teethers",
       "previous_image": "/static/heroes/pacifier-teething-ring-plain.webp",
       "priority": 0,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Three simple silicone teething rings with gently textured surfaces in muted earth tones, empty and without lettering.",
+      "alt": "Simple textured silicone teething rings."
     },
     {
       "slug": "toy-pacifiers",
       "title": "Toy pacifiers (toy-designated)",
       "previous_image": "/static/heroes/pacifier-teething-ring-plain.webp",
       "priority": 0,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Two oversized plain toy pacifiers for dolls, matte plastic shields and solid rubber teat shapes, with a plain small toy storage box behind. No dolls or faces.",
+      "alt": "Plain toy pacifiers beside a small unmarked box."
     },
     {
       "slug": "toys-stroller-carriage",
       "title": "Stroller/carriage toys",
       "previous_image": "/static/heroes/rattle-squeeze-bell-clip-toys.webp",
       "priority": 0,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A simple stroller attachment bar with soft fabric rings and geometric hanging toys, detached and resting on the work surface. No faces or animal characters.",
+      "alt": "A stroller toy bar with fabric rings and geometric hanging toys."
     },
     {
       "slug": "all-purpose-cleaners",
       "title": "All-purpose cleaners",
       "previous_image": "/static/heroes/household-cleaner-bottles.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Two plain unmarked all purpose cleaners containers, one trigger bottle and one capped bottle, beside a small folded cleaning cloth. No visible labels, use instructions, chemical mixing, pouring or cleaning-result demonstration.",
+      "alt": "Plain closed cleaner bottles beside a folded cloth."
     },
     {
       "slug": "anti-wrinkle-wrinkle-release-products",
       "title": "Anti-wrinkle/wrinkle-release products",
       "previous_image": "/static/heroes/laundry-fabric-spray-sheets.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A plain fabric mist spray bottle beside a neatly folded neutral shirt fabric swatch, no results or before-and-after.",
+      "alt": "plain fabric mist spray bottle beside a neatly folded neutral shirt fabric swatch"
     },
     {
       "slug": "appliance-cleaners",
       "title": "Appliance cleaners (including stainless steel cleaners)",
       "previous_image": "/static/heroes/household-cleaner-bottles.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Two plain unmarked appliance cleaners containers, one trigger bottle and one capped bottle, beside a small folded cleaning cloth. No visible labels, use instructions, chemical mixing, pouring or cleaning-result demonstration.",
+      "alt": "Plain closed cleaner bottles beside a folded cloth."
     },
     {
       "slug": "automatic-puff-releasers",
       "title": "Automatic puff releasers",
       "previous_image": "/static/heroes/air-dispenser-refill-bottles.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A plain unmarked automatic air freshener dispenser and a separate capped refill can, no spray or mist.",
+      "alt": "plain unmarked automatic air freshener dispenser and a separate capped refill can"
     },
     {
       "slug": "bathroom-tub-tile-cleaners",
       "title": "Bathroom/tub/tile cleaners",
       "previous_image": "/static/heroes/household-cleaner-bottles.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Two plain unmarked bathroom tub tile cleaners containers, one trigger bottle and one capped bottle, beside a small folded cleaning cloth. No visible labels, use instructions, chemical mixing, pouring or cleaning-result demonstration.",
+      "alt": "Plain closed cleaner bottles beside a folded cloth."
     },
     {
       "slug": "bleaching-whitening-additives",
       "title": "Bleaching/whitening additives",
       "previous_image": "/static/heroes/household-cleaner-bottles.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A plain opaque bleach-style bottle with closed cap beside a shallow dish of white laundry additive powder. No colored liquids or results.",
+      "alt": "plain opaque bleach-style bottle with closed cap beside a shallow dish of white laundry additive powder."
     },
     {
       "slug": "body-hand-leave-on-skin-care",
       "title": "Body/hand leave-on skin care",
       "previous_image": "/static/heroes/cosmetic-cream-jars-tube.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A plain unmarked tube and small open jar of neutral white cosmetic cream beside a folded soft cloth, representing generic body hand leave on skin care products. No people, readable packaging, claims or results.",
+      "alt": "A plain cosmetic tube and open jar beside a folded cloth."
     },
     {
       "slug": "body-wash-shower-gel",
       "title": "Body wash/shower gel",
       "previous_image": "/static/heroes/washing-soap-bars-pump-bottles.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Plain unmarked body wash shower gel bottles and a small dish of neutral cleansing gel beside a folded soft washcloth. No people, readable packaging or results.",
+      "alt": "Unmarked wash bottles and a small dish of gel beside a washcloth."
     },
     {
       "slug": "breakfast-cereal-non-rice",
-      "title": "Breakfast cereal \u2014 non-rice (wheat, oat, corn, mixed-grain)",
+      "title": "Breakfast cereal — non-rice (wheat, oat, corn, mixed-grain)",
       "previous_image": "/static/heroes/oats-porridge-granola-bran-cereals.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A bowl of oat rings, corn flakes and plain wheat cereal flakes, with a small ceramic milk jug behind.",
+      "alt": "bowl of oat rings, corn flakes and plain wheat cereal flakes, with a small ceramic milk jug behind."
     },
     {
       "slug": "cannabis-concentrates",
       "title": "Concentrates and extracts",
       "previous_image": "/static/heroes/botanical-extract-wax-dropper-cartridge.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A small plain dark glass concentrate jar opened to reveal amber waxy plant extract, beside a plain metal tool and a closed jar.",
+      "alt": "small plain dark glass concentrate jar opened to reveal amber waxy plant extract, beside a plain metal tool and a closed jar."
     },
     {
       "slug": "cannabis-edibles",
       "title": "Edibles (gummies, baked goods, beverages)",
       "previous_image": "/static/heroes/chocolate-cake-cookies-nut-candy.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A small ceramic dish of plain gummies beside a simple unmarked baked square and a plain closed food jar. No cannabis leaf symbols or dosage cues.",
+      "alt": "small ceramic dish of plain gummies beside a simple unmarked baked square and a plain closed food jar."
     },
     {
       "slug": "cannabis-tinctures-oils",
       "title": "Tinctures and sublingual oils",
       "previous_image": "/static/heroes/botanical-extract-wax-dropper-cartridge.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Two plain amber dropper bottles of botanical oil, one closed and one with its unmarked dropper resting beside it.",
+      "alt": "Two plain amber dropper bottles of botanical oil, one closed and one with its unmarked dropper resting beside it."
     },
     {
       "slug": "cannabis-topicals",
       "title": "Topicals (creams, balms, salves)",
       "previous_image": "/static/heroes/cosmetic-cream-jars-tube.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A small plain open jar of botanical balm and an unmarked cream tube, a little neutral balm on a dark dish.",
+      "alt": "small plain open jar of botanical balm and an unmarked cream tube, a little neutral balm on a dark dish."
     },
     {
       "slug": "cannabis-vape-hardware",
       "title": "Vape cartridges and hardware",
       "previous_image": "/static/heroes/botanical-extract-wax-dropper-cartridge.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A small unused unmarked glass vape cartridge and plain metal cartridge components on a dark ceramic tray, no vapor or use demonstration.",
+      "alt": "small unused unmarked glass vape cartridge and plain metal cartridge components on a dark ceramic tray"
     },
     {
       "slug": "carpet-cleaners",
       "title": "Carpet cleaners",
       "previous_image": "/static/heroes/household-cleaner-bottles.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Two plain unmarked carpet cleaners containers, one trigger bottle and one capped bottle, beside a small folded cleaning cloth. No visible labels, use instructions, chemical mixing, pouring or cleaning-result demonstration.",
+      "alt": "Plain closed cleaner bottles beside a folded cloth."
     },
     {
       "slug": "carpet-spot-removers",
       "title": "Carpet spot removers",
       "previous_image": "/static/heroes/household-cleaner-bottles.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Two plain unmarked carpet spot removers containers, one trigger bottle and one capped bottle, beside a small folded cleaning cloth. No visible labels, use instructions, chemical mixing, pouring or cleaning-result demonstration.",
+      "alt": "Plain closed cleaner bottles beside a folded cloth."
     },
     {
       "slug": "cereal-meals",
       "title": "Cereal Meals",
       "previous_image": "/static/heroes/oats-porridge-granola-bran-cereals.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A shallow bowl of finely ground cereal meal, a dish of coarse meal and a plain wooden scoop.",
+      "alt": "shallow bowl of finely ground cereal meal, a dish of coarse meal and a plain wooden scoop."
     },
     {
       "slug": "cereal-products",
       "title": "Cereal Products",
       "previous_image": "/static/heroes/oats-porridge-granola-bran-cereals.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A ceramic bowl of plain breakfast cereal flakes, a few simple grain crackers and a small bowl of coarse cereal meal.",
+      "alt": "ceramic bowl of plain breakfast cereal flakes, a few simple grain crackers and a small bowl of coarse cereal meal."
     },
     {
       "slug": "conditioner-adult-rinse-out",
       "title": "Conditioner (general adult, rinse-out)",
       "previous_image": "/static/heroes/washing-soap-bars-pump-bottles.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Plain unmarked conditioner adult rinse out bottles and a small dish of neutral cleansing gel beside a folded soft washcloth. No people, readable packaging or results.",
+      "alt": "Unmarked wash bottles and a small dish of gel beside a washcloth."
     },
     {
       "slug": "cooking-oils-other",
       "title": "Other cooking oils (canola, sunflower, coconut, avocado, sesame)",
       "previous_image": "/static/heroes/golden-oil-unmarked-bottle.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Two plain clear bottles of pale golden cooking oil, a shallow dish holding a little oil and a plain pouring spout.",
+      "alt": "Two plain clear bottles of pale golden cooking oil, a shallow dish holding a little oil and a plain pouring spout."
     },
     {
       "slug": "dairy-cheese",
       "title": "Cheese",
       "previous_image": "/static/heroes/pale-cheeses-block-mozzarella.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A simple wedge of yellow cheese, a small piece of pale soft cheese and a few plain cheese slices on a dark ceramic board.",
+      "alt": "simple wedge of yellow cheese, a small piece of pale soft cheese and a few plain cheese slices on a dark ceramic board."
     },
     {
       "slug": "dairy-condensed-evaporated",
       "title": "Condensed and evaporated milks",
       "previous_image": "/static/heroes/milk-cream-unmarked-can-bottle.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Two plain unmarked milk cans, one opened to reveal pale thick milk, beside a small bowl of condensed milk.",
+      "alt": "Two plain unmarked milk cans, one opened to reveal pale thick milk, beside a small bowl of condensed milk."
     },
     {
       "slug": "deep-conditioning-treatments-rinse-off",
       "title": "Deep conditioning treatments/hair masks (rinse-off)",
       "previous_image": "/static/heroes/cosmetic-cream-jars-tube.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Plain unmarked deep conditioning treatments rinse off bottles and a small dish of neutral cleansing gel beside a folded soft washcloth. No people, readable packaging or results.",
+      "alt": "Unmarked wash bottles and a small dish of gel beside a washcloth."
     },
     {
       "slug": "degreasers",
       "title": "Degreasers",
       "previous_image": "/static/heroes/household-cleaner-bottles.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A plain closed trigger bottle beside a metal kitchen utensil and a folded work cloth, no cleaning results or chemical mixing.",
+      "alt": "plain closed trigger bottle beside a metal kitchen utensil and a folded work cloth"
     },
     {
       "slug": "dentifrices",
       "title": "Dentifrices (toothpaste, gel, powder, tablets)",
       "previous_image": "/static/heroes/oral-care-tube-tablets-tray.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A plain toothpaste tube, a small dish of fine white tooth powder and a few plain tooth tablets, no branding.",
+      "alt": "plain toothpaste tube, a small dish of fine white tooth powder and a few plain tooth tablets"
     },
     {
       "slug": "deodorants",
       "title": "Deodorants (sticks, roll-ons, gels, creams, wipes, sprays)",
       "previous_image": "/static/heroes/antiperspirant-stick-rollon.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A plain deodorant stick, an unmarked roll-on bottle and a small closed deodorant cream jar, no labels.",
+      "alt": "plain deodorant stick, an unmarked roll-on bottle and a small closed deodorant cream jar"
     },
     {
       "slug": "descalers",
       "title": "Descalers",
       "previous_image": "/static/heroes/household-cleaner-bottles.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A plain capped descaler bottle beside an empty small stainless kettle and a folded cloth, no chemical reaction or mixing.",
+      "alt": "plain capped descaler bottle beside an empty small stainless kettle and a folded cloth"
     },
     {
       "slug": "dietary-supplements",
       "title": "Dietary Supplements",
       "previous_image": "/static/heroes/supplement-capsules-powder-jars.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "An unmarked closed supplement container beside fine pale supplement powder in a small ceramic bowl beside a plain scoop. No ingredient names, labels, dosage cues, molecular diagrams or health claims.",
+      "alt": "Unmarked supplement container with fine pale supplement powder in a small ceramic bowl beside a plain scoop."
     },
     {
       "slug": "dish-soaps-manual",
       "title": "Dish soaps (manual dishwashing)",
       "previous_image": "/static/heroes/washing-soap-bars-pump-bottles.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A plain clear bottle of pale dishwashing liquid beside a simple sponge and a small empty ceramic dish.",
+      "alt": "plain clear bottle of pale dishwashing liquid beside a simple sponge and a small empty ceramic dish."
     },
     {
       "slug": "disinfectants-sanitizers",
       "title": "Disinfectants and sanitizers (EPA-registered antimicrobial sprays, wipes, concentrates)",
       "previous_image": "/static/heroes/household-cleaner-bottles.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A plain closed trigger bottle and an open plain household wipes pack with one white wipe, no microbes, claims or symbols.",
+      "alt": "plain closed trigger bottle and an open plain household wipes pack with one white wipe"
     },
     {
       "slug": "drain-maintainers-cleaners",
       "title": "Drain maintainers/cleaners (including biological-based)",
       "previous_image": "/static/heroes/household-cleaner-bottles.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A plain opaque closed drain-cleaner bottle with a simple screw cap beside a small capped unmarked container, no pouring or mixing.",
+      "alt": "plain opaque closed drain-cleaner bottle with a simple screw cap beside a small capped unmarked container"
     },
     {
       "slug": "dried-fruit",
       "title": "Dried Fruit",
       "previous_image": "/static/heroes/berries-grapes-raisins.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Dried apricots, raisins and prunes in three small dark ceramic dishes.",
+      "alt": "Dried apricots, raisins and prunes in three small dark ceramic dishes."
     },
     {
       "slug": "dusting-talc-powders-adult",
       "title": "Dusting/talc powders (adult)",
       "previous_image": "/static/heroes/baking-powder-unmarked-jar.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A plain unmarked perforated powder shaker beside a shallow ceramic dish of fine white body powder.",
+      "alt": "plain unmarked perforated powder shaker beside a shallow ceramic dish of fine white body powder."
     },
     {
       "slug": "exfoliants-scrubs",
       "title": "Exfoliants/scrubs (body, facial)",
       "previous_image": "/static/heroes/cosmetic-cream-jars-tube.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A plain unmarked tube and small open jar of gently textured body scrub beside a folded soft cloth, representing generic exfoliants scrubs products. No people, readable packaging, claims or results.",
+      "alt": "A plain cosmetic tube and open jar beside a folded cloth."
     },
     {
       "slug": "face-neck-leave-on-skin-care",
       "title": "Face/neck leave-on skin care (moisturizers, serums, night creams, leave-on masks)",
       "previous_image": "/static/heroes/cosmetic-cream-jars-tube.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A plain unmarked tube and small open jar of neutral white cosmetic cream beside a folded soft cloth, representing generic face neck leave on skin care products. No people, readable packaging, claims or results.",
+      "alt": "A plain cosmetic tube and open jar beside a folded cloth."
     },
     {
       "slug": "face-paint",
       "title": "Face Paint",
       "previous_image": "/static/heroes/art-craft-unmarked-materials.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Small plain face-paint pots in muted colors beside two plain paint brushes and a clean dark ceramic palette, no faces.",
+      "alt": "Small plain face-paint pots in muted colors beside two plain paint brushes and a clean dark ceramic palette"
     },
     {
       "slug": "facial-cleansers",
       "title": "Facial cleansers (foaming, cream, gel, oil, micellar)",
       "previous_image": "/static/heroes/washing-soap-bars-pump-bottles.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Plain unmarked facial cleansers bottles and a small dish of neutral cleansing gel beside a folded soft washcloth. No people, readable packaging or results.",
+      "alt": "Unmarked wash bottles and a small dish of gel beside a washcloth."
     },
     {
       "slug": "feminine-deodorants",
       "title": "Feminine deodorants (leave-on and rinse-off)",
       "previous_image": "/static/heroes/washing-soap-bars-pump-bottles.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Plain unmarked feminine deodorants bottles and a small dish of neutral cleansing gel beside a folded soft washcloth. No people, readable packaging or results.",
+      "alt": "Unmarked wash bottles and a small dish of gel beside a washcloth."
     },
     {
       "slug": "fish-freshwater",
-      "title": "Fish \u2014 freshwater (tilapia, catfish, trout)",
+      "title": "Fish — freshwater (tilapia, catfish, trout)",
       "previous_image": "/static/heroes/catfish-whole-fillet.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A small whole trout and a pale freshwater fish fillet on a dark ceramic tray, no labels or markings.",
+      "alt": "small whole trout and a pale freshwater fish fillet on a dark ceramic tray"
     },
     {
       "slug": "fish-marine-non-predatory",
-      "title": "Fish \u2014 marine, non-predatory (sardines, anchovies, salmon, cod)",
+      "title": "Fish — marine, non-predatory (sardines, anchovies, salmon, cod)",
       "previous_image": "/static/heroes/salmon-fillet-portions.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Small whole sardines and a salmon fillet on a dark ceramic tray beside a plain coastal stone.",
+      "alt": "Small whole sardines and a salmon fillet on a dark ceramic tray beside a plain coastal stone."
     },
     {
       "slug": "fish-marine-predatory",
-      "title": "Fish \u2014 marine, predatory (tuna, swordfish, shark, king mackerel)",
+      "title": "Fish — marine, predatory (tuna, swordfish, shark, king mackerel)",
       "previous_image": "/static/heroes/billfish-steak-portions.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A simple tuna steak and a swordfish steak on a dark ceramic tray, no whole sharks or dramatic imagery.",
+      "alt": "simple tuna steak and a swordfish steak on a dark ceramic tray"
     },
     {
       "slug": "fish-sauce",
       "title": "Fish sauce",
       "previous_image": "/static/heroes/amber-liquid-condiment-bottle.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A small plain clear bottle of amber fish sauce, a shallow ceramic dipping dish and a plain capped bottle behind.",
+      "alt": "small plain clear bottle of amber fish sauce, a shallow ceramic dipping dish and a plain capped bottle behind."
     },
     {
       "slug": "flavored-waters",
       "title": "flavored waters",
       "previous_image": "/static/heroes/carbonated-water-flavoring-vials.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A plain clear glass bottle and a glass of clear water, with a few subtle citrus slices beside the glass.",
+      "alt": "plain clear glass bottle and a glass of clear water, with a few subtle citrus slices beside the glass."
     },
     {
       "slug": "floor-cleaners-hard-surface",
       "title": "Floor cleaners (hard surface)",
       "previous_image": "/static/heroes/household-cleaner-bottles.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Two plain unmarked floor cleaners hard surface containers, one trigger bottle and one capped bottle, beside a small folded cleaning cloth. No visible labels, use instructions, chemical mixing, pouring or cleaning-result demonstration.",
+      "alt": "Plain closed cleaner bottles beside a folded cloth."
     },
     {
       "slug": "floor-finishes-strippers",
       "title": "Floor finishes & strippers (if included in HMTc scope)",
       "previous_image": "/static/heroes/household-cleaner-bottles.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Two plain closed floor-care bottles beside a small neutral wood flooring sample and a folded cloth, no application or results.",
+      "alt": "Two plain closed floor-care bottles beside a small neutral wood flooring sample and a folded cloth"
     },
     {
       "slug": "food-packaging-plastic-tubs",
       "title": "Plastic tubs",
       "previous_image": "/static/heroes/food-storage-containers-lids-pouch.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Plain empty food-grade plastic tubs with detached matching lids on the dark surface.",
+      "alt": "Plain empty food-grade plastic tubs with detached matching lids on the dark surface."
     },
     {
       "slug": "fresh-fish",
       "title": "Fresh Fish",
       "previous_image": "/static/heroes/salmon-fillet-portions.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A simple whole fresh fish and a small pale fish fillet on a dark ceramic tray.",
+      "alt": "simple whole fresh fish and a small pale fish fillet on a dark ceramic tray."
     },
     {
       "slug": "fruit-juices-non-apple",
       "title": "fruit juices non apple",
       "previous_image": "/static/heroes/citrus-oranges-tangerines-grapefruit-juice.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Two plain glasses of orange and deep purple fruit juice beside small unmarked juice bottles.",
+      "alt": "Two plain glasses of orange and deep purple fruit juice beside small unmarked juice bottles."
     },
     {
       "slug": "game-meats",
       "title": "Game meats (venison, bison, rabbit)",
       "previous_image": "/static/heroes/beef-raw-cuts.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Plain raw venison-style lean meat cuts and a small raw game-meat portion on a dark ceramic tray. No animals, carcasses, blood pools or hunting objects.",
+      "alt": "Plain raw venison-style lean meat cuts and a small raw game-meat portion on a dark ceramic tray."
     },
     {
       "slug": "glucose-solutions",
       "title": "Glucose Solutions",
       "previous_image": "/static/heroes/clear-solution-unmarked-bottle.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A plain clear sealed bottle of colorless liquid beside a small clear glass and an unmarked shallow glass dish.",
+      "alt": "plain clear sealed bottle of colorless liquid beside a small clear glass and an unmarked shallow glass dish."
     },
     {
       "slug": "grain-based-snacks",
-      "title": "Grain-based snacks (crackers, biscuits, cookies, popcorn, pretzels) \u2014 non-rice clean counterpart to rice-snacks",
+      "title": "Grain-based snacks (crackers, biscuits, cookies, popcorn, pretzels) — non-rice clean counterpart to rice-snacks",
       "previous_image": "/static/heroes/biscuits.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A shallow ceramic bowl of plain wheat crackers and pretzel twists beside a few small biscuits. No rice cakes.",
+      "alt": "shallow ceramic bowl of plain wheat crackers and pretzel twists beside a few small biscuits."
     },
     {
       "slug": "gravies",
       "title": "Gravies",
       "previous_image": "/static/heroes/broccoli-soup-brown-gravy.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A small dark ceramic gravy boat of brown gravy, a shallow dish of pale gravy and a plain spoon.",
+      "alt": "small dark ceramic gravy boat of brown gravy, a shallow dish of pale gravy and a plain spoon."
     },
     {
       "slug": "gummies-jellies",
       "title": "Gummies and jelly sweets",
       "previous_image": "/static/heroes/fruit-ice-pop-jelly-hard-candy.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Small translucent fruit-shaped jelly sweets and simple round gummies in muted amber and burgundy in a small ceramic dish.",
+      "alt": "Small translucent fruit-shaped jelly sweets and simple round gummies in muted amber and burgundy in a small ceramic dish."
     },
     {
       "slug": "hair-dye-rinse-off",
       "title": "Hair dye/color rinses (rinse-off after processing)",
       "previous_image": "/static/heroes/washing-soap-bars-pump-bottles.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Plain unmarked hair-color rinse bottles beside a small empty ceramic bowl and a tint brush. No people, mixing or results.",
+      "alt": "Plain unmarked hair-color rinse bottles beside a small empty ceramic bowl and a tint brush."
     },
     {
       "slug": "hair-removal-products",
       "title": "Hair removal products (depilatory creams)",
       "previous_image": "/static/heroes/cosmetic-cream-jars-tube.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A plain closed depilatory cream tube beside a small plastic application spatula and an unmarked cream jar, no skin or use demonstration.",
+      "alt": "plain closed depilatory cream tube beside a small plastic application spatula and an unmarked cream jar"
     },
     {
       "slug": "instant-air-refreshment-sprays",
       "title": "Instant air refreshment sprays (aerosol cans, trigger sprays)",
       "previous_image": "/static/heroes/household-cleaner-bottles.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Two plain unmarked air freshener spray cans and a plain trigger spray bottle, closed, no mist or use demonstration.",
+      "alt": "Two plain unmarked air freshener spray cans and a plain trigger spray bottle, closed"
     },
     {
       "slug": "intimate-washes-cleansers",
       "title": "Intimate washes/cleansers",
       "previous_image": "/static/heroes/washing-soap-bars-pump-bottles.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Plain unmarked intimate washes cleansers bottles and a small dish of neutral cleansing gel beside a folded soft washcloth. No people, readable packaging or results.",
+      "alt": "Unmarked wash bottles and a small dish of gel beside a washcloth."
     },
     {
       "slug": "jams-and-jellies",
       "title": "Jams and jellies",
       "previous_image": "/static/heroes/grape-juice-jelly-gelatin-dessert.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Two plain open glass jars of dark berry jam and amber fruit jelly, a little jam on a plain spoon.",
+      "alt": "Two plain open glass jars of dark berry jam and amber fruit jelly, a little jam on a plain spoon."
     },
     {
       "slug": "kitchen-countertop-cleaners",
       "title": "Kitchen/countertop cleaners",
       "previous_image": "/static/heroes/household-cleaner-bottles.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Two plain unmarked kitchen countertop cleaners containers, one trigger bottle and one capped bottle, beside a small folded cleaning cloth. No visible labels, use instructions, chemical mixing, pouring or cleaning-result demonstration.",
+      "alt": "Plain closed cleaner bottles beside a folded cloth."
     },
     {
       "slug": "leave-on-hair-preparations",
       "title": "Leave-on hair preparations (leave-in conditioners, tonics/dressings, styling aids, hair sprays, color sprays)",
       "previous_image": "/static/heroes/cosmetic-cream-jars-tube.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A plain pump hair lotion bottle, a small closed styling cream jar and an unmarked hair spray bottle, no people.",
+      "alt": "plain pump hair lotion bottle, a small closed styling cream jar and an unmarked hair spray bottle"
     },
     {
       "slug": "leave-on-preparations-other",
       "title": "Other leave-on preparations (case-by-case)",
       "previous_image": "/static/heroes/cosmetic-cream-jars-tube.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A plain unmarked tube and small open jar of neutral white cosmetic cream beside a folded soft cloth, representing generic leave on preparations other products. No people, readable packaging, claims or results.",
+      "alt": "A plain cosmetic tube and open jar beside a folded cloth."
     },
     {
       "slug": "legumes-pulses-other",
       "title": "Legumes and Pulses, Other",
       "previous_image": "/static/heroes/beans-dry-cooked-baked.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Three small ceramic bowls holding dried lentils, chickpeas and split peas, with a few loose pulses.",
+      "alt": "Three small ceramic bowls holding dried lentils, chickpeas and split peas, with a few loose pulses."
     },
     {
       "slug": "lipstick",
       "title": "Lip products (lipstick, gloss, lip liner, adult lip balm)",
       "previous_image": "/static/heroes/lip-balms-cosmetic-compacts.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A plain lipstick with cap removed, a small unmarked gloss tube and a plain lip pencil on a ceramic tray.",
+      "alt": "plain lipstick with cap removed, a small unmarked gloss tube and a plain lip pencil on a ceramic tray."
     },
     {
       "slug": "makeup-body-paints-bases-fixatives",
-      "title": "Makeup \u2014 body/leg paints, bases, fixatives (including airbrush)",
+      "title": "Makeup — body/leg paints, bases, fixatives (including airbrush)",
       "previous_image": "/static/heroes/lip-balms-cosmetic-compacts.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Small plain body-makeup paint pots beside a plain cosmetic brush and an unmarked fixative spray bottle, no body.",
+      "alt": "Small plain body-makeup paint pots beside a plain cosmetic brush and an unmarked fixative spray bottle"
     },
     {
       "slug": "makeup-foundation-powders-blush",
-      "title": "Makeup \u2014 foundation, powders, blush/rouge",
+      "title": "Makeup — foundation, powders, blush/rouge",
       "previous_image": "/static/heroes/lip-balms-cosmetic-compacts.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A plain foundation bottle, open powder compact and muted rose blush compact beside a soft cosmetic brush.",
+      "alt": "plain foundation bottle, open powder compact and muted rose blush compact beside a soft cosmetic brush."
     },
     {
       "slug": "manicuring-preparations-leave-on",
       "title": "Manicuring preparations that remain on nails/skin (basecoats, polishes/enamels, cuticle softeners/creams)",
       "previous_image": "/static/heroes/nail-polish-unmarked-bottles.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Plain nail polish bottles, a small cuticle cream jar and a plain basecoat bottle, no hands or lettering.",
+      "alt": "Plain nail polish bottles, a small cuticle cream jar and a plain basecoat bottle"
     },
     {
       "slug": "meal-replacement-drinks",
       "title": "Meal-replacement drinks",
       "previous_image": "/static/heroes/shake-unmarked-bottle-glass.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A plain glass of opaque beige beverage, an unmarked closed beverage bottle and a small plain cup.",
+      "alt": "plain glass of opaque beige beverage, an unmarked closed beverage bottle and a small plain cup."
     },
     {
       "slug": "menstrual-cups",
       "title": "Menstrual cups (silicone/latex/other polymers)",
       "previous_image": "/static/heroes/feminine-care-unmarked-products.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Two plain flexible silicone menstrual cups in muted neutral colors on a dark ceramic tray, unused.",
+      "alt": "Two plain flexible silicone menstrual cups in muted neutral colors on a dark ceramic tray, unused."
     },
     {
       "slug": "menstrual-intimate-products-other",
       "title": "Other menstrual/intimate products (case-by-case)",
       "previous_image": "/static/heroes/feminine-care-unmarked-products.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A plain small package of folded absorbent pads beside a neutral silicone menstrual cup, all unused, no body or demonstration.",
+      "alt": "plain small package of folded absorbent pads beside a neutral silicone menstrual cup, all unused"
     },
     {
       "slug": "menstrual-pads",
       "title": "Menstrual pads (disposable, panty liners, intralabial pads, reusable menstrual pads)",
       "previous_image": "/static/heroes/feminine-care-unmarked-products.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Plain unused disposable menstrual pads and a neatly folded reusable fabric pad on a dark work surface, no branding.",
+      "alt": "Plain unused disposable menstrual pads and a neatly folded reusable fabric pad on a dark work surface"
     },
     {
       "slug": "menstrual-tampons",
       "title": "Menstrual tampons (scented/unscented; applicator tested as distinct component)",
       "previous_image": "/static/heroes/feminine-care-unmarked-products.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Plain unused cotton tampons beside a simple unmarked applicator and a small plain wrapper with no writing.",
+      "alt": "Plain unused cotton tampons beside a simple unmarked applicator and a small plain wrapper with no writing."
     },
     {
       "slug": "mixed-meals-prepared-foods",
       "title": "Mixed Meals / Prepared Foods",
       "previous_image": "/static/heroes/soft-grain-vegetable-food-bowls.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A small plate of plain cooked pasta with vegetables and a ceramic bowl of simple rice and vegetables, no branding or restaurant cues.",
+      "alt": "small plate of plain cooked pasta with vegetables and a ceramic bowl of simple rice and vegetables"
     },
     {
       "slug": "mustard-mayo-dressings",
       "title": "Mustard, mayonnaise, dressings",
       "previous_image": "/static/heroes/condiments-ketchup-mayonnaise-vinaigrette.webp",
       "priority": 1,
-      "status": "pending"
-    },
-    {
-      "slug": "non-soy-protein-source",
-      "title": "Non-soy protein sources",
-      "previous_image": "/static/heroes/eggs-whole-cracked-boiled.webp",
-      "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Three small ceramic dishes of yellow mustard, white mayonnaise and pale salad dressing beside plain unmarked jars.",
+      "alt": "Three small ceramic dishes of yellow mustard, white mayonnaise and pale salad dressing beside plain unmarked jars."
     },
     {
       "slug": "odor-removers-hard-surfaces",
       "title": "Odor removers for hard surfaces",
       "previous_image": "/static/heroes/household-cleaner-bottles.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A plain closed hard-surface odor-remover trigger bottle beside a small neutral ceramic tile and a folded cloth.",
+      "alt": "plain closed hard-surface odor-remover trigger bottle beside a small neutral ceramic tile and a folded cloth."
     },
     {
       "slug": "oral-electrolyte-solutions",
       "title": "Oral Electrolyte Solutions",
       "previous_image": "/static/heroes/clear-solution-unmarked-bottle.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A clear glass holding pale translucent oral hydration liquid beside a plain closed bottle and a small unmarked cup, no medical equipment.",
+      "alt": "clear glass holding pale translucent oral hydration liquid beside a plain closed bottle and a small unmarked cup"
     },
     {
       "slug": "other-grain-products",
       "title": "Other grain products (oat, millet, quinoa, barley)",
       "previous_image": "/static/heroes/pasta-noodles-quinoa-grains.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Small ceramic bowls holding rolled oats, millet grains, quinoa and barley, all on a dark tray.",
+      "alt": "Small ceramic bowls holding rolled oats, millet grains, quinoa and barley, all on a dark tray."
     },
     {
       "slug": "oven-grill-bbq-cleaners",
       "title": "Oven/grill/BBQ cleaners",
       "previous_image": "/static/heroes/household-cleaner-bottles.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A plain capped oven-cleaner spray bottle beside a clean small metal oven rack and a folded cloth, no spraying or mixing.",
+      "alt": "plain capped oven-cleaner spray bottle beside a clean small metal oven rack and a folded cloth"
     },
     {
       "slug": "peptides-nasal-sublingual",
       "title": "Nasal/sublingual/troche gray-market peptide preparations (mucosal route)",
       "previous_image": "/static/heroes/breath-freshener-spray-strips-lozenges.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Small plain sealed amber and clear laboratory vials beside a simple empty glass sample dish, research-material context only. No syringes, needles, doses, formulas, treatment claims or use demonstration.",
+      "alt": "Plain sealed laboratory vials beside an empty glass dish."
     },
     {
       "slug": "permanent-hair-dyes-tints",
       "title": "Permanent hair dyes/tints (remain in hair after application)",
       "previous_image": "/static/heroes/washing-soap-bars-pump-bottles.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Two plain unmarked hair-color tubes beside a small empty dark mixing bowl and a plain tint brush. No chemical mixing, results or hair model.",
+      "alt": "Two plain unmarked hair-color tubes beside a small empty dark mixing bowl and a plain tint brush."
     },
     {
       "slug": "pet-supplements-botanical-herbal",
       "title": "Botanical/herbal blends",
       "previous_image": "/static/heroes/herbs-fresh-dried-cumin-seeds.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A still life of a small dish of dried botanical supplement powder beside a plain closed container. No animals, ingredient claims, dosage information or markings.",
+      "alt": "A small dish of dried botanical supplement powder beside a plain closed container."
     },
     {
       "slug": "pet-supplements-calming-behavioral",
       "title": "Calming/behavioral supplements",
       "previous_image": "/static/heroes/supplement-capsules-powder-jars.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A still life of plain small pet supplement chew pieces in a dish beside an unmarked closed container. No animals, ingredient claims, dosage information or markings.",
+      "alt": "Plain small pet supplement chew pieces in a dish beside an unmarked closed container."
     },
     {
       "slug": "pet-supplements-functional-blends",
       "title": "Joint/skin/coat functional blends",
       "previous_image": "/static/heroes/supplement-capsules-powder-jars.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A still life of plain small pet supplement chew pieces in a dish beside an unmarked closed container. No animals, ingredient claims, dosage information or markings.",
+      "alt": "Plain small pet supplement chew pieces in a dish beside an unmarked closed container."
     },
     {
       "slug": "pet-supplements-oils",
       "title": "Oils (omega-3, fish oil, coconut oil)",
       "previous_image": "/static/heroes/golden-oil-unmarked-bottle.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A still life of plain capped bottles of pale golden oil beside a small empty pet bowl. No animals, ingredient claims, dosage information or markings.",
+      "alt": "Plain capped bottles of pale golden oil beside a small empty pet bowl."
     },
     {
       "slug": "pet-supplements-other",
       "title": "Other pet ingestibles (case-by-case)",
       "previous_image": "/static/heroes/supplement-capsules-powder-jars.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A still life of plain small pet supplement chew pieces in a dish beside an unmarked closed container. No animals, ingredient claims, dosage information or markings.",
+      "alt": "Plain small pet supplement chew pieces in a dish beside an unmarked closed container."
     },
     {
       "slug": "pet-supplements-probiotics-digestive",
       "title": "Probiotics/digestive aids",
       "previous_image": "/static/heroes/supplement-capsules-powder-jars.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A still life of plain small pet supplement chew pieces in a dish beside an unmarked closed container. No animals, ingredient claims, dosage information or markings.",
+      "alt": "Plain small pet supplement chew pieces in a dish beside an unmarked closed container."
     },
     {
       "slug": "pet-supplements-vitamin-mineral",
       "title": "Vitamin/mineral supplements",
       "previous_image": "/static/heroes/supplement-capsules-powder-jars.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A still life of plain small supplement tablets in a dish beside an unmarked closed container. No animals, ingredient claims, dosage information or markings.",
+      "alt": "Plain small supplement tablets in a dish beside an unmarked closed container."
     },
     {
       "slug": "plant-based-meat-alternatives",
       "title": "Plant-based meat alternatives (burgers, sausages, nuggets; pea/soy/wheat-protein base)",
       "previous_image": "/static/heroes/vegetable-burger-patty.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A plain plant-based burger patty, two simple plant-based sausage shapes and a few breaded plant-based nuggets on a dark ceramic plate, no branded packaging.",
+      "alt": "plain plant-based burger patty, two simple plant-based sausage shapes and a few breaded plant-based nuggets on a dark ceramic plate"
     },
     {
       "slug": "pre-treaters-stain-removers",
       "title": "Pre-treaters (spray/gel/stick) and stand-alone stain/spot removers",
       "previous_image": "/static/heroes/laundry-fabric-spray-sheets.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Two plain unmarked pre treaters stain removers containers, one trigger bottle and one capped bottle, beside a small folded cleaning cloth. No visible labels, use instructions, chemical mixing, pouring or cleaning-result demonstration.",
+      "alt": "Plain closed cleaner bottles beside a folded cloth."
     },
     {
       "slug": "processed-meats",
       "title": "Processed meats (sausage, deli meat, bacon, hot dogs)",
       "previous_image": "/static/heroes/bologna-luncheon-meat-slices.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Plain sausage links, sliced deli meat and two bacon slices arranged on a dark ceramic tray.",
+      "alt": "Plain sausage links, sliced deli meat and two bacon slices arranged on a dark ceramic tray."
     },
     {
       "slug": "puddings-and-gelatin-desserts",
       "title": "Puddings and gelatin desserts",
       "previous_image": "/static/heroes/chocolate-milk-pudding-syrup.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A small ceramic cup of smooth chocolate pudding, a cup of vanilla pudding and a simple amber gelatin dessert on a small dish.",
+      "alt": "small ceramic cup of smooth chocolate pudding, a cup of vanilla pudding and a simple amber gelatin dessert on a small dish."
     },
     {
       "slug": "research-chem-raw-powders",
       "title": "Raw AAS / peptide powders (pre-formulation)",
       "previous_image": "/static/heroes/baking-powder-unmarked-jar.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Plain small sealed laboratory powder containers and a shallow sample dish of fine white powder, research material context only. No dosing, treatment, injection equipment or use demonstration.",
+      "alt": "Plain laboratory powder containers and a shallow dish of white powder."
     },
     {
       "slug": "research-chemicals-peptides-sarms",
       "title": "Research Chemicals, Peptides & SARMs (HMTc Category 26 master)",
       "previous_image": "/static/heroes/injectable-vials-closed-syringe.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Small plain sealed amber and clear laboratory vials beside a simple empty glass sample dish, research-material context only. No syringes, needles, doses, formulas, treatment claims or use demonstration.",
+      "alt": "Plain sealed laboratory vials beside an empty glass dish."
     },
     {
       "slug": "rinse-aids",
       "title": "Rinse aids",
       "previous_image": "/static/heroes/dishwasher-tablets-powder.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A small plain capped bottle of clear dishwasher rinse aid beside a clean empty drinking glass, no performance demonstration.",
+      "alt": "small plain capped bottle of clear dishwasher rinse aid beside a clean empty drinking glass"
     },
     {
       "slug": "rinse-off-preparations-other",
       "title": "Other rinse-off preparations (case-by-case)",
       "previous_image": "/static/heroes/washing-soap-bars-pump-bottles.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A plain unmarked tube and small open jar of neutral white cosmetic cream beside a folded soft cloth, representing generic rinse off preparations other products. No people, readable packaging, claims or results.",
+      "alt": "A plain cosmetic tube and open jar beside a folded cloth."
     },
     {
       "slug": "sarms-oral",
       "title": "Oral SARMs",
       "previous_image": "/static/heroes/supplement-capsules-powder-jars.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Small plain sealed amber and clear laboratory vials beside a simple empty glass sample dish, research-material context only. No syringes, needles, doses, formulas, treatment claims or use demonstration.",
+      "alt": "Plain sealed laboratory vials beside an empty glass dish."
     },
     {
       "slug": "sensor-puff-releasers",
       "title": "Sensor puff releasers",
       "previous_image": "/static/heroes/air-dispenser-refill-bottles.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A simple unmarked sensor air freshener dispenser with a small dark sensor window and a separate plain refill can, no lights or emissions.",
+      "alt": "simple unmarked sensor air freshener dispenser with a small dark sensor window and a separate plain refill can"
     },
     {
       "slug": "shampoo-adult",
       "title": "Shampoo (general adult)",
       "previous_image": "/static/heroes/washing-soap-bars-pump-bottles.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Plain unmarked shampoo adult bottles and a small dish of neutral cleansing gel beside a folded soft washcloth. No people, readable packaging or results.",
+      "alt": "Unmarked wash bottles and a small dish of gel beside a washcloth."
     },
     {
       "slug": "snacks-general",
       "title": "Snacks, General",
       "previous_image": "/static/heroes/baked-foods-biscuits-crackers-muffin-brownie-crumbs.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A small bowl of pretzels and plain crackers with a few simple cereal snack pieces beside it.",
+      "alt": "small bowl of pretzels and plain crackers with a few simple cereal snack pieces beside it."
     },
     {
       "slug": "soups-broths-stocks",
       "title": "Soups, broths, and stocks (canned, dry-mix, bouillon, RTD carton)",
       "previous_image": "/static/heroes/chicken-broth-noodle-soup.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A ceramic bowl of clear golden broth beside a plain open soup can, a small dry soup sachet without markings and two plain bouillon cubes.",
+      "alt": "ceramic bowl of clear golden broth beside a plain open soup can, a small dry soup sachet without markings and two plain bouillon cubes."
     },
     {
       "slug": "soy-products",
       "title": "Soy Products",
       "previous_image": "/static/heroes/soybeans-tofu-powder-sauce.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Plain tofu cubes, a small bowl of soybeans and a few tempeh slices on a dark ceramic plate.",
+      "alt": "Plain tofu cubes, a small bowl of soybeans and a few tempeh slices on a dark ceramic plate."
     },
     {
       "slug": "sun-suntan-mineral",
       "title": "Sun/suntan products, mineral UV filters (dirty sibling of r10 chemical)",
       "previous_image": "/static/heroes/cosmetic-cream-jars-tube.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A plain unmarked tube and small open jar of neutral white cosmetic cream beside a folded soft cloth, representing generic sun suntan mineral products. No people, readable packaging, claims or results.",
+      "alt": "A plain cosmetic tube and open jar beside a folded cloth."
     },
     {
       "slug": "sun-suntan-products",
       "title": "Sun/suntan products (including spray, self-tan, airbrush)",
       "previous_image": "/static/heroes/cosmetic-cream-jars-tube.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A plain unmarked tube and small open jar of neutral white cosmetic cream beside a folded soft cloth, representing generic sun suntan products products. No people, readable packaging, claims or results.",
+      "alt": "A plain cosmetic tube and open jar beside a folded cloth."
     },
     {
       "slug": "supplements-amino-acids-isolates",
-      "title": "Ingredient class \u2014 amino acids & isolates",
+      "title": "Ingredient class — amino acids & isolates",
       "previous_image": "/static/heroes/supplement-capsules-powder-jars.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "An unmarked closed supplement container beside fine pale supplement powder in a small ceramic bowl beside a plain scoop. No ingredient names, labels, dosage cues, molecular diagrams or health claims.",
+      "alt": "Unmarked supplement container with fine pale supplement powder in a small ceramic bowl beside a plain scoop."
     },
     {
       "slug": "supplements-enzymes",
-      "title": "Ingredient class \u2014 enzymes",
+      "title": "Ingredient class — enzymes",
       "previous_image": "/static/heroes/supplement-capsules-powder-jars.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "An unmarked closed supplement container beside plain pale supplement capsules in a small dish. No ingredient names, labels, dosage cues, molecular diagrams or health claims.",
+      "alt": "Unmarked supplement container with plain pale supplement capsules in a small dish."
     },
     {
       "slug": "supplements-greens-superfood",
-      "title": "Ingredient class \u2014 greens/superfood blends (Pb/Cd/iAs hyperaccumulator)",
+      "title": "Ingredient class — greens/superfood blends (Pb/Cd/iAs hyperaccumulator)",
       "previous_image": "/static/heroes/matcha-green-powder-tea.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "An unmarked closed supplement container beside fine green supplement powder in a small bowl and a plain scoop. No ingredient names, labels, dosage cues, molecular diagrams or health claims.",
+      "alt": "Unmarked supplement container with fine green supplement powder in a small bowl and a plain scoop."
     },
     {
       "slug": "supplements-mushroom-fungal",
-      "title": "Ingredient class \u2014 mushroom/fungal extracts (lion's mane, reishi, cordyceps, chaga)",
+      "title": "Ingredient class — mushroom/fungal extracts (lion's mane, reishi, cordyceps, chaga)",
       "previous_image": "/static/heroes/mushrooms-fresh-button-oyster.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "An unmarked closed supplement container beside fine muted brown mushroom extract powder in a small dish and a plain scoop. No ingredient names, labels, dosage cues, molecular diagrams or health claims.",
+      "alt": "Unmarked supplement container with fine muted brown mushroom extract powder in a small dish and a plain scoop."
     },
     {
       "slug": "supplements-oral-solids-capsules",
       "title": "Oral solids: capsules",
       "previous_image": "/static/heroes/solid-supplement-tablets-softgels-gummies.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "An unmarked closed supplement container beside plain pale supplement capsules in a small dish. No ingredient names, labels, dosage cues, molecular diagrams or health claims.",
+      "alt": "Unmarked supplement container with plain pale supplement capsules in a small dish."
     },
     {
       "slug": "supplements-oral-solids-effervescent",
       "title": "Oral solids: effervescent tablets",
       "previous_image": "/static/heroes/solid-supplement-tablets-softgels-gummies.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "An unmarked closed supplement container beside plain round effervescent tablets beside a clear glass of water. No ingredient names, labels, dosage cues, molecular diagrams or health claims.",
+      "alt": "Unmarked supplement container with plain round effervescent tablets beside a clear glass of water."
     },
     {
       "slug": "supplements-oral-solids-lozenges",
       "title": "Oral solids: lozenges",
       "previous_image": "/static/heroes/solid-supplement-tablets-softgels-gummies.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "An unmarked closed supplement container beside plain small lozenges in a ceramic dish. No ingredient names, labels, dosage cues, molecular diagrams or health claims.",
+      "alt": "Unmarked supplement container with plain small lozenges in a ceramic dish."
     },
     {
       "slug": "supplements-oral-solids-powders",
       "title": "Oral solids: powders (bulk tubs, sachets, stick packs)",
       "previous_image": "/static/heroes/supplement-capsules-powder-jars.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "An unmarked closed supplement container beside fine pale supplement powder in a small ceramic bowl beside a plain scoop. No ingredient names, labels, dosage cues, molecular diagrams or health claims.",
+      "alt": "Unmarked supplement container with fine pale supplement powder in a small ceramic bowl beside a plain scoop."
     },
     {
       "slug": "supplements-probiotics",
-      "title": "Ingredient class \u2014 live microbials/probiotics",
+      "title": "Ingredient class — live microbials/probiotics",
       "previous_image": "/static/heroes/supplement-capsules-powder-jars.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "An unmarked closed supplement container beside plain pale supplement capsules in a small dish. No ingredient names, labels, dosage cues, molecular diagrams or health claims.",
+      "alt": "Unmarked supplement container with plain pale supplement capsules in a small dish."
     },
     {
       "slug": "supplements-teas-labeled",
       "title": "Food-like forms: teas (when labeled as supplement)",
       "previous_image": "/static/heroes/matcha-green-powder-tea.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "An unmarked closed supplement container beside loose dried herbal tea in a small dish beside a plain tea cup. No ingredient names, labels, dosage cues, molecular diagrams or health claims.",
+      "alt": "Unmarked supplement container with loose dried herbal tea in a small dish beside a plain tea cup."
     },
     {
       "slug": "supplements-vitamin-mineral",
-      "title": "Ingredient class \u2014 vitamin/mineral (single, multi-mineral, multi-vitamin/mineral)",
+      "title": "Ingredient class — vitamin/mineral (single, multi-mineral, multi-vitamin/mineral)",
       "previous_image": "/static/heroes/supplement-capsules-powder-jars.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "An unmarked closed supplement container beside plain tablets and capsules in a small ceramic dish. No ingredient names, labels, dosage cues, molecular diagrams or health claims.",
+      "alt": "Unmarked supplement container with plain tablets and capsules in a small ceramic dish."
     },
     {
       "slug": "syrups-maple-agave-molasses",
       "title": "Tree and plant syrups (maple, agave, molasses)",
       "previous_image": "/static/heroes/pancakes-amber-syrup.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Three small unmarked glass bottles of golden, amber and dark brown syrups beside a shallow syrup dish.",
+      "alt": "Three small unmarked glass bottles of golden, amber and dark brown syrups beside a shallow syrup dish."
     },
     {
       "slug": "toilet-bowl-cleaners",
       "title": "Toilet bowl cleaners",
       "previous_image": "/static/heroes/household-cleaner-bottles.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Two plain unmarked toilet bowl cleaners containers, one with an angled neck and closed cap, beside a small folded cleaning cloth. No visible labels, use instructions, chemical mixing, pouring or cleaning-result demonstration.",
+      "alt": "Plain closed cleaner bottles beside a folded cloth."
     },
     {
       "slug": "tongue-cleaners-scrapers",
       "title": "Tongue cleaners/scrapers",
       "previous_image": "/static/heroes/oral-tools-scraper-brush-tube.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Two plain tongue scrapers, one stainless steel and one simple plastic shape, on a dark ceramic tray.",
+      "alt": "Two plain tongue scrapers, one stainless steel and one simple plastic shape, on a dark ceramic tray."
     },
     {
       "slug": "toothbrushes",
       "title": "Toothbrushes (manual, electric heads)",
       "previous_image": "/static/heroes/oral-tools-scraper-brush-tube.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Two plain manual toothbrushes and one simple unmarked electric toothbrush head, clean and unused, no people.",
+      "alt": "Two plain manual toothbrushes and one simple unmarked electric toothbrush head, clean and unused"
     },
     {
       "slug": "toothpaste",
       "title": "Toothpaste (Cat 2)",
       "previous_image": "/static/heroes/oral-tools-scraper-brush-tube.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A plain toothpaste tube with cap beside a simple toothbrush and a small dab of white toothpaste, no teeth.",
+      "alt": "plain toothpaste tube with cap beside a simple toothbrush and a small dab of white toothpaste"
     },
     {
       "slug": "toys-battery-electronic",
       "title": "Battery-operated/electronic toys",
       "previous_image": "/static/heroes/toy-balls-balloons-car-marbles.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A small plain battery-operated toy vehicle and a simple closed electronic toy with no screen graphics or markings. No batteries exposed, characters or faces.",
+      "alt": "small plain battery-operated toy vehicle and a simple closed electronic toy with no screen graphics or markings."
     },
     {
       "slug": "toys-crafts-other",
       "title": "Other toys/crafts (case-by-case)",
       "previous_image": "/static/heroes/art-craft-unmarked-materials.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Plain wooden geometric toy blocks, a small rubber play shape and simple unmarked craft pieces on a tray, no letters or characters.",
+      "alt": "Plain wooden geometric toy blocks, a small rubber play shape and simple unmarked craft pieces on a tray"
     },
     {
       "slug": "toys-painted",
       "title": "General toys with paint/surface coatings",
       "previous_image": "/static/heroes/toy-balls-balloons-car-marbles.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Small painted wooden toy blocks and a simple plain toy vehicle in muted colors, no letters, numbers, logos or faces.",
+      "alt": "Small painted wooden toy blocks and a simple plain toy vehicle in muted colors"
     },
     {
       "slug": "toys-stuffed-bean-bag",
       "title": "Stuffed toys and bean bag-type toys",
       "previous_image": "/static/heroes/fibrous-craft-soft-toy-materials.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Plain small fabric beanbags and a simple round stuffed fabric cushion in muted colors, no faces or animal characters.",
+      "alt": "Plain small fabric beanbags and a simple round stuffed fabric cushion in muted colors"
     },
     {
       "slug": "toys-substrate-materials",
       "title": "Toy substrate materials (accessible plastics/metals/woods/rubbers)",
       "previous_image": "/static/heroes/toy-balls-balloons-car-marbles.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Small plain toy components in wood, plastic, metal and rubber arranged on a shallow dark tray, no paint claims or symbols.",
+      "alt": "Small plain toy components in wood, plastic, metal and rubber arranged on a shallow dark tray"
     },
     {
       "slug": "toys-with-magnets",
       "title": "Toys with magnets",
       "previous_image": "/static/heroes/magnet-blocks-elastic-toy.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Plain magnetic building tiles and a few simple enclosed magnetic toy pieces, no letters, numbers or loose high-powered magnets.",
+      "alt": "Plain magnetic building tiles and a few simple enclosed magnetic toy pieces"
     },
     {
       "slug": "vacuum-cleaner-fragrance-additives",
       "title": "Vacuum cleaner fragrance additives",
       "previous_image": "/static/heroes/potpourri-plain-sachet.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A small plain container of dry fragrance granules beside a shallow dish and a simple plain fragrance sachet, no vacuum brand.",
+      "alt": "small plain container of dry fragrance granules beside a shallow dish and a simple plain fragrance sachet"
     },
     {
       "slug": "vitamin-mineral-premix",
       "title": "Vitamin and mineral premix",
       "previous_image": "/static/heroes/baking-powder-unmarked-jar.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A shallow ceramic dish of fine pale premix powder, a small stainless scoop and a plain sealed powder container.",
+      "alt": "shallow ceramic dish of fine pale premix powder, a small stainless scoop and a plain sealed powder container."
     },
     {
       "slug": "water-filters",
       "title": "Water filters",
       "previous_image": "/static/heroes/filter-cartridge-housing-media.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A plain unmarked water filter cartridge and a simple clear filter housing beside a small glass of water.",
+      "alt": "plain unmarked water filter cartridge and a simple clear filter housing beside a small glass of water."
     },
     {
       "slug": "whitening-products",
       "title": "Whitening products (strips/gels/powders/pens)",
       "previous_image": "/static/heroes/oral-care-tube-tablets-tray.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Plain dental whitening strips beside an unmarked gel pen and a small closed gel tube, no teeth or results.",
+      "alt": "Plain dental whitening strips beside an unmarked gel pen and a small closed gel tube"
     },
     {
       "slug": "window-glass-mirror-cleaners",
       "title": "Window/glass/mirror cleaners",
       "previous_image": "/static/heroes/household-cleaner-bottles.webp",
       "priority": 1,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A plain clear trigger bottle of pale glass-cleaning liquid beside a small plain glass pane and folded lint-free cloth.",
+      "alt": "plain clear trigger bottle of pale glass-cleaning liquid beside a small plain glass pane and folded lint-free cloth."
     },
     {
       "slug": "aas-injectable",
       "title": "Injectable anabolic-androgenic steroids (AAS)",
       "previous_image": "/static/heroes/injectable-vials-closed-syringe.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Small plain sealed amber and clear laboratory vials beside a simple empty glass sample dish, research-material context only. No syringes, needles, doses, formulas, treatment claims or use demonstration.",
+      "alt": "Plain sealed laboratory vials beside an empty glass dish."
     },
     {
       "slug": "air-product-refill-materials",
       "title": "Replacement/refill materials for any dispensing system (oil refills, gel refills, spray refills)",
       "previous_image": "/static/heroes/air-dispenser-refill-bottles.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Small plain oil refill bottles, an unmarked closed spray refill can and a plain gel refill pot.",
+      "alt": "Small plain oil refill bottles, an unmarked closed spray refill can and a plain gel refill pot."
     },
     {
       "slug": "anti-static-products",
       "title": "Anti-static products (liquid and sheets)",
       "previous_image": "/static/heroes/laundry-fabric-spray-sheets.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A plain capped fabric spray bottle and a small folded stack of white anti-static dryer sheets.",
+      "alt": "plain capped fabric spray bottle and a small folded stack of white anti-static dryer sheets."
     },
     {
       "slug": "antiperspirant",
       "title": "Antiperspirant (Al-salt, dirty sibling of r9 deodorant)",
       "previous_image": "/static/heroes/antiperspirant-stick-rollon.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A plain antiperspirant stick with cap removed beside an unmarked roll-on bottle, no labels or efficacy cues.",
+      "alt": "plain antiperspirant stick with cap removed beside an unmarked roll-on bottle"
     },
     {
       "slug": "art-craft-materials",
       "title": "Art & craft materials (paints, markers, crayons, colored pencils, inks, adhesives/glues, modeling clay, putties/gels/slimes, glitter/pigments, jewelry/craft kits)",
       "previous_image": "/static/heroes/art-craft-unmarked-materials.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Plain crayons, colored pencils, small unmarked paint pots, a plain glue bottle and a small lump of modeling clay on a dark tray, no drawings or lettering.",
+      "alt": "Plain crayons, colored pencils, small unmarked paint pots, a plain glue bottle and a small lump of modeling clay on a dark tray"
     },
     {
       "slug": "automatic-dishwasher-detergents",
       "title": "Automatic dishwasher detergents",
       "previous_image": "/static/heroes/dishwasher-tablets-powder.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Plain dishwasher detergent tablets beside a small dish of white detergent powder and a plain closed container.",
+      "alt": "Plain dishwasher detergent tablets beside a small dish of white detergent powder and a plain closed container."
     },
     {
       "slug": "bakeware",
       "title": "Bakeware",
       "previous_image": "/static/heroes/bakeware-metal-ceramic.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A plain metal loaf tin and a small ceramic baking dish on the charcoal surface, empty.",
+      "alt": "plain metal loaf tin and a small ceramic baking dish on the charcoal surface, empty."
     },
     {
       "slug": "bar-bath-soap",
       "title": "Bar/bath soap (body-cleansing bars, toilet soap; medicated/skin-lightening bars cross-link advisory)",
       "previous_image": "/static/heroes/washing-soap-bars-pump-bottles.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Two simple plain soap bars on a small dark ceramic soap dish beside a folded washcloth, no embossing or text.",
+      "alt": "Two simple plain soap bars on a small dark ceramic soap dish beside a folded washcloth"
     },
     {
       "slug": "bottled-drinking-water",
       "title": "Bottled drinking water (purified, spring, artesian)",
       "previous_image": "/static/heroes/antimony-water-polyester.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Two clear plain water bottles without labels or volume markings beside a clean glass of water.",
+      "alt": "Two clear plain water bottles without labels or volume markings beside a clean glass of water."
     },
     {
       "slug": "bread-and-baked-goods",
       "title": "Bread and baked goods",
       "previous_image": "/static/heroes/wheat-grain-flour-bread.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A simple small bread loaf, two cut bread slices and a plain unglazed roll on a dark ceramic board.",
+      "alt": "simple small bread loaf, two cut bread slices and a plain unglazed roll on a dark ceramic board."
     },
     {
       "slug": "breakfast-cereal-rice-based",
-      "title": "Breakfast cereal \u2014 rice-based (puffed rice, rice flakes, crisped rice)",
+      "title": "Breakfast cereal — rice-based (puffed rice, rice flakes, crisped rice)",
       "previous_image": "/static/heroes/crisped-rice-cereal-grains.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A small bowl of puffed rice breakfast cereal and a shallow dish of plain crisped rice flakes.",
+      "alt": "small bowl of puffed rice breakfast cereal and a shallow dish of plain crisped rice flakes."
     },
     {
       "slug": "breakfast-cereals",
       "title": "Breakfast Cereals",
       "previous_image": "/static/heroes/oats-porridge-granola-bran-cereals.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Two small bowls of plain breakfast flakes and oat ring cereal beside an empty ceramic breakfast bowl.",
+      "alt": "Two small bowls of plain breakfast flakes and oat ring cereal beside an empty ceramic breakfast bowl."
     },
     {
       "slug": "breath-fresheners",
       "title": "Breath fresheners (sprays/strips/lozenges)",
       "previous_image": "/static/heroes/breath-freshener-spray-strips-lozenges.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A small plain breath spray bottle beside a few translucent breath strips and simple lozenges on a dark dish.",
+      "alt": "small plain breath spray bottle beside a few translucent breath strips and simple lozenges on a dark dish."
     },
     {
       "slug": "broccoli-cheese-soup",
       "title": "Broccoli cheese soup",
       "previous_image": "/static/heroes/broccoli-soup-brown-gravy.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A small ceramic bowl of creamy broccoli cheese soup with visible small broccoli pieces, a plain spoon beside it.",
+      "alt": "small ceramic bowl of creamy broccoli cheese soup with visible small broccoli pieces, a plain spoon beside it."
     },
     {
       "slug": "butter-and-ghee",
       "title": "Butter and ghee",
       "previous_image": "/static/heroes/dairy-butter-protein-powder-milk.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A plain block of pale yellow butter and a small open unmarked glass jar of golden ghee on a dark ceramic tray.",
+      "alt": "plain block of pale yellow butter and a small open unmarked glass jar of golden ghee on a dark ceramic tray."
     },
     {
       "slug": "cannabis-flower",
       "title": "Cannabis flower / dried herb",
       "previous_image": "/static/heroes/cannabis-dried-flower-unmarked-bottle.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A small plain open glass jar of dried cannabis flower and a few loose dry flower pieces on a dark ceramic dish, no smoking equipment.",
+      "alt": "small plain open glass jar of dried cannabis flower and a few loose dry flower pieces on a dark ceramic dish"
     },
     {
       "slug": "cannabis-products",
       "title": "Cannabis, Hemp & CBD Products (HMTc Category 25 master)",
       "previous_image": "/static/heroes/cannabis-dried-flower-unmarked-bottle.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A plain closed botanical dropper bottle beside a small jar of dried cannabis flower and a closed unmarked balm tin.",
+      "alt": "plain closed botanical dropper bottle beside a small jar of dried cannabis flower and a closed unmarked balm tin."
     },
     {
       "slug": "canned-foods-general",
       "title": "Canned Foods, General",
       "previous_image": "/static/heroes/canned-vegetables-corn-green-beans-mushrooms.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Three plain unmarked food cans, one open showing vegetables, one with a loose plain lid and one closed can.",
+      "alt": "Three plain unmarked food cans, one open showing vegetables, one with a loose plain lid and one closed can."
     },
     {
       "slug": "canned-meats",
       "title": "Canned meats (with tin flag)",
       "previous_image": "/static/heroes/canned-meat-unmarked-tin.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "An open plain unmarked food can with compact cooked meat pieces beside a small dish of the canned meat and a plain lid.",
+      "alt": "open plain unmarked food can with compact cooked meat pieces beside a small dish of the canned meat and a plain lid."
     },
     {
       "slug": "canned-seafood",
       "title": "Canned seafood (with tin flag)",
       "previous_image": "/static/heroes/canned-spaghetti-tuna.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "An open unmarked tin of fish pieces beside a small dish of flaked canned fish and a plain metal lid.",
+      "alt": "open unmarked tin of fish pieces beside a small dish of flaked canned fish and a plain metal lid."
     },
     {
       "slug": "chicken-broth",
       "title": "Chicken broth",
       "previous_image": "/static/heroes/chicken-broth-noodle-soup.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A simple ceramic bowl of clear golden chicken broth, a plain ladle and an unmarked closed broth carton.",
+      "alt": "simple ceramic bowl of clear golden chicken broth, a plain ladle and an unmarked closed broth carton."
     },
     {
       "slug": "chicken-noodle-soup",
       "title": "Chicken noodle soup",
       "previous_image": "/static/heroes/chicken-broth-noodle-soup.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A small ceramic bowl of clear chicken noodle soup with small chicken pieces, noodles and diced vegetables, a plain spoon.",
+      "alt": "small ceramic bowl of clear chicken noodle soup with small chicken pieces, noodles and diced vegetables, a plain spoon."
     },
     {
       "slug": "cleaning-wipes-household",
       "title": "Cleaning wipes (household surface wipes)",
       "previous_image": "/static/heroes/wipes-unmarked-pack.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "An open plain household cleaning wipes canister with a single white nonwoven wipe and a folded wipe beside it.",
+      "alt": "open plain household cleaning wipes canister with a single white nonwoven wipe and a folded wipe beside it."
     },
     {
       "slug": "cocoa-beverage-mixes",
       "title": "Cocoa/hot-chocolate beverage mixes and malted drink powders",
       "previous_image": "/static/heroes/cocoa-beverage-powder-cup.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A ceramic dish of brown cocoa beverage powder, a simple scoop and a plain mug of warm cocoa.",
+      "alt": "ceramic dish of brown cocoa beverage powder, a simple scoop and a plain mug of warm cocoa."
     },
     {
       "slug": "condiments-general",
       "title": "Condiments (hot sauce, soy sauce, mustard, ketchup, mayonnaise, salsa)",
       "previous_image": "/static/heroes/condiments-ketchup-mayonnaise-vinaigrette.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Small plain jars and ceramic dishes holding red tomato sauce, yellow mustard and brown soy sauce.",
+      "alt": "Small plain jars and ceramic dishes holding red tomato sauce, yellow mustard and brown soy sauce."
     },
     {
       "slug": "confectionery-candy",
       "title": "Candy and confectionery (hard candy, caramels, imported/ethnic sweets)",
       "previous_image": "/static/heroes/fruit-ice-pop-jelly-hard-candy.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Simple unwrapped hard candies, caramel pieces and plain sugar sweets in a small ceramic bowl, no wrappers or symbols.",
+      "alt": "Simple unwrapped hard candies, caramel pieces and plain sugar sweets in a small ceramic bowl"
     },
     {
       "slug": "cookware-ceramic-coated",
       "title": "Ceramic-coated cookware",
       "previous_image": "/static/heroes/cookware-coated-pans.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A plain ceramic-coated frying pan with a pale interior and a simple matching lid, empty.",
+      "alt": "plain ceramic-coated frying pan with a pale interior and a simple matching lid, empty."
     },
     {
       "slug": "cookware-metal-alloy",
       "title": "Metal and alloy cookware (cast iron, stainless steel, aluminum)",
       "previous_image": "/static/heroes/cookware-stainless-castiron-copper.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A small cast-iron skillet beside a plain stainless steel saucepan and a small aluminum cooking pot, all empty.",
+      "alt": "small cast-iron skillet beside a plain stainless steel saucepan and a small aluminum cooking pot, all empty."
     },
     {
       "slug": "cookware-nonstick-coated",
       "title": "Nonstick-coated cookware",
       "previous_image": "/static/heroes/cookware-coated-pans.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A plain dark nonstick frying pan and matching simple saucepan, empty and unmarked.",
+      "alt": "plain dark nonstick frying pan and matching simple saucepan, empty and unmarked."
     },
     {
       "slug": "cookware-specialty-alloy",
       "title": "Specialty alloy cookware (copper, carbon steel)",
       "previous_image": "/static/heroes/cookware-stainless-castiron-copper.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A small plain copper saucepan beside an unmarked carbon-steel frying pan, empty.",
+      "alt": "small plain copper saucepan beside an unmarked carbon-steel frying pan, empty."
     },
     {
       "slug": "cream-of-mushroom-soup",
       "title": "Cream of mushroom soup",
       "previous_image": "/static/heroes/cream-soups-mushroom-potato.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A small ceramic bowl of creamy pale mushroom soup with a few visible mushroom slices and a plain spoon.",
+      "alt": "small ceramic bowl of creamy pale mushroom soup with a few visible mushroom slices and a plain spoon."
     },
     {
       "slug": "cream-of-potato-soup",
       "title": "Cream of potato soup",
       "previous_image": "/static/heroes/cream-soups-mushroom-potato.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A small ceramic bowl of creamy potato soup with a few small potato pieces and a plain spoon.",
+      "alt": "small ceramic bowl of creamy potato soup with a few small potato pieces and a plain spoon."
     },
     {
       "slug": "cultivated-mushrooms",
-      "title": "Mushrooms \u2014 cultivated (button, cremini, portobello, oyster)",
+      "title": "Mushrooms — cultivated (button, cremini, portobello, oyster)",
       "previous_image": "/static/heroes/mushrooms-fresh-button-oyster.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A small cluster of fresh button, cremini, portobello and oyster mushrooms on a dark ceramic tray.",
+      "alt": "small cluster of fresh button, cremini, portobello and oyster mushrooms on a dark ceramic tray."
     },
     {
       "slug": "dairy-cream",
       "title": "Cream",
       "previous_image": "/static/heroes/milk-cream-unmarked-can-bottle.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A small clear glass jug of pale dairy cream, a small ceramic dish of cream and a plain spoon.",
+      "alt": "small clear glass jug of pale dairy cream, a small ceramic dish of cream and a plain spoon."
     },
     {
       "slug": "dairy-milk-cow",
-      "title": "Liquid milk \u2014 cow",
+      "title": "Liquid milk — cow",
       "previous_image": "/static/heroes/milk-cream-unmarked-can-bottle.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A plain clear glass bottle of white milk beside a small glass of milk, without labels or markings.",
+      "alt": "plain clear glass bottle of white milk beside a small glass of milk, without labels or markings."
     },
     {
       "slug": "dairy-milk-goat-sheep",
-      "title": "Liquid milk \u2014 goat / sheep / other ruminant",
+      "title": "Liquid milk — goat / sheep / other ruminant",
       "previous_image": "/static/heroes/milk-cream-unmarked-can-bottle.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A simple plain milk bottle of white milk, a small clear milk glass and a neutral folded cloth. No animal or composition cues.",
+      "alt": "simple plain milk bottle of white milk, a small clear milk glass and a neutral folded cloth."
     },
     {
       "slug": "dairy-milk-powders",
       "title": "Milk powders (whole, skim, specialty)",
       "previous_image": "/static/heroes/dairy-butter-protein-powder-milk.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A ceramic bowl of fine pale milk powder, a simple scoop and an open unmarked powder can.",
+      "alt": "ceramic bowl of fine pale milk powder, a simple scoop and an open unmarked powder can."
     },
     {
       "slug": "dairy-yogurt-cultured",
       "title": "Yogurt and cultured dairy",
       "previous_image": "/static/heroes/fresh-frozen-dairy-desserts.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A plain open jar and a small ceramic bowl holding smooth white yogurt, a plain spoon with a little yogurt.",
+      "alt": "plain open jar and a small ceramic bowl holding smooth white yogurt, a plain spoon with a little yogurt."
     },
     {
       "slug": "denture-orthodontic-care",
       "title": "Denture and orthodontic-appliance care (adhesives, cleaning tablets/solutions)",
       "previous_image": "/static/heroes/oral-care-tube-tablets-tray.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A plain clear soaking cup with a closed lid beside unmarked cleaning tablets and a plain dental adhesive tube, no mouths or dentures in use.",
+      "alt": "plain clear soaking cup with a closed lid beside unmarked cleaning tablets and a plain dental adhesive tube"
     },
     {
       "slug": "distilled-spirits",
       "title": "Distilled spirits",
       "previous_image": "/static/heroes/spirits-clear-amber-unmarked.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Two small plain unlabeled spirit bottles, one holding clear liquid and one amber liquid, beside a plain empty tasting glass.",
+      "alt": "Two small plain unlabeled spirit bottles, one holding clear liquid and one amber liquid, beside a plain empty tasting glass."
     },
     {
       "slug": "dusting-powder-cornstarch-adult",
       "title": "Dusting powder, cornstarch base (clean sibling of r2 talc)",
       "previous_image": "/static/heroes/baking-powder-unmarked-jar.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A plain unmarked body powder container with its shaker lid beside a shallow dish of fine white cornstarch powder.",
+      "alt": "plain unmarked body powder container with its shaker lid beside a shallow dish of fine white cornstarch powder."
     },
     {
       "slug": "eye-makeup",
       "title": "Eye makeup (liners, shadows, mascara, brow products, false lash adhesives, lash/eyebrow serums)",
       "previous_image": "/static/heroes/eye-cosmetics-compact-pencil.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Plain small eye shadow compacts, an unmarked mascara tube and a simple eyeliner pencil, no faces or eyes.",
+      "alt": "Plain small eye shadow compacts, an unmarked mascara tube and a simple eyeliner pencil"
     },
     {
       "slug": "fabric-contact-combination-products",
       "title": "Combination products serving multiple functions",
       "previous_image": "/static/heroes/laundry-fabric-spray-sheets.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A plain fabric spray bottle beside a small closed detergent container and folded neutral cloth, no labels.",
+      "alt": "plain fabric spray bottle beside a small closed detergent container and folded neutral cloth"
     },
     {
       "slug": "fabric-contact-products-other",
       "title": "Other fabric-contact home products (case-by-case)",
       "previous_image": "/static/heroes/laundry-fabric-spray-sheets.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Plain small fabric treatment bottles and a folded neutral fabric swatch on the dark surface.",
+      "alt": "Plain small fabric treatment bottles and a folded neutral fabric swatch on the dark surface."
     },
     {
       "slug": "fabric-protectants",
       "title": "Fabric protectants (excluding waterproofing/flame-retardant per GS-48 boundaries)",
       "previous_image": "/static/heroes/laundry-fabric-spray-sheets.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A plain unmarked fabric spray bottle beside a folded clean cotton fabric swatch, no water-beading performance display.",
+      "alt": "plain unmarked fabric spray bottle beside a folded clean cotton fabric swatch"
     },
     {
       "slug": "fabric-refresher-products",
       "title": "Fabric refresher products",
       "previous_image": "/static/heroes/laundry-fabric-spray-sheets.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A plain fabric refresher trigger bottle beside a neatly folded neutral cloth.",
+      "alt": "plain fabric refresher trigger bottle beside a neatly folded neutral cloth."
     },
     {
       "slug": "fabric-softeners",
       "title": "Fabric softeners (liquids and sheets)",
       "previous_image": "/static/heroes/laundry-fabric-spray-sheets.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A plain opaque fabric softener bottle beside a folded stack of dryer sheets and a neutral towel.",
+      "alt": "plain opaque fabric softener bottle beside a folded stack of dryer sheets and a neutral towel."
     },
     {
       "slug": "feminine-wipes",
       "title": "Feminine wipes/towelettes",
       "previous_image": "/static/heroes/wipes-unmarked-pack.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "An open plain pack of white nonwoven wipes and a small folded stack of unused wipes.",
+      "alt": "open plain pack of white nonwoven wipes and a small folded stack of unused wipes."
     },
     {
       "slug": "fermented-beverages-non-tea-based",
       "title": "fermented beverages non tea based",
       "previous_image": "/static/heroes/beverages-beer-tea-juice-water.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A small plain glass of pale fermented beverage beside an unmarked glass bottle and a simple fermentation jar, no tea leaves.",
+      "alt": "small plain glass of pale fermented beverage beside an unmarked glass bottle and a simple fermentation jar"
     },
     {
       "slug": "filter-media-and-housings",
       "title": "Filter media and housings",
       "previous_image": "/static/heroes/filter-cartridge-housing-media.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A plain filter cartridge housing with a small shallow dish of dark granular filter media and an empty clear cylindrical housing.",
+      "alt": "plain filter cartridge housing with a small shallow dish of dark granular filter media and an empty clear cylindrical housing."
     },
     {
       "slug": "flour-non-rice",
       "title": "Flour (wheat, corn, other)",
       "previous_image": "/static/heroes/wheat-grain-flour-bread.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A small bowl of wheat flour and another of pale corn flour beside a plain scoop, no rice grains.",
+      "alt": "small bowl of wheat flour and another of pale corn flour beside a plain scoop"
     },
     {
       "slug": "food-packaging-cans-lids",
       "title": "Cans/lids",
       "previous_image": "/static/heroes/food-packaging-cans-jars-caps.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Plain empty metal food cans and detached plain can lids arranged on the dark surface.",
+      "alt": "Plain empty metal food cans and detached plain can lids arranged on the dark surface."
     },
     {
       "slug": "food-packaging-caps-closures",
       "title": "Caps/closures",
       "previous_image": "/static/heroes/food-packaging-cans-jars-caps.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Plain bottle caps, simple jar lids and unmarked closure liners on a shallow ceramic tray.",
+      "alt": "Plain bottle caps, simple jar lids and unmarked closure liners on a shallow ceramic tray."
     },
     {
       "slug": "food-packaging-flexible-pouches-films",
       "title": "Flexible pouches/films",
       "previous_image": "/static/heroes/food-packaging-pouch-film-foil-carton.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Empty plain flexible food pouches and a folded piece of clear food packaging film, no markings.",
+      "alt": "Empty plain flexible food pouches and a folded piece of clear food packaging film"
     },
     {
       "slug": "food-packaging-foils-wraps",
       "title": "Foils/wraps",
       "previous_image": "/static/heroes/food-packaging-pouch-film-foil-carton.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A small plain roll of aluminum food foil, a loosely folded foil sheet and a simple sheet of clear food wrap.",
+      "alt": "small plain roll of aluminum food foil, a loosely folded foil sheet and a simple sheet of clear food wrap."
     },
     {
       "slug": "food-packaging-glass-jars",
       "title": "Glass jars",
       "previous_image": "/static/heroes/food-packaging-cans-jars-caps.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Two plain empty clear food jars with detached simple lids on the dark surface.",
+      "alt": "Two plain empty clear food jars with detached simple lids on the dark surface."
     },
     {
       "slug": "food-packaging-paperboard-cartons",
       "title": "Paperboard cartons",
       "previous_image": "/static/heroes/food-packaging-pouch-film-foil-carton.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Two empty plain folded paperboard food cartons without print and one flat carton blank, no text or symbols.",
+      "alt": "Two empty plain folded paperboard food cartons without print and one flat carton blank"
     },
     {
       "slug": "food-prep-blender-jars",
       "title": "Blender jars",
       "previous_image": "/static/heroes/blender-processor-empty-jars.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A plain empty blender jar with lid and a detached simple blade assembly on the dark surface, no brand markings.",
+      "alt": "plain empty blender jar with lid and a detached simple blade assembly on the dark surface"
     },
     {
       "slug": "food-prep-processor-bowls",
       "title": "Food processor bowls",
       "previous_image": "/static/heroes/blender-processor-empty-jars.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A plain empty food processor bowl with a lid and a detached blade attachment on a dark tray.",
+      "alt": "plain empty food processor bowl with a lid and a detached blade attachment on a dark tray."
     },
     {
       "slug": "food-storage-glass-containers",
       "title": "Glass food storage containers",
       "previous_image": "/static/heroes/food-storage-containers-lids-pouch.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Two empty clear glass food storage containers with matching plain lids.",
+      "alt": "Two empty clear glass food storage containers with matching plain lids."
     },
     {
       "slug": "food-storage-lids-gaskets",
       "title": "Lids/gaskets",
       "previous_image": "/static/heroes/food-storage-containers-lids-pouch.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Plain food container lids and flexible silicone sealing gaskets arranged on a dark tray.",
+      "alt": "Plain food container lids and flexible silicone sealing gaskets arranged on a dark tray."
     },
     {
       "slug": "food-storage-plastic-containers",
       "title": "Plastic food storage containers",
       "previous_image": "/static/heroes/food-storage-containers-lids-pouch.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A compact arrangement of empty plain plastic food storage boxes and matching lids.",
+      "alt": "compact arrangement of empty plain plastic food storage boxes and matching lids."
     },
     {
       "slug": "food-storage-silicone",
       "title": "Silicone food storage",
       "previous_image": "/static/heroes/food-storage-containers-lids-pouch.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Plain flexible silicone food storage bags and one small silicone lidded container in muted earth tones.",
+      "alt": "Plain flexible silicone food storage bags and one small silicone lidded container in muted earth tones."
     },
     {
       "slug": "fragrance-preparations",
       "title": "Fragrance preparations (perfumes, colognes, body sprays)",
       "previous_image": "/static/heroes/fragrance-unmarked-atomizer-bottles.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Two plain unlabeled perfume bottles in clear and amber glass with simple caps, no readable text.",
+      "alt": "Two plain unlabeled perfume bottles in clear and amber glass with simple caps"
     },
     {
       "slug": "fresh-fruit",
       "title": "Fresh Fruit",
       "previous_image": "/static/heroes/orchard-fruit-apples-pears-stone-fruit.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A small arrangement of fresh apples, pears, grapes and citrus on a dark ceramic plate.",
+      "alt": "small arrangement of fresh apples, pears, grapes and citrus on a dark ceramic plate."
     },
     {
       "slug": "frozen-desserts",
       "title": "Frozen desserts",
       "previous_image": "/static/heroes/fresh-frozen-dairy-desserts.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A small bowl holding plain frozen dessert scoops and a simple unmarked frozen dessert cup, no text.",
+      "alt": "small bowl holding plain frozen dessert scoops and a simple unmarked frozen dessert cup"
     },
     {
       "slug": "fruit-juices-apple-containing",
       "title": "fruit juices apple containing",
       "previous_image": "/static/heroes/apple-juice-pie-applesauce.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A small glass of pale golden apple juice beside a plain closed juice bottle and two apples.",
+      "alt": "small glass of pale golden apple juice beside a plain closed juice bottle and two apples."
     },
     {
       "slug": "fruit-snacks",
       "title": "Fruit Snacks",
       "previous_image": "/static/heroes/fruit-ice-pop-jelly-hard-candy.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Small dried fruit strips and plain fruit-shaped chewy snack pieces in a ceramic dish, no packaging.",
+      "alt": "Small dried fruit strips and plain fruit-shaped chewy snack pieces in a ceramic dish"
     },
     {
       "slug": "gel-diffusers",
       "title": "Gel diffusers",
       "previous_image": "/static/heroes/gel-oil-fragrance-diffusers.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A plain unmarked opened gel air freshener container with translucent gel beside a closed refill jar, no scent clouds.",
+      "alt": "plain unmarked opened gel air freshener container with translucent gel beside a closed refill jar"
     },
     {
       "slug": "hand-soap",
       "title": "Hand soap (liquid and bar)",
       "previous_image": "/static/heroes/washing-soap-bars-pump-bottles.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A plain pump bottle of pale hand soap beside two simple unmarked soap bars and a folded washcloth.",
+      "alt": "plain pump bottle of pale hand soap beside two simple unmarked soap bars and a folded washcloth."
     },
     {
       "slug": "heated-oil-diffusers",
       "title": "Heated oil diffusers",
       "previous_image": "/static/heroes/gel-oil-fragrance-diffusers.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A simple unlit ceramic oil warmer with a shallow dish and a plain unmarked oil refill bottle, no smoke or flames.",
+      "alt": "simple unlit ceramic oil warmer with a shallow dish and a plain unmarked oil refill bottle"
     },
     {
       "slug": "herbal-botanical-infusions",
       "title": "herbal botanical infusions",
       "previous_image": "/static/heroes/tea-infusions.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A small ceramic cup of pale herbal infusion beside loose dried herbs in a dish and a plain teapot.",
+      "alt": "small ceramic cup of pale herbal infusion beside loose dried herbs in a dish and a plain teapot."
     },
     {
       "slug": "home-air-emission-products-other",
       "title": "Other home-air emission products (case-by-case, inhalation prioritized)",
       "previous_image": "/static/heroes/air-dispenser-refill-bottles.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A plain small air freshener dispenser beside a simple unmarked refill bottle and a closed gel container, no mist or visible emissions.",
+      "alt": "plain small air freshener dispenser beside a simple unmarked refill bottle and a closed gel container"
     },
     {
       "slug": "hot-chili-sauces",
       "title": "Hot sauce and chili sauces",
       "previous_image": "/static/heroes/hot-chili-sauce-peppers.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A small plain bottle of red chili sauce beside a shallow red sauce dish and a few generic red chilies.",
+      "alt": "small plain bottle of red chili sauce beside a shallow red sauce dish and a few generic red chilies."
     },
     {
       "slug": "household-specialty-cleaners-other",
       "title": "Other household specialty cleaners (by functional use-case)",
       "previous_image": "/static/heroes/household-cleaner-bottles.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Three plain closed household cleaner bottles in different simple forms beside a neutral cleaning cloth, no mixing or use demonstration.",
+      "alt": "Three plain closed household cleaner bottles in different simple forms beside a neutral cleaning cloth"
     },
     {
       "slug": "kombucha-tea-based",
       "title": "kombucha tea based",
       "previous_image": "/static/heroes/beverages-beer-tea-juice-water.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A plain glass bottle of amber kombucha beside a small glass and an unmarked fermentation jar, no visible labels.",
+      "alt": "plain glass bottle of amber kombucha beside a small glass and an unmarked fermentation jar"
     },
     {
       "slug": "lamb-mutton",
       "title": "Lamb/mutton",
       "previous_image": "/static/heroes/lamb-chops-bone-in.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Plain raw lamb chops and a small raw mutton-style meat cut on a dark ceramic tray, no animals or blood pools.",
+      "alt": "Plain raw lamb chops and a small raw mutton-style meat cut on a dark ceramic tray"
     },
     {
       "slug": "laundry-detergent-boosters-additives",
       "title": "Laundry detergent boosters/additives",
       "previous_image": "/static/heroes/laundry-fabric-spray-sheets.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A plain closed powder container beside a ceramic dish of white laundry booster granules and a plain scoop.",
+      "alt": "plain closed powder container beside a ceramic dish of white laundry booster granules and a plain scoop."
     },
     {
       "slug": "laundry-detergents",
       "title": "Laundry detergents (liquid, powder, pods/sheets, delicates)",
       "previous_image": "/static/heroes/laundry-fabric-spray-sheets.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A plain liquid laundry detergent bottle, a small dish of powder and several simple opaque laundry pods, no brands.",
+      "alt": "plain liquid laundry detergent bottle, a small dish of powder and several simple opaque laundry pods"
     },
     {
       "slug": "laundry-prewash-products",
       "title": "Laundry prewash products",
       "previous_image": "/static/heroes/laundry-fabric-spray-sheets.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A plain prewash spray bottle, a simple stain-treatment stick and a folded neutral cloth, no stain-removal demonstration.",
+      "alt": "plain prewash spray bottle, a simple stain-treatment stick and a folded neutral cloth"
     },
     {
       "slug": "laundry-starch-sizing-fabric-finish",
       "title": "Laundry starch/sizing/fabric finish products",
       "previous_image": "/static/heroes/laundry-fabric-spray-sheets.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A plain capped fabric starch spray can beside a small bowl of pale starch powder and folded neutral fabric.",
+      "alt": "plain capped fabric starch spray can beside a small bowl of pale starch powder and folded neutral fabric."
     },
     {
       "slug": "leafy-vegetables-other",
       "title": "Leafy / Green Vegetables, Other",
       "previous_image": "/static/heroes/leafy-greens-spinach-kale-lettuce.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A small cluster of fresh kale, lettuce and chard leaves on a dark ceramic tray.",
+      "alt": "small cluster of fresh kale, lettuce and chard leaves on a dark ceramic tray."
     },
     {
       "slug": "matcha",
       "title": "matcha",
       "previous_image": "/static/heroes/matcha-green-powder-tea.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A shallow ceramic dish of fine green matcha powder beside a plain bowl of whisked green tea and a bamboo whisk.",
+      "alt": "shallow ceramic dish of fine green matcha powder beside a plain bowl of whisked green tea and a bamboo whisk."
     },
     {
       "slug": "mineral-water",
       "title": "Mineral water",
       "previous_image": "/static/heroes/antimony-water-polyester.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A plain clear glass mineral-water bottle without label or markings beside a glass of clear water and a neutral stone.",
+      "alt": "plain clear glass mineral-water bottle without label or markings beside a glass of clear water and a neutral stone."
     },
     {
       "slug": "non-root-vegetables",
       "title": "Non-Root Vegetables",
       "previous_image": "/static/heroes/garden-vegetables-tomato-cucumber-asparagus.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Fresh tomatoes, cucumber, zucchini and a bell pepper in a compact arrangement on a dark ceramic tray.",
+      "alt": "Fresh tomatoes, cucumber, zucchini and a bell pepper in a compact arrangement on a dark ceramic tray."
     },
     {
       "slug": "nut-seed-butters-other",
       "title": "Nut and Seed Butters, Other",
       "previous_image": "/static/heroes/nut-seed-butters-almond-sunflower.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Two plain open jars holding pale nut butter and darker seed butter beside small dishes of the smooth spreads.",
+      "alt": "Two plain open jars holding pale nut butter and darker seed butter beside small dishes of the smooth spreads."
     },
     {
       "slug": "nuts-seeds-other",
       "title": "Nuts and Seeds, Other",
       "previous_image": "/static/heroes/nuts-seeds-cashews-almonds-walnuts.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Three small ceramic dishes holding mixed almonds, walnuts, pumpkin seeds and sunflower seeds.",
+      "alt": "Three small ceramic dishes holding mixed almonds, walnuts, pumpkin seeds and sunflower seeds."
     },
     {
       "slug": "oral-products-other",
       "title": "Other oral products (case-by-case)",
       "previous_image": "/static/heroes/oral-care-tube-tablets-tray.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A plain small oral rinse bottle beside a toothbrush and a simple unmarked dental gel tube, no people.",
+      "alt": "plain small oral rinse bottle beside a toothbrush and a simple unmarked dental gel tube"
     },
     {
       "slug": "pasta-rice-based",
       "title": "Pasta (rice-based)",
       "previous_image": "/static/heroes/rice-grain-flour-noodles-cakes.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A small ceramic bowl of dry pale rice pasta shapes, a few dry strands and a plain scoop. No wheat garnish.",
+      "alt": "small ceramic bowl of dry pale rice pasta shapes, a few dry strands and a plain scoop."
     },
     {
       "slug": "pasta-wheat-based",
       "title": "Pasta (wheat-based)",
       "previous_image": "/static/heroes/pasta-noodles-quinoa-grains.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A small ceramic bowl of dry golden wheat pasta shapes and a few dry spaghetti strands on the work surface.",
+      "alt": "small ceramic bowl of dry golden wheat pasta shapes and a few dry spaghetti strands on the work surface."
     },
     {
       "slug": "peptides-injectable-hormones",
       "title": "Injectable peptide hormones (GLP-1 analogs, GH secretagogues, synthetic peptides)",
       "previous_image": "/static/heroes/injectable-vials-closed-syringe.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Small plain sealed amber and clear laboratory vials beside a simple empty glass sample dish, research-material context only. No syringes, needles, doses, formulas, treatment claims or use demonstration.",
+      "alt": "Plain sealed laboratory vials beside an empty glass dish."
     },
     {
       "slug": "pet-chews-dental",
       "title": "Pet chews (including dental chews)",
       "previous_image": "/static/heroes/pet-chews-treats-plain.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Plain textured pet dental chews and simple dried chew sticks in a small dark ceramic bowl, no animals.",
+      "alt": "Plain textured pet dental chews and simple dried chew sticks in a small dark ceramic bowl"
     },
     {
       "slug": "pet-food-canned-wet",
       "title": "Complete & balanced canned/wet",
       "previous_image": "/static/heroes/pet-food-kibble-wet-food.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "An open plain unmarked pet food can with cooked wet food beside a small plain pet bowl holding wet food.",
+      "alt": "open plain unmarked pet food can with cooked wet food beside a small plain pet bowl holding wet food."
     },
     {
       "slug": "pet-food-dry-kibble",
       "title": "Complete & balanced dry (kibble)",
       "previous_image": "/static/heroes/pet-food-kibble-wet-food.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A small plain ceramic pet bowl of dry brown kibble and a simple scoop, no animals.",
+      "alt": "small plain ceramic pet bowl of dry brown kibble and a simple scoop"
     },
     {
       "slug": "pet-food-fish-marine-protein",
       "title": "Fish-based / marine-protein complete diets (iAs/MeHg/tHg-dirty matrix)",
       "previous_image": "/static/heroes/pet-food-kibble-wet-food.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A small plain ceramic pet bowl of brown kibble beside an unmarked sealed pet-food bag, no species or composition cues.",
+      "alt": "small plain ceramic pet bowl of brown kibble beside an unmarked sealed pet-food bag"
     },
     {
       "slug": "pet-food-freeze-dried",
       "title": "Freeze-dried/dehydrated pet foods (including freeze-dried raw)",
       "previous_image": "/static/heroes/pet-food-raw-freeze-dried-broth.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A small ceramic pet bowl of dry porous freeze-dried food pieces and a plain scoop.",
+      "alt": "small ceramic pet bowl of dry porous freeze-dried food pieces and a plain scoop."
     },
     {
       "slug": "pet-food-raw",
       "title": "Raw pet foods (frozen/chilled raw diets)",
       "previous_image": "/static/heroes/pet-food-raw-freeze-dried-broth.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A small plain ceramic pet bowl holding generic uncooked meat chunks beside a plain sealed storage tub, no animals or blood pools.",
+      "alt": "small plain ceramic pet bowl holding generic uncooked meat chunks beside a plain sealed storage tub"
     },
     {
       "slug": "pet-food-semi-moist",
       "title": "Semi-moist pet foods",
       "previous_image": "/static/heroes/pet-food-kibble-wet-food.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A small ceramic pet bowl of soft semi-moist pet food nuggets beside a plain unmarked closed pouch.",
+      "alt": "small ceramic pet bowl of soft semi-moist pet food nuggets beside a plain unmarked closed pouch."
     },
     {
       "slug": "pet-milk-replacers-specialty-liquids",
       "title": "Milk replacers and specialty pet liquids",
       "previous_image": "/static/heroes/milk-cream-unmarked-can-bottle.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A small plain pet feeding bottle holding pale liquid beside a ceramic bowl of pale milk-replacer powder, no animals or markings.",
+      "alt": "small plain pet feeding bottle holding pale liquid beside a ceramic bowl of pale milk-replacer powder"
     },
     {
       "slug": "pet-toppers-mixers-broths",
       "title": "Toppers/mixers/broths",
       "previous_image": "/static/heroes/pet-food-raw-freeze-dried-broth.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A small plain pet bowl with a little brown broth beside a small dish of dry food topper pieces and an unmarked closed pouch.",
+      "alt": "small plain pet bowl with a little brown broth beside a small dish of dry food topper pieces and an unmarked closed pouch."
     },
     {
       "slug": "pet-treats-snacks",
       "title": "Pet treats/snacks",
       "previous_image": "/static/heroes/pet-chews-treats-plain.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Plain small pet biscuits, chew sticks and simple dried snack pieces in a small ceramic pet bowl.",
+      "alt": "Plain small pet biscuits, chew sticks and simple dried snack pieces in a small ceramic pet bowl."
     },
     {
       "slug": "plant-based-beverages",
       "title": "Plant-based beverages",
       "previous_image": "/static/heroes/almond-plant-beverage.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Two plain glasses of pale plant-based beverage beside small unmarked beverage bottles, without ingredient garnishes.",
+      "alt": "Two plain glasses of pale plant-based beverage beside small unmarked beverage bottles, without ingredient garnishes."
     },
     {
       "slug": "plant-milks-non-soy-non-rice",
       "title": "plant milks non soy non rice",
       "previous_image": "/static/heroes/almond-plant-beverage.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Two plain glasses of pale opaque plant beverage beside an unmarked closed bottle. No soybeans, rice, ingredient labels or identifiable composition cues.",
+      "alt": "Two plain glasses of pale opaque plant beverage beside an unmarked closed bottle."
     },
     {
       "slug": "plant-milks-soy-based",
       "title": "plant milks soy based",
       "previous_image": "/static/heroes/soy-plant-beverage.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A small glass of pale opaque soy-style beverage beside a plain closed unmarked bottle, generic beverage appearance.",
+      "alt": "small glass of pale opaque soy-style beverage beside a plain closed unmarked bottle, generic beverage appearance."
     },
     {
       "slug": "pork-product",
       "title": "Pork",
       "previous_image": "/static/heroes/pork-chops-bacon-slices.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Plain raw pork chop portions and a small pork cut on a dark ceramic tray, no animals or blood pools.",
+      "alt": "Plain raw pork chop portions and a small pork cut on a dark ceramic tray"
     },
     {
       "slug": "potpourri-sachets",
       "title": "Potpourri/sachets",
       "previous_image": "/static/heroes/potpourri-plain-sachet.webp",
       "priority": 2,
-      "status": "pending"
-    },
-    {
-      "slug": "ready-to-feed-formula",
-      "title": "Ready-to-feed infant formula",
-      "previous_image": "/static/heroes/liquid-formula-closed-unmarked-bottles.webp",
-      "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Dried petals, plain wood chips and botanical pieces in a shallow dark bowl beside a small plain fabric sachet.",
+      "alt": "Dried petals, plain wood chips and botanical pieces in a shallow dark bowl beside a small plain fabric sachet."
     },
     {
       "slug": "refined-sugar",
       "title": "Refined sugars (cane, beet, brown)",
       "previous_image": "/static/heroes/white-sugar-granules.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Small ceramic dishes of white granulated sugar, brown sugar and a few plain sugar cubes.",
+      "alt": "Small ceramic dishes of white granulated sugar, brown sugar and a few plain sugar cubes."
     },
     {
       "slug": "rice-beverages-rice-milk",
       "title": "Rice beverages (rice milk)",
       "previous_image": "/static/heroes/rice-plant-beverage.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A small plain glass of pale opaque rice-style beverage beside an unmarked closed bottle, generic beverage appearance.",
+      "alt": "small plain glass of pale opaque rice-style beverage beside an unmarked closed bottle, generic beverage appearance."
     },
     {
       "slug": "rice-grain-syrup",
       "title": "Rice and grain syrups",
       "previous_image": "/static/heroes/pancakes-amber-syrup.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A plain open jar of golden grain syrup beside a small ceramic dish and a plain spoon with a little syrup.",
+      "alt": "plain open jar of golden grain syrup beside a small ceramic dish and a plain spoon with a little syrup."
     },
     {
       "slug": "rice-puffs",
       "title": "Rice Puffs",
       "previous_image": "/static/heroes/rice-grain-flour-noodles-cakes.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A small ceramic bowl of plain puffed rice pieces, a few scattered puffed grains beside it.",
+      "alt": "small ceramic bowl of plain puffed rice pieces, a few scattered puffed grains beside it."
     },
     {
       "slug": "rice-snacks-crackers",
       "title": "Rice snacks/crackers",
       "previous_image": "/static/heroes/rice-grain-flour-noodles-cakes.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Plain rice cakes, thin rice crackers and small puffed rice snack pieces on a dark ceramic plate.",
+      "alt": "Plain rice cakes, thin rice crackers and small puffed rice snack pieces on a dark ceramic plate."
     },
     {
       "slug": "root-tuber-vegetables",
       "title": "Root and Tuber Vegetables",
       "previous_image": "/static/heroes/root-vegetables-carrots-beets-potatoes.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A small arrangement of fresh carrots, potatoes, a sweet potato and beetroot on a dark ceramic tray.",
+      "alt": "small arrangement of fresh carrots, potatoes, a sweet potato and beetroot on a dark ceramic tray."
     },
     {
       "slug": "scented-candles",
       "title": "Scented candles",
       "previous_image": "/static/heroes/candles-wax-blocks-unlit.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Two plain unlit wax candles in simple unlabeled glass holders, no flames or smoke.",
+      "alt": "Two plain unlit wax candles in simple unlabeled glass holders"
     },
     {
       "slug": "scented-wax-blocks-melts",
       "title": "Scented wax blocks/wax melts",
       "previous_image": "/static/heroes/candles-wax-blocks-unlit.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Plain unlit wax cubes and simple wax melt discs in muted cream and burgundy on a dark ceramic tray.",
+      "alt": "Plain unlit wax cubes and simple wax melt discs in muted cream and burgundy on a dark ceramic tray."
     },
     {
       "slug": "seaweed-kelp-foods",
-      "title": "Seaweed/kelp foods (nori, wakame, kombu, dulse \u2014 as food products)",
+      "title": "Seaweed/kelp foods (nori, wakame, kombu, dulse — as food products)",
       "previous_image": "/static/heroes/seaweed-dried-marine.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Plain dried nori sheets, loose dried wakame and a strip of dried kombu in small dark ceramic dishes.",
+      "alt": "Plain dried nori sheets, loose dried wakame and a strip of dried kombu in small dark ceramic dishes."
     },
     {
       "slug": "shaving-cream-gel-foam",
       "title": "Shaving cream/gel/foam",
       "previous_image": "/static/heroes/cosmetic-cream-jars-tube.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A plain capped shaving foam can beside a small ceramic dish of white shaving cream and an unmarked gel tube, no razor use or face.",
+      "alt": "plain capped shaving foam can beside a small ceramic dish of white shaving cream and an unmarked gel tube"
     },
     {
       "slug": "soft-drinks-carbonated-beverages",
       "title": "soft drinks carbonated beverages",
       "previous_image": "/static/heroes/cola-dark-carbonated-drink.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A plain unmarked glass soda bottle beside a glass of amber carbonated soft drink and a closed unmarked can.",
+      "alt": "plain unmarked glass soda bottle beside a glass of amber carbonated soft drink and a closed unmarked can."
     },
     {
       "slug": "soy-sauce-fermented",
       "title": "Soy sauce and fermented sauces",
       "previous_image": "/static/heroes/soybeans-tofu-powder-sauce.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A small plain glass bottle of dark soy sauce beside a shallow ceramic dipping bowl and a plain capped bottle.",
+      "alt": "small plain glass bottle of dark soy sauce beside a shallow ceramic dipping bowl and a plain capped bottle."
     },
     {
       "slug": "sparkling-carbonated-water",
       "title": "Sparkling/carbonated water (unflavored)",
       "previous_image": "/static/heroes/carbonated-water-flavoring-vials.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A plain clear unmarked water bottle beside a glass of clear sparkling water with subtle natural bubbles.",
+      "alt": "plain clear unmarked water bottle beside a glass of clear sparkling water with subtle natural bubbles."
     },
     {
       "slug": "sports-energy-drinks",
       "title": "sports energy drinks",
       "previous_image": "/static/heroes/energy-drink-unmarked-can-glass.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Two plain unmarked beverage bottles and a glass of pale amber sports beverage, no branding, sports people or performance symbols.",
+      "alt": "Two plain unmarked beverage bottles and a glass of pale amber sports beverage"
     },
     {
       "slug": "sunflower-seed-butter",
       "title": "Sunflower Seed Butter",
       "previous_image": "/static/heroes/nut-seed-butters-almond-sunflower.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "An open plain glass jar of pale tan sunflower seed butter beside a small ceramic dish and a plain spoon.",
+      "alt": "open plain glass jar of pale tan sunflower seed butter beside a small ceramic dish and a plain spoon."
     },
     {
       "slug": "supplements-algae-seaweed-based",
-      "title": "Ingredient class \u2014 algae/seaweed-based",
+      "title": "Ingredient class — algae/seaweed-based",
       "previous_image": "/static/heroes/seaweed-dried-marine.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "An unmarked closed supplement container beside fine dark green algae supplement powder in a small dish with a plain scoop. No ingredient names, labels, dosage cues, molecular diagrams or health claims.",
+      "alt": "Unmarked supplement container with fine dark green algae supplement powder in a small dish with a plain scoop."
     },
     {
       "slug": "supplements-bars-labeled",
       "title": "Food-like forms: bars (when labeled as supplement)",
       "previous_image": "/static/heroes/cereal-granola-bars-oats.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "An unmarked closed supplement container beside two plain unwrapped supplement snack bars on a small ceramic plate. No ingredient names, labels, dosage cues, molecular diagrams or health claims.",
+      "alt": "Unmarked supplement container with two plain unwrapped supplement snack bars on a small ceramic plate."
     },
     {
       "slug": "supplements-botanicals-herbs",
-      "title": "Ingredient class \u2014 botanicals/herbs/traditional formulas",
+      "title": "Ingredient class — botanicals/herbs/traditional formulas",
       "previous_image": "/static/heroes/herbs-fresh-dried-cumin-seeds.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "An unmarked closed supplement container beside dried botanical pieces and muted brown botanical powder in two small dishes. No ingredient names, labels, dosage cues, molecular diagrams or health claims.",
+      "alt": "Unmarked supplement container with dried botanical pieces and muted brown botanical powder in two small dishes."
     },
     {
       "slug": "supplements-clay-mineral-earth",
-      "title": "Ingredient class \u2014 clay/mineral/earth-derived (bentonite, diatomaceous earth, zeolite, shilajit) \u2014 Pb/As dirty",
+      "title": "Ingredient class — clay/mineral/earth-derived (bentonite, diatomaceous earth, zeolite, shilajit) — Pb/As dirty",
       "previous_image": "/static/heroes/mineral-earth-powders-unmarked.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "An unmarked closed supplement container beside fine gray and brown mineral supplement powders in two shallow dishes. No ingredient names, labels, dosage cues, molecular diagrams or health claims.",
+      "alt": "Unmarked supplement container with fine gray and brown mineral supplement powders in two shallow dishes."
     },
     {
       "slug": "supplements-oil-based",
-      "title": "Ingredient class \u2014 oil-based supplements (fish oil/omega-3 and similar)",
+      "title": "Ingredient class — oil-based supplements (fish oil/omega-3 and similar)",
       "previous_image": "/static/heroes/golden-oil-unmarked-bottle.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "An unmarked closed supplement container beside plain golden softgel capsules in a small dish. No ingredient names, labels, dosage cues, molecular diagrams or health claims.",
+      "alt": "Unmarked supplement container with plain golden softgel capsules in a small dish."
     },
     {
       "slug": "supplements-oral-liquids-droppers",
       "title": "Oral liquids: droppers",
       "previous_image": "/static/heroes/oral-liquid-supplement-bottle-formats.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "An unmarked closed supplement container beside two plain amber dropper bottles and a clean unmarked glass dropper. No ingredient names, labels, dosage cues, molecular diagrams or health claims.",
+      "alt": "Unmarked supplement container with two plain amber dropper bottles and a clean unmarked glass dropper."
     },
     {
       "slug": "supplements-oral-liquids-shots",
       "title": "Oral liquids: liquid shots",
       "previous_image": "/static/heroes/oral-liquid-supplement-bottle-formats.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "An unmarked closed supplement container beside two small plain capped supplement shot bottles beside an empty small glass. No ingredient names, labels, dosage cues, molecular diagrams or health claims.",
+      "alt": "Unmarked supplement container with two small plain capped supplement shot bottles beside an empty small glass."
     },
     {
       "slug": "supplements-oral-liquids-syrups",
       "title": "Oral liquids: syrups",
       "previous_image": "/static/heroes/oral-liquid-supplement-bottle-formats.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "An unmarked closed supplement container beside a plain amber syrup bottle beside a small glass holding a little amber syrup. No ingredient names, labels, dosage cues, molecular diagrams or health claims.",
+      "alt": "Unmarked supplement container with a plain amber syrup bottle beside a small glass holding a little amber syrup."
     },
     {
       "slug": "supplements-oral-liquids-tinctures",
       "title": "Oral liquids: tinctures/drops",
       "previous_image": "/static/heroes/oral-liquid-supplement-bottle-formats.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "An unmarked closed supplement container beside two plain amber dropper bottles and a clean unmarked glass dropper. No ingredient names, labels, dosage cues, molecular diagrams or health claims.",
+      "alt": "Unmarked supplement container with two plain amber dropper bottles and a clean unmarked glass dropper."
     },
     {
       "slug": "supplements-oral-solids-gummies",
       "title": "Oral solids: gummies/chewables",
       "previous_image": "/static/heroes/solid-supplement-tablets-softgels-gummies.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "An unmarked closed supplement container beside simple translucent gummy supplements in a small dish. No ingredient names, labels, dosage cues, molecular diagrams or health claims.",
+      "alt": "Unmarked supplement container with simple translucent gummy supplements in a small dish."
     },
     {
       "slug": "supplements-oral-solids-softgels",
       "title": "Oral solids: softgels/gelcaps",
       "previous_image": "/static/heroes/solid-supplement-tablets-softgels-gummies.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "An unmarked closed supplement container beside plain golden softgel capsules in a small dish. No ingredient names, labels, dosage cues, molecular diagrams or health claims.",
+      "alt": "Unmarked supplement container with plain golden softgel capsules in a small dish."
     },
     {
       "slug": "supplements-oral-solids-tablets",
       "title": "Oral solids: tablets/caplets",
       "previous_image": "/static/heroes/solid-supplement-tablets-softgels-gummies.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "An unmarked closed supplement container beside plain tablets and capsules in a small ceramic dish. No ingredient names, labels, dosage cues, molecular diagrams or health claims.",
+      "alt": "Unmarked supplement container with plain tablets and capsules in a small ceramic dish."
     },
     {
       "slug": "supplements-protein-collagen-powders",
-      "title": "Ingredient class \u2014 protein/collagen powders",
+      "title": "Ingredient class — protein/collagen powders",
       "previous_image": "/static/heroes/dairy-butter-protein-powder-milk.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "An unmarked closed supplement container beside fine pale supplement powder in a small ceramic bowl beside a plain scoop. No ingredient names, labels, dosage cues, molecular diagrams or health claims.",
+      "alt": "Unmarked supplement container with fine pale supplement powder in a small ceramic bowl beside a plain scoop."
     },
     {
       "slug": "tableware-ceramicware",
       "title": "Ceramicware",
       "previous_image": "/static/heroes/tableware-ceramic-glass-metal-plastic.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Plain ceramic dinner plate, bowl and mug in muted cream and earth colors, empty.",
+      "alt": "Plain ceramic dinner plate, bowl and mug in muted cream and earth colors, empty."
     },
     {
       "slug": "tableware-decorative-decals-coatings",
       "title": "Decorative decals/coatings on tableware",
       "previous_image": "/static/heroes/tableware-ceramic-glass-metal-plastic.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A ceramic plate and mug with simple abstract colored decorative bands, no lettering, numbers or logos.",
+      "alt": "ceramic plate and mug with simple abstract colored decorative bands"
     },
     {
       "slug": "tableware-glassware",
       "title": "Glassware",
       "previous_image": "/static/heroes/tableware-ceramic-glass-metal-plastic.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Plain clear drinking glasses, a small glass bowl and a simple clear pitcher, empty.",
+      "alt": "Plain clear drinking glasses, a small glass bowl and a simple clear pitcher, empty."
     },
     {
       "slug": "tableware-metal-bottles-tumblers",
       "title": "Metal bottles/tumblers",
       "previous_image": "/static/heroes/tableware-ceramic-glass-metal-plastic.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Plain unmarked stainless steel drinking bottle and tumbler with detached simple lids, empty.",
+      "alt": "Plain unmarked stainless steel drinking bottle and tumbler with detached simple lids, empty."
     },
     {
       "slug": "tableware-plastic-drinkware",
       "title": "Plastic drinkware",
       "previous_image": "/static/heroes/tableware-ceramic-glass-metal-plastic.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Plain plastic drinking cup, a clear reusable plastic bottle and a plain lid, empty.",
+      "alt": "Plain plastic drinking cup, a clear reusable plastic bottle and a plain lid, empty."
     },
     {
       "slug": "tattoo-inks",
       "title": "Tattoo inks (permanent and temporary)",
       "previous_image": "/static/heroes/tattoo-ink-unmarked-bottles.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Small plain closed tattoo ink bottles beside a few clean empty pigment cups, no needles, tattoos, skin, dosage or use demonstration.",
+      "alt": "Small plain closed tattoo ink bottles beside a few clean empty pigment cups"
     },
     {
       "slug": "tomato-condiments",
       "title": "Tomato condiments (ketchup, salsa)",
       "previous_image": "/static/heroes/condiments-ketchup-mayonnaise-vinaigrette.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Plain glass jars of red tomato ketchup and chunky tomato salsa beside two small ceramic dipping bowls.",
+      "alt": "Plain glass jars of red tomato ketchup and chunky tomato salsa beside two small ceramic dipping bowls."
     },
     {
       "slug": "tomato-soup",
       "title": "Tomato soup",
       "previous_image": "/static/heroes/tomato-paste-soup.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A ceramic bowl of smooth red tomato soup beside a plain spoon and an unmarked closed soup can.",
+      "alt": "ceramic bowl of smooth red tomato soup beside a plain spoon and an unmarked closed soup can."
     },
     {
       "slug": "toys-balloons",
       "title": "Balloons",
       "previous_image": "/static/heroes/toy-balls-balloons-car-marbles.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Several plain deflated latex balloons beside one simply inflated burgundy balloon, no text or faces.",
+      "alt": "Several plain deflated latex balloons beside one simply inflated burgundy balloon"
     },
     {
       "slug": "toys-balls",
       "title": "Balls",
       "previous_image": "/static/heroes/toy-balls-balloons-car-marbles.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Three plain rubber play balls of different sizes in muted burgundy, cream and ochre, no logos or markings.",
+      "alt": "Three plain rubber play balls of different sizes in muted burgundy, cream and ochre"
     },
     {
       "slug": "toys-marbles",
       "title": "Marbles",
       "previous_image": "/static/heroes/toy-balls-balloons-car-marbles.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A small ceramic dish of glass toy marbles with muted colored swirls and a few loose marbles.",
+      "alt": "small ceramic dish of glass toy marbles with muted colored swirls and a few loose marbles."
     },
     {
       "slug": "toys-pompoms-fibrous-craft",
       "title": "Pompoms and similar small fibrous craft items",
       "previous_image": "/static/heroes/fibrous-craft-soft-toy-materials.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Small soft craft pompoms and loose fibrous craft balls in muted earth colors in a dark ceramic dish.",
+      "alt": "Small soft craft pompoms and loose fibrous craft balls in muted earth colors in a dark ceramic dish."
     },
     {
       "slug": "toys-rattles",
       "title": "Rattles",
       "previous_image": "/static/heroes/rattle-squeeze-bell-clip-toys.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Three plain simple infant rattles with smooth handles in wood and muted plastic, no characters, faces or text.",
+      "alt": "Three plain simple infant rattles with smooth handles in wood and muted plastic"
     },
     {
       "slug": "toys-sound-producing",
       "title": "Sound-producing toys",
       "previous_image": "/static/heroes/rattle-squeeze-bell-clip-toys.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A simple small toy drum, plain shaker and unmarked toy bell on a dark surface, no letters or faces.",
+      "alt": "simple small toy drum, plain shaker and unmarked toy bell on a dark surface"
     },
     {
       "slug": "toys-squeeze",
       "title": "Squeeze toys",
       "previous_image": "/static/heroes/rattle-squeeze-bell-clip-toys.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Simple soft rubber squeeze toys in abstract rounded shapes and muted colors, no faces, animals or text.",
+      "alt": "Simple soft rubber squeeze toys in abstract rounded shapes and muted colors"
     },
     {
       "slug": "toys-stuffing-materials",
       "title": "Stuffing materials",
       "previous_image": "/static/heroes/fibrous-craft-soft-toy-materials.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Small piles of clean white toy stuffing fibers and plain stuffing pellets beside an empty fabric pouch.",
+      "alt": "Small piles of clean white toy stuffing fibers and plain stuffing pellets beside an empty fabric pouch."
     },
     {
       "slug": "toys-yo-yo-elastic-tether",
       "title": "Yo-yo elastic tether toys",
       "previous_image": "/static/heroes/magnet-blocks-elastic-toy.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Two simple soft yo-yo tether toys with plain elastic cords and rounded unmarked shapes, no people or use demonstration.",
+      "alt": "Two simple soft yo-yo tether toys with plain elastic cords and rounded unmarked shapes"
     },
     {
       "slug": "traditional-eye-cosmetics",
-      "title": "Traditional/imported eye cosmetics (kohl, surma, kajal) \u2014 extreme-Pb platform",
+      "title": "Traditional/imported eye cosmetics (kohl, surma, kajal) — extreme-Pb platform",
       "previous_image": "/static/heroes/eye-cosmetics-compact-pencil.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A plain small kohl powder container, a simple unmarked kajal stick and a plain applicator on a dark ceramic tray, no eyes or faces.",
+      "alt": "plain small kohl powder container, a simple unmarked kajal stick and a plain applicator on a dark ceramic tray"
     },
     {
       "slug": "true-tea-camellia-sinensis",
       "title": "true tea camellia sinensis",
       "previous_image": "/static/heroes/matcha-green-powder-tea.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Loose black and green tea leaves in two small ceramic dishes beside a plain cup of amber brewed tea, no packaging.",
+      "alt": "Loose black and green tea leaves in two small ceramic dishes beside a plain cup of amber brewed tea"
     },
     {
       "slug": "utensils-metal",
       "title": "Metal utensils",
       "previous_image": "/static/heroes/kitchen-utensils-metal-silicone.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Plain stainless steel spoon, fork, ladle and cooking tongs on a dark ceramic tray.",
+      "alt": "Plain stainless steel spoon, fork, ladle and cooking tongs on a dark ceramic tray."
     },
     {
       "slug": "utensils-plastic-silicone-tools",
       "title": "Plastic/silicone tools",
       "previous_image": "/static/heroes/kitchen-utensils-metal-silicone.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Plain silicone spatulas, a plastic ladle and simple kitchen tongs in muted colors.",
+      "alt": "Plain silicone spatulas, a plastic ladle and simple kitchen tongs in muted colors."
     },
     {
       "slug": "vegetable-beef-soup",
       "title": "Vegetable beef soup",
       "previous_image": "/static/heroes/vegetable-beef-soups.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A small ceramic bowl of simple vegetable beef soup with small cooked meat, carrot and potato pieces, a plain spoon.",
+      "alt": "small ceramic bowl of simple vegetable beef soup with small cooked meat, carrot and potato pieces, a plain spoon."
     },
     {
       "slug": "vegetable-juices-non-root",
       "title": "vegetable juices non root",
       "previous_image": "/static/heroes/vegetable-juice-tomato-carrot.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A small glass of green vegetable juice beside an unmarked closed juice bottle, cucumber and a few green leaves.",
+      "alt": "small glass of green vegetable juice beside an unmarked closed juice bottle, cucumber and a few green leaves."
     },
     {
       "slug": "vegetable-juices-root-vegetable-containing",
       "title": "vegetable juices root vegetable containing",
       "previous_image": "/static/heroes/vegetable-juice-tomato-carrot.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "Two plain glasses of muted orange and deep red vegetable juices beside carrots and a beetroot.",
+      "alt": "Two plain glasses of muted orange and deep red vegetable juices beside carrots and a beetroot."
     },
     {
       "slug": "wild-mushrooms",
       "title": "Wild Mushrooms",
       "previous_image": "/static/heroes/mushrooms.webp",
       "priority": 2,
-      "status": "pending"
+      "status": "pending",
+      "scene": "A compact assortment of generic edible chanterelle-shaped and bolete-shaped mushrooms on a dark ceramic tray, no foraging instruction or identification labels.",
+      "alt": "compact assortment of generic edible chanterelle-shaped and bolete-shaped mushrooms on a dark ceramic tray"
     }
   ],
   "skipped": [
@@ -3255,5 +4019,17 @@
       "reason": "retired-pr-767"
     }
   ],
-  "commits": []
+  "commits": [
+    {
+      "batch": 1,
+      "sha": "3c94319611cd33e308174bb00d55b44f443c9076",
+      "count": 25
+    }
+  ],
+  "recovered_errors": [
+    {
+      "error": "BLOCKED:   File \"/Users/kmfp/ops/wt/hmi-pp-images/tools/images/pp-image-gaps-1/manage.py\", line 35\n    rec={'slug':slug,'path':str(out.relative_to(ROOT)),'url':url,'original':master.name,'originalArchive':str(master),'originalSha256':sha(master),'originalWidth':w,'originalHeight':h,'prompt':prompt or COMMON+' '+scene,'scene':scene,'width':2164,'height':721,'format':'webp','quality':85,'sha256':sha(out),'bytes':out.stat().st_size,'creditText':'Heavy Metal Index','digitalSourceType':'http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia','pages':{'products/'+slug:{'hero_image':url,'hero_image_alt':alt,'override_frontmatter':True}}}\n        ^\nSyntaxError: '{' was never closed\n",
+      "resolution": "Transient read during file update. Exporter compiles successfully. Unique unregistered generated master recovered for infant-food-puree-fish; no new generation required."
+    }
+  ]
 }

@@ -337,7 +337,32 @@
     "/static/heroes/product-fish-containing-baby-foods-editorial.webp": "263aa9b3e22555913d4e86331e37e42e3a5dcfa15bd10232e2cd61a8aa4877e7",
     "/static/heroes/product-infant-and-child-foods-master-editorial.webp": "36509c3f45036c00d5297d7cbda3cabf1757a2c2865f40ec00b7724ceead08cf",
     "/static/heroes/product-infant-bottle-nipples-editorial.webp": "0c7bbd6c9845c5021a989280139263e9d5f482ebf9ddac13783bc5205af56c74",
-    "/static/heroes/product-infant-bottles-editorial.webp": "ae25171484bdb0e18e0ac5e216cfdba3298d52bccb44edda2e8fbac4a3ec4b03"
+    "/static/heroes/product-infant-bottles-editorial.webp": "ae25171484bdb0e18e0ac5e216cfdba3298d52bccb44edda2e8fbac4a3ec4b03",
+    "/static/heroes/product-infant-cereal-editorial.webp": "2b796468120308cae57bb87367172a6e70ac4a89bb18bb02501b0718a1634913",
+    "/static/heroes/product-infant-clothing-editorial.webp": "2932b61a0854d31c59a1bf100689680bf989a7cf34e36d881e1d4098f86807ce",
+    "/static/heroes/product-infant-food-fruits-editorial.webp": "3e60707e5726b5b4cfe5f1d9e6623b4ea47b79b48fa1e202dfc4fb41ccdfbd6d",
+    "/static/heroes/product-infant-food-general-editorial.webp": "9c3f7fd805d239381921728b1d885a5f0fc64553e3f0326b4ed0343905bbf65d",
+    "/static/heroes/product-infant-food-powder-editorial.webp": "b3858479badcb6784b6e90207544bd0b584ef7142340f3f04930295b1c04c246",
+    "/static/heroes/product-infant-food-puree-editorial.webp": "bf0c7d21a7234c3d5afd874f8be89e0e9da392033e28109a21236e25fc4b6e49",
+    "/static/heroes/product-infant-food-puree-fruit-editorial.webp": "aa1562868fbdb801fcf12feff950f642e2527316f0a715883d266c78a140d0d1",
+    "/static/heroes/product-infant-food-puree-mixed-meat-editorial.webp": "124fdce1ccccf001e1577902bc6fdbfc4ba4d7f7f35a25ca9e50ef9ab7fdc7f8",
+    "/static/heroes/product-infant-food-puree-fish-editorial.webp": "6f09fc749da5c5d2bb0e324650243f00d3d859c8f359b0c29d787e0a6e2dcddb",
+    "/static/heroes/product-infant-food-puree-poultry-editorial.webp": "f67ee56648a9e507966faa87e6f9c39388a85cef2d9c434368ecfe90b076bbda",
+    "/static/heroes/product-infant-food-puree-vegetable-editorial.webp": "811342a810c3e8dfc4ae29ab8cbd7405680a20c9f6a137ea206e8d9d2ca36195",
+    "/static/heroes/product-infant-food-ready-to-eat-editorial.webp": "07755d74cfc037a35259beef5949d61db430ebd212650eefb73dba473afd7eb6",
+    "/static/heroes/product-infant-food-storage-items-editorial.webp": "7bba4adb62f43fecdc44e08b9c55d52e94d77791ff4e1f46a27cb1026e79aca1",
+    "/static/heroes/product-infant-food-vegetables-editorial.webp": "7854abbeede5145707f3bb80ae3dc3feb43ed133a5a10e092b537d403c28f7da",
+    "/static/heroes/product-infant-formula-editorial.webp": "0ec8027bd48abc145524c9eb1d4c8a84c05eb0dee65d8c45dfecc8351ec5cc21",
+    "/static/heroes/product-infant-formula-concentrated-liquid-non-soy-editorial.webp": "756fe1fa05b96c2fd5fcbbfae7ed5b571a28d760f15b88837a5284f969b26038",
+    "/static/heroes/product-infant-formula-concentrated-liquid-soy-based-editorial.webp": "307854bb2b65fa9d7f132472bfbf0c38e3f376ef41ec69a3d501cbc951117e27",
+    "/static/heroes/product-infant-formula-dairy-editorial.webp": "c9651d54a0ce90e70d385bd25d456ca13ec6da76822da72b83c28653213ea4fa",
+    "/static/heroes/product-infant-formula-dairy-free-editorial.webp": "5f2162e9dda3ffda1b5cb123840844c1dae7ecd9588a2c8aca472850a974a4af",
+    "/static/heroes/product-infant-formula-powder-editorial.webp": "fd1325f8ad5ca269c2b1b33807549af70caee377730e371f5e5ea14ae5892a6a",
+    "/static/heroes/product-infant-formula-powder-dairy-editorial.webp": "6d7a01ea46e39dffab017b6fd9d4af3bc7aad1e2d57e7d91a608bea6e8926c5a",
+    "/static/heroes/product-infant-formula-powder-non-soy-editorial.webp": "11a5f757d28b91056d13a6926148b0d93d748ba0a25a064e297bde73b18149a2",
+    "/static/heroes/product-infant-formula-powder-soy-editorial.webp": "3d181b44a93d013a0f3b596f92bdce30207bbb51187baddce80a57c167d3742e",
+    "/static/heroes/product-infant-formula-powder-soy-based-editorial.webp": "808ed7fc4d15cbe2157c8c97660388fd9d062c42664237ce5b8cfb439c0fd196",
+    "/static/heroes/product-infant-formula-rtf-dairy-editorial.webp": "77b137cdf20df8359f70f383418b0d0ad06b60f986a627c010e57e78c77d7470"
   },
   "pages": {
     "about": {
@@ -2294,47 +2319,58 @@
     },
     "products/baby-cereals-dry-non-rice": {
       "hero_image": "/static/heroes/product-baby-cereals-dry-non-rice-editorial.webp",
-      "hero_image_alt": "Dry infant cereal flakes in a bowl and spoon beside an unmarked container."
+      "hero_image_alt": "Dry infant cereal flakes in a bowl and spoon beside an unmarked container.",
+      "override_frontmatter": true
     },
     "products/baby-cereals-dry-rice-based": {
       "hero_image": "/static/heroes/product-baby-cereals-dry-rice-based-editorial.webp",
-      "hero_image_alt": "Dry rice cereal flakes in a ceramic bowl and spoon beside an open unmarked container."
+      "hero_image_alt": "Dry rice cereal flakes in a ceramic bowl and spoon beside an open unmarked container.",
+      "override_frontmatter": true
     },
     "products/baby-food": {
       "hero_image": "/static/heroes/product-baby-food-editorial.webp",
-      "hero_image_alt": "Three bowls of smooth purees and a small feeding spoon."
+      "hero_image_alt": "Three bowls of smooth purees and a small feeding spoon.",
+      "override_frontmatter": true
     },
     "products/baby-lotion-cream": {
       "hero_image": "/static/heroes/product-baby-lotion-cream-editorial.webp",
-      "hero_image_alt": "Unmarked lotion bottle and open cream jar beside a soft washcloth."
+      "hero_image_alt": "Unmarked lotion bottle and open cream jar beside a soft washcloth.",
+      "override_frontmatter": true
     },
     "products/baby-oil": {
       "hero_image": "/static/heroes/product-baby-oil-editorial.webp",
-      "hero_image_alt": "A clear bottle and small dish of pale golden oil beside a folded cloth."
+      "hero_image_alt": "A clear bottle and small dish of pale golden oil beside a folded cloth.",
+      "override_frontmatter": true
     },
     "products/baby-powder-cornstarch": {
       "hero_image": "/static/heroes/product-baby-powder-cornstarch-editorial.webp",
-      "hero_image_alt": "An unmarked powder shaker and shallow dish of fine white powder beside a cloth."
+      "hero_image_alt": "An unmarked powder shaker and shallow dish of fine white powder beside a cloth.",
+      "override_frontmatter": true
     },
     "products/baby-shampoo-body-wash": {
       "hero_image": "/static/heroes/product-baby-shampoo-body-wash-editorial.webp",
-      "hero_image_alt": "Plain wash bottles, a small dish of clear gel and a folded washcloth."
+      "hero_image_alt": "Plain wash bottles, a small dish of clear gel and a folded washcloth.",
+      "override_frontmatter": true
     },
     "products/baby-sunscreen-chemical": {
       "hero_image": "/static/heroes/product-baby-sunscreen-chemical-editorial.webp",
-      "hero_image_alt": "An unmarked sunscreen tube and lotion dab beside a small fabric sunhat."
+      "hero_image_alt": "An unmarked sunscreen tube and lotion dab beside a small fabric sunhat.",
+      "override_frontmatter": true
     },
     "products/baby-sunscreen-mineral": {
       "hero_image": "/static/heroes/product-baby-sunscreen-mineral-editorial.webp",
-      "hero_image_alt": "Unmarked sunscreen tube and open cream jar beside a folded sunhat."
+      "hero_image_alt": "Unmarked sunscreen tube and open cream jar beside a folded sunhat.",
+      "override_frontmatter": true
     },
     "products/baby-talcum-powder": {
       "hero_image": "/static/heroes/product-baby-talcum-powder-editorial.webp",
-      "hero_image_alt": "An unmarked powder shaker and a shallow dish of fine white powder."
+      "hero_image_alt": "An unmarked powder shaker and a shallow dish of fine white powder.",
+      "override_frontmatter": true
     },
     "products/baby-wipes": {
       "hero_image": "/static/heroes/product-baby-wipes-editorial.webp",
-      "hero_image_alt": "An open plain wipes pack with white nonwoven wipes."
+      "hero_image_alt": "An open plain wipes pack with white nonwoven wipes.",
+      "override_frontmatter": true
     },
     "products/bakeware": {
       "hero_image": "/static/heroes/bakeware-metal-ceramic.webp",
@@ -2362,7 +2398,8 @@
     },
     "products/blankets-and-sleep-sacks": {
       "hero_image": "/static/heroes/product-blankets-and-sleep-sacks-editorial.webp",
-      "hero_image_alt": "A folded infant blanket and an empty cream fabric sleeping sack."
+      "hero_image_alt": "A folded infant blanket and an empty cream fabric sleeping sack.",
+      "override_frontmatter": true
     },
     "products/bleaching-whitening-additives": {
       "hero_image": "/static/heroes/household-cleaner-bottles.webp",
@@ -2482,27 +2519,33 @@
     },
     "products/children-personal-care": {
       "hero_image": "/static/heroes/product-children-personal-care-editorial.webp",
-      "hero_image_alt": "Unmarked wash bottle and cream tube with a soap bar and washcloth."
+      "hero_image_alt": "Unmarked wash bottle and cream tube with a soap bar and washcloth.",
+      "override_frontmatter": true
     },
     "products/childrens-jewelry": {
       "hero_image": "/static/heroes/product-childrens-jewelry-editorial.webp",
-      "hero_image_alt": "Small bead bracelets and a pendant necklace on a dark dish."
+      "hero_image_alt": "Small bead bracelets and a pendant necklace on a dark dish.",
+      "override_frontmatter": true
     },
     "products/childrens-lip-balm-mineral-bearing": {
       "hero_image": "/static/heroes/product-childrens-lip-balm-mineral-bearing-editorial.webp",
-      "hero_image_alt": "Plain lip balm tubes with one pale balm stick exposed."
+      "hero_image_alt": "Plain lip balm tubes with one pale balm stick exposed.",
+      "override_frontmatter": true
     },
     "products/childrens-lip-balm-plain": {
       "hero_image": "/static/heroes/product-childrens-lip-balm-plain-editorial.webp",
-      "hero_image_alt": "An open lip balm tin beside a plain capped tube."
+      "hero_image_alt": "An open lip balm tin beside a plain capped tube.",
+      "override_frontmatter": true
     },
     "products/childrens-makeup": {
       "hero_image": "/static/heroes/product-childrens-makeup-editorial.webp",
-      "hero_image_alt": "Small cosmetic compacts, a brush and a plain balm tube."
+      "hero_image_alt": "Small cosmetic compacts, a brush and a plain balm tube.",
+      "override_frontmatter": true
     },
     "products/childrens-nail-polish": {
       "hero_image": "/static/heroes/product-childrens-nail-polish-editorial.webp",
-      "hero_image_alt": "Small unmarked nail polish bottles with a polish brush."
+      "hero_image_alt": "Small unmarked nail polish bottles with a polish brush.",
+      "override_frontmatter": true
     },
     "products/chocolate": {
       "hero_image": "/static/heroes/cadmium-cocoa-grains-crops.webp",
@@ -2626,15 +2669,18 @@
     },
     "products/diaper-cream-non-zno": {
       "hero_image": "/static/heroes/product-diaper-cream-non-zno-editorial.webp",
-      "hero_image_alt": "An unmarked ointment jar and tube beside a folded diaper."
+      "hero_image_alt": "An unmarked ointment jar and tube beside a folded diaper.",
+      "override_frontmatter": true
     },
     "products/diaper-cream-zno": {
       "hero_image": "/static/heroes/product-diaper-cream-zno-editorial.webp",
-      "hero_image_alt": "An open jar of thick white cream and a plain tube beside a cloth diaper."
+      "hero_image_alt": "An open jar of thick white cream and a plain tube beside a cloth diaper.",
+      "override_frontmatter": true
     },
     "products/diapers-and-components": {
       "hero_image": "/static/heroes/product-diapers-and-components-editorial.webp",
-      "hero_image_alt": "Plain disposable diapers beside white absorbent material."
+      "hero_image_alt": "Plain disposable diapers beside white absorbent material.",
+      "override_frontmatter": true
     },
     "products/dietary-supplements": {
       "hero_image": "/static/heroes/supplement-capsules-powder-jars.webp",
@@ -2738,7 +2784,8 @@
     },
     "products/fish-containing-baby-foods": {
       "hero_image": "/static/heroes/product-fish-containing-baby-foods-editorial.webp",
-      "hero_image_alt": "A bowl and spoon of smooth pale puree beside a plain jar."
+      "hero_image_alt": "A bowl and spoon of smooth pale puree beside a plain jar.",
+      "override_frontmatter": true
     },
     "products/fish-freshwater": {
       "hero_image": "/static/heroes/catfish-whole-fillet.webp",
@@ -2934,111 +2981,138 @@
     },
     "products/infant-and-child-foods-master": {
       "hero_image": "/static/heroes/product-infant-and-child-foods-master-editorial.webp",
-      "hero_image_alt": "Small bowls of puree and porridge beside a plain jar and feeding spoon."
+      "hero_image_alt": "Small bowls of puree and porridge beside a plain jar and feeding spoon.",
+      "override_frontmatter": true
     },
     "products/infant-bottle-nipples": {
       "hero_image": "/static/heroes/product-infant-bottle-nipples-editorial.webp",
-      "hero_image_alt": "Silicone bottle nipples and a plain collar ring on a dark tray."
+      "hero_image_alt": "Silicone bottle nipples and a plain collar ring on a dark tray.",
+      "override_frontmatter": true
     },
     "products/infant-bottles": {
       "hero_image": "/static/heroes/product-infant-bottles-editorial.webp",
-      "hero_image_alt": "Two clear unmarked feeding bottles with silicone nipples."
+      "hero_image_alt": "Two clear unmarked feeding bottles with silicone nipples.",
+      "override_frontmatter": true
     },
     "products/infant-cereal": {
-      "hero_image": "/static/heroes/infant-cereal-rice-oats-porridge.webp",
-      "hero_image_alt": "Dry rice and oat cereals, rice grains, rolled oats and smooth porridge illustrating infant Cereal product-format context."
+      "hero_image": "/static/heroes/product-infant-cereal-editorial.webp",
+      "hero_image_alt": "Dry cereal flakes and prepared porridge in small bowls beside a spoon.",
+      "override_frontmatter": true
     },
     "products/infant-clothing": {
-      "hero_image": "/static/heroes/infant-clothing-folded-plain.webp",
-      "hero_image_alt": "A folded plain burgundy onesie and oatmeal pajamas with simple fasteners illustrating infant clothing product-format context."
+      "hero_image": "/static/heroes/product-infant-clothing-editorial.webp",
+      "hero_image_alt": "Folded plain infant onesies, pajamas and a small jacket.",
+      "override_frontmatter": true
     },
     "products/infant-food-fruits": {
-      "hero_image": "/static/heroes/infant-food-purees-unmarked-bowls.webp",
-      "hero_image_alt": "Five unmarked ceramic bowls of smooth pureed foods illustrating infant food fruits product-format context."
+      "hero_image": "/static/heroes/product-infant-food-fruits-editorial.webp",
+      "hero_image_alt": "Small bowls of smooth puree beside a feeding spoon and plain jar.",
+      "override_frontmatter": true
     },
     "products/infant-food-general": {
-      "hero_image": "/static/heroes/infant-food-purees-unmarked-bowls.webp",
-      "hero_image_alt": "Five unmarked ceramic bowls of smooth pureed foods illustrating infant food general product-format context."
+      "hero_image": "/static/heroes/product-infant-food-general-editorial.webp",
+      "hero_image_alt": "Small bowls of smooth puree beside a feeding spoon and plain jar.",
+      "override_frontmatter": true
     },
     "products/infant-food-powder": {
-      "hero_image": "/static/heroes/infant-formula-powder-unmarked-container.webp",
-      "hero_image_alt": "An unmarked formula powder container, scoop and closed bottle of prepared formula illustrating infant food powder product-format context."
+      "hero_image": "/static/heroes/product-infant-food-powder-editorial.webp",
+      "hero_image_alt": "A bowl of pale food powder beside a scoop and plain container.",
+      "override_frontmatter": true
     },
     "products/infant-food-puree-fish": {
-      "hero_image": "/static/heroes/infant-food-purees-unmarked-bowls.webp",
-      "hero_image_alt": "Five unmarked ceramic bowls of smooth pureed foods illustrating infant Food Puree Fish product-format context."
+      "hero_image": "/static/heroes/product-infant-food-puree-fish-editorial.webp",
+      "hero_image_alt": "Small bowls of smooth puree beside a feeding spoon and plain jar.",
+      "override_frontmatter": true
     },
     "products/infant-food-puree-fruit": {
-      "hero_image": "/static/heroes/infant-food-purees-unmarked-bowls.webp",
-      "hero_image_alt": "Five unmarked ceramic bowls of smooth pureed foods illustrating infant Food Puree Fruit product-format context."
+      "hero_image": "/static/heroes/product-infant-food-puree-fruit-editorial.webp",
+      "hero_image_alt": "Small bowls of smooth puree beside a feeding spoon and plain jar.",
+      "override_frontmatter": true
     },
     "products/infant-food-puree-mixed-meat": {
-      "hero_image": "/static/heroes/infant-food-purees-unmarked-bowls.webp",
-      "hero_image_alt": "Five unmarked ceramic bowls of smooth pureed foods illustrating infant Food Puree Mixed Meat product-format context."
+      "hero_image": "/static/heroes/product-infant-food-puree-mixed-meat-editorial.webp",
+      "hero_image_alt": "Small bowls of smooth puree beside a feeding spoon and plain jar.",
+      "override_frontmatter": true
     },
     "products/infant-food-puree-poultry": {
-      "hero_image": "/static/heroes/infant-food-purees-unmarked-bowls.webp",
-      "hero_image_alt": "Five unmarked ceramic bowls of smooth pureed foods illustrating infant Food Puree Poultry product-format context."
+      "hero_image": "/static/heroes/product-infant-food-puree-poultry-editorial.webp",
+      "hero_image_alt": "Small bowls of smooth puree beside a feeding spoon and plain jar.",
+      "override_frontmatter": true
     },
     "products/infant-food-puree-vegetable": {
-      "hero_image": "/static/heroes/infant-food-purees-unmarked-bowls.webp",
-      "hero_image_alt": "Five unmarked ceramic bowls of smooth pureed foods illustrating infant Food Puree Vegetable product-format context."
+      "hero_image": "/static/heroes/product-infant-food-puree-vegetable-editorial.webp",
+      "hero_image_alt": "Small bowls of smooth puree beside a feeding spoon and plain jar.",
+      "override_frontmatter": true
     },
     "products/infant-food-puree": {
-      "hero_image": "/static/heroes/infant-food-purees-unmarked-bowls.webp",
-      "hero_image_alt": "Five unmarked ceramic bowls of smooth pureed foods illustrating infant food puree product-format context."
+      "hero_image": "/static/heroes/product-infant-food-puree-editorial.webp",
+      "hero_image_alt": "Small bowls of smooth puree beside a feeding spoon and plain jar.",
+      "override_frontmatter": true
     },
     "products/infant-food-ready-to-eat": {
-      "hero_image": "/static/heroes/infant-food-purees-unmarked-bowls.webp",
-      "hero_image_alt": "Five unmarked ceramic bowls of smooth pureed foods illustrating infant food ready to eat product-format context."
+      "hero_image": "/static/heroes/product-infant-food-ready-to-eat-editorial.webp",
+      "hero_image_alt": "Small bowls of smooth puree beside a feeding spoon and plain jar.",
+      "override_frontmatter": true
     },
     "products/infant-food-storage-items": {
-      "hero_image": "/static/heroes/food-storage-containers-lids-pouch.webp",
-      "hero_image_alt": "Empty clear and translucent food containers, a flexible pouch, separate lids and sealing rings illustrating infant food storage items product-format context."
+      "hero_image": "/static/heroes/product-infant-food-storage-items-editorial.webp",
+      "hero_image_alt": "Empty clear containers and plain translucent storage bags.",
+      "override_frontmatter": true
     },
     "products/infant-food-vegetables": {
-      "hero_image": "/static/heroes/infant-food-purees-unmarked-bowls.webp",
-      "hero_image_alt": "Five unmarked ceramic bowls of smooth pureed foods illustrating infant food vegetables product-format context."
+      "hero_image": "/static/heroes/product-infant-food-vegetables-editorial.webp",
+      "hero_image_alt": "Small bowls of smooth puree beside a feeding spoon and plain jar.",
+      "override_frontmatter": true
     },
     "products/infant-formula-concentrated-liquid-non-soy": {
-      "hero_image": "/static/heroes/liquid-formula-closed-unmarked-bottles.webp",
-      "hero_image_alt": "Two closed unmarked feeding bottles and a sealed container illustrating infant Formula, Concentrated Liquid (Non-Soy) product-format context."
+      "hero_image": "/static/heroes/product-infant-formula-concentrated-liquid-non-soy-editorial.webp",
+      "hero_image_alt": "Plain bottles and a small glass of pale formula liquid.",
+      "override_frontmatter": true
     },
     "products/infant-formula-concentrated-liquid-soy-based": {
-      "hero_image": "/static/heroes/liquid-formula-closed-unmarked-bottles.webp",
-      "hero_image_alt": "Two closed unmarked feeding bottles and a sealed container illustrating infant Formula, Concentrated Liquid (Soy-Based) product-format context."
+      "hero_image": "/static/heroes/product-infant-formula-concentrated-liquid-soy-based-editorial.webp",
+      "hero_image_alt": "Plain bottles and a small glass of pale formula liquid.",
+      "override_frontmatter": true
     },
     "products/infant-formula-dairy-free": {
-      "hero_image": "/static/heroes/soy-formula-powder-liquid-context.webp",
-      "hero_image_alt": "Unmarked powdered and liquid formula containers with a separate dish of soybeans illustrating infant Formula Dairy Free product-format context."
+      "hero_image": "/static/heroes/product-infant-formula-dairy-free-editorial.webp",
+      "hero_image_alt": "An open unmarked container of pale powder beside a scoop and dish.",
+      "override_frontmatter": true
     },
     "products/infant-formula-dairy": {
-      "hero_image": "/static/heroes/infant-formula-powder-unmarked-container.webp",
-      "hero_image_alt": "An unmarked formula powder container, scoop and closed bottle of prepared formula illustrating infant Formula Dairy product-format context."
+      "hero_image": "/static/heroes/product-infant-formula-dairy-editorial.webp",
+      "hero_image_alt": "An open unmarked container of pale powder beside a scoop and dish.",
+      "override_frontmatter": true
     },
     "products/infant-formula-powder-dairy": {
-      "hero_image": "/static/heroes/infant-formula-powder-unmarked-container.webp",
-      "hero_image_alt": "An unmarked formula powder container, scoop and closed bottle of prepared formula illustrating infant Formula Powder Dairy product-format context."
+      "hero_image": "/static/heroes/product-infant-formula-powder-dairy-editorial.webp",
+      "hero_image_alt": "An open unmarked container of pale powder beside a scoop and dish.",
+      "override_frontmatter": true
     },
     "products/infant-formula-powder-non-soy": {
-      "hero_image": "/static/heroes/infant-formula-powder-unmarked-container.webp",
-      "hero_image_alt": "An unmarked formula powder container, scoop and closed bottle of prepared formula illustrating infant Formula, Powder (Non-Soy) product-format context."
+      "hero_image": "/static/heroes/product-infant-formula-powder-non-soy-editorial.webp",
+      "hero_image_alt": "An open unmarked container of pale powder beside a scoop and dish.",
+      "override_frontmatter": true
     },
     "products/infant-formula-powder-soy-based": {
-      "hero_image": "/static/heroes/soy-formula-powder-liquid-context.webp",
-      "hero_image_alt": "Unmarked powdered and liquid formula containers with a separate dish of soybeans illustrating infant Formula, Powder (Soy-Based) product-format context."
+      "hero_image": "/static/heroes/product-infant-formula-powder-soy-based-editorial.webp",
+      "hero_image_alt": "An open unmarked container of pale powder beside a scoop and dish.",
+      "override_frontmatter": true
     },
     "products/infant-formula-powder-soy": {
-      "hero_image": "/static/heroes/soy-formula-powder-liquid-context.webp",
-      "hero_image_alt": "Unmarked powdered and liquid formula containers with a separate dish of soybeans illustrating infant Formula Powder Soy product-format context."
+      "hero_image": "/static/heroes/product-infant-formula-powder-soy-editorial.webp",
+      "hero_image_alt": "An open unmarked container of pale powder beside a scoop and dish.",
+      "override_frontmatter": true
     },
     "products/infant-formula-powder": {
-      "hero_image": "/static/heroes/infant-formula-powder-unmarked-container.webp",
-      "hero_image_alt": "An unmarked formula powder container, scoop and closed bottle of prepared formula illustrating infant Formula Powder product-format context."
+      "hero_image": "/static/heroes/product-infant-formula-powder-editorial.webp",
+      "hero_image_alt": "An open unmarked container of pale powder beside a scoop and dish.",
+      "override_frontmatter": true
     },
     "products/infant-formula-rtf-dairy": {
-      "hero_image": "/static/heroes/liquid-formula-closed-unmarked-bottles.webp",
-      "hero_image_alt": "Two closed unmarked feeding bottles and a sealed container illustrating infant Formula Rtf Dairy product-format context."
+      "hero_image": "/static/heroes/product-infant-formula-rtf-dairy-editorial.webp",
+      "hero_image_alt": "Plain bottles and a small glass of pale formula liquid.",
+      "override_frontmatter": true
     },
     "products/infant-formula-rtf-liquid-non-soy": {
       "hero_image": "/static/heroes/liquid-formula-closed-unmarked-bottles.webp",
@@ -3057,8 +3131,9 @@
       "hero_image_alt": "Two closed unmarked feeding bottles and a sealed container illustrating infant Formula Stage1 product-format context."
     },
     "products/infant-formula": {
-      "hero_image": "/static/heroes/infant-formula-powder-unmarked-container.webp",
-      "hero_image_alt": "An unmarked formula powder container, scoop and closed bottle of prepared formula illustrating infant Formula product-format context."
+      "hero_image": "/static/heroes/product-infant-formula-editorial.webp",
+      "hero_image_alt": "An open unmarked container of pale powder beside a scoop and dish.",
+      "override_frontmatter": true
     },
     "products/infant-juice": {
       "hero_image": "/static/heroes/citrus-oranges-tangerines-grapefruit-juice.webp",

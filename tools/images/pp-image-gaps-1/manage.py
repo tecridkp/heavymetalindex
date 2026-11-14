@@ -25,14 +25,14 @@ def export(s, slug, master, scene, alt, prompt=None):
  cw=min(w,int(h*2164/721)); ch=int(cw*721/2164)
  assert cw>=2164 and ch>=721
  url='/static/heroes/product-'+slug+'-editorial.webp'; out=ROOT/('quartz'+url); assert not out.exists(),out
- desc=escape(alt); title=escape(x['title'])
+ desc=escape(alt); title=escape(slug.replace('-', ' ')+' product category')
  xmp=f'''<x:xmpmeta xmlns:x="adobe:ns:meta/"><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"><rdf:Description rdf:about="" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:Iptc4xmpExt="http://iptc.org/std/Iptc4xmpExt/2008-02-29/"><dc:description><rdf:Alt><rdf:li xml:lang="x-default">{desc}</rdf:li></rdf:Alt></dc:description><dc:creator><rdf:Seq><rdf:li>Heavy Metal Index</rdf:li></rdf:Seq></dc:creator><dc:subject><rdf:Bag><rdf:li>{title}</rdf:li><rdf:li>Editorial still life</rdf:li></rdf:Bag></dc:subject><Iptc4xmpExt:DigitalSourceType rdf:resource="http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia"/></rdf:Description></rdf:RDF></x:xmpmeta>'''
  with tempfile.TemporaryDirectory(dir=ROOT/'data/design/pp-image-gaps-1') as d:
   d=pathlib.Path(d); (d/'metadata.xmp').write_text(xmp)
   subprocess.run(['cwebp','-quiet','-q','85','-crop',str((w-cw)//2),str((h-ch)//2),str(cw),str(ch),'-resize','2164','721',str(master),'-o',str(d/'image.webp')],check=True)
   subprocess.run(['webpmux','-set','xmp',str(d/'metadata.xmp'),str(d/'image.webp'),'-o',str(out)],check=True,capture_output=True)
  batch=95+sum(y['status']=='done' for y in s['queue'])//25
- rec={'slug':slug,'path':str(out.relative_to(ROOT)),'url':url,'original':master.name,'originalArchive':str(master),'originalSha256':sha(master),'originalWidth':w,'originalHeight':h,'prompt':prompt or COMMON+' '+scene,'scene':scene,'width':2164,'height':721,'format':'webp','quality':85,'sha256':sha(out),'bytes':out.stat().st_size,'creditText':'Heavy Metal Index','digitalSourceType':'http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia','pages':{'products/'+slug:{'hero_image':url,'hero_image_alt':alt}}}
+ rec={'slug':slug,'path':str(out.relative_to(ROOT)),'url':url,'original':master.name,'originalArchive':str(master),'originalSha256':sha(master),'originalWidth':w,'originalHeight':h,'prompt':prompt or COMMON+' '+scene,'scene':scene,'width':2164,'height':721,'format':'webp','quality':85,'sha256':sha(out),'bytes':out.stat().st_size,'creditText':'Heavy Metal Index','digitalSourceType':'http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia','pages':{'products/'+slug:{'hero_image':url,'hero_image_alt':alt,'override_frontmatter':True}}}
  manifest=ROOT/f'data/design/image-batch-{batch:02d}.json'
  m=json.loads(manifest.read_text()) if manifest.exists() else {'order':'PP-IMAGE-GAPS-CODEX-1','batch':batch,'generationDate':str(datetime.date.today()),'generator':'Codex built-in image_gen tool','styleDocument':'docs/IMAGE-STYLE.md','commonPrompt':COMMON,'interpretation':'Conceptual editorial still lifes; not photographs of tested samples or analytical evidence.','assets':[]}
  m['assets'].append(rec); m['pageCount']=len(m['assets']); m['uniqueNewAssetCount']=len(m['assets']); manifest.write_text(json.dumps(m,indent=2)+'\n')

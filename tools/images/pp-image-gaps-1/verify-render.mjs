@@ -25,5 +25,6 @@ for(const x of done){
 const original='\/static/heroes/rice-grain-flour-noodles-cakes.webp';
 const rice=make('ingredients/rice',{title:'Rice',presentation_lock:'rice-2026-10-19',hero_image:'/static/heroes/never-use.webp'});assert(rice.includes(original));assert(!rice.includes('never-use'));
 const metal=make('metals/lead',{title:'Lead',hero_image:'/static/heroes/lead-food-soil-water.webp',hero_image_alt:'Original lead alt'});assert(metal.includes('alt="Original lead alt"'));
+const untouchedProduct=make('products/bibs',{title:'Bibs',hero_image:'/static/heroes/bibs-neutral-fabric.webp',hero_image_alt:'Current frontmatter alt'});assert(untouchedProduct.includes('alt="Current frontmatter alt"'));
 fs.writeFileSync('data/design/pp-image-gaps-1/render-verification.json',JSON.stringify({status:'PASS',checked:done.length,checks:['actual HeroBand SSR uses registered product src and alt despite old frontmatter','locked Rice hero unchanged','non-product hero frontmatter remains authoritative'],previewDirectory:dir},null,2)+'\n');
 console.log(`PASS: ${done.length} product heroes rendered with registry assignments; Rice lock and non-product assignment retained.`);
