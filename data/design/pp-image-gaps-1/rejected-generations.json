@@ -82,5 +82,33 @@
       }
     },
     "rejection": "Unwanted baked-in title text; violates text-free style."
+  },
+  {
+    "slug": "supplements-oral-liquids-syrups",
+    "path": "quartz/static/heroes/product-supplements-oral-liquids-syrups-editorial.webp",
+    "url": "/static/heroes/product-supplements-oral-liquids-syrups-editorial.webp",
+    "original": "exec-b9501f6f-ef34-4098-aab8-54aa8c371bc2.png",
+    "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-b9501f6f-ef34-4098-aab8-54aa8c371bc2.png",
+    "originalSha256": "8e804dda35ecf3492123bfade9165b00352e9a450976a37c628c1c0924ebbd02",
+    "originalWidth": 2172,
+    "originalHeight": 724,
+    "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: An unmarked closed supplement container beside a plain amber syrup bottle beside a small glass holding a little amber syrup. No ingredient names, labels, dosage cues, molecular diagrams or health claims. Panoramic master at least 2164 by 721 pixels.",
+    "scene": "An unmarked closed supplement container beside a plain amber syrup bottle beside a small glass holding a little amber syrup. No ingredient names, labels, dosage cues, molecular diagrams or health claims.",
+    "width": 2164,
+    "height": 721,
+    "format": "webp",
+    "quality": 85,
+    "sha256": "9857f91f194e0640095b640d18fd97026790b8c2b430124cd2fe53b6e143ec70",
+    "bytes": 83372,
+    "creditText": "Heavy Metal Index",
+    "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+    "pages": {
+      "products/supplements-oral-liquids-syrups": {
+        "hero_image": "/static/heroes/product-supplements-oral-liquids-syrups-editorial.webp",
+        "hero_image_alt": "Unmarked supplement container with a plain amber syrup bottle beside a small glass holding a little amber syrup.",
+        "override_frontmatter": true
+      }
+    },
+    "rejection": "Generated title text on left half; violates text-free recipe. Regenerate before commit."
   }
 ]
