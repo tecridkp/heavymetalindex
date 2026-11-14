@@ -2,6 +2,7 @@
 title: "Sun/suntan products, mineral UV filters (dirty sibling of r10 chemical)"
 dek: "Mineral sunscreens are applied to skin and are covered for reported lead, cadmium, arsenic and mercury measurements. Finished sunscreens are distinguished from zinc oxide powder."
 type: product-category
+canonical_pilot: true
 category: sun-suntan-mineral
 hmtc_category: 13
 hmtc_category_name: "Cosmetics and Personal Care — Leave-on"
@@ -25,7 +26,7 @@ hero_image_alt: "Two unmarked cosmetic cream jars, a squeeze tube and a dish of 
 
 # Sun/suntan products, mineral UV filters (dirty sibling of r10 chemical)
 
-> **v2.2 Step Zero scaffold — Category 13 (Cosmetics and Personal Care — Leave-on), Row 17.** New row from the
+> **v2.2 Step Zero scaffold; Category 13 (Cosmetics and Personal Care; Leave-on), Row 17.** New row from the
 > 2026-06-09 whole-taxonomy completeness audit; carries **no candidate values** yet. Routing
 > destination; sources populate it as ingest proceeds, then synthesis fills the evidence sections.
 
@@ -68,6 +69,32 @@ Computed from reviewed rows in the structured evidence register for this page: t
 Sources: [[sources/rubin2026-sunscreen-metals-comparison-chart]].
 <!-- END: hmi-promoted-value-ranges -->
 
+## Historical recalls and enforcement
+
+Formal database searches for metal-related recalls of sunscreens were run on November 14, 2026. No metal-related recall or enforcement action was found in any queried database.
+
+openFDA drug enforcement API, product description "sunscreen" combined with lead, arsenic, cadmium, mercury, antimony, or "heavy metal"/"heavy metals": each returned zero results (November 14, 2026). Unqualified product description "sunscreen" returned 80 records; stored reasons among the first 50 are cGMP deviations, subpotent or inconsistent SPF, microbial contamination, undeclared oxybenzone, and chemical contamination identified as benzene. Product description "mineral sunscreen" returned 9 records, all non-metal (cGMP, missing label, wrong product in the package, failed stability/physical separation, and D-0276-2025 Kids by Babyganics SPF 50 mineral sunscreen, reason "Chemical Contamination," Class II, initiated February 13, 2025, ongoing). The openFDA reason field does not name a metal. The openFDA cosmetic enforcement endpoint returned HTTP 404; no cosmetic enforcement API exists. The cosmetic event API returned zero for "sunscreen" or "mineral sunscreen" combined with metal terms.
+
+Health Canada Recalls and Safety Alerts open dataset (34,376 records), title or product "sunscreen" or "mineral sunscreen" combined with a metal issue term: each zero (November 14, 2026). Title or product "sunscreen" alone returned 33 records (benzene, microbial contamination, product-quality impurity, and similar non-metal issues). Title or product "mineral sunscreen" alone returned 2 records (Babyganics notices, same as openFDA).
+
+EU RASFF Window, subject "sunscreen" and "mineral sunscreen": each zero total notifications (November 14, 2026).
+
+GOV.UK Search API (Food Standards Agency and Office for Product Safety and Standards), "sunscreen" or "mineral sunscreen" with filter format alert: each zero (November 14, 2026).
+
+CPSC SaferProducts.gov Recall API queries returned HTTP 200 provider-error payloads or timeout. No CPSC recall count is recorded.
+
+EU Safety Gate, search "sunscreen" (Cosmetics category, November 14, 2026): printed 68 results. Only the first result page was captured (9 cards visible out of pagination through page 8). No listed chemical-metal term was found in those 9 cards. A zero is not claimed for the unread pages. None of the 26 verified lead- or mercury-sample alerts in the broader cosmetics search is a sunscreen product. A related Safety Gate search for "cosmetics heavy metal" printed zero results.
+
+Not yet queried (no count recorded): CPSC SaferProducts.gov (provider error); FDA Warning Letters listing; ACCC Product Safety search; legacy UK FSA alerts UI.
+
+### Cosmetic impurity guidance limits relevant to sunscreens
+
+Health Canada Guidance on Heavy Metal Impurities in Cosmetics (section 4): lead 10 ppm, arsenic 3 ppm, cadmium 3 ppm, mercury 1 ppm (amended from 3 ppm per the Minamata Convention), antimony 5 ppm. Technically avoidable impurity thresholds, not binding regulation. <sup class="cite">[[sources/healthcanada2012-cosmetics-heavy-metal-impurities|3]]</sup>
+
+German BVL orientation values for cosmetics in general (Table 1): lead 2.0 mg/kg (5 mg/kg for named decorative and theater make-up), cadmium 0.1 mg/kg, mercury 0.1 mg/kg, arsenic 0.5 mg/kg (2.5 mg/kg for theater, fan, or carnival make-up), antimony 0.5 mg/kg. The toothpaste column does not apply to sunscreens. Wipes and sunscreens were not in the monitoring set; the "cosmetic products in general" line is the applicable row. <sup class="cite">[[sources/bvl2017-technically-avoidable-heavy-metals-cosmetics|4]]</sup>
+
+SCCS Notes of Guidance, 12th revision (SCCS/1647/22), does not print finished-product impurity limits in ppm or mg/kg for lead, arsenic, cadmium, mercury, or antimony. For sunscreen products it prints an application of 18.0 g/day in the margin-of-safety calculation; that exposure default is not a metal limit. <sup class="cite">[[sources/sccs2023-notes-of-guidance-cosmetic-ingredients-v12|5]]</sup>
+
 <!-- BEGIN: hmi-page-references -->
 ## References
 
@@ -75,6 +102,9 @@ Works cited in this page's text, in first-appearance order. See [Sources](#sourc
 
 1. [[sources/oasis2026-35-sunscreens-solvents-metals|35 Sunscreens Tested: No Benzene Detected, Lead Found in All 35. Sunscreen Contaminant Screening: Residual Solvents and Heavy Metals]]<span class="hmi-ref-meta">Oasis Health · Oasis Science Testing Program, oasishealth.app, findings report, Order No. 594282, last updated September 2026 · 2026 · [www.oasishealth.app](https://www.oasishealth.app/science/35-sunscreens-tested)</span><span class="hmi-ref-tag">Industry</span>
 2. [[sources/rubin2026-sunscreen-metals-comparison-chart|Chart Comparing the Toxicant Profiles of Popular Sunscreen Products]]<span class="hmi-ref-meta">Rubin T and Lead Safe Mama, LLC · tamararubin.com (Lead Safe Mama, LLC), posted 28 May 2026; chart Draft 2.1 updated 19 April 2026 · 2026 · [tamararubin.com](https://tamararubin.com/2026/05/sunscreen-chart/)</span><span class="hmi-ref-tag">NGO</span>
+3. [[sources/healthcanada2012-cosmetics-heavy-metal-impurities|Guidance on Heavy Metal Impurities in Cosmetics]]<span class="hmi-ref-meta">Health Canada · 2012 · [www.hc-sc.gc.ca](http://www.hc-sc.gc.ca/cps-spc/pubs/indust/heavy_metals-metaux_lourds/index-eng.php)</span><span class="hmi-ref-tag">Guidance</span>
+4. [[sources/bvl2017-technically-avoidable-heavy-metals-cosmetics|Technically avoidable heavy metal contents in cosmetic products]]<span class="hmi-ref-meta">German Federal Office of Consumer Protection and Food Safety · Journal of Consumer Protection and Food Safety · 2017 · [doi.org/10.1007/s00003-016-1044-2](https://doi.org/10.1007/s00003-016-1044-2)</span><span class="hmi-ref-tag">Regulation</span>
+5. [[sources/sccs2023-notes-of-guidance-cosmetic-ingredients-v12|The SCCS Notes of Guidance for the Testing of Cosmetic Ingredients and Their Safety Evaluation, 12th Revision (SCCS/1647/22)]]<span class="hmi-ref-meta">Scientific Committee on Consumer Safety · 2023</span><span class="hmi-ref-tag">Government</span>
 <!-- END: hmi-page-references -->
 
 <!-- BEGIN: hmi-source-legend -->

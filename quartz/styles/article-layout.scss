@@ -63,6 +63,10 @@
 .hmi-table-scroll { overflow-x: auto; max-width: 100%; overscroll-behavior-inline: contain; margin-block: 12px 24px; }
 .hmi-table-scroll:focus-visible, .snav-toggle:focus-visible { outline: 2px solid #8b2a4a; outline-offset: 3px; }
 .hmi-table-scroll table { margin: 0; min-width: 100%; }
+// Wide tables (6+ columns) get a min-width so they scroll horizontally
+// rather than squeezing columns into unreadable slivers. The data-cols
+// attribute is stamped by the publicPresentation transformer.
+.hmi-table-scroll[data-cols] table { min-width: 1100px; }
 .hmi-table-hint { font-size: 12px; color: #665a60; margin-bottom: 4px; }
 .wiki-content p { max-width: 82ch; }
 .wiki-content :is(h2, h3, h4) { scroll-margin-top: 110px; }

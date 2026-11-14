@@ -109,9 +109,12 @@ export function presentArticle(tree: Root, fm: Record<string, unknown>, slug: st
         section.nodes[0] = element("span", [], heading.properties.id ? { id: heading.properties.id } : {})
       }
     }
+    // Canonical pilot product pages render in markdown order (author-controlled),
+    // so the SECTION-SPEC order written into the markdown is preserved exactly.
+    // Other product-category pages keep the rank-sort so they render as before.
     // Preserve anchors and within-section order. References remain tied to
     // their original works when the reader's route through a page improves.
-    if (fm.type === "product-category") {
+    if (fm.type === "product-category" && !fm.canonical_pilot) {
       const rank = (title: string) => {
         if (!title || /^overview$/i.test(title)) return 0
         if (/who this page is for|row mapping|row relationship|literature scope/i.test(title)) return 1
@@ -128,6 +131,24 @@ export function presentArticle(tree: Root, fm: Record<string, unknown>, slug: st
       }
       kept.sort((a, b) => rank(a.title) - rank(b.title) || a.order - b.order)
     }
+
+    // Canonical pilot pages: suppress generated contradiction-watch and
+    // deduplicate Update history (keep only the first occurrence).
+    if (fm.canonical_pilot) {
+      let seenUpdateHistory = false
+      const filtered: typeof kept = []
+      for (const section of kept) {
+        if (/^contradiction watch$/i.test(section.title)) continue
+        if (/^update history$/i.test(section.title)) {
+          if (seenUpdateHistory) continue
+          seenUpdateHistory = true
+        }
+        filtered.push(section)
+      }
+      kept.length = 0
+      kept.push(...filtered)
+    }
+
     tree.children = kept.flatMap((section) => section.nodes)
     if (omitted.length) {
       notes.push(element("aside", [
@@ -189,7 +210,17 @@ export function presentArticle(tree: Root, fm: Record<string, unknown>, slug: st
       if (topic && countBased) visit(node, "element", (cell) => {
         if (cell.tagName === "th" && /^Confidence$/i.test(toString(cell).trim())) cell.children = [text("Source coverage")] as Element["children"]
       })
-      const wrapper = element("div", [node], { className: ["hmi-table-scroll"], tabIndex: 0, role: "region", ariaLabel: `${currentHeading}: scrollable table` })
+      // Count columns from the first header row so CSS can size wide tables.
+      let cols = 0
+      visit(node, "element", (el) => {
+        if (el.tagName === "thead") {
+          const firstRow = el.children.find((c): c is Element => (c as Element).tagName === "tr") as Element | undefined
+          if (firstRow) cols = firstRow.children.filter((c): c is Element => (c as Element).tagName === "th").length
+        }
+      })
+      const props: Record<string, string | number | string[]> = { className: ["hmi-table-scroll"], tabIndex: 0, role: "region", ariaLabel: `${currentHeading}: scrollable table` }
+      if (fm.canonical_pilot && cols >= 6) props["dataCols"] = String(cols)
+      const wrapper = element("div", [node], props)
       parent.children[index] = wrapper
       return SKIP
     }

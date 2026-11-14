@@ -19,6 +19,7 @@ age_range: "0-5"
 evidence_fitness: EF-5
 public_evidence_label: Limited direct measurements
 review_state: draft
+canonical_pilot: true
 vulnerable_population: infants-and-children-0-5
 primary_metals_of_concern: [Sb, Pb, tAs, iAs, tHg, Cd, Cr, Cr-VI, Ni, Sn, Al]
 applicable_regulations: [health-canada-cosmetic-heavy-metal-impurities, eu-cosmetics-1223-2009, germany-bvl-2017-technically-avoidable-heavy-metals-cosmetics, korea-mfds-2025-63-cosmetics-safety-standards]
@@ -145,7 +146,7 @@ No tin measurement in a baby wipe was found. Washington's panel and Choi's panel
 
 The nearest opened measurement is in diapers. Šmajgl and Obhođaš, X-Ray Spectrometry, 2015, DOI 10.1002/xrs.2609, used americium-excited energy-dispersive X-ray fluorescence. The publisher abstract reports total tin in the top sheet from under 1.5 to 23.1 mg/kg and in the adhesive tape from under 1.5 to 22.4 mg/kg, with tin in four of five tape systems and two of six top sheets. The authors say the tin may be an organotin used as a catalyst or as a PVC heat stabilizer. The method reports total tin. It does not speciate. The PDF was not in this checkout, so the brand-by-brand table is not copied here. The study is not a wipe study.
 
-REACH Annex XVII entry 20, opened on the legislation.gov.uk reproduction of the annex, restricts organotin species at 0.1 percent by weight of tin. Tri-substituted compounds such as tributyltin are restricted in articles. Dibutyltin compounds are restricted in mixtures and articles supplied to the general public. Dioctyltin compounds are restricted in a named list that includes textile articles intended to contact the skin, childcare articles, female hygiene products, and nappies. A baby wipe is not in that list. The rule is not a trace-level total-tin limit of the kind used for lead in a cosmetic. OEKO-TEX Annex 6, edition line 04.02.2025, lists organic tin compounds at 0.5 mg/kg for product class I. That annex is an optional catalogue, used when an applicant asks for it. It is not the standard Annex 4 list, and it is not law.
+REACH Annex XVII entry 20, opened on the legislation.gov.uk reproduction of the annex, restricts organotin species at 0.1 percent by weight of tin. Tri-substituted compounds such as tributyltin are restricted in articles. Dibutyltin compounds are restricted in mixtures and articles supplied to the general public. Dioctyltin compounds are restricted in a named list that includes textile articles intended to contact the skin, childcare articles, female hygiene products, and nappies. A baby wipe is not in that list. The rule is not a trace-level total-tin limit of the kind used for lead in a cosmetic. OEKO-TEX Annex 6, edition line 04.02.2025, lists organic tin compounds at 0.5 mg/kg for product class I. That annex is an optional catalog, used when an applicant asks for it. It is not the standard Annex 4 list, and it is not law.
 
 The pathway into a wipe is a hypothesis: catalyst residue or a stabilizer in a polymer. Nothing opened here measured it.
 
@@ -209,11 +210,29 @@ This page is a literature record. It does not compute a certification limit, and
 
 ## Historical recalls and enforcement
 
-No recall notice or enforcement case about metals in baby wipes was opened for this page. Washington, Oregon, and Vermont manufacturer reports in the personal-wipes category, pulled from the High Priority Chemicals Data System, contained parabens and diethyl phthalate, not metals. California's Proposition 65 60-day-notice search did not return a usable result set in the page source. That search is incomplete. It is not a finding that no notice exists.
+Formal database searches for metal-related recalls of baby wipes were run on 14 November 2026. No metal-related recall or enforcement action was found in any queried database.
+
+openFDA food enforcement and drug enforcement APIs, product description "baby wipes" and the same combined with lead: each returned zero results (14 November 2026). The openFDA cosmetic enforcement endpoint returned HTTP 404; no cosmetic enforcement recall API exists comparable to food or drug enforcement. The openFDA cosmetic event API (CAERS adverse events, not recalls) returned 70 reports for "baby wipes" and 5 for "baby wipe"; combined with lead, zero. Those are adverse event reports, not recalls.
+
+Health Canada Recalls and Safety Alerts open dataset (34,376 records), title or product filter for baby wipe(s) or lingettes bebe combined with a metal issue term: zero (14 November 2026). Title or product alone returned 2 records, both microbial (Nutek Personnelle and Cuties baby wipes; Northern Essence foaming baby wipes solution). Those are not metal recalls.
+
+CPSC SaferProducts.gov Recall API, recall title or product name "baby wipes" or "wet wipe," and hazard "lead" with product name "baby": each zero (14 November 2026). Product name "baby wipe" returned 1 record (recall 00083, Prince Lionheart Baby Wipe Warmers, electric shock from cracked tubs, 23 March 2000). That is a wipe warmer, not a baby-wipe product, and not a metal hazard.
+
+GOV.UK Search API (Office for Product Safety and Standards), exact phrase "baby wipes," and "baby wipes" lead: each zero (14 November 2026). Filter format alert for baby wipes: zero. A broader unquoted search returned 411 documents, mostly unrelated product-safety alerts.
+
+EU RASFF Window is a food system and was not used as a cosmetics recall source for this page.
+
+EU Safety Gate, search "baby wipes" (Cosmetics category, 14 November 2026): printed 11 results. The PDF shows page 1 of 2 with nine visible alert cards. No listed chemical-metal term was found in those nine cards. The listing-card metal-term check is partial (9 of 11 cards read); a zero is not claimed for the other 2. None of the 26 verified lead- or mercury-sample alerts in the broader cosmetics search is a baby-wipe product. A related Safety Gate search for "cosmetics heavy metal" printed zero results.
+
+Not yet queried (no count recorded): FDA Warning Letters listing; ACCC Product Safety search; legacy UK FSA alerts UI.
+
+Washington, Oregon, and Vermont manufacturer reports in the personal-wipes category, pulled from the High Priority Chemicals Data System, contained parabens and diethyl phthalate, not metals. California's Proposition 65 60-day-notice search did not return a usable result set in the page source. That search is incomplete. It is not a finding that no notice exists.
 
 ## What is not known
 
 No opened study measures dermal absorption of any of these metals from a baby wipe. Tin in a wipe: no data found. Aluminum in a wipe: no data found. Inorganic arsenic, methylmercury, and hexavalent chromium: no data found. The lotion fraction of a wet wipe has not been reported for metals in the Choi wet-wipe series. The 2025 Istanbul thesis reports the squeezed liquid in instrument ppb and does not report milligrams per kilogram. China's GB/T 27728.2-2024 PDF was not obtained. The Šmajgl diaper-tin PDF was not in this checkout; the publisher abstract was used. The Washington report does not identify fiber and does not print the digestion on the wipe row. The 2012 plans specify the method and a 1.0 ppm reporting limit. The 2026 Chinese per-liter antimony preparation is not described. Market detection rates cannot be calculated from a screened laboratory list.
+
+The SCCS Notes of Guidance for the Testing of Cosmetic Ingredients and Their Safety Evaluation, 12th revision (SCCS/1647/22, adopted 15 May 2023), does not print finished-product impurity limits in ppm or mg/kg for lead, arsenic, cadmium, mercury, or antimony. It lists "Heavy metals" among certificate-of-analysis items for an ingredient batch but sets no wipe-specific threshold. The EDQM 2023 guidance on safe cosmetics for young children remains without a deposited source unit; no EDQM wipe-specific passage is cited.
 
 [[sources/choi2016-wet-wipes-nonwoven-heavy-metals|Choi, Song, and Kim 2016]] is a source record. The solution concentrations, and the labeled reconstruction, are in `data/evidence/choi2016-wet-wipes-solution-ug-per-l.csv`. The reconstruction is not the printed result.
 

@@ -7,6 +7,7 @@ rail_highlights:
     source: sources/shotyk2007-lead-bottled-waters
     source_label: Bottled water study
 type: product-category
+canonical_pilot: true
 hmtc_category: 8
 hmtc_category_name: "Water and Water-Based Products"
 hmtc_row: 1
@@ -84,7 +85,18 @@ Methodology rules for speciation, basis preservation, non-detect handling, and s
 
 ## Source Evidence Inventory
 
-*Sources for this row will be listed here once they are catalogued.*
+### Government datasets
+
+The CFIA targeted survey of toxic metals in selected foods, 2023-24, analyzed 249 plain bottled water samples (88 domestic, 146 imported, 15 unspecified origin). Arsenic, cadmium, lead, and mercury were not detected in any of the 249 samples (LOD 0.002 to 0.005 ppm depending on the analyte). Maximum levels for total arsenic and lead in water in sealed containers are set at 0.01 ppm. All 249 samples met those tolerances. A comparison table in the same report prints a 2015 CFIA water survey (n=173) with lower LODs (0.0001 to 0.0004 ppm) and some detects; those 2015 figures are not mixed with the 2023-24 results. [[sources/cfia2026-toxic-metals-selected-foods-2023-24]]
+
+The FDA Total Diet Study, FY2018 to FY2020, reports bottled mineral or spring water (food 380, n=27 composites). Units are ppb; zero is the file's printed non-detect convention. Antimony was detected in 26 of 27 composites, 0.074 to 0.57 ppb, with 1 printed as 0 at a reporting limit of 0.04. Total arsenic was detected in 23 of 27, 0.051 to 1.8 ppb, with 4 at 0 (RL 0.05). Cadmium was detected in 3 of 27, 0.048 to 0.083 ppb, with 24 at 0 (RL 0.03). Lead was not detected in any of the 27 composites (RL 0.4). Mercury was not detected in any (RL 0.03). Nickel was detected in 2 of 27, 2.0 and 7.4 ppb, with 25 at 0 (RL 2.0). Uranium was detected in 18 of 27, 0.051 to 11.0 ppb, with 9 at 0 (RL 0.05). A separate row in the same file, "BF, water, baby, bottled" (n=8 composites), reports all seven analytes as not detected across all 8 composites; that is an infant bottled-water row and is not treated as the adult mineral/spring series. [[sources/fda2022-tds-elements-fy2018-fy2020]]
+
+The Health Canada Total Diet Study, 1993 to 2018, reports natural spring water composites (PP10, carbonated and non-carbonated), units ng/g as consumed. Mercury is not an analyte in this food's rows. Arsenic: 11 rows, 9 with detections from 0.236 to 2.06 ng/g, and 2 below LOD/MDL (years 2005 to 2018). Cadmium: 11 rows, 5 detections from 0.004 to 0.068 ng/g, 6 below LOD/MDL. Lead: 11 rows, 6 detections from 0.009 to 0.719 ng/g, 5 below LOD/MDL. Nickel: 11 rows, 10 detections from 0.148 to 8.43 ng/g, 1 below LOD/MDL. Antimony: 3 rows (2016 to 2018), all detected, 0.235 to 0.307 ng/g. Uranium: 11 rows, all detected, 0.088 to 2.105 ng/g. [[sources/health-canada-tds-trace-elements-1993-2018]]
+
+### Regulatory limits
+
+21 CFR 165.110 Bottled water (4-1-24 Edition) prints chemical-quality allowable levels in milligrams per liter: arsenic 0.010, antimony 0.006, cadmium 0.005, lead 0.005, mercury 0.002, nickel 0.1, chromium 0.1, barium 2, beryllium 0.004, copper 1.0, selenium 0.05, thallium 0.002. Secondary levels include aluminum 0.2 and silver 0.1 (mineral water is exempt from these aesthetically based secondary levels). Radiological-quality standards include uranium not in excess of 30 micrograms per liter. [[sources/usfda2024-21cfr165110-bottled-water]]
+
 
 ## Broad Product Context: Author-Scope Index
 
@@ -95,19 +107,28 @@ _Broader-scope sources for this row will be listed here when they are catalogued
 ## Federal/Regulatory Limits vs Field Findings
 
 <!-- BEGIN: hmi-product-crosswalk -->
-*Regulatory limits for this row will be listed here once they are catalogued.*
+
+| Instrument | Lead | Arsenic | Cadmium | Mercury | Nickel | Antimony | Aluminum | Units | Notes |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | --- |
+| 21 CFR 165.110 (FDA bottled water, 4-1-24 Ed.) | 0.005 | 0.010 | 0.005 | 0.002 | 0.1 | 0.006 | 0.2 (secondary) | mg/L | Mineral water exempt from secondary levels |
+| CFIA sealed-container ML | 0.01 | 0.01 | -- | -- | -- | -- | -- | ppm | Arsenic and lead in water in sealed containers |
+| Health Canada drinking water guideline (lead) | 0.005 | -- | -- | -- | -- | -- | -- | mg/L | Maximum acceptable concentration |
+| WHO provisional guideline (lead) | 0.010 | -- | -- | -- | -- | -- | -- | mg/L | |
+| EU Drinking Water Directive 2020/2184 (lead) | 0.005 | -- | -- | -- | -- | -- | -- | mg/L | 5 µg/L by 12 January 2036; transitional 10 µg/L until then |
+| EPA arsenic MCL | -- | 0.010 | -- | -- | -- | -- | -- | mg/L | |
+
 <!-- END: hmi-product-crosswalk -->
 
 ## Levers to reduce contamination
 
 Practical interventions to reduce heavy-metal load in this row, ordered by impact magnitude. Each lever names the magnitude of the effect with a cited source; cross-links to dedicated [[mitigation/]] pages where they exist.
 
-- **Sourcing levers** — *Not yet catalogued.*
-- **Agronomic levers** — *Not yet catalogued.* (See [[mitigation/agronomic]] for general agronomic mitigation context.)
-- **Processing levers** — *Not yet catalogued.* (See [[mitigation/processing]].)
-- **Formulation levers** — *Not yet catalogued.* (See [[mitigation/formulation]].)
-- **Testing and QC levers** — *Not yet catalogued.* (See [[mitigation/testing-and-qc]] when published.)
-- **Packaging and storage levers** — *Not yet catalogued.* (See [[mitigation/packaging-and-storage]] when published.)
+- **Sourcing levers**: *Not yet catalogued.*
+- **Agronomic levers**: *Not yet catalogued.* (See [[mitigation/agronomic]] for general agronomic mitigation context.)
+- **Processing levers**: *Not yet catalogued.* (See [[mitigation/processing]].)
+- **Formulation levers**: *Not yet catalogued.* (See [[mitigation/formulation]].)
+- **Testing and QC levers**: *Not yet catalogued.* (See [[mitigation/testing-and-qc]] when published.)
+- **Packaging and storage levers**: *Not yet catalogued.* (See [[mitigation/packaging-and-storage]] when published.)
 
 ## How standards math uses this page
 
@@ -115,7 +136,19 @@ HMT&C certification thresholds for this row are developed under the certificatio
 
 ## Historical recalls and enforcement
 
-*Public regulatory events for this row, such as recalls and import alerts, will be listed here as they are catalogued.*
+Formal database searches for metal-related recalls of bottled drinking water were run on 14 November 2026.
+
+openFDA food enforcement API, product description "bottled water" combined with lead, cadmium, arsenic, mercury, antimony, or reason for recall "heavy metal"/"heavy metals": each returned zero results (14 November 2026). Unqualified product description "bottled water" returned 5 records, all non-metal (coliform or insanitary conditions). Product description "spring water" combined with arsenic returned 3 records, all arsenic in spring or mineral spring water: F-1333-2017 Starkey Spring Water, 12 ppb arsenic, Class III, initiated 4 January 2017, terminated; F-1179-2017 Starkey Spring Water, 11.7 ppb arsenic, Class III, initiated 15 December 2016, terminated; F-1971-2019 Penafiel Mineral Spring Water, elevated inorganic arsenic, Class III, initiated 18 June 2019, terminated. Product description "spring water" combined with lead, and "mineral water" combined with lead or arsenic: each zero.
+
+Health Canada Recalls and Safety Alerts open dataset (34,376 records), title or product filter for bottled water or spring water combined with a metal issue term: zero (14 November 2026). Title or product "bottled water" alone returned 2 records (mold or yeast). Title or product "spring water" alone returned 4 records (mold, bulging cans, plastic, and one sardines-in-spring-water record that is not bottled drinking water). Those are not metal recalls.
+
+EU RASFF Window, subject "mineral water" (14 November 2026): 36 total notifications, metal-subject filter 1: notification 2023.5780, elevated levels of arsenic in mineral water from Turkey, product category natural mineral waters. Subject "bottled water": 1 notification (Pseudomonas, not metal). Subject "spring water": 9 notifications, metal-subject filter zero. Confirmatory subjects "bottled water arsenic," "bottled water lead," "spring water arsenic," "mineral water arsenic," and "mineral water lead": each zero (the Turkey arsenic notice uses a different subject phrasing).
+
+GOV.UK Search API (Food Standards Agency), bottled water with filter format alert: zero (14 November 2026). Broader results include guidance on natural mineral water, spring water, and bottled drinking water regulations but are not alerts.
+
+CPSC SaferProducts.gov Recall API, recall title "bottled water": 3 records, none metal-related and none a water-quality recall (pump shock, cooler fire, sport-cap choking).
+
+Not yet queried (no count recorded): EU Safety Gate (HTTP 405 or 460); FDA Warning Letters listing; legacy UK FSA alerts UI; FSANZ food recalls; ACCC Product Safety search.
 
 ## Sources
 

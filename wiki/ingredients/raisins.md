@@ -17,7 +17,7 @@ audience:
   - app
 wiki_doi: null
 updated: '2026-10-22'
-sources: 17
+sources: 22
 page_contract_version: 1.0.0
 question_record: data/evidence/engine/ingredient/raisins/question-record.json
 synthesis_record: data/evidence/engine/ingredient/raisins/synthesis.json
@@ -86,9 +86,10 @@ ingredient_chrome:
       link_label: Exposure
     - label: Limits
       text: >-
-        No maximum level for metals in raisins was verified from primary text
-        for this page; buyers should confirm the limit that applies in the
-        destination market.
+        FSANZ lists a lead maximum level of 0.1 mg/kg for fruit (Schedule 19,
+        with a dried-food calculation note). No raisins-specific or
+        dried-vine-fruit metal maximum level was identified in the EU metals
+        section or Codex lead schedule.
       href: '#buying-and-verifying-raisins'
       link_label: Limits by market
     - label: Key distinction
@@ -291,7 +292,7 @@ A useful lot result names the form, the basis and a quantification limit well be
 <a id="hmi-ing-030"></a>
 <a id="what-supplier-process-or-test-result-changes-should-trigger-investigation-or-requalification"></a>
 
-No maximum level for metals in raisins was verified from primary text for this page; buyers should confirm the limit that applies in the destination market.
+Food Standards Australia New Zealand lists a lead maximum level of 0.1 mg/kg for "Fruit" under Schedule 19, with a calculation note that if food is dried, dehydrated or concentrated, calculations are to be based on the food prior to drying, dehydration or concentration.[[sources/fsanz2024-schedule-19-contaminants|10]] There is no raisins-specific cadmium row in that schedule. The EU fresh-fruit lead maximum levels under Regulation (EU) 2023/915 (0.10 mg/kg for most fruits, 0.20 mg/kg for cranberries, currants, elderberries and strawberry tree fruits) apply to wet weight after washing and separating the edible part; those are fresh-fruit rows, not raisin rows, and the EU metals section does not include a raisins-specific or dried-vine-fruit metal maximum level.[[sources/eu-2023-915-contaminants-maximum-levels|11]] The Codex Alimentarius lead schedule prints fresh-fruit and currants rows but does not include a raisins or dried-vine-fruit metal maximum level.[[sources/codex-cxs-193-1995|12]] Buyers should confirm the limit that applies in the destination market.
 
 
 
@@ -308,6 +309,14 @@ No maximum level for metals in raisins was verified from primary text for this p
 No source in the library converted raisins concentrations into a verified estimate of intake for a defined population. Concentrations describe the food, not individual risk.
 
 
+<a id="recalls-and-enforcement"></a>
+## Recalls and enforcement
+
+Formal recall and enforcement database queries were run on 14 November 2026. The openFDA food enforcement API returned zero records for raisins combined with arsenic, cadmium, lead, mercury or "heavy metal" in the reason for recall or product description. Health Canada and CFIA Recalls and Safety Alerts (34,376 records) returned zero results for raisins with any metal issue term. The EU RASFF Window returned zero metal-subject notifications for raisins (150 total notifications) and for "raisin" (162 total notifications). The GOV.UK Food Standards Agency alert search returned zero results for raisins.
+
+Four portal sources have not yet been queried for raisins: the FDA Warning Letters listing, the legacy UK FSA alerts interface, the FSANZ food-recalls page and the ACCC Product Safety search. Counts from those portals are not available and should not be reported as zero.
+
+
 <a id="why-this-commodity-accumulates-heavy-metals"></a>
 <a id="regulatory-limits-that-apply"></a>
 <a id="requirements-evidence-assessment-and-updates"></a>
@@ -321,6 +330,8 @@ No source in the library converted raisins concentrations into a verified estima
 <a id="what-remains-unresolved-when-was-each-answer-reviewed-and-what-changed-in-this-version"></a>
 
 Every source record that names raisins was decided on its content: 17 occurrence extracted, 17 records in all. The occurrence table renders every extracted result; held values remain visible with their reason.
+
+Government surveillance datasets for raisins include the FDA Total Diet Study FY2018 to FY2020, which composited "Raisins" three times (FY2018 Summer, FY2019 Winter, FY2020 Winter).[[sources/fda2022-tds-elements-fy2018-fy2020|2]] Total arsenic was detected in all three composites at 13, 23 and 32 ppb (reporting limit 3 ppb); cadmium was detected in one composite at 1.0 ppb and below the reporting limit of 1 ppb in the other two; lead was 16, 5.3 and 7.8 ppb (reporting limit 4 ppb); mercury was 1.1, 1.6 and 1.3 ppb (reporting limit 1 ppb); nickel was 58, 68 and 42 ppb (reporting limit 40 ppb).[[sources/fda2022-tds-elements-fy2018-fy2020|2]] Health Canada Total Diet Study composites for "Fruits, Raisins, Semi-Moist" (food code HH17), reported as consumed in ng/g, cover 1993 to 2018: arsenic ranged from 2.5 to 31.1 ng/g (12 composites, all detected); cadmium ranged from 0.45 to 2.85 ng/g (16 composites, 15 detected); lead ranged from 8.1 to 29.7 ng/g (16 composites excluding the 1993 to 1999 average row, all detected); mercury was not an analyte for this food.[[sources/health-canada-tds-trace-elements-1993-2018|13]]
 
 References identify the sources used in these answers. The Sources index preserves additional discovery links; inclusion there does not mean a source has been reviewed for this assessment. Corrections, completed searches, new direct evidence and changes in requirements should reopen the relevant answer.
 
@@ -378,6 +389,10 @@ Works cited on this page, in citation-number order. See [Sources](#sources) for 
 7. [[sources/norton2015-britain-vegetables-fruit-cadmium-lead|Cadmium and lead in vegetable and fruit produce selected from specific regional areas of the UK]]<span class="hmi-ref-meta">Norton GJ, Deacon CM, Mestrot A, Feldmann J, Jenkins P, Baskaran C, et al. · The Science of the Total Environment 533, 520-527 (2015); accepted author manuscript · 2015 · [doi.org/10.1016/j.scitotenv.2015.06.130](https://doi.org/10.1016/j.scitotenv.2015.06.130)</span><span class="hmi-ref-tag">Peer-reviewed</span>
 8. [[sources/fda2016-infant-toddler-foods-inorganic-arsenic|Analytical Results from Inorganic Arsenic in Rice Cereals for Infants, Non-Rice Infant Cereal and Other Foods Commonly Eaten by Infants and Toddlers]]<span class="hmi-ref-meta">U.S. Food and Drug Administration · 2016 · [www.fda.gov](https://www.fda.gov/media/157605/download)</span><span class="hmi-ref-tag">Dataset</span>
 9. [[sources/jecfa-91st-cadmium-2022|Cadmium: dietary exposure assessment]]<span class="hmi-ref-meta">Joint FAO/WHO Expert Committee on Food Additives · WHO Food Additives Series, No. 82 (Safety evaluation of certain contaminants in food, prepared by the 91st meeting of JECFA) · 2022 · [www.who.int](https://www.who.int/publications/i/item/9789240060760)</span><span class="hmi-ref-tag">Government</span>
+10. [[sources/fsanz2024-schedule-19-contaminants|Australia New Zealand Food Standards Code, Schedule 19: Maximum levels of contaminants and natural toxicants]]<span class="hmi-ref-meta">Food Standards Australia New Zealand · 2024</span><span class="hmi-ref-tag">Regulation</span>
+11. [[sources/eu-2023-915-contaminants-maximum-levels|Commission Regulation (EU) 2023/915: Maximum levels for certain contaminants in food (consolidated text)]]<span class="hmi-ref-meta">European Commission · Official Journal of the European Union · 2023</span><span class="hmi-ref-tag">Regulation</span>
+12. [[sources/codex-cxs-193-1995|General Standard for Contaminants and Toxins in Food and Feed (CXS 193-1995)]]<span class="hmi-ref-meta">Codex Alimentarius Commission · 1995 (amended 2025)</span><span class="hmi-ref-tag">Standard</span>
+13. [[sources/health-canada-tds-trace-elements-1993-2018|Canadian Total Diet Study: Trace element results 1993-2018]]<span class="hmi-ref-meta">Health Canada · 2018</span><span class="hmi-ref-tag">Dataset</span>
 <!-- END: hmi-page-references -->
 
 <!-- BEGIN: hmi-source-legend -->
@@ -388,6 +403,8 @@ Browse [Raisins Sources](../sources/index?topic=ingredients%2Fraisins) for sourc
 
 <!-- BEGIN: hmi-page-history -->
 ## Update history
+
+November 14, 2026: Added regulatory limits (FSANZ Schedule 19, EU 2023/915, Codex CXS 193), government surveillance data (FDA TDS, Health Canada TDS), and formal recall and enforcement query results from six databases.
 
 22 October 2026: Rebuilt from every raisins record in the library: 17 occurrence sources, references by form and basis, same-study contrasts.
 <!-- END: hmi-page-history -->
