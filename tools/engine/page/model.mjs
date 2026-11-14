@@ -289,9 +289,6 @@ function reasonCode(r) {
 export function buildOccurrence(evidence) {
   const { slug } = evidence.page;
   const title = evidence.wiki?.fm?.title ?? capital(slug.replace(/-/g, ' '));
-  // Short name for reference labels and method descriptions; the full scoped title
-  // stays in the H1 and breadcrumb. Product pages use the match label.
-  const refTitle = evidence.product_match ? capital(evidence.product_match.label) : title;
   const { rows, formOrder, formLabels } = buildRows(evidence);
   const { units, audit } = referenceUnits(evidence, rows);
   const compiled0 = rows.map(r => {
@@ -305,11 +302,11 @@ export function buildOccurrence(evidence) {
     return {
       key: `${slug}-${hash12(key)}`, scope: scopeFor(slug, owner), referenceUnits, scope_key: key, owner,
       accepts: r => scopeOf(r) === key && !r.hold && !!rowTarget(r),
-      label: `HMI ${refTitle.toLowerCase()} ${owner.analyte} reference · ${owner.food}${owner.basis_key === 'dw' ? ', dry weight' : owner.basis_key === 'unstated' ? ', basis not stated' : ''}`,
+      label: `HMI ${title.toLowerCase()} ${owner.analyte} reference · ${owner.food}${owner.basis_key === 'dw' ? ', dry weight' : owner.basis_key === 'unstated' ? ', basis not stated' : ''}`,
       targetStatistic: r => `${statisticLabel(r.statistic)} as reported`, target: r => rowTarget(r),
       sensitivity: 'family-group', sensitivityLabel: 'Equal weight per subgroup',
-      methods: `HMI pools subgroup medians for ${owner.food.toLowerCase()} on a ${owner.basis.toLowerCase()} basis: monitoring results summarized as one median per reporting region, sampling type and collection year, total diet composites and printed sample values as single observations, and printed subgroup medians from ordinary farms or markets. Each sampling family has equal total weight. Non-detects stay as zero-to-limit intervals, so quartiles carry lower and upper bounds. Means, ranges and maxima never enter as observations. Other forms, other bases, targeted sampling and results from mining, industrial, wastewater-affected, experimental, fertilizer or manufacturer settings are kept out of this reference.`,
-      limitations: `${lead ? `${lead} is the only compatible sampling family for ${owner.food.toLowerCase()} on this basis in the completed ${refTitle.toLowerCase()} ledger, so this single-family reference cannot represent other markets.` : `${fams.length} sampling families with different designs; none is a probability sample of world supply.`} Reporting regions and purchase markets are not growing areas. Non-detects with differing limits widen the bounds. A position is descriptive concentration, not a safety or compliance judgment.`,
+      methods: `HMI pools subgroup medians for ${owner.food.toLowerCase()} on a ${owner.basis.toLowerCase()} basis: monitoring results summarized as one median per reporting region, sampling type and collection year, total diet composites and printed sample values as single observations, and printed subgroup medians from ordinary farms or markets. Each sampling family has equal total weight. Non-detects stay as zero-to-limit intervals, so quartiles carry lower and upper bounds. Means, ranges and maxima never enter as observations. Other forms, other bases, targeted sampling and results from mining, industrial, wastewater-affected, experimental, fertiliser or manufacturer settings are kept out of this reference.`,
+      limitations: `${lead ? `${lead} is the only compatible sampling family for ${owner.food.toLowerCase()} on this basis in the completed ${title.toLowerCase()} ledger, so this single-family reference cannot represent other markets.` : `${fams.length} sampling families with different designs; none is a probability sample of world supply.`} Reporting regions and purchase markets are not growing areas. Non-detects with differing limits widen the bounds. A position is descriptive concentration, not a safety or compliance judgment.`,
     };
   });
   const compiled = applyHmiBaselines(compiled0, definitions, r => r.hold ? `Held: ${r.hold}`
@@ -333,7 +330,7 @@ export function buildOccurrence(evidence) {
     ];
   }
   const unitList = [...units].flatMap(([k, list]) => list.map(u => ({ id: u.id, scope_key: k, result_id: u.result_id, family: u.family, def_key: definitions.find(d => d.scope_key === k).key, locator: u.locator })));
-  return { ...compiled, title, refTitle, definitions, unit_list: unitList, unit_audit: audit, formOrder, formLabels,
+  return { ...compiled, title, definitions, unit_list: unitList, unit_audit: audit, formOrder, formLabels,
     unit_counts: Object.fromEntries([...units].map(([k, u]) => [k, { units: u.length, families: [...new Set(u.map(x => x.family))] }])) };
 }
 const BUILD_FROZEN = process.env.HMI_BUILD_DATE || '2026-10-22';
@@ -343,8 +340,8 @@ export function occurrenceOptions(title, slug) {
   return {
     referenceNote: false, defaultComparison: 'reviewed',
     comparisonModes: [{ value: 'reviewed', label: 'Best available comparison' }, { value: 'hmi', label: `HMI ${t} reference (by form and basis)` }, { value: 'contrast', label: 'Same-study site, sampling, form or group contrast' }],
-    caption: `${title} findings from monitoring programs, total diet studies and every extracted field, market and contaminated-site study, in µg/kg with each source’s form, basis, statistic and censoring retained.`,
+    caption: `${title} findings from monitoring programmes, total diet studies and every extracted field, market and contaminated-site study, in µg/kg with each source’s form, basis, statistic and censoring retained.`,
     contextHTML: `<p>Each row is one statistic a source reports for one form of ${t}, group and metal; percentiles, ranges and maxima reported for the same samples as a mean or median are shown on that row. Different forms and preparation states are kept apart, and dry-weight results never share a reference with as-sold or fresh-weight results. Ratings place a result against an HMI reference built from monitoring results and ordinary-setting medians for the same form and basis. Same-study contrasts compare a contaminated or treated site with its control, targeted with random sampling, a prepared form with the unprocessed one, or one group of a study with the median of its other groups. Held rows failed a check against their own source and are shown but not compared.</p>`,
-    columnNotes: { 'Food form': `The form of ${t} analyzed, as the source describes it.`, 'Collection scope': 'Reporting region and sampling type, growing area, field site or purchase market as the source reports; publication year is never used as a collection date.', Finding: 'µg/kg with the source statistic and basis. A less-than value is a reporting limit, not zero.', Comparison: 'Low, Moderate and High place the result below, within or above the middle half of the HMI reference for the same form and basis. Higher or Lower compare a site, sampling type or form with its own study’s comparison group.', Evidence: 'Original values, basis, locators, methods, holds and limitations.' },
+    columnNotes: { 'Food form': `The form of ${t} analysed, as the source describes it.`, 'Collection scope': 'Reporting region and sampling type, growing area, field site or purchase market as the source reports; publication year is never used as a collection date.', Finding: 'µg/kg with the source statistic and basis. A less-than value is a reporting limit, not zero.', Comparison: 'Low, Moderate and High place the result below, within or above the middle half of the HMI reference for the same form and basis. Higher or Lower compare a site, sampling type or form with its own study’s comparison group.', Evidence: 'Original values, basis, locators, methods, holds and limitations.' },
   };
 }

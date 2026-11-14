@@ -7,8 +7,8 @@ const MATCH_CHIP={exact:'Exact product',subcategory:'Subcategory',related:'Relat
 export { comparisonLevel } from "../../lib/occurrence-comparison.mjs";
 
 export const analyteNames = {
-  tAs: "Total arsenic", iAs: "Inorganic arsenic", Cd: "Cadmium", Pb: "Lead", Al: "Aluminum",
-  Co: "Cobalt", Cu: "Copper", Fe: "Iron", Mn: "Manganese", Zn: "Zinc", Sb: "Antimony", V: "Vanadium", Se: "Selenium", Cs137: "Cesium-137 activity",
+  tAs: "Total arsenic", iAs: "Inorganic arsenic", Cd: "Cadmium", Pb: "Lead", Al: "Aluminium",
+  Co: "Cobalt", Cu: "Copper", Fe: "Iron", Mn: "Manganese", Zn: "Zinc", Sb: "Antimony", V: "Vanadium", Se: "Selenium", Cs137: "Caesium-137 activity",
   Hg_unspecified: "Mercury (speciation not reported)", As_unspecified: "Arsenic (speciation not reported)",
   "Cr-VI": "Chromium(VI)", MMA: "Monomethylarsonic acid", oAs: "Organic arsenic", iHg: "Inorganic mercury",
   tHg: "Total mercury", MeHg: "Methylmercury", DMA: "Dimethylarsinic acid", Ni: "Nickel", Cr: "Total chromium", U: "Uranium", Sn: "Total tin",
@@ -112,44 +112,10 @@ function baselineDetailsHTML(c,compact=false) {
   const omitted=b.leave_one_out?.length?`${h('Sensitivity to source selection')}<ul>${b.leave_one_out.map(check=>`<li>Without ${e(b.source_labels?.[check.omitted]||check.omitted)}: ${label(check.level)}.</li>`).join('')}</ul><p>These checks show dependence on each sampling family; they are not confidence intervals.</p>`:'';
   return `${h('HMI baseline position')}<p>${e(ratingExplanation(c))}</p><p>${e(c.detail)}</p>${b.distribution?`<p>${b.contributes?'This finding’s sampling family contributes to the fixed reference.':'This is an external comparison; the finding does not set the reference.'}</p>`:''}${sensitivity}${omitted}${compact&&b.reference_id?`<div data-baseline-reference="${e(b.reference_id)}"><a href="#hmi-reference-${e(b.reference_id)}">Reference, contributing evidence and methods</a></div>`:baselineReferenceHTML(b)}`;
 }
-// F2: a reference passes the display rule when it has ≥4 units and measurable Q1–Q3 spread.
-function referencePassesDisplayRule(d) {
-  if (!d || !d.eligible) return false;
-  if (d.n < 4) return false;
-  const q1 = d.q1?.lower ?? d.q1, q3 = d.q3?.lower ?? d.q3;
-  if (q1 === q3) return false;
-  return true;
-}
-// F3: disambiguate contributing family labels when two families share the same display name.
-function disambiguatedFamilyLabel(family, b) {
-  const label = b.source_labels?.[family] || family;
-  // Count how many contributions share this exact label.
-  const sameLabel = (b.contributions || []).filter(c => (b.source_labels?.[c.family] || c.family) === label);
-  if (sameLabel.length <= 1) return label;
-  // Disambiguate by the family ID's distinguishing part (dataset name after the year prefix).
-  const parts = family.split('-');
-  // Try to extract a meaningful suffix: everything after the year/source prefix.
-  const suffix = parts.length > 1 ? parts.slice(1).join('-').replace(/-/g, ' ') : family;
-  return `${label} (${suffix})`;
-}
-// F1: shared method note rendered once for all references in the explorer.
-function sharedBaselineMethodNote(baselines) {
-  if (!baselines.length) return '';
-  // Use the first baseline with a distribution for representative text.
-  const rep = baselines.find(b => b.distribution) || baselines[0];
-  const d = rep.distribution;
-  return `<details class="hmi-drawer-disclosure" data-shared-hmi-methods><summary>How HMI references are computed</summary><div>${d ? `<p>${e(d.quantile_method)}. At least four reference units and a definitely positive Q1\u2013Q3 spread are required. This is a display eligibility rule, not statistical validation.</p>` : ''}<p>The reference is computed by HMI from admitted evidence, not copied from a study baseline. It describes the evidence currently in this scope; it is not a worldwide or current-lot benchmark. Source, year and region filters do not change it. Different HMI scopes are not one common ranking.</p><p>Frozen evidence selection: ${e(rep.frozen)}. Method: ${e(rep.method)}.</p></div></details>`;
-}
 function baselineReferenceHTML(b) {
   const d=b.distribution,s=b.sensitivity;
   const quantities=dist=>[formatMedian(dist.q1),formatMedian(dist.median),formatMedian(dist.q3)];
-  // F2: references failing the display rule show a short message instead.
-  if (d && !referencePassesDisplayRule(d)) {
-    return `${h('Reference and scope')}<p>${e(b.label)}.</p><p class="hmi-reference-insufficient">Not enough compatible data for an HMI reference (${d.n} ${d.n===1?'unit':'units'}).</p>${h('Admitted source families')}<ul>${b.sources.map(source=>`<li><a href="../sources/${e(source)}" class="internal" data-slug="sources/${e(source)}" data-no-cite-meta>${e(b.source_labels?.[source] || source)}</a></li>`).join('')}</ul>`;
-  }
-  // F1: per-reference block keeps scope, numbers, contributing families and specific limitations.
-  // Shared method boilerplate is rendered once by sharedBaselineMethodNote.
-  return `${d?`${h('Reference and scope')}<p>${e(b.label)}. ${e(b.scope.basis)}. Distribution of ${e(b.scope.statistic)} values.</p>${summaryTable([`Reference (${b.scope?.unit||'µg/kg'})`,'Q1','Median','Q3'],[['Primary HMI reference',...quantities(d)],['Alternative weighting',...quantities(s.distribution)]])}<p>${d.n} reference units; ${d.family_count} sampling ${d.family_count===1?'family':'families'}. Counts describe evidence units, not independent studies or certainty.</p>${b.contributions?.length?summaryTable(['Contributing family','Reference units','Weight'],b.contributions.map(c=>[disambiguatedFamilyLabel(c.family,b),c.units,`${Math.round(c.weight*100)}%`])):''}${h('Specific scope and methods')}<p>${e(b.methods)}</p>${h('Limitations')}<p>${e(b.limitations)}</p>${h('Admitted source families')}<ul>${b.sources.map(source=>`<li><a href="../sources/${e(source)}" class="internal" data-slug="sources/${e(source)}" data-no-cite-meta>${e(b.source_labels?.[source] || source)}</a></li>`).join('')}</ul>`:''}`;
+  return `${d?`${h('Reference and scope')}<p>${e(b.label)}. ${e(b.scope.basis)}. Distribution of ${e(b.scope.statistic)} values.</p>${summaryTable([`Reference (${b.scope?.unit||'µg/kg'})`,'Q1','Median','Q3'],[['Primary HMI reference',...quantities(d)],['Alternative weighting',...quantities(s.distribution)]])}<p>${d.n} reference units; ${d.family_count} sampling ${d.family_count===1?'family':'families'}. Counts describe evidence units, not independent studies or certainty.</p>${b.contributions?.length?summaryTable(['Contributing family','Reference units','Weight'],b.contributions.map(c=>[b.source_labels?.[c.family]||c.family,c.units,`${Math.round(c.weight*100)}%`])):''}${h('Methods')}<p>${e(b.methods)}</p><p>${e(d.quantile_method)}. At least four reference units and a definitely positive Q1–Q3 spread are required. This is a display eligibility rule, not statistical validation.</p>${h('Limitations')}<p>${e(b.limitations)}</p>${h('Admitted source families')}<ul>${b.sources.map(source=>`<li><a href="../sources/${e(source)}" class="internal" data-slug="sources/${e(source)}" data-no-cite-meta>${e(b.source_labels?.[source] || source)}</a></li>`).join('')}</ul>`:''}<details class="hmi-drawer-disclosure"><summary>Reference version and interpretation</summary><p>Frozen evidence selection: ${e(b.frozen)}. Method: ${e(b.method)}.</p><p>${e(b.reference_id||'No admitted reference')}</p><p>The reference is computed by HMI from admitted evidence, not copied from a study baseline. It describes the evidence currently in this scope; it is not a worldwide or current-lot benchmark. Source, year and region filters do not change it. Different HMI scopes are not one common ranking.</p></details>`;
 }
 
 export function infoButton(label,content) {
@@ -467,8 +433,7 @@ export function renderAnalyteTable(rows,key,options={}) {
   const synopsis=international ? `${analyteLabel(analytes[0])}: ${firstRows.length} ${firstRows.length===1?"finding":"findings"} from ${new Set(firstRows.map(r=>r.source)).size} ${new Set(firstRows.map(r=>r.source)).size===1?"source":"sources"}. Each row retains its statistic and measurement basis.` : firstRows.map(r=>findingSummary(r,r.profile.variants["::"])).join(" ");
   const sources=[...new Map(rows.map(r=>[r.source,r.source_label])).entries()];
   const configuredModes = options.comparisonModes?.map(({value,label}) => `<option value="${e(value)}"${value===mode?' selected':''}>${e(label)}</option>`).join('');
-  const allBaselines=[...new Map(rows.map(r=>r.profile.variants['::'].comparisons.hmi?.baseline).filter(b=>b?.reference_id).map(b=>[b.reference_id,b])).values()];
-  const baselineTemplates=sharedBaselineMethodNote(allBaselines)+allBaselines.map(b=>`<details class="hmi-drawer-disclosure" data-baseline-fallback id="hmi-reference-${e(b.reference_id)}"><summary>${e(b.label)}</summary><div data-baseline-reference-template="${e(b.reference_id)}">${baselineReferenceHTML(b)}</div></details>`).join('');
+  const baselineTemplates=[...new Map(rows.map(r=>r.profile.variants['::'].comparisons.hmi?.baseline).filter(b=>b?.reference_id).map(b=>[b.reference_id,b])).values()].map(b=>`<details class="hmi-drawer-disclosure" data-baseline-fallback id="hmi-reference-${e(b.reference_id)}"><summary>${e(b.label)}</summary><div data-baseline-reference-template="${e(b.reference_id)}">${baselineReferenceHTML(b)}</div></details>`).join('');
   // Food forms, grouped by family when the page declares families; otherwise one flat list.
   const families=[...new Set([...formOptions.values()].map(f=>f.family))];
   const formOption=([k,f])=>`<option value="${e(k)}">${e(f.label)}</option>`;

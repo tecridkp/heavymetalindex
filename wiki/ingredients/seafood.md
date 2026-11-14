@@ -121,7 +121,7 @@ hero_image_alt: "Thick pale whitefish fillet portions with subtle natural flakin
   </ul>
 </div>
 
-This page draws on evidence from [[sources/codex-cccf17-2024|Codex Alimentarius]], together with 13 peer-reviewed studies and 3 government surveillance datasets. The complete citation list is at the bottom of the page.
+This page draws on evidence from [[sources/codex-cccf17-2024|Codex Alimentarius]], [[sources/fda2022-tds-elements-fy2018-fy2020|FDA]], and [[sources/health-canada-tds-trace-elements-1993-2018|Health Canada]], together with 13 peer-reviewed studies and 1 other cited source. The complete citation list is at the bottom of the page.
 <!-- END: hmi-opening -->
 
 ## Overview
