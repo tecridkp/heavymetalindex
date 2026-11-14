@@ -54,5 +54,33 @@
       }
     },
     "rejection": "Generated image contains baked-in large title text; violates text-free image rule."
+  },
+  {
+    "slug": "toys-substrate-materials",
+    "path": "quartz/static/heroes/product-toys-substrate-materials-editorial.webp",
+    "url": "/static/heroes/product-toys-substrate-materials-editorial.webp",
+    "original": "exec-92d1ca53-462e-4d28-be00-ca9e1a2fc1af.png",
+    "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-92d1ca53-462e-4d28-be00-ca9e1a2fc1af.png",
+    "originalSha256": "21b2dbe33b4afd298282d61a9a8cc0df22e6933c690ebd832954343825ac368a",
+    "originalWidth": 2172,
+    "originalHeight": 724,
+    "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: Small plain toy components in wood, plastic, metal and rubber arranged on a shallow dark tray, no paint claims or symbols. Panoramic master at least 2164 by 721 pixels.",
+    "scene": "Small plain toy components in wood, plastic, metal and rubber arranged on a shallow dark tray, no paint claims or symbols.",
+    "width": 2164,
+    "height": 721,
+    "format": "webp",
+    "quality": 85,
+    "sha256": "d9b5865dc5e87992b823f35cc7ffd59dc59972325c2457ed2a7e45950869ef69",
+    "bytes": 80278,
+    "creditText": "Heavy Metal Index",
+    "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+    "pages": {
+      "products/toys-substrate-materials": {
+        "hero_image": "/static/heroes/product-toys-substrate-materials-editorial.webp",
+        "hero_image_alt": "Small plain toy components in wood, plastic, metal and rubber arranged on a shallow dark tray",
+        "override_frontmatter": true
+      }
+    },
+    "rejection": "Unwanted baked-in title text; violates text-free style."
   }
 ]

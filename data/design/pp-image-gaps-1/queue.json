@@ -2343,225 +2343,325 @@
       "title": "Oral solids: capsules",
       "previous_image": "/static/heroes/solid-supplement-tablets-softgels-gummies.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "An unmarked closed supplement container beside plain pale supplement capsules in a small dish. No ingredient names, labels, dosage cues, molecular diagrams or health claims.",
-      "alt": "Unmarked supplement container with plain pale supplement capsules in a small dish."
+      "alt": "Unmarked supplement container with plain pale supplement capsules in a small dish.",
+      "path": "quartz/static/heroes/product-supplements-oral-solids-capsules-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-55a2bc70-b3d1-4acc-8769-fce7b1475b1b.png",
+      "batch": 102,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "supplements-oral-solids-effervescent",
       "title": "Oral solids: effervescent tablets",
       "previous_image": "/static/heroes/solid-supplement-tablets-softgels-gummies.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "An unmarked closed supplement container beside plain round effervescent tablets beside a clear glass of water. No ingredient names, labels, dosage cues, molecular diagrams or health claims.",
-      "alt": "Unmarked supplement container with plain round effervescent tablets beside a clear glass of water."
+      "alt": "Unmarked supplement container with plain round effervescent tablets beside a clear glass of water.",
+      "path": "quartz/static/heroes/product-supplements-oral-solids-effervescent-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-6b085e1e-56be-4a2a-9e6e-b66309e0b35a.png",
+      "batch": 102,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "supplements-oral-solids-lozenges",
       "title": "Oral solids: lozenges",
       "previous_image": "/static/heroes/solid-supplement-tablets-softgels-gummies.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "An unmarked closed supplement container beside plain small lozenges in a ceramic dish. No ingredient names, labels, dosage cues, molecular diagrams or health claims.",
-      "alt": "Unmarked supplement container with plain small lozenges in a ceramic dish."
+      "alt": "Unmarked supplement container with plain small lozenges in a ceramic dish.",
+      "path": "quartz/static/heroes/product-supplements-oral-solids-lozenges-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-4d095bed-d635-453d-8e4d-0b345f450e90.png",
+      "batch": 102,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "supplements-oral-solids-powders",
       "title": "Oral solids: powders (bulk tubs, sachets, stick packs)",
       "previous_image": "/static/heroes/supplement-capsules-powder-jars.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "An unmarked closed supplement container beside fine pale supplement powder in a small ceramic bowl beside a plain scoop. No ingredient names, labels, dosage cues, molecular diagrams or health claims.",
-      "alt": "Unmarked supplement container with fine pale supplement powder in a small ceramic bowl beside a plain scoop."
+      "alt": "Unmarked supplement container with fine pale supplement powder in a small ceramic bowl beside a plain scoop.",
+      "path": "quartz/static/heroes/product-supplements-oral-solids-powders-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-4078165b-b2f6-4397-ba57-561d21ea21ff.png",
+      "batch": 102,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "supplements-probiotics",
       "title": "Ingredient class \u2014 live microbials/probiotics",
       "previous_image": "/static/heroes/supplement-capsules-powder-jars.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "An unmarked closed supplement container beside plain pale supplement capsules in a small dish. No ingredient names, labels, dosage cues, molecular diagrams or health claims.",
-      "alt": "Unmarked supplement container with plain pale supplement capsules in a small dish."
+      "alt": "Unmarked supplement container with plain pale supplement capsules in a small dish.",
+      "path": "quartz/static/heroes/product-supplements-probiotics-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-af16d640-07f6-4110-8014-693fa608a828.png",
+      "batch": 102,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "supplements-teas-labeled",
       "title": "Food-like forms: teas (when labeled as supplement)",
       "previous_image": "/static/heroes/matcha-green-powder-tea.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "An unmarked closed supplement container beside loose dried herbal tea in a small dish beside a plain tea cup. No ingredient names, labels, dosage cues, molecular diagrams or health claims.",
-      "alt": "Unmarked supplement container with loose dried herbal tea in a small dish beside a plain tea cup."
+      "alt": "Unmarked supplement container with loose dried herbal tea in a small dish beside a plain tea cup.",
+      "path": "quartz/static/heroes/product-supplements-teas-labeled-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-72f45575-02c1-4766-a18f-5832b1e559db.png",
+      "batch": 102,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "supplements-vitamin-mineral",
       "title": "Ingredient class \u2014 vitamin/mineral (single, multi-mineral, multi-vitamin/mineral)",
       "previous_image": "/static/heroes/supplement-capsules-powder-jars.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "An unmarked closed supplement container beside plain tablets and capsules in a small ceramic dish. No ingredient names, labels, dosage cues, molecular diagrams or health claims.",
-      "alt": "Unmarked supplement container with plain tablets and capsules in a small ceramic dish."
+      "alt": "Unmarked supplement container with plain tablets and capsules in a small ceramic dish.",
+      "path": "quartz/static/heroes/product-supplements-vitamin-mineral-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-362102aa-b985-46c8-8a7b-cdc7e6d86477.png",
+      "batch": 102,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "syrups-maple-agave-molasses",
       "title": "Tree and plant syrups (maple, agave, molasses)",
       "previous_image": "/static/heroes/pancakes-amber-syrup.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "Three small unmarked glass bottles of golden, amber and dark brown syrups beside a shallow syrup dish.",
-      "alt": "Three small unmarked glass bottles of golden, amber and dark brown syrups beside a shallow syrup dish."
+      "alt": "Three small unmarked glass bottles of golden, amber and dark brown syrups beside a shallow syrup dish.",
+      "path": "quartz/static/heroes/product-syrups-maple-agave-molasses-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-d199c1d3-2b33-451a-8f04-5263f9fc5394.png",
+      "batch": 102,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "toilet-bowl-cleaners",
       "title": "Toilet bowl cleaners",
       "previous_image": "/static/heroes/household-cleaner-bottles.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "Two plain unmarked toilet bowl cleaners containers, one with an angled neck and closed cap, beside a small folded cleaning cloth. No visible labels, use instructions, chemical mixing, pouring or cleaning-result demonstration.",
-      "alt": "Plain closed cleaner bottles beside a folded cloth."
+      "alt": "Plain closed cleaner bottles beside a folded cloth.",
+      "path": "quartz/static/heroes/product-toilet-bowl-cleaners-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-6b30ff71-7d39-44dc-bb6c-f467db8647cf.png",
+      "batch": 102,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "tongue-cleaners-scrapers",
       "title": "Tongue cleaners/scrapers",
       "previous_image": "/static/heroes/oral-tools-scraper-brush-tube.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "Two plain tongue scrapers, one stainless steel and one simple plastic shape, on a dark ceramic tray.",
-      "alt": "Two plain tongue scrapers, one stainless steel and one simple plastic shape, on a dark ceramic tray."
+      "alt": "Two plain tongue scrapers, one stainless steel and one simple plastic shape, on a dark ceramic tray.",
+      "path": "quartz/static/heroes/product-tongue-cleaners-scrapers-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-334858cc-d47a-40a6-b4f8-ac67b974c564.png",
+      "batch": 102,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "toothbrushes",
       "title": "Toothbrushes (manual, electric heads)",
       "previous_image": "/static/heroes/oral-tools-scraper-brush-tube.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "Two plain manual toothbrushes and one simple unmarked electric toothbrush head, clean and unused, no people.",
-      "alt": "Two plain manual toothbrushes and one simple unmarked electric toothbrush head, clean and unused"
+      "alt": "Two plain manual toothbrushes and one simple unmarked electric toothbrush head, clean and unused",
+      "path": "quartz/static/heroes/product-toothbrushes-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-4c0210f5-b7c5-48ca-af0c-87746f6e7228.png",
+      "batch": 102,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "toothpaste",
       "title": "Toothpaste (Cat 2)",
       "previous_image": "/static/heroes/oral-tools-scraper-brush-tube.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "A plain toothpaste tube with cap beside a simple toothbrush and a small dab of white toothpaste, no teeth.",
-      "alt": "plain toothpaste tube with cap beside a simple toothbrush and a small dab of white toothpaste"
+      "alt": "plain toothpaste tube with cap beside a simple toothbrush and a small dab of white toothpaste",
+      "path": "quartz/static/heroes/product-toothpaste-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-a1aeb72e-5ac1-4fd1-b184-177a6a265808.png",
+      "batch": 102,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "toys-battery-electronic",
       "title": "Battery-operated/electronic toys",
       "previous_image": "/static/heroes/toy-balls-balloons-car-marbles.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "A small plain battery-operated toy vehicle and a simple closed electronic toy with no screen graphics or markings. No batteries exposed, characters or faces.",
-      "alt": "small plain battery-operated toy vehicle and a simple closed electronic toy with no screen graphics or markings."
+      "alt": "small plain battery-operated toy vehicle and a simple closed electronic toy with no screen graphics or markings.",
+      "path": "quartz/static/heroes/product-toys-battery-electronic-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-e65fd89f-9ee0-489d-a5ff-3d6a1cfdc050.png",
+      "batch": 102,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "toys-crafts-other",
       "title": "Other toys/crafts (case-by-case)",
       "previous_image": "/static/heroes/art-craft-unmarked-materials.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "Plain wooden geometric toy blocks, a small rubber play shape and simple unmarked craft pieces on a tray, no letters or characters.",
-      "alt": "Plain wooden geometric toy blocks, a small rubber play shape and simple unmarked craft pieces on a tray"
+      "alt": "Plain wooden geometric toy blocks, a small rubber play shape and simple unmarked craft pieces on a tray",
+      "path": "quartz/static/heroes/product-toys-crafts-other-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-2340a3b8-19a0-4fef-b852-efde0a7d4476.png",
+      "batch": 102,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "toys-painted",
       "title": "General toys with paint/surface coatings",
       "previous_image": "/static/heroes/toy-balls-balloons-car-marbles.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "Small painted wooden toy blocks and a simple plain toy vehicle in muted colors, no letters, numbers, logos or faces.",
-      "alt": "Small painted wooden toy blocks and a simple plain toy vehicle in muted colors"
+      "alt": "Small painted wooden toy blocks and a simple plain toy vehicle in muted colors",
+      "path": "quartz/static/heroes/product-toys-painted-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-3e7e5a88-6eb8-4e0c-9200-7bea6801d742.png",
+      "batch": 102,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "toys-stuffed-bean-bag",
       "title": "Stuffed toys and bean bag-type toys",
       "previous_image": "/static/heroes/fibrous-craft-soft-toy-materials.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "Plain small fabric beanbags and a simple round stuffed fabric cushion in muted colors, no faces or animal characters.",
-      "alt": "Plain small fabric beanbags and a simple round stuffed fabric cushion in muted colors"
+      "alt": "Plain small fabric beanbags and a simple round stuffed fabric cushion in muted colors",
+      "path": "quartz/static/heroes/product-toys-stuffed-bean-bag-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-9d6f31d2-b5c5-4163-827e-8b2ac9a0fd8e.png",
+      "batch": 102,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "toys-substrate-materials",
       "title": "Toy substrate materials (accessible plastics/metals/woods/rubbers)",
       "previous_image": "/static/heroes/toy-balls-balloons-car-marbles.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "Small plain toy components in wood, plastic, metal and rubber arranged on a shallow dark tray, no paint claims or symbols.",
-      "alt": "Small plain toy components in wood, plastic, metal and rubber arranged on a shallow dark tray"
+      "alt": "A wooden block and ring, plastic cube, rubber toy wheel and metal bell illustrating toy material context.",
+      "path": "quartz/static/heroes/product-toys-substrate-materials-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-2c2deef8-ef75-435e-ba0a-489f8ed0dab7.png",
+      "batch": 102,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "toys-with-magnets",
       "title": "Toys with magnets",
       "previous_image": "/static/heroes/magnet-blocks-elastic-toy.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "Plain magnetic building tiles and a few simple enclosed magnetic toy pieces, no letters, numbers or loose high-powered magnets.",
-      "alt": "Plain magnetic building tiles and a few simple enclosed magnetic toy pieces"
+      "alt": "Plain magnetic building tiles and a few simple enclosed magnetic toy pieces",
+      "path": "quartz/static/heroes/product-toys-with-magnets-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-61cd3a27-fa67-4b4b-89de-631e1c974199.png",
+      "batch": 102,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "vacuum-cleaner-fragrance-additives",
       "title": "Vacuum cleaner fragrance additives",
       "previous_image": "/static/heroes/potpourri-plain-sachet.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "A small plain container of dry fragrance granules beside a shallow dish and a simple plain fragrance sachet, no vacuum brand.",
-      "alt": "small plain container of dry fragrance granules beside a shallow dish and a simple plain fragrance sachet"
+      "alt": "small plain container of dry fragrance granules beside a shallow dish and a simple plain fragrance sachet",
+      "path": "quartz/static/heroes/product-vacuum-cleaner-fragrance-additives-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-ebb1427f-b4a4-48f8-81d9-c20845f7a8f7.png",
+      "batch": 102,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "vitamin-mineral-premix",
       "title": "Vitamin and mineral premix",
       "previous_image": "/static/heroes/baking-powder-unmarked-jar.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "A shallow ceramic dish of fine pale premix powder, a small stainless scoop and a plain sealed powder container.",
-      "alt": "shallow ceramic dish of fine pale premix powder, a small stainless scoop and a plain sealed powder container."
+      "alt": "shallow ceramic dish of fine pale premix powder, a small stainless scoop and a plain sealed powder container.",
+      "path": "quartz/static/heroes/product-vitamin-mineral-premix-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-913a8afe-2a2e-4a7e-bf53-024d7c149848.png",
+      "batch": 102,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "water-filters",
       "title": "Water filters",
       "previous_image": "/static/heroes/filter-cartridge-housing-media.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "A plain unmarked water filter cartridge and a simple clear filter housing beside a small glass of water.",
-      "alt": "plain unmarked water filter cartridge and a simple clear filter housing beside a small glass of water."
+      "alt": "plain unmarked water filter cartridge and a simple clear filter housing beside a small glass of water.",
+      "path": "quartz/static/heroes/product-water-filters-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-b5cd0624-bf2c-4ea2-8c53-5f68be47d472.png",
+      "batch": 102,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "whitening-products",
       "title": "Whitening products (strips/gels/powders/pens)",
       "previous_image": "/static/heroes/oral-care-tube-tablets-tray.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "Plain dental whitening strips beside an unmarked gel pen and a small closed gel tube, no teeth or results.",
-      "alt": "Plain dental whitening strips beside an unmarked gel pen and a small closed gel tube"
+      "alt": "Plain dental whitening strips beside an unmarked gel pen and a small closed gel tube",
+      "path": "quartz/static/heroes/product-whitening-products-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-3665af68-92cc-4984-bdfd-8a472800e519.png",
+      "batch": 102,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "window-glass-mirror-cleaners",
       "title": "Window/glass/mirror cleaners",
       "previous_image": "/static/heroes/household-cleaner-bottles.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "A plain clear trigger bottle of pale glass-cleaning liquid beside a small plain glass pane and folded lint-free cloth.",
-      "alt": "plain clear trigger bottle of pale glass-cleaning liquid beside a small plain glass pane and folded lint-free cloth."
+      "alt": "plain clear trigger bottle of pale glass-cleaning liquid beside a small plain glass pane and folded lint-free cloth.",
+      "path": "quartz/static/heroes/product-window-glass-mirror-cleaners-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-e70a5a8e-fff9-4243-beb2-3747dfa00180.png",
+      "batch": 102,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "aas-injectable",
       "title": "Injectable anabolic-androgenic steroids (AAS)",
       "previous_image": "/static/heroes/injectable-vials-closed-syringe.webp",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "scene": "Small plain sealed amber and clear laboratory vials beside a simple empty glass sample dish, research-material context only. No syringes, needles, doses, formulas, treatment claims or use demonstration.",
-      "alt": "Plain sealed laboratory vials beside an empty glass dish."
+      "alt": "Plain sealed laboratory vials beside an empty glass dish.",
+      "path": "quartz/static/heroes/product-aas-injectable-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-b0aa2aa2-6f9c-480c-b181-0430a153a278.png",
+      "batch": 102,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "air-product-refill-materials",
       "title": "Replacement/refill materials for any dispensing system (oil refills, gel refills, spray refills)",
       "previous_image": "/static/heroes/air-dispenser-refill-bottles.webp",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "scene": "Small plain oil refill bottles, an unmarked closed spray refill can and a plain gel refill pot.",
-      "alt": "Small plain oil refill bottles, an unmarked closed spray refill can and a plain gel refill pot."
+      "alt": "Small plain oil refill bottles, an unmarked closed spray refill can and a plain gel refill pot.",
+      "path": "quartz/static/heroes/product-air-product-refill-materials-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-9063f906-c188-46cb-8e41-bbe776f2f07f.png",
+      "batch": 102,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "anti-static-products",
@@ -4548,6 +4648,11 @@
     {
       "batch": 6,
       "sha": "632d3c5d882ccb6410db3731180dc08455be1bd2",
+      "count": 25
+    },
+    {
+      "batch": 7,
+      "sha": "204eebe899c9c76efd89191fdf49478459cc9d68",
       "count": 25
     }
   ],

@@ -487,7 +487,32 @@
     "/static/heroes/product-supplements-amino-acids-isolates-editorial.webp": "333bdca1ccc28aa049b025b3794ba13b7d634dc8a2ab7983c71848ec7f99b9c8",
     "/static/heroes/product-supplements-enzymes-editorial.webp": "ee4010501299eeb1f8bd21026469fc9f888957cb484c57f0f726ef600dfd037b",
     "/static/heroes/product-supplements-greens-superfood-editorial.webp": "c02ab87f8d23b821b2e1537145a451c9b4897c24b347cc018fe411cfec969d91",
-    "/static/heroes/product-supplements-mushroom-fungal-editorial.webp": "7f52a9f60fc780b83a93f4832749e009737ebb30cc28d65122427b114ad51928"
+    "/static/heroes/product-supplements-mushroom-fungal-editorial.webp": "7f52a9f60fc780b83a93f4832749e009737ebb30cc28d65122427b114ad51928",
+    "/static/heroes/product-supplements-oral-solids-capsules-editorial.webp": "bda6790ac706a4b6786661ec8623b08f015768baf4d7bc4dc410634e1381a4ec",
+    "/static/heroes/product-supplements-oral-solids-effervescent-editorial.webp": "14f9b23d03912eebe334491d67b08341fb5b989d5c66c58b458b6ebab57e1759",
+    "/static/heroes/product-supplements-oral-solids-lozenges-editorial.webp": "51340cb99f7e3b54f1f9e185f1d3efc010a6c82865e557e60a56deed621469f5",
+    "/static/heroes/product-supplements-oral-solids-powders-editorial.webp": "377bf85de9b0fd20a443c58e0f0adaedf0945155c48042faddc83dbe817e1e78",
+    "/static/heroes/product-supplements-probiotics-editorial.webp": "51a2c3bc68e5a77e43c061634f4311ae6902ec209d821564b212ba9f5ea47f5c",
+    "/static/heroes/product-supplements-teas-labeled-editorial.webp": "e5683024ae16a3c3e27fd6ef53869aeab47942b3a396c86d76f8040cb3810e32",
+    "/static/heroes/product-supplements-vitamin-mineral-editorial.webp": "3d72dca8ec2e8577b05cd6d5536f0e2869c59c73dce88c129ad4abdbc45982c7",
+    "/static/heroes/product-syrups-maple-agave-molasses-editorial.webp": "d8568ec3a0edf15ecadd2e68e546ff8881e51d3e9ce46f998ddf41421a547f27",
+    "/static/heroes/product-toilet-bowl-cleaners-editorial.webp": "621e8b424d8d7775c78affe0bcc035a125d90cfe85ef91e123abde4c672f8418",
+    "/static/heroes/product-tongue-cleaners-scrapers-editorial.webp": "36298478de1ef1354fb14ff818e3964232669cf0fb0c80e720e8ee5f3ac91296",
+    "/static/heroes/product-toothbrushes-editorial.webp": "ba6b40d75f93edb1c9b984becc536d57aa22623c4380ac2c231cfbc081c71ed0",
+    "/static/heroes/product-toothpaste-editorial.webp": "f922c4d59458d5b9d9a600c3b8bfeec620060014a1ea4eef95fe4aba2ecba42d",
+    "/static/heroes/product-toys-battery-electronic-editorial.webp": "f3dae61975e3bb700bef818de06ed0588ae31fa60ab4a6a308557ec167a6c23a",
+    "/static/heroes/product-toys-crafts-other-editorial.webp": "fe5144d325496eea449ba46b9fb2237f21f2ec79c86c31554cb41a5d2d5f7f06",
+    "/static/heroes/product-toys-painted-editorial.webp": "bc73cc89b7d89d989a6c0fff162088c9511766f248973fcc483dd1bfed9d5ece",
+    "/static/heroes/product-toys-stuffed-bean-bag-editorial.webp": "64e852910b7fdda4fd5262ce8fbf8e0132ae2dac766b5cb9ccd3044ec9d368dd",
+    "/static/heroes/product-toys-substrate-materials-editorial.webp": "2452fe131727810792fabe360c5c7ab91916ceb8debbcb4f3545adcffb219d34",
+    "/static/heroes/product-toys-with-magnets-editorial.webp": "408cfb3d4ce60a2cbaebc34d99688f573292bbe9519b100271928f44c9e87de6",
+    "/static/heroes/product-vacuum-cleaner-fragrance-additives-editorial.webp": "ffaacac2a0d0bd9031386b20db94ebee7c3641bbb05ecbc7f3fe10aa507c7413",
+    "/static/heroes/product-vitamin-mineral-premix-editorial.webp": "fc7cef2366074218b16f6ff528c5eabae59d2cbcdf328c08c8dcef0519c30ecc",
+    "/static/heroes/product-water-filters-editorial.webp": "a934d4325eb68c5d00b87b79a7e34cb963d879fa6ccd79d50bfec13b7e51f6da",
+    "/static/heroes/product-whitening-products-editorial.webp": "3d03ce738e2af2d8a4fa814592682ef8512c2f441b2df516f13f7cb545fe7234",
+    "/static/heroes/product-window-glass-mirror-cleaners-editorial.webp": "5a19dd7a3d625670aa6a58d049280e517f4efc498765b712a4c0f07f7ae0eafc",
+    "/static/heroes/product-aas-injectable-editorial.webp": "e43bc2ac3aa8d65c925435ebca68af3a2ed0de66727c675898d8b287d331937a",
+    "/static/heroes/product-air-product-refill-materials-editorial.webp": "91caa611920048bf8799d44670b99422fe3f7ff37d4930c955e252b7da2adeac"
   },
   "pages": {
     "about": {
@@ -2403,12 +2428,14 @@
       "hero_image_alt": "Unmarked glass laboratory vessels, a closed notebook, sampling spoon and empty specimen dish illustrating privacy research context."
     },
     "products/aas-injectable": {
-      "hero_image": "/static/heroes/injectable-vials-closed-syringe.webp",
-      "hero_image_alt": "Plain sealed injectable-style vials and a capped unused syringe illustrating aas injectable product-format context."
+      "hero_image": "/static/heroes/product-aas-injectable-editorial.webp",
+      "hero_image_alt": "Plain sealed laboratory vials beside an empty glass dish.",
+      "override_frontmatter": true
     },
     "products/air-product-refill-materials": {
-      "hero_image": "/static/heroes/air-dispenser-refill-bottles.webp",
-      "hero_image_alt": "An unmarked air-product dispenser beside closed refill containers and a sealed refill pod illustrating air product refill materials product-format context."
+      "hero_image": "/static/heroes/product-air-product-refill-materials-editorial.webp",
+      "hero_image_alt": "Small plain oil refill bottles, an unmarked closed spray refill can and a plain gel refill pot.",
+      "override_frontmatter": true
     },
     "products/all-purpose-cleaners": {
       "hero_image": "/static/heroes/product-all-purpose-cleaners-editorial.webp",
@@ -3927,24 +3954,28 @@
       "hero_image_alt": "Unmarked dropper, small shot-style and syrup-style bottles beside a dish of amber liquid illustrating supplements oral liquids tinctures product-format context."
     },
     "products/supplements-oral-solids-capsules": {
-      "hero_image": "/static/heroes/solid-supplement-tablets-softgels-gummies.webp",
-      "hero_image_alt": "Separate dishes of plain white tablets, pale capsules, amber softgels and red gummy pieces beside an unmarked container illustrating supplements oral solids capsules product-format context."
+      "hero_image": "/static/heroes/product-supplements-oral-solids-capsules-editorial.webp",
+      "hero_image_alt": "Unmarked supplement container with plain pale supplement capsules in a small dish.",
+      "override_frontmatter": true
     },
     "products/supplements-oral-solids-effervescent": {
-      "hero_image": "/static/heroes/solid-supplement-tablets-softgels-gummies.webp",
-      "hero_image_alt": "Separate dishes of plain white tablets, pale capsules, amber softgels and red gummy pieces beside an unmarked container illustrating supplements oral solids effervescent product-format context."
+      "hero_image": "/static/heroes/product-supplements-oral-solids-effervescent-editorial.webp",
+      "hero_image_alt": "Unmarked supplement container with plain round effervescent tablets beside a clear glass of water.",
+      "override_frontmatter": true
     },
     "products/supplements-oral-solids-gummies": {
       "hero_image": "/static/heroes/solid-supplement-tablets-softgels-gummies.webp",
       "hero_image_alt": "Separate dishes of plain white tablets, pale capsules, amber softgels and red gummy pieces beside an unmarked container illustrating supplements oral solids gummies product-format context."
     },
     "products/supplements-oral-solids-lozenges": {
-      "hero_image": "/static/heroes/solid-supplement-tablets-softgels-gummies.webp",
-      "hero_image_alt": "Separate dishes of plain white tablets, pale capsules, amber softgels and red gummy pieces beside an unmarked container illustrating supplements oral solids lozenges product-format context."
+      "hero_image": "/static/heroes/product-supplements-oral-solids-lozenges-editorial.webp",
+      "hero_image_alt": "Unmarked supplement container with plain small lozenges in a ceramic dish.",
+      "override_frontmatter": true
     },
     "products/supplements-oral-solids-powders": {
-      "hero_image": "/static/heroes/supplement-capsules-powder-jars.webp",
-      "hero_image_alt": "Unmarked containers, pale capsules and a separate dish of fine off-white powder illustrating supplements oral solids powders product-format context."
+      "hero_image": "/static/heroes/product-supplements-oral-solids-powders-editorial.webp",
+      "hero_image_alt": "Unmarked supplement container with fine pale supplement powder in a small ceramic bowl beside a plain scoop.",
+      "override_frontmatter": true
     },
     "products/supplements-oral-solids-softgels": {
       "hero_image": "/static/heroes/solid-supplement-tablets-softgels-gummies.webp",
@@ -3955,28 +3986,32 @@
       "hero_image_alt": "Separate dishes of plain white tablets, pale capsules, amber softgels and red gummy pieces beside an unmarked container illustrating supplements oral solids tablets product-format context."
     },
     "products/supplements-probiotics": {
-      "hero_image": "/static/heroes/supplement-capsules-powder-jars.webp",
-      "hero_image_alt": "Unmarked containers, pale capsules and a separate dish of fine off-white powder illustrating supplements probiotics product-format context."
+      "hero_image": "/static/heroes/product-supplements-probiotics-editorial.webp",
+      "hero_image_alt": "Unmarked supplement container with plain pale supplement capsules in a small dish.",
+      "override_frontmatter": true
     },
     "products/supplements-protein-collagen-powders": {
       "hero_image": "/static/heroes/dairy-butter-protein-powder-milk.webp",
       "hero_image_alt": "A butter block, an unmarked jar of fine pale powder and a glass of milk illustrating supplements protein collagen powders product-format context."
     },
     "products/supplements-teas-labeled": {
-      "hero_image": "/static/heroes/matcha-green-powder-tea.webp",
-      "hero_image_alt": "Fine muted-green matcha powder and a plain bowl of green tea illustrating supplements teas labeled product-format context."
+      "hero_image": "/static/heroes/product-supplements-teas-labeled-editorial.webp",
+      "hero_image_alt": "Unmarked supplement container with loose dried herbal tea in a small dish beside a plain tea cup.",
+      "override_frontmatter": true
     },
     "products/supplements-vitamin-mineral": {
-      "hero_image": "/static/heroes/supplement-capsules-powder-jars.webp",
-      "hero_image_alt": "Unmarked containers, pale capsules and a separate dish of fine off-white powder illustrating supplements vitamin mineral product-format context."
+      "hero_image": "/static/heroes/product-supplements-vitamin-mineral-editorial.webp",
+      "hero_image_alt": "Unmarked supplement container with plain tablets and capsules in a small ceramic dish.",
+      "override_frontmatter": true
     },
     "products/swings-and-bouncers": {
       "hero_image": "/static/heroes/swing-bouncer-empty.webp",
       "hero_image_alt": "An empty swing frame with burgundy upholstery and a separate oatmeal bouncer seat illustrating swings and bouncers product-format context."
     },
     "products/syrups-maple-agave-molasses": {
-      "hero_image": "/static/heroes/pancakes-amber-syrup.webp",
-      "hero_image_alt": "A stack of plain pancakes beside an unmarked bottle and dish of amber syrup illustrating syrups maple agave molasses product-format context."
+      "hero_image": "/static/heroes/product-syrups-maple-agave-molasses-editorial.webp",
+      "hero_image_alt": "Three small unmarked glass bottles of golden, amber and dark brown syrups beside a shallow syrup dish.",
+      "override_frontmatter": true
     },
     "products/tableware-ceramicware": {
       "hero_image": "/static/heroes/tableware-ceramic-glass-metal-plastic.webp",
@@ -4022,24 +4057,28 @@
       "override_frontmatter": true
     },
     "products/toilet-bowl-cleaners": {
-      "hero_image": "/static/heroes/household-cleaner-bottles.webp",
-      "hero_image_alt": "Unmarked spray and squeeze bottles with a folded cloth, stainless-steel panel and ceramic tile illustrating toilet bowl cleaners product-format context."
+      "hero_image": "/static/heroes/product-toilet-bowl-cleaners-editorial.webp",
+      "hero_image_alt": "Plain closed cleaner bottles beside a folded cloth.",
+      "override_frontmatter": true
     },
     "products/tomato-condiments": {
       "hero_image": "/static/heroes/condiments-ketchup-mayonnaise-vinaigrette.webp",
       "hero_image_alt": "Separate dishes of ketchup, mayonnaise and herb-flecked vinaigrette with an unmarked dressing bottle illustrating tomato condiments product-format context."
     },
     "products/tongue-cleaners-scrapers": {
-      "hero_image": "/static/heroes/oral-tools-scraper-brush-tube.webp",
-      "hero_image_alt": "A U-shaped metal oral-care tool, toothbrush, separate brush heads and an unmarked tube illustrating tongue cleaners scrapers product-format context."
+      "hero_image": "/static/heroes/product-tongue-cleaners-scrapers-editorial.webp",
+      "hero_image_alt": "Two plain tongue scrapers, one stainless steel and one simple plastic shape, on a dark ceramic tray.",
+      "override_frontmatter": true
     },
     "products/toothbrushes": {
-      "hero_image": "/static/heroes/oral-tools-scraper-brush-tube.webp",
-      "hero_image_alt": "A U-shaped metal oral-care tool, toothbrush, separate brush heads and an unmarked tube illustrating toothbrushes product-format context."
+      "hero_image": "/static/heroes/product-toothbrushes-editorial.webp",
+      "hero_image_alt": "Two plain manual toothbrushes and one simple unmarked electric toothbrush head, clean and unused",
+      "override_frontmatter": true
     },
     "products/toothpaste": {
-      "hero_image": "/static/heroes/oral-tools-scraper-brush-tube.webp",
-      "hero_image_alt": "A U-shaped metal oral-care tool, toothbrush, separate brush heads and an unmarked tube illustrating toothpaste product-format context."
+      "hero_image": "/static/heroes/product-toothpaste-editorial.webp",
+      "hero_image_alt": "plain toothpaste tube with cap beside a simple toothbrush and a small dab of white toothpaste",
+      "override_frontmatter": true
     },
     "products/toy-chests": {
       "hero_image": "/static/heroes/toy-chest-empty-wood.webp",
@@ -4063,20 +4102,23 @@
       "hero_image_alt": "A plain rubber ball, neutral balloons, unmarked wheeled toy and glass marbles illustrating toys balls product-format context."
     },
     "products/toys-battery-electronic": {
-      "hero_image": "/static/heroes/toy-balls-balloons-car-marbles.webp",
-      "hero_image_alt": "A plain rubber ball, neutral balloons, unmarked wheeled toy and glass marbles illustrating toys battery electronic product-format context."
+      "hero_image": "/static/heroes/product-toys-battery-electronic-editorial.webp",
+      "hero_image_alt": "small plain battery-operated toy vehicle and a simple closed electronic toy with no screen graphics or markings.",
+      "override_frontmatter": true
     },
     "products/toys-crafts-other": {
-      "hero_image": "/static/heroes/art-craft-unmarked-materials.webp",
-      "hero_image_alt": "Unmarked paint pots, colored pencils, markers, modeling clay and a glue bottle illustrating toys crafts other product-format context."
+      "hero_image": "/static/heroes/product-toys-crafts-other-editorial.webp",
+      "hero_image_alt": "Plain wooden geometric toy blocks, a small rubber play shape and simple unmarked craft pieces on a tray",
+      "override_frontmatter": true
     },
     "products/toys-marbles": {
       "hero_image": "/static/heroes/toy-balls-balloons-car-marbles.webp",
       "hero_image_alt": "A plain rubber ball, neutral balloons, unmarked wheeled toy and glass marbles illustrating toys marbles product-format context."
     },
     "products/toys-painted": {
-      "hero_image": "/static/heroes/toy-balls-balloons-car-marbles.webp",
-      "hero_image_alt": "A plain rubber ball, neutral balloons, unmarked wheeled toy and glass marbles illustrating toys painted product-format context."
+      "hero_image": "/static/heroes/product-toys-painted-editorial.webp",
+      "hero_image_alt": "Small painted wooden toy blocks and a simple plain toy vehicle in muted colors",
+      "override_frontmatter": true
     },
     "products/toys-pompoms-fibrous-craft": {
       "hero_image": "/static/heroes/fibrous-craft-soft-toy-materials.webp",
@@ -4104,20 +4146,23 @@
       "override_frontmatter": true
     },
     "products/toys-stuffed-bean-bag": {
-      "hero_image": "/static/heroes/fibrous-craft-soft-toy-materials.webp",
-      "hero_image_alt": "Plain craft pompoms, geometric stuffed fabric bean bags and pale stuffing fiber illustrating toys stuffed bean bag product-format context."
+      "hero_image": "/static/heroes/product-toys-stuffed-bean-bag-editorial.webp",
+      "hero_image_alt": "Plain small fabric beanbags and a simple round stuffed fabric cushion in muted colors",
+      "override_frontmatter": true
     },
     "products/toys-stuffing-materials": {
       "hero_image": "/static/heroes/fibrous-craft-soft-toy-materials.webp",
       "hero_image_alt": "Plain craft pompoms, geometric stuffed fabric bean bags and pale stuffing fiber illustrating toys stuffing materials product-format context."
     },
     "products/toys-substrate-materials": {
-      "hero_image": "/static/heroes/toy-balls-balloons-car-marbles.webp",
-      "hero_image_alt": "A plain rubber ball, neutral balloons, unmarked wheeled toy and glass marbles illustrating toys substrate materials product-format context."
+      "hero_image": "/static/heroes/product-toys-substrate-materials-editorial.webp",
+      "hero_image_alt": "A wooden block and ring, plastic cube, rubber toy wheel and metal bell illustrating toy material context.",
+      "override_frontmatter": true
     },
     "products/toys-with-magnets": {
-      "hero_image": "/static/heroes/magnet-blocks-elastic-toy.webp",
-      "hero_image_alt": "Plain unmarked toy blocks beside a soft ball with a short elastic tether illustrating toys with magnets product-format context."
+      "hero_image": "/static/heroes/product-toys-with-magnets-editorial.webp",
+      "hero_image_alt": "Plain magnetic building tiles and a few simple enclosed magnetic toy pieces",
+      "override_frontmatter": true
     },
     "products/toys-yo-yo-elastic-tether": {
       "hero_image": "/static/heroes/magnet-blocks-elastic-toy.webp",
@@ -4140,8 +4185,9 @@
       "hero_image_alt": "Plain metal spoons and tongs beside silicone-style spatulas and a neutral serving spoon illustrating utensils plastic silicone tools product-format context."
     },
     "products/vacuum-cleaner-fragrance-additives": {
-      "hero_image": "/static/heroes/potpourri-plain-sachet.webp",
-      "hero_image_alt": "Dried flower petals, wood shavings and botanical pieces beside a plain cloth sachet illustrating vacuum cleaner fragrance additives product-format context."
+      "hero_image": "/static/heroes/product-vacuum-cleaner-fragrance-additives-editorial.webp",
+      "hero_image_alt": "small plain container of dry fragrance granules beside a shallow dish and a simple plain fragrance sachet",
+      "override_frontmatter": true
     },
     "products/vegetable-juices-non-root": {
       "hero_image": "/static/heroes/vegetable-juice-tomato-carrot.webp",
@@ -4160,20 +4206,23 @@
       "hero_image_alt": "An empty wheeled walker frame with a neutral tray and burgundy seat illustrating walkers product-format context."
     },
     "products/water-filters": {
-      "hero_image": "/static/heroes/filter-cartridge-housing-media.webp",
-      "hero_image_alt": "An unmarked filter cartridge, open empty housing and a dish of granular dark filter medium illustrating water filters product-format context."
+      "hero_image": "/static/heroes/product-water-filters-editorial.webp",
+      "hero_image_alt": "plain unmarked water filter cartridge and a simple clear filter housing beside a small glass of water.",
+      "override_frontmatter": true
     },
     "products/whitening-products": {
-      "hero_image": "/static/heroes/oral-care-tube-tablets-tray.webp",
-      "hero_image_alt": "An unmarked oral-care tube, toothbrush, plain tablets and a clear removable appliance tray illustrating whitening products product-format context."
+      "hero_image": "/static/heroes/product-whitening-products-editorial.webp",
+      "hero_image_alt": "Plain dental whitening strips beside an unmarked gel pen and a small closed gel tube",
+      "override_frontmatter": true
     },
     "products/wild-mushrooms": {
       "hero_image": "/static/heroes/mushrooms.webp",
       "hero_image_alt": "Whole and halved brown cremini and white button mushrooms on a dark ceramic plate beside a burgundy cloth."
     },
     "products/window-glass-mirror-cleaners": {
-      "hero_image": "/static/heroes/household-cleaner-bottles.webp",
-      "hero_image_alt": "Unmarked spray and squeeze bottles with a folded cloth, stainless-steel panel and ceramic tile illustrating window glass mirror cleaners product-format context."
+      "hero_image": "/static/heroes/product-window-glass-mirror-cleaners-editorial.webp",
+      "hero_image_alt": "plain clear trigger bottle of pale glass-cleaning liquid beside a small plain glass pane and folded lint-free cloth.",
+      "override_frontmatter": true
     },
     "regulations/asean-cosmetics-contaminants-guideline-v3-2019": {
       "hero_image": "/static/heroes/cosmetic-cream-jars-tube.webp",
@@ -9879,6 +9928,11 @@
     "products/puddings-and-gelatin-desserts": {
       "hero_image": "/static/heroes/product-puddings-and-gelatin-desserts-editorial.webp",
       "hero_image_alt": "small ceramic cup of smooth chocolate pudding, a cup of vanilla pudding and a simple amber gelatin dessert on a small dish.",
+      "override_frontmatter": true
+    },
+    "products/vitamin-mineral-premix": {
+      "hero_image": "/static/heroes/product-vitamin-mineral-premix-editorial.webp",
+      "hero_image_alt": "shallow ceramic dish of fine pale premix powder, a small stainless scoop and a plain sealed powder container.",
       "override_frontmatter": true
     }
   }
