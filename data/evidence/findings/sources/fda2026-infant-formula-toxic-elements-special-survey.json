@@ -1,0 +1,79 @@
+{
+  "source_id": "fda2026-infant-formula-toxic-elements-special-survey",
+  "disposition": "occurrence_extracted",
+  "disposition_reason": "FDA analytical results table with sample-level data for 312 infant formula samples",
+  "disposition_locator": "Full sample tables",
+  "extraction_scope": "partial",
+  "study": {
+    "design": "Government surveillance",
+    "method": "ICP-MS",
+    "period": {
+      "from": 2023,
+      "to": 2025
+    },
+    "basis": "fresh",
+    "sampling_unit": "samples",
+    "site_context": "market"
+  },
+  "controls": [
+    {
+      "id": "ifns-ctrl-fda2026-infant-formula-toxic-elements-special-survey-53",
+      "source_id": "fda2026-infant-formula-toxic-elements-special-survey",
+      "source_label": "FDA FY2023-FY2025",
+      "primary_url": "https://www.fda.gov/media/192124/download",
+      "control": "Use cow's milk or goat's milk protein instead of soy protein isolate",
+      "stage": "product formulation",
+      "action_summary": "Observed difference in cadmium between cow's milk and soy protein bases; not a measured intervention",
+      "dataset_family": "fda2026-infant-formula-toxic-elements-special-survey",
+      "evidence_kind": "dataset",
+      "material": "Infant formula powder",
+      "material_filter": "Infant formula",
+      "tested_scale": "Market observation",
+      "audiences": [
+        "brand"
+      ],
+      "comparator": "Soy-based powder: cadmium median 0.8 µg/kg prepared for feeding",
+      "conditions_summary": "FDA data by protein base; EU cadmium limit 20 for soy vs 10 for cow's milk powder",
+      "conditions": "",
+      "design": "",
+      "replication": "",
+      "duration": "",
+      "mechanism": "",
+      "uncertainty": "",
+      "calculation": "",
+      "basis_yield_mass_balance": "",
+      "other_contaminants": "",
+      "nutrition_quality_yield": "",
+      "waste_destination": "",
+      "cost_status": "",
+      "commercial_feasibility": "",
+      "applicability": "Relevant for formulation decisions; not a measured intervention",
+      "verification": "",
+      "verification_summary": "",
+      "method": "",
+      "funding_coi": "",
+      "unit_summary": "",
+      "tradeoff_summary": "Soy protein has higher cadmium but may be needed for allergy management",
+      "chain_order": 1,
+      "outcomes": [
+        {
+          "analyte": "Cd",
+          "period": "FY2023-FY2025",
+          "direction": "lower",
+          "effect_label": "Observed difference: 0.2 vs 0.8 µg/kg median",
+          "endpoint": "Cadmium in finished powder",
+          "comparison": "Cow's milk vs soy protein base",
+          "basis": "Prepared for feeding",
+          "start": 0.8,
+          "end": 0.2,
+          "unit": "µg/kg",
+          "locator": "FDA FY2023-FY2025 table"
+        }
+      ],
+      "extraction_gaps": [],
+      "review": {
+        "record_ref": "data/evidence/findings/sources/fda2026-infant-formula-toxic-elements-special-survey.json"
+      }
+    }
+  ]
+}

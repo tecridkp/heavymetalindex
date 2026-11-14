@@ -1,0 +1,15 @@
+{
+  "source_id": "su2020-infant-formula-china-toxic-elements",
+  "disposition": "occurrence_extracted",
+  "study": {
+    "design": "Retail survey",
+    "method": "ICP-MS",
+    "period": {
+      "from": 2019,
+      "to": 2020
+    },
+    "basis": "unknown",
+    "sampling_unit": "samples",
+    "site_context": "market"
+  }
+}

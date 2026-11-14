@@ -74,5 +74,9 @@ export function controlsFor(evidence) {
   const { page } = evidence, pageRef = `${FAMILIES[page.family]}/${page.slug}`;
   const group = foodGroup(page, evidence.wiki?.fm ?? {});
   const own = Object.values(library().rows).filter(x => x.origin_page === pageRef).map(x => x.record);
-  return { records: own.map(r => ({ ...r, dependent_pages: [`wiki/${pageRef}.md`] })), group, own: own.length, borrowed: 0 };
+  // Product pages: the library is ingredient-oriented; product controls come from
+  // the findings store (source-record controls arrays) via loadStore (HMI-PP-PILOT-2).
+  const storeControls = page.family === 'product' && evidence.controls?.length ? evidence.controls : [];
+  const all = [...own, ...storeControls];
+  return { records: all.map(r => ({ ...r, dependent_pages: [`wiki/${pageRef}.md`] })), group, own: own.length + storeControls.length, borrowed: 0 };
 }

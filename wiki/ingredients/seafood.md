@@ -93,8 +93,8 @@ hmtc_standard: []
 hmtc_standard_source: default-claim-panel
 hmtc_panel: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
 evidence_coverage_missing: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
-updated: 2026-05-16
-sources: 202
+updated: 2026-11-14
+sources: 205
 hero_image: /static/heroes/cod-whitefish-fillets.webp
 quick_read:
   summary: "Seafood metal concerns differ by subgroup, with methylmercury in finfish, cadmium in bivalves and inorganic arsenic in seaweed."
@@ -121,7 +121,7 @@ hero_image_alt: "Thick pale whitefish fillet portions with subtle natural flakin
   </ul>
 </div>
 
-This page draws on evidence from [[sources/codex-cccf17-2024|Codex Alimentarius]], together with 13 peer-reviewed studies. The complete citation list is at the bottom of the page.
+This page draws on evidence from [[sources/codex-cccf17-2024|Codex Alimentarius]], together with 13 peer-reviewed studies and 3 government surveillance datasets. The complete citation list is at the bottom of the page.
 <!-- END: hmi-opening -->
 
 ## Overview
@@ -159,6 +159,9 @@ Per-analyte state — populated, in progress, or declared data gap — is carrie
 Works cited in this page's text, in first-appearance order. This is not the full corpus for this page; it is only what the prose above draws on. The complete set of sources is listed under [Sources](#sources) below. Each title links to its source record.
 
 1. [[sources/codex-cxs-193-1995|General Standard for Contaminants and Toxins in Food and Feed (CXS 193-1995)]]<span class="hmi-ref-meta">Codex Alimentarius Commission · Codex Alimentarius (Joint FAO/WHO Food Standards Programme) · 1995 · [www.fao.org](https://www.fao.org/fao-who-codexalimentarius/sh-proxy/en/?lnk=1&url=https://workspace.fao.org/sites/codex/Standards/CXS+193-1995/CXS_193e.pdf)</span><span class="hmi-ref-tag">Government</span>
+2. [[sources/cfia2024-toxic-metals-exotic-meats-seafood-sugar-2021-22|Children's Food Project: Survey of Toxic Metals in Exotic Meats, Seafood and Sugars (2021-22)]]<span class="hmi-ref-meta">Canadian Food Inspection Agency · 2024</span><span class="hmi-ref-tag">Government</span>
+3. [[sources/fda2022-tds-elements-fy2018-fy2020|Total Diet Study: Elements Results Summary Statistics, FY2018-FY2020]]<span class="hmi-ref-meta">U.S. Food and Drug Administration · 2022</span><span class="hmi-ref-tag">Government</span>
+4. [[sources/health-canada-tds-trace-elements-1993-2018|Canadian Total Diet Study: Trace Elements, 1993-2018]]<span class="hmi-ref-meta">Health Canada · 2021</span><span class="hmi-ref-tag">Government</span>
 <!-- END: hmi-page-references -->
 
 <!-- BEGIN: hmi-source-legend -->
@@ -370,6 +373,9 @@ Works cited in this page's text, in first-appearance order. This is not the full
 | 200 | [[sources/brooke1981-fish-shellfish-inorganic-arsenic\|Brooke et al. 1981]]. *Determination of Total Inorganic Arsenic in Fish, Shellfish and Fish Products*, Analyst | 1981 | Peer-reviewed | GB iAs, tAs occurrence in Fish and shellfish product sample rows in Table V: herring, canned crab, haddock, NBS dried tuna, two whelk... (n=9) |
 | 201 | [[sources/nielsen1975-nz-molluscs-heavy-metals\|Nielsen et al. 1975]]. *Heavy metal levels in New Zealand molluscs*, New Zealand Journal of Marine and Freshwater Research 9(4), 467-481 | 1975 | Peer-reviewed | NZ Cd, Pb, tHg, Cu, Zn, Fe occurrence in Two hundred and three numbered samples (Appendix sample numbers 1-203) drawn from 199 sampling sites distributed around the... (n=203) |
 | 202 | [[sources/reinke1975-fish-shellfish-inorganic-arsenic\|Reinke et al. 1975]]. *The determination of arsenite and arsenate ions in fish and shellfish by selective extraction and polarography*, Environmental Letters | 1975 | Peer-reviewed | CA iAs, tAs occurrence in White muscle or organ tissue from halibut, shrimp, haddock, crab, mackerel, herring, lobster tail, and lobster hepatopancreas analyzed... (n=8) |
+| 203 | [[sources/cfia2024-toxic-metals-exotic-meats-seafood-sugar-2021-22\|CFIA 2024]]. *Children's Food Project: Survey of Toxic Metals in Exotic Meats, Seafood and Sugars (2021-22)*, Canadian Food Inspection Agency | 2024 | Government report | CA As, Cd, tHg occurrence in 283 seafood samples (fish, shellfish, crustaceans) from CFIA targeted survey, 1 April 2021 to 31 March 2022; arsenic positive in 99.6%, cadmium in 41%, mercury in 96% (n=283) |
+| 204 | [[sources/fda2022-tds-elements-fy2018-fy2020\|FDA 2022]]. *Total Diet Study: Elements Results Summary Statistics, FY2018-FY2020*, U.S. Food and Drug Administration | 2022 | Government report | US tAs, Cd, Pb, tHg occurrence in TDS composites for tuna (canned in water), salmon, cod, tilapia, catfish and other seafood items; FY2018 to FY2020 |
+| 205 | [[sources/health-canada-tds-trace-elements-1993-2018\|Health Canada 2021]]. *Canadian Total Diet Study: Trace Elements, 1993-2018*, Health Canada | 2021 | Government report | CA tAs, Cd occurrence in TDS composites for "Fish, marine" and "Fish, canned" food groups; arsenic from 623 to 8495 ng/g, cadmium from 1.7 to 15.6 ng/g across composites from 2004 to 2018 |
 <!-- END: hmi-source-legend -->
 ## Why this commodity accumulates heavy metals
 
@@ -428,6 +434,18 @@ Seaweed-derived products (kelp tablets, dulse flakes, kelp granules as salt subs
 - FDA action level of 1.0 ppm methylmercury in fish ([[regulations/fda-methylmercury-fish-1-ppm]] when added) is the US enforcement reference.
 - FDA/EPA joint fish-consumption advisory categorizes fish into best-choice, good-choice, and avoid tiers for pregnant women and young children.
 - California Prop 65 ([[regulations/california-prop65]]) Pb MADL and Hg MADL apply to seafood sold in California; serving-based screens govern.
+
+<a id="recalls-and-enforcement"></a>
+## Recalls and enforcement
+
+Formal recall and enforcement database queries were run on 14 November 2026. The openFDA food enforcement API returned zero metal-contaminant records for seafood, tuna, fish, swordfish or mackerel combined with arsenic, cadmium, mercury, antimony or "heavy metal" in the reason for recall or product description. Queries for seafood or tuna combined with lead returned 15 and 12 records respectively, but the printed reasons name under-processing, pouch-seal defects or Clostridium botulinum, not lead as a contaminant. Health Canada and CFIA Recalls and Safety Alerts (34,376 records) returned zero results for seafood or tuna with any metal issue term. The EU RASFF Window returned 2 frozen-seafood-mix cadmium notifications from the "seafood" subject search (RASFF references 2023.1497, 2023.1192, both from China). Confirmatory RASFF searches returned 10 mercury-in-tuna notifications, 57 mercury-in-swordfish notifications and 8 mercury-in-fish notifications; a broader "mercury" subject search returned 397 notifications (mixed species). The GOV.UK Food Standards Agency alert search returned zero results for seafood or tuna mercury.
+
+Six portal sources have not yet been queried for seafood: the EU Safety Gate, CPSC SaferProducts.gov, FDA Warning Letters, the legacy UK FSA alerts interface, FSANZ food recalls and ACCC Product Safety. Counts from those portals are not available and should not be reported as zero.
+
+<a id="government-surveillance-data"></a>
+## Government surveillance data
+
+Government surveillance data include the CFIA targeted survey of seafood (1 April 2021 to 31 March 2022, n = 283 seafood samples of fish, shellfish and crustaceans): arsenic was positive in 99.6% of samples with an average of 1.364 ppm (range below LOD to 12.7 ppm, the highest in haddock); cadmium was positive in 41% with an average of 0.111 ppm (range below LOD to 1.58 ppm); mercury was detected in 96% of seafood samples with all fish meeting the 0.5 or 1.0 ppm tolerances.[[sources/cfia2024-toxic-metals-exotic-meats-seafood-sugar-2021-22|203]] The FDA Total Diet Study FY2018 to FY2020 composited tuna (canned in water, n = 3: total arsenic 1000 to 1400 ppb, cadmium 21 to 34 ppb, lead below 4 ppb reporting limit, mercury 220 to 250 ppb), salmon (baked, n = 27: total arsenic 130 to 1400 ppb, mercury 4.9 to 46 ppb), cod (baked, n = 27: total arsenic 1300 to 10,900 ppb, mercury 44 to 140 ppb), tilapia (baked, n = 27: total arsenic 49 to 290 ppb, mercury 1.1 to 20 ppb) and catfish (pan-cooked, n = 27: total arsenic 4.1 to 57 ppb, mercury 2.5 to 64 ppb).[[sources/fda2022-tds-elements-fy2018-fy2020|204]] Health Canada TDS composites for "Fish, marine" (2004 to 2018) reported arsenic from 3215 to 8495 ng/g and cadmium from 1.7 to 7.4 ng/g; "Fish, canned" reported arsenic from 623 to 953 ng/g and cadmium from 5.8 to 15.6 ng/g; mercury was not an analyte in these fish rows.[[sources/health-canada-tds-trace-elements-1993-2018|205]]
 
 <!-- BEGIN: hmi-page-history -->
 ## Update history

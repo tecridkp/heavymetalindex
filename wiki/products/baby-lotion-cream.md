@@ -23,6 +23,7 @@ age_range: "0-5"
 evidence_fitness: EF-5
 public_evidence_label: Modeled or limited evidence
 review_state: scaffolded
+canonical_pilot: true
 vulnerable_population: infants-and-children-0-5
 primary_metals_of_concern: [Pb, Cd]
 applicable_regulations: []
@@ -71,13 +72,13 @@ Methodology rules for speciation, basis preservation, non-detect handling, and s
 
 ## Source Evidence Inventory
 
-Arshad et al. 2020 analysed 30 lotions from northern Pakistan in triplicate by flame AAS. The one baby lotion (sample L19) contained lead 7.94 ± 0.10, nickel 6.16 ± 0.33, iron 2.01 ± 0.72, chromium 0.67 ± 0.03, and cadmium 0.27 ± 0.02 mg/kg, the second-highest lead and cadmium in the set. A petroleum jelly in the set (L23) contained lead 1.49 ± 0.03 and nickel 2.35 ± 0.29 mg/kg, with cadmium and chromium below detection. [[sources/arshad2020-heavy-metals-cosmetic-products-pakistan]]
+Arshad et al. 2020 analyzed 30 lotions from northern Pakistan in triplicate by flame AAS. The one baby lotion (sample L19) contained lead 7.94 ± 0.10, nickel 6.16 ± 0.33, iron 2.01 ± 0.72, chromium 0.67 ± 0.03, and cadmium 0.27 ± 0.02 mg/kg, the second-highest lead and cadmium in the set. A petroleum jelly in the set (L23) contained lead 1.49 ± 0.03 and nickel 2.35 ± 0.29 mg/kg, with cadmium and chromium below detection. [[sources/arshad2020-heavy-metals-cosmetic-products-pakistan]]
 
-Omenka and Adeyi 2016 analysed four petroleum jellies labelled for babies in Ibadan: lead ND to 5.00, cadmium ND to 0.13, nickel ND to 4.00, and zinc 5.50 to 16.5 mg/kg. The samples were dried before weighing and the reporting basis is not stated; moisture ranged from 0.12 to 14.7%. [[sources/omenka2016-personal-care-products-ibadan]]
+Omenka and Adeyi 2016 analyzed four petroleum jellies labeled for babies in Ibadan: lead ND to 5.00, cadmium ND to 0.13, nickel ND to 4.00, and zinc 5.50 to 16.5 mg/kg. The samples were dried before weighing and the reporting basis is not stated; moisture ranged from 0.12 to 14.7%. [[sources/omenka2016-personal-care-products-ibadan]]
 
 One lot of one baby lotion sold in the United States was reported non-detect for lead (below 5 ppb), cadmium (below 5 ppb), mercury (below 5 ppb), and arsenic (below 10 ppb) in a 2025 community-funded test; the laboratory report itself is not in the published copy. [[sources/leadsafemama2025-baby-lotion-single-lot]]
 
-A Washington State Department of Ecology survey reported cobalt 36.9, molybdenum 2.6, cadmium 1.1, and zinc 5.6 ppm for sample DT033-b01, which its narrative calls a baby cream. Table 4 of the report lists that sample as packaging, so the values describe the cream's container, not the cream. No baby cream contents were analysed. [[sources/stone2021-wa-metals-childrens-consumer-products]]
+A Washington State Department of Ecology survey reported cobalt 36.9, molybdenum 2.6, cadmium 1.1, and zinc 5.6 ppm for sample DT033-b01, which its narrative calls a baby cream. Table 4 of the report lists that sample as packaging, so the values describe the cream's container, not the cream. No baby cream contents were analyzed. [[sources/stone2021-wa-metals-childrens-consumer-products]]
 
 Limits that reach baby lotions and creams sold as cosmetics: Health Canada's cosmetics guidance, lead 10, arsenic 3, cadmium 3, mercury 1, antimony 5 ppm, above which impurities are technically avoidable [[sources/healthcanada2012-cosmetics-heavy-metal-impurities]]; the German BVL orientation values for cosmetics in general, lead 2.0, cadmium 0.1, mercury 0.1, arsenic 0.5, antimony 0.5 mg/kg [[sources/bvl2017-technically-avoidable-heavy-metals-cosmetics]]; and Washington's prohibition of cosmetics with intentionally added lead or lead at or above 1 ppm [[sources/wa-tfca-hb1047-2023]].
 
@@ -108,7 +109,23 @@ This page reports what the peer-reviewed and government literature says about he
 
 ## Historical recalls and enforcement
 
-Cat 2 (children's personal care) regulatory enforcement is fragmented: cosmetics fall under FDA FD&C Act adulteration provisions without binding finished-product heavy-metal action levels; sunscreens fall under FDA OTC drug monograph; toothpaste falls under FDA cosmetic + OTC drug regulation. State-level enforcement is more active: Washington State Toxic-Free Cosmetics Act 2025 sets heavy-metal limits for cosmetic products sold in Washington; New York Toxic Children's Cosmetic Products Act sets limits for children's makeup. California Prop 65 enforcement actions on cosmetics (lip balm, lipstick, eye products) have established practical compliance thresholds via settlement agreements. EU Cosmetic Regulation 1223/2009 Annex II/III addresses cosmetic-ingredient restrictions but not finished-product action levels. Individual brand recall actions are not enumerated here; the recalls are framed as regulatory events that establish the operative compliance landscape.
+Formal database searches for metal-related recalls of baby lotions and baby creams were run on 14 November 2026. No metal-related recall or enforcement action was found in any queried database.
+
+openFDA food enforcement and drug enforcement APIs, product description "baby lotion" or "baby cream," and the same combined with lead: each returned zero results (14 November 2026). The openFDA cosmetic enforcement endpoint returned HTTP 404; no cosmetic enforcement recall API exists comparable to food or drug enforcement. The openFDA cosmetic event API (CAERS adverse events, not recalls) returned 40 reports for "baby lotion" and 1 for "baby cream"; combined with lead, zero. Those are adverse event reports, not recalls.
+
+Health Canada Recalls and Safety Alerts open dataset (34,376 records), title or product filter for baby lotion, lotion pour bebe, baby cream, or creme pour bebe, alone and combined with a metal issue term: each zero (14 November 2026).
+
+CPSC SaferProducts.gov Recall API, recall title or product name "baby lotion" or "baby cream," and hazard "lead" with product name "baby": each zero (14 November 2026).
+
+GOV.UK Search API (Office for Product Safety and Standards), exact phrase "baby lotion," "baby cream," or "baby lotion" lead: each zero (14 November 2026). A broader unquoted search returned 437 documents; among the first 100 titles were skin-lightening lotions and a mineral-sunscreen lotion, which belong on other pages.
+
+EU RASFF Window is a food system and was not used as a cosmetics recall source for this page.
+
+EU Safety Gate, search "baby lotion" (Cosmetics category, 14 November 2026): printed 5 results, all five alert cards visible. No listed chemical-metal term was found in those five cards. One card is titled "Baby sunscreen" (A12/00123/20, risk class "Health risk / other"); it is not among the 26 verified metal-risk alerts in the broader cosmetics search and is not treated as a metal finding. A related Safety Gate search for "cosmetics heavy metal" printed zero results. None of the 26 verified lead- or mercury-sample alerts in the broader cosmetics search is a baby or general body lotion or cream (skin-lightening creams were excluded).
+
+Not yet queried (no count recorded): FDA Warning Letters listing; ACCC Product Safety search; legacy UK FSA alerts UI; FSANZ food recalls (not applicable to cosmetics).
+
+Cat 2 (children's personal care) regulatory enforcement is fragmented: cosmetics fall under FDA FD&C Act adulteration provisions without binding finished-product heavy-metal action levels; sunscreens fall under FDA OTC drug monograph; toothpaste falls under FDA cosmetic and OTC drug regulation. State-level enforcement is more active: Washington State Toxic-Free Cosmetics Act 2025 sets heavy-metal limits for cosmetic products sold in Washington; New York Toxic Children's Cosmetic Products Act sets limits for children's makeup. EU Cosmetic Regulation 1223/2009 Annex II/III addresses cosmetic-ingredient restrictions but not finished-product action levels.
 
 <!-- BEGIN: hmi-page-references -->
 ## References

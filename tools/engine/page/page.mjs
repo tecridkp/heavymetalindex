@@ -67,7 +67,7 @@ export function compilePage(page) {
   validateSentenceCitationPlacements(s);
   const record = questionRecord(s, root);
   const o = outputs(page);
-  s.sections.find(x => x.id === 'occurrence').observations = { rows: occ.rows, options: occurrenceOptions(occ.title, page.slug) };
+  s.sections.find(x => x.id === 'occurrence').observations = { rows: occ.rows, options: occurrenceOptions(occ.refTitle ?? occ.title, page.slug) };
   const controlSection = s.sections.find(x => x.id === 'controls');
   if (evidence.controls.length) {
     try { controlSection.additional_markdown = renderControlsFromRecords(evidence.controls.map(c => ({ ...c, dependent_pages: [wikiPath(page)] }))); }

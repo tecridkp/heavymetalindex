@@ -1,0 +1,82 @@
+{
+  "source_id": "almeida2022-brazil-infant-formula-toxic-metals",
+  "disposition": "occurrence_extracted",
+  "study": {
+    "design": "Retail survey",
+    "method": "ICP-MS",
+    "period": {
+      "from": 2022,
+      "to": 2022
+    },
+    "basis": "as_sold",
+    "sampling_unit": "brands",
+    "site_context": "market"
+  },
+  "controls": [
+    {
+      "id": "ifns-ctrl-almeida2022-brazil-infant-formula-toxic-metals-54",
+      "source_id": "almeida2022-brazil-infant-formula-toxic-metals",
+      "source_label": "Almeida 2022",
+      "primary_url": "https://doi.org/10.3390/ijerph191811178",
+      "control": "Test lots of finished product and inputs for lead, cadmium, arsenic",
+      "stage": "lot acceptance and release",
+      "action_summary": "Batch differences exist for aluminum and tin; not quantified for Pb, Cd, tAs",
+      "dataset_family": "almeida2022-brazil-infant-formula-toxic-metals",
+      "evidence_kind": "dataset",
+      "material": "Infant formula powder",
+      "material_filter": "Infant formula",
+      "tested_scale": "Market observation",
+      "audiences": [
+        "brand",
+        "supplier"
+      ],
+      "comparator": "",
+      "conditions_summary": "",
+      "conditions": "",
+      "design": "",
+      "replication": "",
+      "duration": "",
+      "mechanism": "",
+      "uncertainty": "",
+      "calculation": "",
+      "basis_yield_mass_balance": "",
+      "other_contaminants": "",
+      "nutrition_quality_yield": "",
+      "waste_destination": "",
+      "cost_status": "",
+      "commercial_feasibility": "",
+      "applicability": "Batch variation documented but no intervention measured",
+      "verification": "",
+      "verification_summary": "",
+      "method": "",
+      "funding_coi": "",
+      "unit_summary": "",
+      "tradeoff_summary": "",
+      "chain_order": 2,
+      "outcomes": [
+        {
+          "analyte": "Al",
+          "period": "2022",
+          "direction": "same",
+          "effect_label": "Not quantified; batch differences observed",
+          "endpoint": "Aluminum in finished powder",
+          "comparison": "Between batches of same brand",
+          "basis": "As sold",
+          "start": null,
+          "end": null,
+          "unit": "µg/kg",
+          "locator": "Almeida 2022"
+        }
+      ],
+      "extraction_gaps": [
+        {
+          "field": "magnitude",
+          "next_action": "No source quantifies the reduction from lot testing in finished powder"
+        }
+      ],
+      "review": {
+        "record_ref": "data/evidence/findings/sources/almeida2022-brazil-infant-formula-toxic-metals.json"
+      }
+    }
+  ]
+}

@@ -16,7 +16,7 @@ audience:
   - app
 wiki_doi: null
 updated: '2026-10-22'
-sources: 14
+sources: 18
 page_contract_version: 1.0.0
 question_record: data/evidence/engine/ingredient/peanut-butter/question-record.json
 synthesis_record: data/evidence/engine/ingredient/peanut-butter/synthesis.json
@@ -85,9 +85,10 @@ ingredient_chrome:
       link_label: Exposure
     - label: Limits
       text: >-
-        No maximum level for metals in peanut butter was verified from primary
-        text for this page; buyers should confirm the limit that applies in the
-        destination market.
+        EU cadmium 0.20 mg/kg and nickel 12 mg/kg for peanuts (Regulation (EU)
+        2023/915); FSANZ cadmium 0.5 mg/kg for peanuts (Schedule 19). No
+        peanut-butter-specific maximum level found; buyers should confirm the
+        limit that applies in the destination market.
       href: '#buying-and-verifying-peanut-butter'
       link_label: Limits by market
     - label: Key distinction
@@ -290,7 +291,7 @@ A useful lot result names the form, the basis and a quantification limit well be
 <a id="hmi-ing-030"></a>
 <a id="what-supplier-process-or-test-result-changes-should-trigger-investigation-or-requalification"></a>
 
-No maximum level for metals in peanut butter was verified from primary text for this page; buyers should confirm the limit that applies in the destination market.
+The EU sets a cadmium maximum level of 0.20 mg/kg for peanuts and soybeans and a nickel maximum level of 12 mg/kg for peanuts, both under Regulation (EU) 2023/915.[[sources/eu-2023-915-contaminants-maximum-levels|11]] Food Standards Australia New Zealand sets a cadmium maximum level of 0.5 mg/kg for peanuts under Schedule 19.[[sources/fsanz2024-schedule-19-contaminants|12]] The current Codex Alimentarius metals schedules (CXS 193-1995, amended 2025) do not include a peanut or peanut-butter cadmium, lead, arsenic or mercury maximum level.[[sources/codex-cxs-193-1995|13]] No peanut-butter-specific maximum level was found in any of these instruments; the values above apply to peanuts. Buyers should confirm the limit that applies in the destination market.
 
 
 
@@ -307,6 +308,14 @@ No maximum level for metals in peanut butter was verified from primary text for 
 No source in the library converted peanut butter concentrations into a verified estimate of intake for a defined population. Concentrations describe the food, not individual risk.
 
 
+<a id="recalls-and-enforcement"></a>
+## Recalls and enforcement
+
+Formal recall and enforcement database queries were run on 14 November 2026. The openFDA food enforcement API returned zero records for peanut butter combined with arsenic, cadmium, lead, mercury or "heavy metal" in the reason for recall or product description. Health Canada and CFIA Recalls and Safety Alerts (34,376 records) returned zero results for peanut butter with any metal issue term. The EU RASFF Window returned zero metal-subject notifications for peanut butter (40 total notifications, all non-metal) and zero for peanuts (417 total notifications, predominantly aflatoxin and allergen). The GOV.UK Food Standards Agency alert search returned zero results for peanut butter.
+
+Four portal sources have not yet been queried for peanut butter: the FDA Warning Letters listing, the legacy UK FSA alerts interface, the FSANZ food-recalls page and the ACCC Product Safety search. Counts from those portals are not available and should not be reported as zero.
+
+
 <a id="why-this-commodity-accumulates-heavy-metals"></a>
 <a id="regulatory-limits-that-apply"></a>
 <a id="interpretation-of-source-evidence"></a>
@@ -321,6 +330,8 @@ No source in the library converted peanut butter concentrations into a verified 
 <a id="what-remains-unresolved-when-was-each-answer-reviewed-and-what-changed-in-this-version"></a>
 
 Every source record that names peanut butter was decided on its content: 14 occurrence extracted, 14 records in all. The occurrence table renders every extracted result; held values remain visible with their reason.
+
+Government surveillance datasets for peanut butter include the FDA Total Diet Study FY2018 to FY2020, which composited "Peanut butter, creamy" three times (FY2018 Summer, FY2019 Winter, FY2020 Winter).[[sources/fda2022-tds-elements-fy2018-fy2020|2]] Total arsenic was detected in all three composites at 5.9, 8.1 and 9.9 ppb (reporting limit 3 ppb); cadmium was 42, 55 and 60 ppb (reporting limit 1 ppb); lead was 6.1, 5.2 and 5.6 ppb (reporting limit 4 ppb); mercury was below the reporting limit of 1 ppb in all three; nickel was 450, 890 and 460 ppb (reporting limit 40 ppb).[[sources/fda2022-tds-elements-fy2018-fy2020|2]] Health Canada Total Diet Study composites for "Peanut Butter" (food code JJ07), reported as consumed in ng/g, cover 1993 to 2018: arsenic ranged from 6.5 to 27.1 ng/g (12 composites, 9 detected); cadmium ranged from 28.9 to 120.6 ng/g (16 composites, all detected); lead ranged from 2.85 to 11.0 ng/g (16 composites, 15 detected); mercury was not an analyte for this food.[[sources/health-canada-tds-trace-elements-1993-2018|14]]
 
 References identify the sources used in these answers. The Sources index preserves additional discovery links; inclusion there does not mean a source has been reviewed for this assessment. Corrections, completed searches, new direct evidence and changes in requirements should reopen the relevant answer.
 
@@ -370,6 +381,10 @@ Works cited on this page, in citation-number order. See [Sources](#sources) for 
 8. [[sources/hovanec2004-peanut-butter-arsenic-speciation|Arsenic speciation in commercially available peanut butter spread by IC-ICP-MS]]<span class="hmi-ref-meta">Hovanec BM · Journal of Analytical Atomic Spectrometry · 2004 · [doi.org/10.1039/b402561j](https://doi.org/10.1039/b402561j)</span><span class="hmi-ref-tag">Peer-reviewed</span>
 9. [[sources/fda2016-infant-toddler-foods-inorganic-arsenic|Analytical Results from Inorganic Arsenic in Rice Cereals for Infants, Non-Rice Infant Cereal and Other Foods Commonly Eaten by Infants and Toddlers]]<span class="hmi-ref-meta">U.S. Food and Drug Administration · 2016 · [www.fda.gov](https://www.fda.gov/media/157605/download)</span><span class="hmi-ref-tag">Dataset</span>
 10. [[sources/cfs2012-hktds-inorganic-arsenic|The First Hong Kong Total Diet Study: Inorganic Arsenic]]<span class="hmi-ref-meta">Centre for Food Safety FEHD HKSAR · Centre for Food Safety, Food and Environmental Hygiene Department, Government of the Hong Kong Special Administrative Region · 2012 · [www.cfs.gov.hk](https://www.cfs.gov.hk/english/programme/programme_rdss/programme_rdss_tds_report.html)</span><span class="hmi-ref-tag">Government</span>
+11. [[sources/eu-2023-915-contaminants-maximum-levels|Commission Regulation (EU) 2023/915: Maximum levels for certain contaminants in food (consolidated text)]]<span class="hmi-ref-meta">European Commission · Official Journal of the European Union · 2023</span><span class="hmi-ref-tag">Regulation</span>
+12. [[sources/fsanz2024-schedule-19-contaminants|Australia New Zealand Food Standards Code, Schedule 19: Maximum levels of contaminants and natural toxicants]]<span class="hmi-ref-meta">Food Standards Australia New Zealand · 2024</span><span class="hmi-ref-tag">Regulation</span>
+13. [[sources/codex-cxs-193-1995|General Standard for Contaminants and Toxins in Food and Feed (CXS 193-1995)]]<span class="hmi-ref-meta">Codex Alimentarius Commission · 1995 (amended 2025)</span><span class="hmi-ref-tag">Standard</span>
+14. [[sources/health-canada-tds-trace-elements-1993-2018|Canadian Total Diet Study: Trace element results 1993-2018]]<span class="hmi-ref-meta">Health Canada · 2018</span><span class="hmi-ref-tag">Dataset</span>
 <!-- END: hmi-page-references -->
 
 <!-- BEGIN: hmi-source-legend -->
@@ -380,6 +395,8 @@ Browse [peanut butter Sources](../sources/index?topic=ingredients%2Fpeanut-butte
 
 <!-- BEGIN: hmi-page-history -->
 ## Update history
+
+November 14, 2026: Added regulatory limits (EU 2023/915, FSANZ Schedule 19, Codex CXS 193), government surveillance data (Health Canada TDS), and formal recall and enforcement query results from six databases.
 
 October 22, 2026: Rebuilt from every peanut butter record in the library: 14 occurrence sources, references by form and basis, same-study contrasts.
 <!-- END: hmi-page-history -->
