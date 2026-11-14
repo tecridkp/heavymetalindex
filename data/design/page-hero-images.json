@@ -562,7 +562,32 @@
     "/static/heroes/product-fermented-beverages-non-tea-based-editorial.webp": "81f8ea62f8dc5bfa006ea06b85d08eaed569822eab00dba8ab2db018e474f4aa",
     "/static/heroes/product-filter-media-and-housings-editorial.webp": "8e8f2cfbd1dbbc83eab5f6b55a8f05f1ad4612a4c9d11355061cd361ce74896a",
     "/static/heroes/product-flour-non-rice-editorial.webp": "e5ea27f39a348596003d1faac8c7da25fd827759d8ba7c6967c64e2ea91c9252",
-    "/static/heroes/product-food-packaging-cans-lids-editorial.webp": "d3fb3af70818ea677efa602091761572eeff10eda99c298f756aa509d14088b9"
+    "/static/heroes/product-food-packaging-cans-lids-editorial.webp": "d3fb3af70818ea677efa602091761572eeff10eda99c298f756aa509d14088b9",
+    "/static/heroes/product-food-packaging-caps-closures-editorial.webp": "dd1aaf6b9827818618476c1c4c3eec32f2da47532f2b49729199770dfc69f947",
+    "/static/heroes/product-food-packaging-flexible-pouches-films-editorial.webp": "c86fb8c4fa258fdd78b17c8d7457772f7f4c161f455a42eb913ba767f1bdf6d1",
+    "/static/heroes/product-food-packaging-foils-wraps-editorial.webp": "d5285c5418c4a3e9ec489af0c685dab1f66cae85f3455df03bfb79d3a8e6ad0b",
+    "/static/heroes/product-food-packaging-glass-jars-editorial.webp": "07208a1f25f72a93b014208336b38ec20a3190b74d4df84615ec1647ffcdd15a",
+    "/static/heroes/product-food-packaging-paperboard-cartons-editorial.webp": "c4a4e88615fed9fb282c3bbda7ea1c55082632ae7b84f280c6e0c616f9f1f0fc",
+    "/static/heroes/product-food-prep-blender-jars-editorial.webp": "d174d43c4361aac67b812e524a34053927516fc5298bb4802d43198c2ecc876d",
+    "/static/heroes/product-food-prep-processor-bowls-editorial.webp": "5eecac435d8df71430697e94174134126a20833bf33e5f1cfb35dc66455be79b",
+    "/static/heroes/product-food-storage-glass-containers-editorial.webp": "618f14b8940d2b5ebf2eb918551c9dcdad8852579fcec0735ee0d3ee4e3b76cb",
+    "/static/heroes/product-food-storage-lids-gaskets-editorial.webp": "f456075b1f65a6c612a1cb6f9075e6d3eba4adc53424cbfa99fdf6ee23dc08a4",
+    "/static/heroes/product-food-storage-plastic-containers-editorial.webp": "c02399a4928e6749104fc1fc3068c01df123aae14bdae8e8631fcfed3483f2e4",
+    "/static/heroes/product-food-storage-silicone-editorial.webp": "9f6a7c4a73d1a5a03b346bffbb2ab3ee3824b312df215ddc2846e4b0f54bcd60",
+    "/static/heroes/product-fragrance-preparations-editorial.webp": "fde22e19afb4f17c5a51e884234c9980516d3b7b2be951bd71ea18effc949425",
+    "/static/heroes/product-fresh-fruit-editorial.webp": "d3817f4241e2c90aecb2372b5be8241586d7faa4d96ae7c4d2802082337ae2c8",
+    "/static/heroes/product-frozen-desserts-editorial.webp": "8406236549739aade1d1dbd14415e2947f31788f9c388229c3f7e269373319a1",
+    "/static/heroes/product-fruit-juices-apple-containing-editorial.webp": "977e796ca4b3c9f64ecfc90f8626bfa7b908b1232a3adfd2b973ec3c6b05bef0",
+    "/static/heroes/product-fruit-snacks-editorial.webp": "8b7d9445a03b1f3346ea5fa3c2ca134e631981c7e821901d2b66bdf5c8039661",
+    "/static/heroes/product-gel-diffusers-editorial.webp": "440cd89d02f49ca2fc4cc766ac1cd0b7ab0acd09993201053635120c0d945bdb",
+    "/static/heroes/product-hand-soap-editorial.webp": "d701fc34408c2a4c8b117628ac59aa42363f1e8e03cb63de7b8f331106ed3eed",
+    "/static/heroes/product-heated-oil-diffusers-editorial.webp": "4ce2d639f3d8caf173c7b75302652824d6d65c2685e61820f7f130bf37ac4d31",
+    "/static/heroes/product-herbal-botanical-infusions-editorial.webp": "4b2ad4aeb9404e1b64632e04b999847070d6787940953108fc0b21d801e456ba",
+    "/static/heroes/product-home-air-emission-products-other-editorial.webp": "b6aa570bcc80d449013f7b3ad09fc68f80a6624964f0eae6208ec9bc5d6dd6a6",
+    "/static/heroes/product-hot-chili-sauces-editorial.webp": "793eca57a82a7de283fa532e49aa9f01bca713d911e5bd8e7ccf5c265f5929e7",
+    "/static/heroes/product-household-specialty-cleaners-other-editorial.webp": "fdf73e4c50663dbe810e846a96d81e2f0e9c7e2dd397ec20c16e11d466d9b95e",
+    "/static/heroes/product-kombucha-tea-based-editorial.webp": "e8db39b99a3f3032143f376961bbc4841dc2c4915359b7e31e6cef8003ba666b",
+    "/static/heroes/product-lamb-mutton-editorial.webp": "0b9008c358af67ee82affbc143e9d4d20e3a85e49bdb9b96550ce04ef4144b8f"
   },
   "pages": {
     "about": {
@@ -3119,24 +3144,29 @@
       "override_frontmatter": true
     },
     "products/food-packaging-caps-closures": {
-      "hero_image": "/static/heroes/food-packaging-cans-jars-caps.webp",
-      "hero_image_alt": "An empty unmarked metal can, separate lid, clear glass jar and loose caps and closures illustrating food packaging caps closures product-format context."
+      "hero_image": "/static/heroes/product-food-packaging-caps-closures-editorial.webp",
+      "hero_image_alt": "Plain bottle caps, simple jar lids and unmarked closure liners on a shallow ceramic tray.",
+      "override_frontmatter": true
     },
     "products/food-packaging-flexible-pouches-films": {
-      "hero_image": "/static/heroes/food-packaging-pouch-film-foil-carton.webp",
-      "hero_image_alt": "An empty unmarked pouch, clear packaging film, foil roll and plain paperboard carton illustrating food packaging flexible pouches films product-format context."
+      "hero_image": "/static/heroes/product-food-packaging-flexible-pouches-films-editorial.webp",
+      "hero_image_alt": "Empty plain flexible food pouches and a folded piece of clear food packaging film",
+      "override_frontmatter": true
     },
     "products/food-packaging-foils-wraps": {
-      "hero_image": "/static/heroes/food-packaging-pouch-film-foil-carton.webp",
-      "hero_image_alt": "An empty unmarked pouch, clear packaging film, foil roll and plain paperboard carton illustrating food packaging foils wraps product-format context."
+      "hero_image": "/static/heroes/product-food-packaging-foils-wraps-editorial.webp",
+      "hero_image_alt": "small plain roll of aluminum food foil, a loosely folded foil sheet and a simple sheet of clear food wrap.",
+      "override_frontmatter": true
     },
     "products/food-packaging-glass-jars": {
-      "hero_image": "/static/heroes/food-packaging-cans-jars-caps.webp",
-      "hero_image_alt": "An empty unmarked metal can, separate lid, clear glass jar and loose caps and closures illustrating food packaging glass jars product-format context."
+      "hero_image": "/static/heroes/product-food-packaging-glass-jars-editorial.webp",
+      "hero_image_alt": "Two plain empty clear food jars with detached simple lids on the dark surface.",
+      "override_frontmatter": true
     },
     "products/food-packaging-paperboard-cartons": {
-      "hero_image": "/static/heroes/food-packaging-pouch-film-foil-carton.webp",
-      "hero_image_alt": "An empty unmarked pouch, clear packaging film, foil roll and plain paperboard carton illustrating food packaging paperboard cartons product-format context."
+      "hero_image": "/static/heroes/product-food-packaging-paperboard-cartons-editorial.webp",
+      "hero_image_alt": "Two empty plain folded paperboard food cartons without print and one flat carton blank",
+      "override_frontmatter": true
     },
     "products/food-packaging-plastic-tubs": {
       "hero_image": "/static/heroes/product-food-packaging-plastic-tubs-editorial.webp",
@@ -3144,36 +3174,43 @@
       "override_frontmatter": true
     },
     "products/food-prep-blender-jars": {
-      "hero_image": "/static/heroes/blender-processor-empty-jars.webp",
-      "hero_image_alt": "An empty blender jar with a blade assembly and a separate empty processor bowl with a lid illustrating food prep blender jars product-format context."
+      "hero_image": "/static/heroes/product-food-prep-blender-jars-editorial.webp",
+      "hero_image_alt": "plain empty blender jar with lid and a detached simple blade assembly on the dark surface",
+      "override_frontmatter": true
     },
     "products/food-prep-kettle-interiors": {
       "hero_image": "/static/heroes/kettle-open-metal-interior.webp",
       "hero_image_alt": "An open unmarked metal kettle with its empty interior visible and lid resting beside it illustrating food prep kettle interiors product-format context."
     },
     "products/food-prep-processor-bowls": {
-      "hero_image": "/static/heroes/blender-processor-empty-jars.webp",
-      "hero_image_alt": "An empty blender jar with a blade assembly and a separate empty processor bowl with a lid illustrating food prep processor bowls product-format context."
+      "hero_image": "/static/heroes/product-food-prep-processor-bowls-editorial.webp",
+      "hero_image_alt": "plain empty food processor bowl with a lid and a detached blade attachment on a dark tray.",
+      "override_frontmatter": true
     },
     "products/food-storage-glass-containers": {
-      "hero_image": "/static/heroes/food-storage-containers-lids-pouch.webp",
-      "hero_image_alt": "Empty clear and translucent food containers, a flexible pouch, separate lids and sealing rings illustrating food storage glass containers product-format context."
+      "hero_image": "/static/heroes/product-food-storage-glass-containers-editorial.webp",
+      "hero_image_alt": "Two empty clear glass food storage containers with matching plain lids.",
+      "override_frontmatter": true
     },
     "products/food-storage-lids-gaskets": {
-      "hero_image": "/static/heroes/food-storage-containers-lids-pouch.webp",
-      "hero_image_alt": "Empty clear and translucent food containers, a flexible pouch, separate lids and sealing rings illustrating food storage lids gaskets product-format context."
+      "hero_image": "/static/heroes/product-food-storage-lids-gaskets-editorial.webp",
+      "hero_image_alt": "Plain food container lids and flexible silicone sealing gaskets arranged on a dark tray.",
+      "override_frontmatter": true
     },
     "products/food-storage-plastic-containers": {
-      "hero_image": "/static/heroes/food-storage-containers-lids-pouch.webp",
-      "hero_image_alt": "Empty clear and translucent food containers, a flexible pouch, separate lids and sealing rings illustrating food storage plastic containers product-format context."
+      "hero_image": "/static/heroes/product-food-storage-plastic-containers-editorial.webp",
+      "hero_image_alt": "compact arrangement of empty plain plastic food storage boxes and matching lids.",
+      "override_frontmatter": true
     },
     "products/food-storage-silicone": {
-      "hero_image": "/static/heroes/food-storage-containers-lids-pouch.webp",
-      "hero_image_alt": "Empty clear and translucent food containers, a flexible pouch, separate lids and sealing rings illustrating food storage silicone product-format context."
+      "hero_image": "/static/heroes/product-food-storage-silicone-editorial.webp",
+      "hero_image_alt": "Plain flexible silicone food storage bags and one small silicone lidded container in muted earth tones.",
+      "override_frontmatter": true
     },
     "products/fragrance-preparations": {
-      "hero_image": "/static/heroes/fragrance-unmarked-atomizer-bottles.webp",
-      "hero_image_alt": "Plain unmarked clear and amber perfume-style bottles with spray or stopper tops illustrating fragrance preparations product-format context."
+      "hero_image": "/static/heroes/product-fragrance-preparations-editorial.webp",
+      "hero_image_alt": "Two plain unlabeled perfume bottles in clear and amber glass with simple caps",
+      "override_frontmatter": true
     },
     "products/fresh-fish": {
       "hero_image": "/static/heroes/product-fresh-fish-editorial.webp",
@@ -3181,16 +3218,18 @@
       "override_frontmatter": true
     },
     "products/fresh-fruit": {
-      "hero_image": "/static/heroes/orchard-fruit-apples-pears-stone-fruit.webp",
-      "hero_image_alt": "Apple, pear, peach, nectarine and plums illustrating fresh fruit product-format context."
+      "hero_image": "/static/heroes/product-fresh-fruit-editorial.webp",
+      "hero_image_alt": "small arrangement of fresh apples, pears, grapes and citrus on a dark ceramic plate.",
+      "override_frontmatter": true
     },
     "products/fruit-juice-not-canned": {
       "hero_image": "/static/heroes/citrus-oranges-tangerines-grapefruit-juice.webp",
       "hero_image_alt": "Orange, clementine, tangerine, grapefruit and citrus juices illustrating fruit juice not canned product-format context."
     },
     "products/fruit-juices-apple-containing": {
-      "hero_image": "/static/heroes/apple-juice-pie-applesauce.webp",
-      "hero_image_alt": "A glass of apple juice, a bowl of applesauce, a slice of apple pie and a whole apple illustrating fruit juices apple containing product-format context."
+      "hero_image": "/static/heroes/product-fruit-juices-apple-containing-editorial.webp",
+      "hero_image_alt": "small glass of pale golden apple juice beside a plain closed juice bottle and two apples.",
+      "override_frontmatter": true
     },
     "products/fruit-juices-non-apple": {
       "hero_image": "/static/heroes/product-fruit-juices-non-apple-editorial.webp",
@@ -3202,8 +3241,9 @@
       "hero_image_alt": "Five unmarked ceramic bowls of smooth pureed foods illustrating fruit purees product-format context."
     },
     "products/fruit-snacks": {
-      "hero_image": "/static/heroes/fruit-ice-pop-jelly-hard-candy.webp",
-      "hero_image_alt": "An unwrapped fruit ice pop, small jelly-candy cubes and separate amber and red hard candies illustrating fruit snacks product-format context."
+      "hero_image": "/static/heroes/product-fruit-snacks-editorial.webp",
+      "hero_image_alt": "Small dried fruit strips and plain fruit-shaped chewy snack pieces in a ceramic dish",
+      "override_frontmatter": true
     },
     "products/game-meats": {
       "hero_image": "/static/heroes/product-game-meats-editorial.webp",
@@ -3211,8 +3251,9 @@
       "override_frontmatter": true
     },
     "products/gel-diffusers": {
-      "hero_image": "/static/heroes/gel-oil-fragrance-diffusers.webp",
-      "hero_image_alt": "A jar of pale translucent gel, a ceramic diffuser dish on an unpowered warming base and an unmarked refill bottle illustrating gel diffusers product-format context."
+      "hero_image": "/static/heroes/product-gel-diffusers-editorial.webp",
+      "hero_image_alt": "plain unmarked opened gel air freshener container with translucent gel beside a closed refill jar",
+      "override_frontmatter": true
     },
     "products/glucose-solutions": {
       "hero_image": "/static/heroes/product-glucose-solutions-editorial.webp",
@@ -3240,36 +3281,42 @@
       "override_frontmatter": true
     },
     "products/hand-soap": {
-      "hero_image": "/static/heroes/washing-soap-bars-pump-bottles.webp",
-      "hero_image_alt": "Plain soap bars beside an unmarked pump bottle and closed squeeze bottle illustrating hand soap product-format context."
+      "hero_image": "/static/heroes/product-hand-soap-editorial.webp",
+      "hero_image_alt": "plain pump bottle of pale hand soap beside two simple unmarked soap bars and a folded washcloth.",
+      "override_frontmatter": true
     },
     "products/heated-oil-diffusers": {
-      "hero_image": "/static/heroes/gel-oil-fragrance-diffusers.webp",
-      "hero_image_alt": "A jar of pale translucent gel, a ceramic diffuser dish on an unpowered warming base and an unmarked refill bottle illustrating heated oil diffusers product-format context."
+      "hero_image": "/static/heroes/product-heated-oil-diffusers-editorial.webp",
+      "hero_image_alt": "simple unlit ceramic oil warmer with a shallow dish and a plain unmarked oil refill bottle",
+      "override_frontmatter": true
     },
     "products/herbal-botanical-infusions": {
-      "hero_image": "/static/heroes/tea-infusions.webp",
-      "hero_image_alt": "A glass cup of amber herbal tea surrounded by small piles of dried chamomile, mint leaves, hibiscus petals and black tea leaves."
+      "hero_image": "/static/heroes/product-herbal-botanical-infusions-editorial.webp",
+      "hero_image_alt": "small ceramic cup of pale herbal infusion beside loose dried herbs in a dish and a plain teapot.",
+      "override_frontmatter": true
     },
     "products/high-chairs-and-booster-seats": {
       "hero_image": "/static/heroes/high-chair-booster-empty.webp",
       "hero_image_alt": "An empty high chair with a plain tray and a separate small booster seat illustrating high chairs and booster seats product-format context."
     },
     "products/home-air-emission-products-other": {
-      "hero_image": "/static/heroes/air-dispenser-refill-bottles.webp",
-      "hero_image_alt": "An unmarked air-product dispenser beside closed refill containers and a sealed refill pod illustrating home air emission products other product-format context."
+      "hero_image": "/static/heroes/product-home-air-emission-products-other-editorial.webp",
+      "hero_image_alt": "plain small air freshener dispenser beside a simple unmarked refill bottle and a closed gel container",
+      "override_frontmatter": true
     },
     "products/honey": {
       "hero_image": "/static/heroes/honey-jar-comb.webp",
       "hero_image_alt": "An unmarked jar and dish of amber honey beside a natural honeycomb piece illustrating honey product-format context."
     },
     "products/hot-chili-sauces": {
-      "hero_image": "/static/heroes/hot-chili-sauce-peppers.webp",
-      "hero_image_alt": "An unmarked bottle and dish of red-orange chili sauce beside whole red chili peppers illustrating hot chili sauces product-format context."
+      "hero_image": "/static/heroes/product-hot-chili-sauces-editorial.webp",
+      "hero_image_alt": "small plain bottle of red chili sauce beside a shallow red sauce dish and a few generic red chilies.",
+      "override_frontmatter": true
     },
     "products/household-specialty-cleaners-other": {
-      "hero_image": "/static/heroes/household-cleaner-bottles.webp",
-      "hero_image_alt": "Unmarked spray and squeeze bottles with a folded cloth, stainless-steel panel and ceramic tile illustrating household specialty cleaners other product-format context."
+      "hero_image": "/static/heroes/product-household-specialty-cleaners-other-editorial.webp",
+      "hero_image_alt": "Three plain closed household cleaner bottles in different simple forms beside a neutral cleaning cloth",
+      "override_frontmatter": true
     },
     "products/incense-sticks-cones": {
       "hero_image": "/static/heroes/incense-sticks-cones-unlit.webp",
@@ -3479,12 +3526,14 @@
       "override_frontmatter": true
     },
     "products/kombucha-tea-based": {
-      "hero_image": "/static/heroes/beverages-beer-tea-juice-water.webp",
-      "hero_image_alt": "An unmarked bottle, a glass of amber beer, a tea cup, orange juice, water and barley grains illustrating kombucha tea based product-format context."
+      "hero_image": "/static/heroes/product-kombucha-tea-based-editorial.webp",
+      "hero_image_alt": "plain glass bottle of amber kombucha beside a small glass and an unmarked fermentation jar",
+      "override_frontmatter": true
     },
     "products/lamb-mutton": {
-      "hero_image": "/static/heroes/lamb-chops-bone-in.webp",
-      "hero_image_alt": "Two raw bone-in lamb chops on a dark ceramic tray illustrating lamb mutton product-format context."
+      "hero_image": "/static/heroes/product-lamb-mutton-editorial.webp",
+      "hero_image_alt": "Plain raw lamb chops and a small raw mutton-style meat cut on a dark ceramic tray",
+      "override_frontmatter": true
     },
     "products/laundry-detergent-boosters-additives": {
       "hero_image": "/static/heroes/laundry-fabric-spray-sheets.webp",
@@ -10057,6 +10106,11 @@
     "products/distilled-spirits": {
       "hero_image": "/static/heroes/product-distilled-spirits-editorial.webp",
       "hero_image_alt": "Two small plain unlabeled spirit bottles, one holding clear liquid and one amber liquid, beside a plain empty tasting glass.",
+      "override_frontmatter": true
+    },
+    "products/frozen-desserts": {
+      "hero_image": "/static/heroes/product-frozen-desserts-editorial.webp",
+      "hero_image_alt": "small bowl holding plain frozen dessert scoops and a simple unmarked frozen dessert cup",
       "override_frontmatter": true
     }
   }
