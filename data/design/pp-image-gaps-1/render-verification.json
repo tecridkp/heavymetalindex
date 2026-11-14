@@ -1,6 +1,6 @@
 {
   "status": "PASS",
-  "checked": 225,
+  "checked": 250,
   "checks": [
     "actual HeroBand SSR uses registered product src and alt despite old frontmatter",
     "locked Rice hero unchanged",
