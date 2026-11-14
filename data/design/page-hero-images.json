@@ -662,7 +662,14 @@
     "/static/heroes/product-toys-squeeze-editorial.webp": "c35a0783d4d69bf12a42fe6d4c708fc5b029ae7adabb7f6afc5313b3fd0ff6d5",
     "/static/heroes/product-toys-stuffing-materials-editorial.webp": "bb0c0f7a763bafc76ed1efbee20f8529bd4e1c51efa2660b7a626d2701aa7d3d",
     "/static/heroes/product-toys-yo-yo-elastic-tether-editorial.webp": "7494b90433f0e86713e118df9b9122c940083abc3781195e035b84026d20ae28",
-    "/static/heroes/product-traditional-eye-cosmetics-editorial.webp": "8eee3e06d4c9d75a308b3afad75d9c56a8037ae0d0a5f67bad34fc4634613cf1"
+    "/static/heroes/product-traditional-eye-cosmetics-editorial.webp": "8eee3e06d4c9d75a308b3afad75d9c56a8037ae0d0a5f67bad34fc4634613cf1",
+    "/static/heroes/product-true-tea-camellia-sinensis-editorial.webp": "2c46b94fddfc0e78afa1fcb3717c6b30541b580ca1707a56c6e2e94d28f8508e",
+    "/static/heroes/product-utensils-metal-editorial.webp": "283d3e4e96791b4ecb847e2df468a471641bd8a6920687ab46b32a1e8f8bae55",
+    "/static/heroes/product-utensils-plastic-silicone-tools-editorial.webp": "15ce834ceea772f176ef74313bbebcf4394f31a5967d00e5da6c64736dfadb51",
+    "/static/heroes/product-vegetable-beef-soup-editorial.webp": "00827876c7998b211d0f7b5fc820c6626367f61e2de60669cc0c38c494d57ef2",
+    "/static/heroes/product-vegetable-juices-non-root-editorial.webp": "a9e7ad46c1998e2d0cf362c0ff7fac911c5e03b200b1f321f177246c1403f959",
+    "/static/heroes/product-vegetable-juices-root-vegetable-containing-editorial.webp": "9df62ae4cc8f888bd1901b9f4da6f6c05b06f43448fab69e7d68466a1cdf74fc",
+    "/static/heroes/product-wild-mushrooms-editorial.webp": "b18f59ab26a64af46ead1b21e80e5d5e5c7bf6ba8fd83dff7a3bab98e3028627"
   },
   "pages": {
     "about": {
@@ -4463,16 +4470,19 @@
       "override_frontmatter": true
     },
     "products/true-tea-camellia-sinensis": {
-      "hero_image": "/static/heroes/matcha-green-powder-tea.webp",
-      "hero_image_alt": "Fine muted-green matcha powder and a plain bowl of green tea illustrating true tea camellia sinensis product-format context."
+      "hero_image": "/static/heroes/product-true-tea-camellia-sinensis-editorial.webp",
+      "hero_image_alt": "Loose black and green tea leaves in two small ceramic dishes beside a plain cup of amber brewed tea",
+      "override_frontmatter": true
     },
     "products/utensils-metal": {
-      "hero_image": "/static/heroes/kitchen-utensils-metal-silicone.webp",
-      "hero_image_alt": "Plain metal spoons and tongs beside silicone-style spatulas and a neutral serving spoon illustrating utensils metal product-format context."
+      "hero_image": "/static/heroes/product-utensils-metal-editorial.webp",
+      "hero_image_alt": "Plain stainless steel spoon, fork, ladle and cooking tongs on a dark ceramic tray.",
+      "override_frontmatter": true
     },
     "products/utensils-plastic-silicone-tools": {
-      "hero_image": "/static/heroes/kitchen-utensils-metal-silicone.webp",
-      "hero_image_alt": "Plain metal spoons and tongs beside silicone-style spatulas and a neutral serving spoon illustrating utensils plastic silicone tools product-format context."
+      "hero_image": "/static/heroes/product-utensils-plastic-silicone-tools-editorial.webp",
+      "hero_image_alt": "Plain silicone spatulas, a plastic ladle and simple kitchen tongs in muted colors.",
+      "override_frontmatter": true
     },
     "products/vacuum-cleaner-fragrance-additives": {
       "hero_image": "/static/heroes/product-vacuum-cleaner-fragrance-additives-editorial.webp",
@@ -4480,12 +4490,14 @@
       "override_frontmatter": true
     },
     "products/vegetable-juices-non-root": {
-      "hero_image": "/static/heroes/vegetable-juice-tomato-carrot.webp",
-      "hero_image_alt": "A glass of red-orange juice beside tomato, carrot and celery illustrating vegetable juices non root product-format context."
+      "hero_image": "/static/heroes/product-vegetable-juices-non-root-editorial.webp",
+      "hero_image_alt": "small glass of green vegetable juice beside an unmarked closed juice bottle, cucumber and a few green leaves.",
+      "override_frontmatter": true
     },
     "products/vegetable-juices-root-vegetable-containing": {
-      "hero_image": "/static/heroes/vegetable-juice-tomato-carrot.webp",
-      "hero_image_alt": "A glass of red-orange juice beside tomato, carrot and celery illustrating vegetable juices root vegetable containing product-format context."
+      "hero_image": "/static/heroes/product-vegetable-juices-root-vegetable-containing-editorial.webp",
+      "hero_image_alt": "Two plain glasses of muted orange and deep red vegetable juices beside carrots and a beetroot.",
+      "override_frontmatter": true
     },
     "products/vinegar": {
       "hero_image": "/static/heroes/vinegars-apple-cider-balsamic.webp",
@@ -4506,8 +4518,9 @@
       "override_frontmatter": true
     },
     "products/wild-mushrooms": {
-      "hero_image": "/static/heroes/mushrooms.webp",
-      "hero_image_alt": "Whole and halved brown cremini and white button mushrooms on a dark ceramic plate beside a burgundy cloth."
+      "hero_image": "/static/heroes/product-wild-mushrooms-editorial.webp",
+      "hero_image_alt": "compact assortment of generic edible chanterelle-shaped and bolete-shaped mushrooms on a dark ceramic tray",
+      "override_frontmatter": true
     },
     "products/window-glass-mirror-cleaners": {
       "hero_image": "/static/heroes/product-window-glass-mirror-cleaners-editorial.webp",
@@ -10269,6 +10282,11 @@
     "products/tomato-soup": {
       "hero_image": "/static/heroes/product-tomato-soup-editorial.webp",
       "hero_image_alt": "ceramic bowl of smooth red tomato soup beside a plain spoon and an unmarked closed soup can.",
+      "override_frontmatter": true
+    },
+    "products/vegetable-beef-soup": {
+      "hero_image": "/static/heroes/product-vegetable-beef-soup-editorial.webp",
+      "hero_image_alt": "small ceramic bowl of simple vegetable beef soup with small cooked meat, carrot and potato pieces, a plain spoon.",
       "override_frontmatter": true
     }
   }

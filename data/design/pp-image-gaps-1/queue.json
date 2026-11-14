@@ -4618,63 +4618,91 @@
       "title": "true tea camellia sinensis",
       "previous_image": "/static/heroes/matcha-green-powder-tea.webp",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "scene": "Loose black and green tea leaves in two small ceramic dishes beside a plain cup of amber brewed tea, no packaging.",
-      "alt": "Loose black and green tea leaves in two small ceramic dishes beside a plain cup of amber brewed tea"
+      "alt": "Loose black and green tea leaves in two small ceramic dishes beside a plain cup of amber brewed tea",
+      "path": "quartz/static/heroes/product-true-tea-camellia-sinensis-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-33a4e637-b79c-4896-b68d-e89b2e467b09.png",
+      "batch": 109,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "utensils-metal",
       "title": "Metal utensils",
       "previous_image": "/static/heroes/kitchen-utensils-metal-silicone.webp",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "scene": "Plain stainless steel spoon, fork, ladle and cooking tongs on a dark ceramic tray.",
-      "alt": "Plain stainless steel spoon, fork, ladle and cooking tongs on a dark ceramic tray."
+      "alt": "Plain stainless steel spoon, fork, ladle and cooking tongs on a dark ceramic tray.",
+      "path": "quartz/static/heroes/product-utensils-metal-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-1ef7ced8-568d-4f3f-9405-4a1baab9e359.png",
+      "batch": 109,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "utensils-plastic-silicone-tools",
       "title": "Plastic/silicone tools",
       "previous_image": "/static/heroes/kitchen-utensils-metal-silicone.webp",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "scene": "Plain silicone spatulas, a plastic ladle and simple kitchen tongs in muted colors.",
-      "alt": "Plain silicone spatulas, a plastic ladle and simple kitchen tongs in muted colors."
+      "alt": "Plain silicone spatulas, a plastic ladle and simple kitchen tongs in muted colors.",
+      "path": "quartz/static/heroes/product-utensils-plastic-silicone-tools-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-04c5f1ac-4ceb-4c16-af60-636433ed049c.png",
+      "batch": 109,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "vegetable-beef-soup",
       "title": "Vegetable beef soup",
       "previous_image": "/static/heroes/vegetable-beef-soups.webp",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "scene": "A small ceramic bowl of simple vegetable beef soup with small cooked meat, carrot and potato pieces, a plain spoon.",
-      "alt": "small ceramic bowl of simple vegetable beef soup with small cooked meat, carrot and potato pieces, a plain spoon."
+      "alt": "small ceramic bowl of simple vegetable beef soup with small cooked meat, carrot and potato pieces, a plain spoon.",
+      "path": "quartz/static/heroes/product-vegetable-beef-soup-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-03aa9e65-c48c-4c40-9ed0-952229501c8d.png",
+      "batch": 109,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "vegetable-juices-non-root",
       "title": "vegetable juices non root",
       "previous_image": "/static/heroes/vegetable-juice-tomato-carrot.webp",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "scene": "A small glass of green vegetable juice beside an unmarked closed juice bottle, cucumber and a few green leaves.",
-      "alt": "small glass of green vegetable juice beside an unmarked closed juice bottle, cucumber and a few green leaves."
+      "alt": "small glass of green vegetable juice beside an unmarked closed juice bottle, cucumber and a few green leaves.",
+      "path": "quartz/static/heroes/product-vegetable-juices-non-root-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-6f8d4f4a-30b0-46a3-9407-527c5e42d9b6.png",
+      "batch": 109,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "vegetable-juices-root-vegetable-containing",
       "title": "vegetable juices root vegetable containing",
       "previous_image": "/static/heroes/vegetable-juice-tomato-carrot.webp",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "scene": "Two plain glasses of muted orange and deep red vegetable juices beside carrots and a beetroot.",
-      "alt": "Two plain glasses of muted orange and deep red vegetable juices beside carrots and a beetroot."
+      "alt": "Two plain glasses of muted orange and deep red vegetable juices beside carrots and a beetroot.",
+      "path": "quartz/static/heroes/product-vegetable-juices-root-vegetable-containing-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-baba4a60-7dd1-4932-b362-872af09a747e.png",
+      "batch": 109,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "wild-mushrooms",
       "title": "Wild Mushrooms",
       "previous_image": "/static/heroes/mushrooms.webp",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "scene": "A compact assortment of generic edible chanterelle-shaped and bolete-shaped mushrooms on a dark ceramic tray, no foraging instruction or identification labels.",
-      "alt": "compact assortment of generic edible chanterelle-shaped and bolete-shaped mushrooms on a dark ceramic tray"
+      "alt": "compact assortment of generic edible chanterelle-shaped and bolete-shaped mushrooms on a dark ceramic tray",
+      "path": "quartz/static/heroes/product-wild-mushrooms-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-67c33b19-11ed-44d9-ac6b-1a399f24fc35.png",
+      "batch": 109,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     }
   ],
   "skipped": [
@@ -5283,6 +5311,11 @@
     {
       "batch": 13,
       "sha": "445c9e9b84e17bd5442ef490132bd9ab90d0fb2f",
+      "count": 25
+    },
+    {
+      "batch": 14,
+      "sha": "8a59d673689cb480c0ecaedb682c6bb763642f01",
       "count": 25
     }
   ],
