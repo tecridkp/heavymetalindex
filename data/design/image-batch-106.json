@@ -1,0 +1,688 @@
+{
+  "order": "PP-IMAGE-GAPS-CODEX-1",
+  "batch": 106,
+  "generationDate": "2026-11-14",
+  "generator": "Codex built-in image_gen tool",
+  "styleDocument": "docs/IMAGE-STYLE.md",
+  "commonPrompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene:",
+  "interpretation": "Conceptual editorial still lifes; not photographs of tested samples or analytical evidence.",
+  "assets": [
+    {
+      "slug": "laundry-detergent-boosters-additives",
+      "path": "quartz/static/heroes/product-laundry-detergent-boosters-additives-editorial.webp",
+      "url": "/static/heroes/product-laundry-detergent-boosters-additives-editorial.webp",
+      "original": "exec-fe37d6c6-452d-4b2d-a4ff-ab330787a596.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-fe37d6c6-452d-4b2d-a4ff-ab330787a596.png",
+      "originalSha256": "24fd20fc1bb8091373bd7092196f9b128eef3c5a4a49a3bcf900f5eaae1f1e96",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: A plain closed powder container beside a ceramic dish of white laundry booster granules and a plain scoop. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "A plain closed powder container beside a ceramic dish of white laundry booster granules and a plain scoop.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "69f50f896b3af60a1170184c23fbf37afca5955ea9d792f64b60bda6ce1d3a22",
+      "bytes": 89798,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/laundry-detergent-boosters-additives": {
+          "hero_image": "/static/heroes/product-laundry-detergent-boosters-additives-editorial.webp",
+          "hero_image_alt": "plain closed powder container beside a ceramic dish of white laundry booster granules and a plain scoop.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "laundry-detergents",
+      "path": "quartz/static/heroes/product-laundry-detergents-editorial.webp",
+      "url": "/static/heroes/product-laundry-detergents-editorial.webp",
+      "original": "exec-9ecffda7-f39a-4c2c-8554-c8a327e9fd13.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-9ecffda7-f39a-4c2c-8554-c8a327e9fd13.png",
+      "originalSha256": "cbd4bae7cba76a3cd50f121560ebf0e5fe4ee4736c9543ccb1ac047f06074aef",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: A plain liquid laundry detergent bottle, a small dish of powder and several simple opaque laundry pods, no brands. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "A plain liquid laundry detergent bottle, a small dish of powder and several simple opaque laundry pods, no brands.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "b04479ef3ba55a1e2526f570a378feec461d00f277ffe5daa99abf347477ff43",
+      "bytes": 56442,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/laundry-detergents": {
+          "hero_image": "/static/heroes/product-laundry-detergents-editorial.webp",
+          "hero_image_alt": "plain liquid laundry detergent bottle, a small dish of powder and several simple opaque laundry pods",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "laundry-prewash-products",
+      "path": "quartz/static/heroes/product-laundry-prewash-products-editorial.webp",
+      "url": "/static/heroes/product-laundry-prewash-products-editorial.webp",
+      "original": "exec-4d062f52-0b65-4f41-8996-bfec5bffa059.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-4d062f52-0b65-4f41-8996-bfec5bffa059.png",
+      "originalSha256": "c1750be82fba6982bf030f78be4dcb3ff44dab324d05d4fcece7c3b7a7400ab8",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: A plain prewash spray bottle, a simple stain-treatment stick and a folded neutral cloth, no stain-removal demonstration. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "A plain prewash spray bottle, a simple stain-treatment stick and a folded neutral cloth, no stain-removal demonstration.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "40459e40a06f488bd64dd7074943090adede828a49d5faa67b186145819669c5",
+      "bytes": 66954,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/laundry-prewash-products": {
+          "hero_image": "/static/heroes/product-laundry-prewash-products-editorial.webp",
+          "hero_image_alt": "plain prewash spray bottle, a simple stain-treatment stick and a folded neutral cloth",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "laundry-starch-sizing-fabric-finish",
+      "path": "quartz/static/heroes/product-laundry-starch-sizing-fabric-finish-editorial.webp",
+      "url": "/static/heroes/product-laundry-starch-sizing-fabric-finish-editorial.webp",
+      "original": "exec-7509bb63-d813-4f77-aa6c-91dff996040b.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-7509bb63-d813-4f77-aa6c-91dff996040b.png",
+      "originalSha256": "1ff256d248aa61827312ef8856e60d37ce2917fc576d7169964113fb13ccb611",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: A plain capped fabric starch spray can beside a small bowl of pale starch powder and folded neutral fabric. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "A plain capped fabric starch spray can beside a small bowl of pale starch powder and folded neutral fabric.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "68c288e8de399f96f97b0ad7eed462f42416d21f6dac8c23d306537fe766e5f1",
+      "bytes": 77990,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/laundry-starch-sizing-fabric-finish": {
+          "hero_image": "/static/heroes/product-laundry-starch-sizing-fabric-finish-editorial.webp",
+          "hero_image_alt": "plain capped fabric starch spray can beside a small bowl of pale starch powder and folded neutral fabric.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "leafy-vegetables-other",
+      "path": "quartz/static/heroes/product-leafy-vegetables-other-editorial.webp",
+      "url": "/static/heroes/product-leafy-vegetables-other-editorial.webp",
+      "original": "exec-53049286-cc9f-48da-bdde-a7b21c5de8f6.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-53049286-cc9f-48da-bdde-a7b21c5de8f6.png",
+      "originalSha256": "ba9e5d629beb6ea17a0520be1315fc5b261bc12173ba7e64087298f69345fcce",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: A small cluster of fresh kale, lettuce and chard leaves on a dark ceramic tray. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "A small cluster of fresh kale, lettuce and chard leaves on a dark ceramic tray.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "37185b0c9363733976059f8606295021a281f52804eb37c70a59d281f5c59b81",
+      "bytes": 128792,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/leafy-vegetables-other": {
+          "hero_image": "/static/heroes/product-leafy-vegetables-other-editorial.webp",
+          "hero_image_alt": "small cluster of fresh kale, lettuce and chard leaves on a dark ceramic tray.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "matcha",
+      "path": "quartz/static/heroes/product-matcha-editorial.webp",
+      "url": "/static/heroes/product-matcha-editorial.webp",
+      "original": "exec-68f57b7c-a584-46dc-84d4-453cb37e78df.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-68f57b7c-a584-46dc-84d4-453cb37e78df.png",
+      "originalSha256": "eda27e42d4b899bfadeae9223f40630c5ca80f91cf48a1e99e03aeae62b3e505",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: A shallow ceramic dish of fine green matcha powder beside a plain bowl of whisked green tea and a bamboo whisk. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "A shallow ceramic dish of fine green matcha powder beside a plain bowl of whisked green tea and a bamboo whisk.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "4fc3a25f6981e03d73304e86552d759b5b427c7c42fa61c463e192316f5549c9",
+      "bytes": 165348,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/matcha": {
+          "hero_image": "/static/heroes/product-matcha-editorial.webp",
+          "hero_image_alt": "shallow ceramic dish of fine green matcha powder beside a plain bowl of whisked green tea and a bamboo whisk.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "mineral-water",
+      "path": "quartz/static/heroes/product-mineral-water-editorial.webp",
+      "url": "/static/heroes/product-mineral-water-editorial.webp",
+      "original": "exec-3afcf5b1-858c-41af-962c-175fc8fba1a2.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-3afcf5b1-858c-41af-962c-175fc8fba1a2.png",
+      "originalSha256": "dbb42adca32c6717ad8f6d384d12a3258188a39d0d1f2b1864bdd34bdf8cdeee",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: A plain clear glass mineral-water bottle without label or markings beside a glass of clear water and a neutral stone. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "A plain clear glass mineral-water bottle without label or markings beside a glass of clear water and a neutral stone.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "486c3e33f4a495a0ce885657ecba908f34cb02104f4b34cc1a7d0286569b5945",
+      "bytes": 64122,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/mineral-water": {
+          "hero_image": "/static/heroes/product-mineral-water-editorial.webp",
+          "hero_image_alt": "plain clear glass mineral-water bottle without label or markings beside a glass of clear water and a neutral stone.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "non-root-vegetables",
+      "path": "quartz/static/heroes/product-non-root-vegetables-editorial.webp",
+      "url": "/static/heroes/product-non-root-vegetables-editorial.webp",
+      "original": "exec-22b391d2-6512-4ed0-9fd3-959a5ea88c19.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-22b391d2-6512-4ed0-9fd3-959a5ea88c19.png",
+      "originalSha256": "a19c6b7a0d010155eadc8ef5c7636de8955b3cc9d2fc55e6cdad1153eae67592",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: Fresh tomatoes, cucumber, zucchini and a bell pepper in a compact arrangement on a dark ceramic tray. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "Fresh tomatoes, cucumber, zucchini and a bell pepper in a compact arrangement on a dark ceramic tray.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "f406db991d311862122dbb728a98142922a0669e75ec6c0cfcb981fd4d713b42",
+      "bytes": 117950,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/non-root-vegetables": {
+          "hero_image": "/static/heroes/product-non-root-vegetables-editorial.webp",
+          "hero_image_alt": "Fresh tomatoes, cucumber, zucchini and a bell pepper in a compact arrangement on a dark ceramic tray.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "nut-seed-butters-other",
+      "path": "quartz/static/heroes/product-nut-seed-butters-other-editorial.webp",
+      "url": "/static/heroes/product-nut-seed-butters-other-editorial.webp",
+      "original": "exec-7affbf6e-c4d1-41d6-a8ab-2323cc6e5565.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-7affbf6e-c4d1-41d6-a8ab-2323cc6e5565.png",
+      "originalSha256": "7f19161f0d9cdc4f6cf2a0b6c47400cabfa9225509599023a210475a54acfd78",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: Two plain open jars holding pale nut butter and darker seed butter beside small dishes of the smooth spreads. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "Two plain open jars holding pale nut butter and darker seed butter beside small dishes of the smooth spreads.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "6cde6877f5167686f91e568b10fb6b952a5ba3b3c4b003598ce0929c771e3477",
+      "bytes": 101290,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/nut-seed-butters-other": {
+          "hero_image": "/static/heroes/product-nut-seed-butters-other-editorial.webp",
+          "hero_image_alt": "Two plain open jars holding pale nut butter and darker seed butter beside small dishes of the smooth spreads.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "nuts-seeds-other",
+      "path": "quartz/static/heroes/product-nuts-seeds-other-editorial.webp",
+      "url": "/static/heroes/product-nuts-seeds-other-editorial.webp",
+      "original": "exec-6d764f70-60eb-4605-8006-fd1fb5393325.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-6d764f70-60eb-4605-8006-fd1fb5393325.png",
+      "originalSha256": "495bb2bf82d70719a2590738c0e66d2e8a9c97addef72db6d4b31ab71bc28b60",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: Three small ceramic dishes holding mixed almonds, walnuts, pumpkin seeds and sunflower seeds. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "Three small ceramic dishes holding mixed almonds, walnuts, pumpkin seeds and sunflower seeds.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "215a5a5b350014054547bdef766cc9d37fd3b33b73e78ce8df3d0b78a5d706a1",
+      "bytes": 125176,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/nuts-seeds-other": {
+          "hero_image": "/static/heroes/product-nuts-seeds-other-editorial.webp",
+          "hero_image_alt": "Three small ceramic dishes holding mixed almonds, walnuts, pumpkin seeds and sunflower seeds.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "oral-products-other",
+      "path": "quartz/static/heroes/product-oral-products-other-editorial.webp",
+      "url": "/static/heroes/product-oral-products-other-editorial.webp",
+      "original": "exec-b22c0d21-cac1-431b-84d6-2d85ecfa6bde.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-b22c0d21-cac1-431b-84d6-2d85ecfa6bde.png",
+      "originalSha256": "efcf8a8d4be6446b7942a791fc263e779b785c0129c9f27591fc8a419aaead65",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: A plain small oral rinse bottle beside a toothbrush and a simple unmarked dental gel tube, no people. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "A plain small oral rinse bottle beside a toothbrush and a simple unmarked dental gel tube, no people.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "eec94e77f8950a791a24f4b27c0f1c68921574d1114a1620554046a02271047b",
+      "bytes": 71824,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/oral-products-other": {
+          "hero_image": "/static/heroes/product-oral-products-other-editorial.webp",
+          "hero_image_alt": "plain small oral rinse bottle beside a toothbrush and a simple unmarked dental gel tube",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "pasta-rice-based",
+      "path": "quartz/static/heroes/product-pasta-rice-based-editorial.webp",
+      "url": "/static/heroes/product-pasta-rice-based-editorial.webp",
+      "original": "exec-e4341fa2-05d2-4ef4-a8fb-7f938c11de55.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-e4341fa2-05d2-4ef4-a8fb-7f938c11de55.png",
+      "originalSha256": "c8f8adc4676c2ac60b6f441ddc5b719349e3b88517631443baf0b8dd5c5e0314",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: A small ceramic bowl of dry pale rice pasta shapes, a few dry strands and a plain scoop. No wheat garnish. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "A small ceramic bowl of dry pale rice pasta shapes, a few dry strands and a plain scoop. No wheat garnish.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "469cee99ef4a656ce4ca1078542638ce4e7d39ab43b71aa04b875a10b60a2462",
+      "bytes": 95478,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/pasta-rice-based": {
+          "hero_image": "/static/heroes/product-pasta-rice-based-editorial.webp",
+          "hero_image_alt": "small ceramic bowl of dry pale rice pasta shapes, a few dry strands and a plain scoop.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "pasta-wheat-based",
+      "path": "quartz/static/heroes/product-pasta-wheat-based-editorial.webp",
+      "url": "/static/heroes/product-pasta-wheat-based-editorial.webp",
+      "original": "exec-17bbe427-4c33-42e4-9d15-cae70f56f927.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-17bbe427-4c33-42e4-9d15-cae70f56f927.png",
+      "originalSha256": "b7f5abe7ce02d8c9397c005ce6eec99c806d930d9cc0bd029a3607eedaf4c1e3",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: A small ceramic bowl of dry golden wheat pasta shapes and a few dry spaghetti strands on the work surface. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "A small ceramic bowl of dry golden wheat pasta shapes and a few dry spaghetti strands on the work surface.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "74ee596631dd4e462f91c5b2ca2b82702f69171bf8f9afca1946c4cdbe4c143d",
+      "bytes": 107778,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/pasta-wheat-based": {
+          "hero_image": "/static/heroes/product-pasta-wheat-based-editorial.webp",
+          "hero_image_alt": "small ceramic bowl of dry golden wheat pasta shapes and a few dry spaghetti strands on the work surface.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "peptides-injectable-hormones",
+      "path": "quartz/static/heroes/product-peptides-injectable-hormones-editorial.webp",
+      "url": "/static/heroes/product-peptides-injectable-hormones-editorial.webp",
+      "original": "exec-c744e551-872f-486c-b452-5c92cb3c12e6.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-c744e551-872f-486c-b452-5c92cb3c12e6.png",
+      "originalSha256": "a12e04894ef2b58410ec2d3b41b811236e869486d04edace62c5d56324e21c90",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: Small plain sealed amber and clear laboratory vials beside a simple empty glass sample dish, research-material context only. No syringes, needles, doses, formulas, treatment claims or use demonstration. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "Small plain sealed amber and clear laboratory vials beside a simple empty glass sample dish, research-material context only. No syringes, needles, doses, formulas, treatment claims or use demonstration.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "afcb6dbecad53f92c7b000c07fc6e7d3c79ef807d765b68d88488fa889fd6d20",
+      "bytes": 79784,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/peptides-injectable-hormones": {
+          "hero_image": "/static/heroes/product-peptides-injectable-hormones-editorial.webp",
+          "hero_image_alt": "Plain sealed laboratory vials beside an empty glass dish.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "pet-chews-dental",
+      "path": "quartz/static/heroes/product-pet-chews-dental-editorial.webp",
+      "url": "/static/heroes/product-pet-chews-dental-editorial.webp",
+      "original": "exec-d59e819c-8157-4a9f-a92f-4c95f414776b.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-d59e819c-8157-4a9f-a92f-4c95f414776b.png",
+      "originalSha256": "1c8895a4e2fc849051081cef693506f9d64654f2ecc8c52f06408fa2359e5905",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: Plain textured pet dental chews and simple dried chew sticks in a small dark ceramic bowl, no animals. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "Plain textured pet dental chews and simple dried chew sticks in a small dark ceramic bowl, no animals.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "df7a8e07872e44cacf10019b80314f359c3234105601650d5b768d41ca7d1750",
+      "bytes": 119688,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/pet-chews-dental": {
+          "hero_image": "/static/heroes/product-pet-chews-dental-editorial.webp",
+          "hero_image_alt": "Plain textured pet dental chews and simple dried chew sticks in a small dark ceramic bowl",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "pet-food-canned-wet",
+      "path": "quartz/static/heroes/product-pet-food-canned-wet-editorial.webp",
+      "url": "/static/heroes/product-pet-food-canned-wet-editorial.webp",
+      "original": "exec-c840d8e7-b48e-4069-a312-75eb531a7505.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-c840d8e7-b48e-4069-a312-75eb531a7505.png",
+      "originalSha256": "f2abc8fa117f5e816885c5a36c386802badcfb4afea5a64bb001f425ee48889a",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: An open plain unmarked pet food can with cooked wet food beside a small plain pet bowl holding wet food. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "An open plain unmarked pet food can with cooked wet food beside a small plain pet bowl holding wet food.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "31c914a98e5a90d93c05e31f48ad37ec6c313e4607247139a586f8d4d1940d54",
+      "bytes": 95138,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/pet-food-canned-wet": {
+          "hero_image": "/static/heroes/product-pet-food-canned-wet-editorial.webp",
+          "hero_image_alt": "open plain unmarked pet food can with cooked wet food beside a small plain pet bowl holding wet food.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "pet-food-dry-kibble",
+      "path": "quartz/static/heroes/product-pet-food-dry-kibble-editorial.webp",
+      "url": "/static/heroes/product-pet-food-dry-kibble-editorial.webp",
+      "original": "exec-aa237522-d655-4e84-802a-8f0825c9f943.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-aa237522-d655-4e84-802a-8f0825c9f943.png",
+      "originalSha256": "76df952d00beb77c9f4bdf5b9f18fdf89513272f0aa5ca6b9b9aba41315eb617",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: A small plain ceramic pet bowl of dry brown kibble and a simple scoop, no animals. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "A small plain ceramic pet bowl of dry brown kibble and a simple scoop, no animals.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "fef695073162f1c9f62a38b6d315e016be74937ab8ffe8b08cb3ad78babf7925",
+      "bytes": 86628,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/pet-food-dry-kibble": {
+          "hero_image": "/static/heroes/product-pet-food-dry-kibble-editorial.webp",
+          "hero_image_alt": "small plain ceramic pet bowl of dry brown kibble and a simple scoop",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "pet-food-fish-marine-protein",
+      "path": "quartz/static/heroes/product-pet-food-fish-marine-protein-editorial.webp",
+      "url": "/static/heroes/product-pet-food-fish-marine-protein-editorial.webp",
+      "original": "exec-4ffe413e-c412-40fb-aac6-a42e529dc772.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-4ffe413e-c412-40fb-aac6-a42e529dc772.png",
+      "originalSha256": "da086b8de63d74e8690aac2b2d286420a654a2be2703796856720604b48544f5",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: A small plain ceramic pet bowl of brown kibble beside an unmarked sealed pet-food bag, no species or composition cues. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "A small plain ceramic pet bowl of brown kibble beside an unmarked sealed pet-food bag, no species or composition cues.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "6049c9ae424d8e21e07e259c772d7bbec49f780be59ca0dd40007a7c6e7c3a05",
+      "bytes": 59904,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/pet-food-fish-marine-protein": {
+          "hero_image": "/static/heroes/product-pet-food-fish-marine-protein-editorial.webp",
+          "hero_image_alt": "small plain ceramic pet bowl of brown kibble beside an unmarked sealed pet-food bag",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "pet-food-freeze-dried",
+      "path": "quartz/static/heroes/product-pet-food-freeze-dried-editorial.webp",
+      "url": "/static/heroes/product-pet-food-freeze-dried-editorial.webp",
+      "original": "exec-e2bf40df-4248-431d-bdc3-2bbe69fd5b00.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-e2bf40df-4248-431d-bdc3-2bbe69fd5b00.png",
+      "originalSha256": "75af604259ac05337705513d56abfdfab7e537ac0dbf2e5d9e0125b7aa3cc443",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: A small ceramic pet bowl of dry porous freeze-dried food pieces and a plain scoop. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "A small ceramic pet bowl of dry porous freeze-dried food pieces and a plain scoop.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "3784af640ccef0ec04c862898f15508a0986698aa2b77500ff70a22005f7c2ed",
+      "bytes": 108270,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/pet-food-freeze-dried": {
+          "hero_image": "/static/heroes/product-pet-food-freeze-dried-editorial.webp",
+          "hero_image_alt": "small ceramic pet bowl of dry porous freeze-dried food pieces and a plain scoop.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "pet-food-raw",
+      "path": "quartz/static/heroes/product-pet-food-raw-editorial.webp",
+      "url": "/static/heroes/product-pet-food-raw-editorial.webp",
+      "original": "exec-d5ad0af7-e906-4677-9560-e0bc7cbdf6a8.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-d5ad0af7-e906-4677-9560-e0bc7cbdf6a8.png",
+      "originalSha256": "82d8ef449402bd3b1bef8ca14851fd9ea8cbd5676cf36518869eb24084e5352f",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: A small plain ceramic pet bowl holding generic uncooked meat chunks beside a plain sealed storage tub, no animals or blood pools. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "A small plain ceramic pet bowl holding generic uncooked meat chunks beside a plain sealed storage tub, no animals or blood pools.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "98c20cf101963a9a0f826c67fb19d6bd8a77e66d1f50d5f02912e627045d77ce",
+      "bytes": 76690,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/pet-food-raw": {
+          "hero_image": "/static/heroes/product-pet-food-raw-editorial.webp",
+          "hero_image_alt": "small plain ceramic pet bowl holding generic uncooked meat chunks beside a plain sealed storage tub",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "pet-food-semi-moist",
+      "path": "quartz/static/heroes/product-pet-food-semi-moist-editorial.webp",
+      "url": "/static/heroes/product-pet-food-semi-moist-editorial.webp",
+      "original": "exec-16955647-3f92-46a0-92cc-0dc456170b4d.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-16955647-3f92-46a0-92cc-0dc456170b4d.png",
+      "originalSha256": "dab247f7b160965f952d59704494f75d06903811b00174875236f75822eb5225",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: A small ceramic pet bowl of soft semi-moist pet food nuggets beside a plain unmarked closed pouch. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "A small ceramic pet bowl of soft semi-moist pet food nuggets beside a plain unmarked closed pouch.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "df6548d2ec4ba0a65cf33a6fce7d6d0406492ae4871076f1abe21132eae33c6d",
+      "bytes": 80092,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/pet-food-semi-moist": {
+          "hero_image": "/static/heroes/product-pet-food-semi-moist-editorial.webp",
+          "hero_image_alt": "small ceramic pet bowl of soft semi-moist pet food nuggets beside a plain unmarked closed pouch.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "pet-milk-replacers-specialty-liquids",
+      "path": "quartz/static/heroes/product-pet-milk-replacers-specialty-liquids-editorial.webp",
+      "url": "/static/heroes/product-pet-milk-replacers-specialty-liquids-editorial.webp",
+      "original": "exec-3e60e167-e939-4ba2-ae47-ccc021a6fe10.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-3e60e167-e939-4ba2-ae47-ccc021a6fe10.png",
+      "originalSha256": "c9ce633c67533f4e8331d0b32534f8cd8b00c1feea3b60187be7f3f51602378b",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: A small plain pet feeding bottle holding pale liquid beside a ceramic bowl of pale milk-replacer powder, no animals or markings. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "A small plain pet feeding bottle holding pale liquid beside a ceramic bowl of pale milk-replacer powder, no animals or markings.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "7ff7968e4db87281a04aa3ed8ffa70b1f36df56d5c9969b7fc49ddd29725445a",
+      "bytes": 67834,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/pet-milk-replacers-specialty-liquids": {
+          "hero_image": "/static/heroes/product-pet-milk-replacers-specialty-liquids-editorial.webp",
+          "hero_image_alt": "small plain pet feeding bottle holding pale liquid beside a ceramic bowl of pale milk-replacer powder",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "pet-toppers-mixers-broths",
+      "path": "quartz/static/heroes/product-pet-toppers-mixers-broths-editorial.webp",
+      "url": "/static/heroes/product-pet-toppers-mixers-broths-editorial.webp",
+      "original": "exec-f77e4582-d87b-459e-ada4-c0e843123747.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-f77e4582-d87b-459e-ada4-c0e843123747.png",
+      "originalSha256": "325c5c1a42a5f503582f3fb65976294f9565633b77b69b448daf0efa70544d89",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: A small plain pet bowl with a little brown broth beside a small dish of dry food topper pieces and an unmarked closed pouch. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "A small plain pet bowl with a little brown broth beside a small dish of dry food topper pieces and an unmarked closed pouch.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "7b94a41ee07e456aa4aef19268e03812e5099152ca9708ba0b4d8b3e0bfa2ff4",
+      "bytes": 75474,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/pet-toppers-mixers-broths": {
+          "hero_image": "/static/heroes/product-pet-toppers-mixers-broths-editorial.webp",
+          "hero_image_alt": "small plain pet bowl with a little brown broth beside a small dish of dry food topper pieces and an unmarked closed pouch.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "pet-treats-snacks",
+      "path": "quartz/static/heroes/product-pet-treats-snacks-editorial.webp",
+      "url": "/static/heroes/product-pet-treats-snacks-editorial.webp",
+      "original": "exec-3a144c77-d617-44e4-84fd-2f4cab75b448.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-3a144c77-d617-44e4-84fd-2f4cab75b448.png",
+      "originalSha256": "a08a7e097e91d01e6f6a873abf7448ff451c623b0b0bff546145f30ebb9ebc4c",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: Plain small pet biscuits, chew sticks and simple dried snack pieces in a small ceramic pet bowl. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "Plain small pet biscuits, chew sticks and simple dried snack pieces in a small ceramic pet bowl.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "f7063480fbadef264d14173a7f638414ca7a990dd272d26d1b1506e3da206dfe",
+      "bytes": 120690,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/pet-treats-snacks": {
+          "hero_image": "/static/heroes/product-pet-treats-snacks-editorial.webp",
+          "hero_image_alt": "Plain small pet biscuits, chew sticks and simple dried snack pieces in a small ceramic pet bowl.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "plant-based-beverages",
+      "path": "quartz/static/heroes/product-plant-based-beverages-editorial.webp",
+      "url": "/static/heroes/product-plant-based-beverages-editorial.webp",
+      "original": "exec-ac0f80f6-9661-47c3-9210-374de16580d6.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-ac0f80f6-9661-47c3-9210-374de16580d6.png",
+      "originalSha256": "d2d76b093551eb55a8bc92c2d07075a9a187c98d32142db64c58dd1d5af5c57c",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: Two plain glasses of pale plant-based beverage beside small unmarked beverage bottles, without ingredient garnishes. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "Two plain glasses of pale plant-based beverage beside small unmarked beverage bottles, without ingredient garnishes.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "a4d759260789484bed014a1c414d19d56b4a3eb0f9444a0eeb5985753aafe316",
+      "bytes": 56378,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/plant-based-beverages": {
+          "hero_image": "/static/heroes/product-plant-based-beverages-editorial.webp",
+          "hero_image_alt": "Two plain glasses of pale plant-based beverage beside small unmarked beverage bottles, without ingredient garnishes.",
+          "override_frontmatter": true
+        }
+      }
+    }
+  ],
+  "pageCount": 25,
+  "uniqueNewAssetCount": 25
+}

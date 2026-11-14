@@ -3643,225 +3643,325 @@
       "title": "Laundry detergent boosters/additives",
       "previous_image": "/static/heroes/laundry-fabric-spray-sheets.webp",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "scene": "A plain closed powder container beside a ceramic dish of white laundry booster granules and a plain scoop.",
-      "alt": "plain closed powder container beside a ceramic dish of white laundry booster granules and a plain scoop."
+      "alt": "plain closed powder container beside a ceramic dish of white laundry booster granules and a plain scoop.",
+      "path": "quartz/static/heroes/product-laundry-detergent-boosters-additives-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-fe37d6c6-452d-4b2d-a4ff-ab330787a596.png",
+      "batch": 106,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "laundry-detergents",
       "title": "Laundry detergents (liquid, powder, pods/sheets, delicates)",
       "previous_image": "/static/heroes/laundry-fabric-spray-sheets.webp",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "scene": "A plain liquid laundry detergent bottle, a small dish of powder and several simple opaque laundry pods, no brands.",
-      "alt": "plain liquid laundry detergent bottle, a small dish of powder and several simple opaque laundry pods"
+      "alt": "plain liquid laundry detergent bottle, a small dish of powder and several simple opaque laundry pods",
+      "path": "quartz/static/heroes/product-laundry-detergents-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-9ecffda7-f39a-4c2c-8554-c8a327e9fd13.png",
+      "batch": 106,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "laundry-prewash-products",
       "title": "Laundry prewash products",
       "previous_image": "/static/heroes/laundry-fabric-spray-sheets.webp",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "scene": "A plain prewash spray bottle, a simple stain-treatment stick and a folded neutral cloth, no stain-removal demonstration.",
-      "alt": "plain prewash spray bottle, a simple stain-treatment stick and a folded neutral cloth"
+      "alt": "plain prewash spray bottle, a simple stain-treatment stick and a folded neutral cloth",
+      "path": "quartz/static/heroes/product-laundry-prewash-products-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-4d062f52-0b65-4f41-8996-bfec5bffa059.png",
+      "batch": 106,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "laundry-starch-sizing-fabric-finish",
       "title": "Laundry starch/sizing/fabric finish products",
       "previous_image": "/static/heroes/laundry-fabric-spray-sheets.webp",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "scene": "A plain capped fabric starch spray can beside a small bowl of pale starch powder and folded neutral fabric.",
-      "alt": "plain capped fabric starch spray can beside a small bowl of pale starch powder and folded neutral fabric."
+      "alt": "plain capped fabric starch spray can beside a small bowl of pale starch powder and folded neutral fabric.",
+      "path": "quartz/static/heroes/product-laundry-starch-sizing-fabric-finish-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-7509bb63-d813-4f77-aa6c-91dff996040b.png",
+      "batch": 106,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "leafy-vegetables-other",
       "title": "Leafy / Green Vegetables, Other",
       "previous_image": "/static/heroes/leafy-greens-spinach-kale-lettuce.webp",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "scene": "A small cluster of fresh kale, lettuce and chard leaves on a dark ceramic tray.",
-      "alt": "small cluster of fresh kale, lettuce and chard leaves on a dark ceramic tray."
+      "alt": "small cluster of fresh kale, lettuce and chard leaves on a dark ceramic tray.",
+      "path": "quartz/static/heroes/product-leafy-vegetables-other-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-53049286-cc9f-48da-bdde-a7b21c5de8f6.png",
+      "batch": 106,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "matcha",
       "title": "matcha",
       "previous_image": "/static/heroes/matcha-green-powder-tea.webp",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "scene": "A shallow ceramic dish of fine green matcha powder beside a plain bowl of whisked green tea and a bamboo whisk.",
-      "alt": "shallow ceramic dish of fine green matcha powder beside a plain bowl of whisked green tea and a bamboo whisk."
+      "alt": "shallow ceramic dish of fine green matcha powder beside a plain bowl of whisked green tea and a bamboo whisk.",
+      "path": "quartz/static/heroes/product-matcha-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-68f57b7c-a584-46dc-84d4-453cb37e78df.png",
+      "batch": 106,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "mineral-water",
       "title": "Mineral water",
       "previous_image": "/static/heroes/antimony-water-polyester.webp",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "scene": "A plain clear glass mineral-water bottle without label or markings beside a glass of clear water and a neutral stone.",
-      "alt": "plain clear glass mineral-water bottle without label or markings beside a glass of clear water and a neutral stone."
+      "alt": "plain clear glass mineral-water bottle without label or markings beside a glass of clear water and a neutral stone.",
+      "path": "quartz/static/heroes/product-mineral-water-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-3afcf5b1-858c-41af-962c-175fc8fba1a2.png",
+      "batch": 106,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "non-root-vegetables",
       "title": "Non-Root Vegetables",
       "previous_image": "/static/heroes/garden-vegetables-tomato-cucumber-asparagus.webp",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "scene": "Fresh tomatoes, cucumber, zucchini and a bell pepper in a compact arrangement on a dark ceramic tray.",
-      "alt": "Fresh tomatoes, cucumber, zucchini and a bell pepper in a compact arrangement on a dark ceramic tray."
+      "alt": "Fresh tomatoes, cucumber, zucchini and a bell pepper in a compact arrangement on a dark ceramic tray.",
+      "path": "quartz/static/heroes/product-non-root-vegetables-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-22b391d2-6512-4ed0-9fd3-959a5ea88c19.png",
+      "batch": 106,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "nut-seed-butters-other",
       "title": "Nut and Seed Butters, Other",
       "previous_image": "/static/heroes/nut-seed-butters-almond-sunflower.webp",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "scene": "Two plain open jars holding pale nut butter and darker seed butter beside small dishes of the smooth spreads.",
-      "alt": "Two plain open jars holding pale nut butter and darker seed butter beside small dishes of the smooth spreads."
+      "alt": "Two plain open jars holding pale nut butter and darker seed butter beside small dishes of the smooth spreads.",
+      "path": "quartz/static/heroes/product-nut-seed-butters-other-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-7affbf6e-c4d1-41d6-a8ab-2323cc6e5565.png",
+      "batch": 106,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "nuts-seeds-other",
       "title": "Nuts and Seeds, Other",
       "previous_image": "/static/heroes/nuts-seeds-cashews-almonds-walnuts.webp",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "scene": "Three small ceramic dishes holding mixed almonds, walnuts, pumpkin seeds and sunflower seeds.",
-      "alt": "Three small ceramic dishes holding mixed almonds, walnuts, pumpkin seeds and sunflower seeds."
+      "alt": "Three small ceramic dishes holding mixed almonds, walnuts, pumpkin seeds and sunflower seeds.",
+      "path": "quartz/static/heroes/product-nuts-seeds-other-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-6d764f70-60eb-4605-8006-fd1fb5393325.png",
+      "batch": 106,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "oral-products-other",
       "title": "Other oral products (case-by-case)",
       "previous_image": "/static/heroes/oral-care-tube-tablets-tray.webp",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "scene": "A plain small oral rinse bottle beside a toothbrush and a simple unmarked dental gel tube, no people.",
-      "alt": "plain small oral rinse bottle beside a toothbrush and a simple unmarked dental gel tube"
+      "alt": "plain small oral rinse bottle beside a toothbrush and a simple unmarked dental gel tube",
+      "path": "quartz/static/heroes/product-oral-products-other-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-b22c0d21-cac1-431b-84d6-2d85ecfa6bde.png",
+      "batch": 106,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "pasta-rice-based",
       "title": "Pasta (rice-based)",
       "previous_image": "/static/heroes/rice-grain-flour-noodles-cakes.webp",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "scene": "A small ceramic bowl of dry pale rice pasta shapes, a few dry strands and a plain scoop. No wheat garnish.",
-      "alt": "small ceramic bowl of dry pale rice pasta shapes, a few dry strands and a plain scoop."
+      "alt": "small ceramic bowl of dry pale rice pasta shapes, a few dry strands and a plain scoop.",
+      "path": "quartz/static/heroes/product-pasta-rice-based-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-e4341fa2-05d2-4ef4-a8fb-7f938c11de55.png",
+      "batch": 106,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "pasta-wheat-based",
       "title": "Pasta (wheat-based)",
       "previous_image": "/static/heroes/pasta-noodles-quinoa-grains.webp",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "scene": "A small ceramic bowl of dry golden wheat pasta shapes and a few dry spaghetti strands on the work surface.",
-      "alt": "small ceramic bowl of dry golden wheat pasta shapes and a few dry spaghetti strands on the work surface."
+      "alt": "small ceramic bowl of dry golden wheat pasta shapes and a few dry spaghetti strands on the work surface.",
+      "path": "quartz/static/heroes/product-pasta-wheat-based-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-17bbe427-4c33-42e4-9d15-cae70f56f927.png",
+      "batch": 106,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "peptides-injectable-hormones",
       "title": "Injectable peptide hormones (GLP-1 analogs, GH secretagogues, synthetic peptides)",
       "previous_image": "/static/heroes/injectable-vials-closed-syringe.webp",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "scene": "Small plain sealed amber and clear laboratory vials beside a simple empty glass sample dish, research-material context only. No syringes, needles, doses, formulas, treatment claims or use demonstration.",
-      "alt": "Plain sealed laboratory vials beside an empty glass dish."
+      "alt": "Plain sealed laboratory vials beside an empty glass dish.",
+      "path": "quartz/static/heroes/product-peptides-injectable-hormones-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-c744e551-872f-486c-b452-5c92cb3c12e6.png",
+      "batch": 106,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "pet-chews-dental",
       "title": "Pet chews (including dental chews)",
       "previous_image": "/static/heroes/pet-chews-treats-plain.webp",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "scene": "Plain textured pet dental chews and simple dried chew sticks in a small dark ceramic bowl, no animals.",
-      "alt": "Plain textured pet dental chews and simple dried chew sticks in a small dark ceramic bowl"
+      "alt": "Plain textured pet dental chews and simple dried chew sticks in a small dark ceramic bowl",
+      "path": "quartz/static/heroes/product-pet-chews-dental-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-d59e819c-8157-4a9f-a92f-4c95f414776b.png",
+      "batch": 106,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "pet-food-canned-wet",
       "title": "Complete & balanced canned/wet",
       "previous_image": "/static/heroes/pet-food-kibble-wet-food.webp",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "scene": "An open plain unmarked pet food can with cooked wet food beside a small plain pet bowl holding wet food.",
-      "alt": "open plain unmarked pet food can with cooked wet food beside a small plain pet bowl holding wet food."
+      "alt": "open plain unmarked pet food can with cooked wet food beside a small plain pet bowl holding wet food.",
+      "path": "quartz/static/heroes/product-pet-food-canned-wet-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-c840d8e7-b48e-4069-a312-75eb531a7505.png",
+      "batch": 106,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "pet-food-dry-kibble",
       "title": "Complete & balanced dry (kibble)",
       "previous_image": "/static/heroes/pet-food-kibble-wet-food.webp",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "scene": "A small plain ceramic pet bowl of dry brown kibble and a simple scoop, no animals.",
-      "alt": "small plain ceramic pet bowl of dry brown kibble and a simple scoop"
+      "alt": "small plain ceramic pet bowl of dry brown kibble and a simple scoop",
+      "path": "quartz/static/heroes/product-pet-food-dry-kibble-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-aa237522-d655-4e84-802a-8f0825c9f943.png",
+      "batch": 106,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "pet-food-fish-marine-protein",
       "title": "Fish-based / marine-protein complete diets (iAs/MeHg/tHg-dirty matrix)",
       "previous_image": "/static/heroes/pet-food-kibble-wet-food.webp",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "scene": "A small plain ceramic pet bowl of brown kibble beside an unmarked sealed pet-food bag, no species or composition cues.",
-      "alt": "small plain ceramic pet bowl of brown kibble beside an unmarked sealed pet-food bag"
+      "alt": "small plain ceramic pet bowl of brown kibble beside an unmarked sealed pet-food bag",
+      "path": "quartz/static/heroes/product-pet-food-fish-marine-protein-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-4ffe413e-c412-40fb-aac6-a42e529dc772.png",
+      "batch": 106,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "pet-food-freeze-dried",
       "title": "Freeze-dried/dehydrated pet foods (including freeze-dried raw)",
       "previous_image": "/static/heroes/pet-food-raw-freeze-dried-broth.webp",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "scene": "A small ceramic pet bowl of dry porous freeze-dried food pieces and a plain scoop.",
-      "alt": "small ceramic pet bowl of dry porous freeze-dried food pieces and a plain scoop."
+      "alt": "small ceramic pet bowl of dry porous freeze-dried food pieces and a plain scoop.",
+      "path": "quartz/static/heroes/product-pet-food-freeze-dried-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-e2bf40df-4248-431d-bdc3-2bbe69fd5b00.png",
+      "batch": 106,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "pet-food-raw",
       "title": "Raw pet foods (frozen/chilled raw diets)",
       "previous_image": "/static/heroes/pet-food-raw-freeze-dried-broth.webp",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "scene": "A small plain ceramic pet bowl holding generic uncooked meat chunks beside a plain sealed storage tub, no animals or blood pools.",
-      "alt": "small plain ceramic pet bowl holding generic uncooked meat chunks beside a plain sealed storage tub"
+      "alt": "small plain ceramic pet bowl holding generic uncooked meat chunks beside a plain sealed storage tub",
+      "path": "quartz/static/heroes/product-pet-food-raw-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-d5ad0af7-e906-4677-9560-e0bc7cbdf6a8.png",
+      "batch": 106,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "pet-food-semi-moist",
       "title": "Semi-moist pet foods",
       "previous_image": "/static/heroes/pet-food-kibble-wet-food.webp",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "scene": "A small ceramic pet bowl of soft semi-moist pet food nuggets beside a plain unmarked closed pouch.",
-      "alt": "small ceramic pet bowl of soft semi-moist pet food nuggets beside a plain unmarked closed pouch."
+      "alt": "small ceramic pet bowl of soft semi-moist pet food nuggets beside a plain unmarked closed pouch.",
+      "path": "quartz/static/heroes/product-pet-food-semi-moist-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-16955647-3f92-46a0-92cc-0dc456170b4d.png",
+      "batch": 106,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "pet-milk-replacers-specialty-liquids",
       "title": "Milk replacers and specialty pet liquids",
       "previous_image": "/static/heroes/milk-cream-unmarked-can-bottle.webp",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "scene": "A small plain pet feeding bottle holding pale liquid beside a ceramic bowl of pale milk-replacer powder, no animals or markings.",
-      "alt": "small plain pet feeding bottle holding pale liquid beside a ceramic bowl of pale milk-replacer powder"
+      "alt": "small plain pet feeding bottle holding pale liquid beside a ceramic bowl of pale milk-replacer powder",
+      "path": "quartz/static/heroes/product-pet-milk-replacers-specialty-liquids-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-3e60e167-e939-4ba2-ae47-ccc021a6fe10.png",
+      "batch": 106,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "pet-toppers-mixers-broths",
       "title": "Toppers/mixers/broths",
       "previous_image": "/static/heroes/pet-food-raw-freeze-dried-broth.webp",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "scene": "A small plain pet bowl with a little brown broth beside a small dish of dry food topper pieces and an unmarked closed pouch.",
-      "alt": "small plain pet bowl with a little brown broth beside a small dish of dry food topper pieces and an unmarked closed pouch."
+      "alt": "small plain pet bowl with a little brown broth beside a small dish of dry food topper pieces and an unmarked closed pouch.",
+      "path": "quartz/static/heroes/product-pet-toppers-mixers-broths-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-f77e4582-d87b-459e-ada4-c0e843123747.png",
+      "batch": 106,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "pet-treats-snacks",
       "title": "Pet treats/snacks",
       "previous_image": "/static/heroes/pet-chews-treats-plain.webp",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "scene": "Plain small pet biscuits, chew sticks and simple dried snack pieces in a small ceramic pet bowl.",
-      "alt": "Plain small pet biscuits, chew sticks and simple dried snack pieces in a small ceramic pet bowl."
+      "alt": "Plain small pet biscuits, chew sticks and simple dried snack pieces in a small ceramic pet bowl.",
+      "path": "quartz/static/heroes/product-pet-treats-snacks-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-3a144c77-d617-44e4-84fd-2f4cab75b448.png",
+      "batch": 106,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "plant-based-beverages",
       "title": "Plant-based beverages",
       "previous_image": "/static/heroes/almond-plant-beverage.webp",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "scene": "Two plain glasses of pale plant-based beverage beside small unmarked beverage bottles, without ingredient garnishes.",
-      "alt": "Two plain glasses of pale plant-based beverage beside small unmarked beverage bottles, without ingredient garnishes."
+      "alt": "Two plain glasses of pale plant-based beverage beside small unmarked beverage bottles, without ingredient garnishes.",
+      "path": "quartz/static/heroes/product-plant-based-beverages-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-ac0f80f6-9661-47c3-9210-374de16580d6.png",
+      "batch": 106,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "plant-milks-non-soy-non-rice",
@@ -4968,6 +5068,11 @@
     {
       "batch": 10,
       "sha": "4d92d5c84bb1e7200f560de6b0c91444b7745112",
+      "count": 25
+    },
+    {
+      "batch": 11,
+      "sha": "f3d98f552369757d3a77fd0c38fd7baf90005718",
       "count": 25
     }
   ],

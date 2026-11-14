@@ -587,7 +587,32 @@
     "/static/heroes/product-hot-chili-sauces-editorial.webp": "793eca57a82a7de283fa532e49aa9f01bca713d911e5bd8e7ccf5c265f5929e7",
     "/static/heroes/product-household-specialty-cleaners-other-editorial.webp": "fdf73e4c50663dbe810e846a96d81e2f0e9c7e2dd397ec20c16e11d466d9b95e",
     "/static/heroes/product-kombucha-tea-based-editorial.webp": "e8db39b99a3f3032143f376961bbc4841dc2c4915359b7e31e6cef8003ba666b",
-    "/static/heroes/product-lamb-mutton-editorial.webp": "0b9008c358af67ee82affbc143e9d4d20e3a85e49bdb9b96550ce04ef4144b8f"
+    "/static/heroes/product-lamb-mutton-editorial.webp": "0b9008c358af67ee82affbc143e9d4d20e3a85e49bdb9b96550ce04ef4144b8f",
+    "/static/heroes/product-laundry-detergent-boosters-additives-editorial.webp": "69f50f896b3af60a1170184c23fbf37afca5955ea9d792f64b60bda6ce1d3a22",
+    "/static/heroes/product-laundry-detergents-editorial.webp": "b04479ef3ba55a1e2526f570a378feec461d00f277ffe5daa99abf347477ff43",
+    "/static/heroes/product-laundry-prewash-products-editorial.webp": "40459e40a06f488bd64dd7074943090adede828a49d5faa67b186145819669c5",
+    "/static/heroes/product-laundry-starch-sizing-fabric-finish-editorial.webp": "68c288e8de399f96f97b0ad7eed462f42416d21f6dac8c23d306537fe766e5f1",
+    "/static/heroes/product-leafy-vegetables-other-editorial.webp": "37185b0c9363733976059f8606295021a281f52804eb37c70a59d281f5c59b81",
+    "/static/heroes/product-matcha-editorial.webp": "4fc3a25f6981e03d73304e86552d759b5b427c7c42fa61c463e192316f5549c9",
+    "/static/heroes/product-mineral-water-editorial.webp": "486c3e33f4a495a0ce885657ecba908f34cb02104f4b34cc1a7d0286569b5945",
+    "/static/heroes/product-non-root-vegetables-editorial.webp": "f406db991d311862122dbb728a98142922a0669e75ec6c0cfcb981fd4d713b42",
+    "/static/heroes/product-nut-seed-butters-other-editorial.webp": "6cde6877f5167686f91e568b10fb6b952a5ba3b3c4b003598ce0929c771e3477",
+    "/static/heroes/product-nuts-seeds-other-editorial.webp": "215a5a5b350014054547bdef766cc9d37fd3b33b73e78ce8df3d0b78a5d706a1",
+    "/static/heroes/product-oral-products-other-editorial.webp": "eec94e77f8950a791a24f4b27c0f1c68921574d1114a1620554046a02271047b",
+    "/static/heroes/product-pasta-rice-based-editorial.webp": "469cee99ef4a656ce4ca1078542638ce4e7d39ab43b71aa04b875a10b60a2462",
+    "/static/heroes/product-pasta-wheat-based-editorial.webp": "74ee596631dd4e462f91c5b2ca2b82702f69171bf8f9afca1946c4cdbe4c143d",
+    "/static/heroes/product-peptides-injectable-hormones-editorial.webp": "afcb6dbecad53f92c7b000c07fc6e7d3c79ef807d765b68d88488fa889fd6d20",
+    "/static/heroes/product-pet-chews-dental-editorial.webp": "df7a8e07872e44cacf10019b80314f359c3234105601650d5b768d41ca7d1750",
+    "/static/heroes/product-pet-food-canned-wet-editorial.webp": "31c914a98e5a90d93c05e31f48ad37ec6c313e4607247139a586f8d4d1940d54",
+    "/static/heroes/product-pet-food-dry-kibble-editorial.webp": "fef695073162f1c9f62a38b6d315e016be74937ab8ffe8b08cb3ad78babf7925",
+    "/static/heroes/product-pet-food-fish-marine-protein-editorial.webp": "6049c9ae424d8e21e07e259c772d7bbec49f780be59ca0dd40007a7c6e7c3a05",
+    "/static/heroes/product-pet-food-freeze-dried-editorial.webp": "3784af640ccef0ec04c862898f15508a0986698aa2b77500ff70a22005f7c2ed",
+    "/static/heroes/product-pet-food-raw-editorial.webp": "98c20cf101963a9a0f826c67fb19d6bd8a77e66d1f50d5f02912e627045d77ce",
+    "/static/heroes/product-pet-food-semi-moist-editorial.webp": "df6548d2ec4ba0a65cf33a6fce7d6d0406492ae4871076f1abe21132eae33c6d",
+    "/static/heroes/product-pet-milk-replacers-specialty-liquids-editorial.webp": "7ff7968e4db87281a04aa3ed8ffa70b1f36df56d5c9969b7fc49ddd29725445a",
+    "/static/heroes/product-pet-toppers-mixers-broths-editorial.webp": "7b94a41ee07e456aa4aef19268e03812e5099152ca9708ba0b4d8b3e0bfa2ff4",
+    "/static/heroes/product-pet-treats-snacks-editorial.webp": "f7063480fbadef264d14173a7f638414ca7a990dd272d26d1b1506e3da206dfe",
+    "/static/heroes/product-plant-based-beverages-editorial.webp": "a4d759260789484bed014a1c414d19d56b4a3eb0f9444a0eeb5985753aafe316"
   },
   "pages": {
     "about": {
@@ -3536,28 +3561,33 @@
       "override_frontmatter": true
     },
     "products/laundry-detergent-boosters-additives": {
-      "hero_image": "/static/heroes/laundry-fabric-spray-sheets.webp",
-      "hero_image_alt": "An unmarked spray bottle beside folded neutral fabric and plain laundry sheets illustrating laundry detergent boosters additives product-format context."
+      "hero_image": "/static/heroes/product-laundry-detergent-boosters-additives-editorial.webp",
+      "hero_image_alt": "plain closed powder container beside a ceramic dish of white laundry booster granules and a plain scoop.",
+      "override_frontmatter": true
     },
     "products/laundry-detergents": {
-      "hero_image": "/static/heroes/laundry-fabric-spray-sheets.webp",
-      "hero_image_alt": "An unmarked spray bottle beside folded neutral fabric and plain laundry sheets illustrating laundry detergents product-format context."
+      "hero_image": "/static/heroes/product-laundry-detergents-editorial.webp",
+      "hero_image_alt": "plain liquid laundry detergent bottle, a small dish of powder and several simple opaque laundry pods",
+      "override_frontmatter": true
     },
     "products/laundry-prewash-products": {
-      "hero_image": "/static/heroes/laundry-fabric-spray-sheets.webp",
-      "hero_image_alt": "An unmarked spray bottle beside folded neutral fabric and plain laundry sheets illustrating laundry prewash products product-format context."
+      "hero_image": "/static/heroes/product-laundry-prewash-products-editorial.webp",
+      "hero_image_alt": "plain prewash spray bottle, a simple stain-treatment stick and a folded neutral cloth",
+      "override_frontmatter": true
     },
     "products/laundry-starch-sizing-fabric-finish": {
-      "hero_image": "/static/heroes/laundry-fabric-spray-sheets.webp",
-      "hero_image_alt": "An unmarked spray bottle beside folded neutral fabric and plain laundry sheets illustrating laundry starch sizing fabric finish product-format context."
+      "hero_image": "/static/heroes/product-laundry-starch-sizing-fabric-finish-editorial.webp",
+      "hero_image_alt": "plain capped fabric starch spray can beside a small bowl of pale starch powder and folded neutral fabric.",
+      "override_frontmatter": true
     },
     "products/lead-benchmark-context": {
       "hero_image": "/static/heroes/lead-food-soil-water.webp",
       "hero_image_alt": "Wheat, carrots, soil and drinking water illustrating lead benchmark context product-format context."
     },
     "products/leafy-vegetables-other": {
-      "hero_image": "/static/heroes/leafy-greens-spinach-kale-lettuce.webp",
-      "hero_image_alt": "Spinach, kale, collard greens, romaine and iceberg lettuce illustrating leafy vegetables other product-format context."
+      "hero_image": "/static/heroes/product-leafy-vegetables-other-editorial.webp",
+      "hero_image_alt": "small cluster of fresh kale, lettuce and chard leaves on a dark ceramic tray.",
+      "override_frontmatter": true
     },
     "products/leave-on-hair-preparations": {
       "hero_image": "/static/heroes/product-leave-on-hair-preparations-editorial.webp",
@@ -3595,8 +3625,9 @@
       "override_frontmatter": true
     },
     "products/matcha": {
-      "hero_image": "/static/heroes/matcha-green-powder-tea.webp",
-      "hero_image_alt": "Fine muted-green matcha powder and a plain bowl of green tea illustrating matcha product-format context."
+      "hero_image": "/static/heroes/product-matcha-editorial.webp",
+      "hero_image_alt": "shallow ceramic dish of fine green matcha powder beside a plain bowl of whisked green tea and a bamboo whisk.",
+      "override_frontmatter": true
     },
     "products/meat-and-poultry-purees": {
       "hero_image": "/static/heroes/infant-food-purees-unmarked-bowls.webp",
@@ -3631,8 +3662,9 @@
       "hero_image_alt": "A butter block, an unmarked jar of fine pale powder and a glass of milk illustrating milk and dairy product-format context."
     },
     "products/mineral-water": {
-      "hero_image": "/static/heroes/antimony-water-polyester.webp",
-      "hero_image_alt": "A water bottle, drinking glass and polyester fabric illustrating mineral water product-format context."
+      "hero_image": "/static/heroes/product-mineral-water-editorial.webp",
+      "hero_image_alt": "plain clear glass mineral-water bottle without label or markings beside a glass of clear water and a neutral stone.",
+      "override_frontmatter": true
     },
     "products/mixed-meals-non-rice": {
       "hero_image": "/static/heroes/product-mixed-meals-non-rice-editorial.webp",
@@ -3667,12 +3699,14 @@
       "hero_image_alt": "Five unmarked ceramic bowls of smooth pureed foods illustrating non root vegetable purees product-format context."
     },
     "products/non-root-vegetables": {
-      "hero_image": "/static/heroes/garden-vegetables-tomato-cucumber-asparagus.webp",
-      "hero_image_alt": "Tomato, cucumber, green bell pepper, celery and asparagus illustrating non root vegetables product-format context."
+      "hero_image": "/static/heroes/product-non-root-vegetables-editorial.webp",
+      "hero_image_alt": "Fresh tomatoes, cucumber, zucchini and a bell pepper in a compact arrangement on a dark ceramic tray.",
+      "override_frontmatter": true
     },
     "products/nut-seed-butters-other": {
-      "hero_image": "/static/heroes/nut-seed-butters-almond-sunflower.webp",
-      "hero_image_alt": "Separate dishes of pale nut and seed butters beside almonds and sunflower seeds illustrating nut seed butters other product-format context."
+      "hero_image": "/static/heroes/product-nut-seed-butters-other-editorial.webp",
+      "hero_image_alt": "Two plain open jars holding pale nut butter and darker seed butter beside small dishes of the smooth spreads.",
+      "override_frontmatter": true
     },
     "products/nutritional-beverage-child": {
       "hero_image": "/static/heroes/product-nutritional-beverage-child-editorial.webp",
@@ -3680,8 +3714,9 @@
       "override_frontmatter": true
     },
     "products/nuts-seeds-other": {
-      "hero_image": "/static/heroes/nuts-seeds-cashews-almonds-walnuts.webp",
-      "hero_image_alt": "Cashews, almonds, walnut pieces and pumpkin seeds in a shallow ceramic tray illustrating nuts seeds other product-format context."
+      "hero_image": "/static/heroes/product-nuts-seeds-other-editorial.webp",
+      "hero_image_alt": "Three small ceramic dishes holding mixed almonds, walnuts, pumpkin seeds and sunflower seeds.",
+      "override_frontmatter": true
     },
     "products/odor-removers-hard-surfaces": {
       "hero_image": "/static/heroes/product-odor-removers-hard-surfaces-editorial.webp",
@@ -3702,8 +3737,9 @@
       "hero_image_alt": "An unmarked oral-irrigator device with an empty reservoir, simple handpiece and separate tips illustrating oral irrigators water flossers product-format context."
     },
     "products/oral-products-other": {
-      "hero_image": "/static/heroes/oral-care-tube-tablets-tray.webp",
-      "hero_image_alt": "An unmarked oral-care tube, toothbrush, plain tablets and a clear removable appliance tray illustrating oral products other product-format context."
+      "hero_image": "/static/heroes/product-oral-products-other-editorial.webp",
+      "hero_image_alt": "plain small oral rinse bottle beside a toothbrush and a simple unmarked dental gel tube",
+      "override_frontmatter": true
     },
     "products/other-grain-products": {
       "hero_image": "/static/heroes/product-other-grain-products-editorial.webp",
@@ -3721,12 +3757,14 @@
       "override_frontmatter": true
     },
     "products/pasta-rice-based": {
-      "hero_image": "/static/heroes/rice-grain-flour-noodles-cakes.webp",
-      "hero_image_alt": "Rice grain, rice flour, rice noodles, puffed rice and rice cakes illustrating pasta rice based product-format context."
+      "hero_image": "/static/heroes/product-pasta-rice-based-editorial.webp",
+      "hero_image_alt": "small ceramic bowl of dry pale rice pasta shapes, a few dry strands and a plain scoop.",
+      "override_frontmatter": true
     },
     "products/pasta-wheat-based": {
-      "hero_image": "/static/heroes/pasta-noodles-quinoa-grains.webp",
-      "hero_image_alt": "Plain noodles, egg noodles, pasta, whole wheat pasta and quinoa illustrating pasta wheat based product-format context."
+      "hero_image": "/static/heroes/product-pasta-wheat-based-editorial.webp",
+      "hero_image_alt": "small ceramic bowl of dry golden wheat pasta shapes and a few dry spaghetti strands on the work surface.",
+      "override_frontmatter": true
     },
     "products/peanut-butter": {
       "hero_image": "/static/heroes/peanuts-butter-golden-oil.webp",
@@ -3737,8 +3775,9 @@
       "hero_image_alt": "Whole and shelled peanuts, a dish of peanut butter and an unmarked bottle of golden oil illustrating peanuts product-format context."
     },
     "products/peptides-injectable-hormones": {
-      "hero_image": "/static/heroes/injectable-vials-closed-syringe.webp",
-      "hero_image_alt": "Plain sealed injectable-style vials and a capped unused syringe illustrating peptides injectable hormones product-format context."
+      "hero_image": "/static/heroes/product-peptides-injectable-hormones-editorial.webp",
+      "hero_image_alt": "Plain sealed laboratory vials beside an empty glass dish.",
+      "override_frontmatter": true
     },
     "products/peptides-nasal-sublingual": {
       "hero_image": "/static/heroes/product-peptides-nasal-sublingual-editorial.webp",
@@ -3755,36 +3794,44 @@
       "override_frontmatter": true
     },
     "products/pet-chews-dental": {
-      "hero_image": "/static/heroes/pet-chews-treats-plain.webp",
-      "hero_image_alt": "Separate dishes of plain tan pet-chew twists and round brown pet-treat biscuits illustrating pet chews dental product-format context."
+      "hero_image": "/static/heroes/product-pet-chews-dental-editorial.webp",
+      "hero_image_alt": "Plain textured pet dental chews and simple dried chew sticks in a small dark ceramic bowl",
+      "override_frontmatter": true
     },
     "products/pet-food-canned-wet": {
-      "hero_image": "/static/heroes/pet-food-kibble-wet-food.webp",
-      "hero_image_alt": "Separate dishes of brown dry pet-food kibble and moist cooked pet-food chunks beside an unmarked container illustrating pet food canned wet product-format context."
+      "hero_image": "/static/heroes/product-pet-food-canned-wet-editorial.webp",
+      "hero_image_alt": "open plain unmarked pet food can with cooked wet food beside a small plain pet bowl holding wet food.",
+      "override_frontmatter": true
     },
     "products/pet-food-dry-kibble": {
-      "hero_image": "/static/heroes/pet-food-kibble-wet-food.webp",
-      "hero_image_alt": "Separate dishes of brown dry pet-food kibble and moist cooked pet-food chunks beside an unmarked container illustrating pet food dry kibble product-format context."
+      "hero_image": "/static/heroes/product-pet-food-dry-kibble-editorial.webp",
+      "hero_image_alt": "small plain ceramic pet bowl of dry brown kibble and a simple scoop",
+      "override_frontmatter": true
     },
     "products/pet-food-fish-marine-protein": {
-      "hero_image": "/static/heroes/pet-food-kibble-wet-food.webp",
-      "hero_image_alt": "Separate dishes of brown dry pet-food kibble and moist cooked pet-food chunks beside an unmarked container illustrating pet food fish marine protein product-format context."
+      "hero_image": "/static/heroes/product-pet-food-fish-marine-protein-editorial.webp",
+      "hero_image_alt": "small plain ceramic pet bowl of brown kibble beside an unmarked sealed pet-food bag",
+      "override_frontmatter": true
     },
     "products/pet-food-freeze-dried": {
-      "hero_image": "/static/heroes/pet-food-raw-freeze-dried-broth.webp",
-      "hero_image_alt": "Separate dishes of raw minced meat and pale porous dried-food cubes beside a vessel of clear broth illustrating pet food freeze dried product-format context."
+      "hero_image": "/static/heroes/product-pet-food-freeze-dried-editorial.webp",
+      "hero_image_alt": "small ceramic pet bowl of dry porous freeze-dried food pieces and a plain scoop.",
+      "override_frontmatter": true
     },
     "products/pet-food-raw": {
-      "hero_image": "/static/heroes/pet-food-raw-freeze-dried-broth.webp",
-      "hero_image_alt": "Separate dishes of raw minced meat and pale porous dried-food cubes beside a vessel of clear broth illustrating pet food raw product-format context."
+      "hero_image": "/static/heroes/product-pet-food-raw-editorial.webp",
+      "hero_image_alt": "small plain ceramic pet bowl holding generic uncooked meat chunks beside a plain sealed storage tub",
+      "override_frontmatter": true
     },
     "products/pet-food-semi-moist": {
-      "hero_image": "/static/heroes/pet-food-kibble-wet-food.webp",
-      "hero_image_alt": "Separate dishes of brown dry pet-food kibble and moist cooked pet-food chunks beside an unmarked container illustrating pet food semi moist product-format context."
+      "hero_image": "/static/heroes/product-pet-food-semi-moist-editorial.webp",
+      "hero_image_alt": "small ceramic pet bowl of soft semi-moist pet food nuggets beside a plain unmarked closed pouch.",
+      "override_frontmatter": true
     },
     "products/pet-milk-replacers-specialty-liquids": {
-      "hero_image": "/static/heroes/milk-cream-unmarked-can-bottle.webp",
-      "hero_image_alt": "An unmarked open milk can, a milk bottle, a glass of milk and a separate dish of cream illustrating pet milk replacers specialty liquids product-format context."
+      "hero_image": "/static/heroes/product-pet-milk-replacers-specialty-liquids-editorial.webp",
+      "hero_image_alt": "small plain pet feeding bottle holding pale liquid beside a ceramic bowl of pale milk-replacer powder",
+      "override_frontmatter": true
     },
     "products/pet-supplements-botanical-herbal": {
       "hero_image": "/static/heroes/product-pet-supplements-botanical-herbal-editorial.webp",
@@ -3822,12 +3869,14 @@
       "override_frontmatter": true
     },
     "products/pet-toppers-mixers-broths": {
-      "hero_image": "/static/heroes/pet-food-raw-freeze-dried-broth.webp",
-      "hero_image_alt": "Separate dishes of raw minced meat and pale porous dried-food cubes beside a vessel of clear broth illustrating pet toppers mixers broths product-format context."
+      "hero_image": "/static/heroes/product-pet-toppers-mixers-broths-editorial.webp",
+      "hero_image_alt": "small plain pet bowl with a little brown broth beside a small dish of dry food topper pieces and an unmarked closed pouch.",
+      "override_frontmatter": true
     },
     "products/pet-treats-snacks": {
-      "hero_image": "/static/heroes/pet-chews-treats-plain.webp",
-      "hero_image_alt": "Separate dishes of plain tan pet-chew twists and round brown pet-treat biscuits illustrating pet treats snacks product-format context."
+      "hero_image": "/static/heroes/product-pet-treats-snacks-editorial.webp",
+      "hero_image_alt": "Plain small pet biscuits, chew sticks and simple dried snack pieces in a small ceramic pet bowl.",
+      "override_frontmatter": true
     },
     "products/pickled-fermented-vegetables": {
       "hero_image": "/static/heroes/pickled-mushrooms-vegetable-jars.webp",
@@ -10040,8 +10089,9 @@
       "hero_image_alt": "An unlabeled jar of amber fermented tea with a culture, a glass of the drink and loose tea leaves illustrating kombucha and fermented beverages product-format context."
     },
     "products/plant-based-beverages": {
-      "hero_image": "/static/heroes/almond-plant-beverage.webp",
-      "hero_image_alt": "A glass of pale plant-based beverage with almonds illustrating plant-based beverages product-format context."
+      "hero_image": "/static/heroes/product-plant-based-beverages-editorial.webp",
+      "hero_image_alt": "Two plain glasses of pale plant-based beverage beside small unmarked beverage bottles, without ingredient garnishes.",
+      "override_frontmatter": true
     },
     "products/ready-to-feed-formula": {
       "hero_image": "/static/heroes/product-ready-to-feed-formula-editorial.webp",
