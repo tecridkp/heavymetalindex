@@ -612,7 +612,32 @@
     "/static/heroes/product-pet-milk-replacers-specialty-liquids-editorial.webp": "7ff7968e4db87281a04aa3ed8ffa70b1f36df56d5c9969b7fc49ddd29725445a",
     "/static/heroes/product-pet-toppers-mixers-broths-editorial.webp": "7b94a41ee07e456aa4aef19268e03812e5099152ca9708ba0b4d8b3e0bfa2ff4",
     "/static/heroes/product-pet-treats-snacks-editorial.webp": "f7063480fbadef264d14173a7f638414ca7a990dd272d26d1b1506e3da206dfe",
-    "/static/heroes/product-plant-based-beverages-editorial.webp": "a4d759260789484bed014a1c414d19d56b4a3eb0f9444a0eeb5985753aafe316"
+    "/static/heroes/product-plant-based-beverages-editorial.webp": "a4d759260789484bed014a1c414d19d56b4a3eb0f9444a0eeb5985753aafe316",
+    "/static/heroes/product-plant-milks-non-soy-non-rice-editorial.webp": "81d5bb5bb286aaf0cdbea8d948674f335e47df6a3f4e5aa04b993d3471f5f732",
+    "/static/heroes/product-plant-milks-soy-based-editorial.webp": "298f78d3cc22368faac81f24cfce7e13635f49c21dd9358de08a06d5c68cfdb5",
+    "/static/heroes/product-pork-product-editorial.webp": "bb13da968905d6bc047b654a1a60ea492bf907cb8019063b9a06c56609d32352",
+    "/static/heroes/product-potpourri-sachets-editorial.webp": "4c389a23ff9f0188b1828e897fa10ff5a60b4c9e4af6f0fe3de01206e3e08320",
+    "/static/heroes/product-refined-sugar-editorial.webp": "c0f7eb9e666fb711c89d1ec40093cd2916a94f3739dba3095aee8cadf55c5ea4",
+    "/static/heroes/product-rice-beverages-rice-milk-editorial.webp": "212a40e4f0b2961f2a6e0fd15fec4d4941081c99bad3f7ae52a701e595c21a28",
+    "/static/heroes/product-rice-grain-syrup-editorial.webp": "98e39396525a3188ea664d94d7500f8c60acb393d285166f42f146b69ad48929",
+    "/static/heroes/product-rice-puffs-editorial.webp": "2ab3c9d9ea01e50ef26bcc9ff8f8ad3e812befd7c61d3dd7734ec07859deba59",
+    "/static/heroes/product-rice-snacks-crackers-editorial.webp": "b3bf137a4cbd9aef149eea694181a8e6f78f4991e589628199a894f7dee749f6",
+    "/static/heroes/product-root-tuber-vegetables-editorial.webp": "57dba8510e029be80a8774ef69802fbab6028dd79aedcc7118009eeff6bf2b26",
+    "/static/heroes/product-scented-candles-editorial.webp": "da3c37dea96c9c94be121c6fe1a83f6df88b295fb062826b5e4599ff60a6ac57",
+    "/static/heroes/product-scented-wax-blocks-melts-editorial.webp": "2799453b46c689891fc8e8b14a28f34b70e6059fcaf76708f2e1037c17467dc7",
+    "/static/heroes/product-seaweed-kelp-foods-editorial.webp": "405bdfeae7242e026516a590dc21551bc70d80b2f93adc3679e589d8f13e5df0",
+    "/static/heroes/product-shaving-cream-gel-foam-editorial.webp": "1a7e24d40df208d0c14ca449de74cff5684da8888ece91ec419d00455af8bcbe",
+    "/static/heroes/product-soft-drinks-carbonated-beverages-editorial.webp": "01f607bc45feffc6b1b145db4e43ffe98903b4a6b65069e2c294e36adecec9ed",
+    "/static/heroes/product-soy-sauce-fermented-editorial.webp": "f2a77bd7f73cba5579393c71cfb97c4d7117b42280a0699b9ccc7d652d8c4492",
+    "/static/heroes/product-sparkling-carbonated-water-editorial.webp": "23985f5c300e8e414202d86f55454e9a202380fa894681f8d3d68b384a5921cf",
+    "/static/heroes/product-sports-energy-drinks-editorial.webp": "c556f5d926010adbf0c35098405112b142662ebbf30a325a3986ddbbb41d97da",
+    "/static/heroes/product-sunflower-seed-butter-editorial.webp": "f07c3dc1ab6a13c705fb97be42afb9e8a1ab2e41d0a12172a6806f332ed3c50e",
+    "/static/heroes/product-supplements-algae-seaweed-based-editorial.webp": "406ee4d93e58e41b8a41b8c677f3e07031d41e5ded0b796dbc7dc8f727fb51ba",
+    "/static/heroes/product-supplements-bars-labeled-editorial.webp": "0bb26fa8874a555f31578841eb491a93a4eb0239221846820c836a79d07abfe9",
+    "/static/heroes/product-supplements-botanicals-herbs-editorial.webp": "ab096f51bf23fb07d4641745820518b64df3a1ebffcdd0d13de019f4381e78d2",
+    "/static/heroes/product-supplements-clay-mineral-earth-editorial.webp": "e66bcf3f4ed043b891b17c69d324f7fb847ff295099f33954aebafe15f70e867",
+    "/static/heroes/product-supplements-oil-based-editorial.webp": "6cb6d9866774b1f3e18cc590663ab24172e99865e75b4605a9c0c2f01960df70",
+    "/static/heroes/product-supplements-oral-liquids-droppers-editorial.webp": "3aec6772cd4d0b8ee8ca6f8417f0d6567ad69f36af3e2a6f612b7556d1710308"
   },
   "pages": {
     "about": {
@@ -3892,24 +3917,28 @@
       "override_frontmatter": true
     },
     "products/plant-milks-non-soy-non-rice": {
-      "hero_image": "/static/heroes/almond-plant-beverage.webp",
-      "hero_image_alt": "An unmarked bottle and glass of pale plant beverage with a separate dish of whole almonds illustrating plant milks non soy non rice product-format context."
+      "hero_image": "/static/heroes/product-plant-milks-non-soy-non-rice-editorial.webp",
+      "hero_image_alt": "Two plain glasses of pale opaque plant beverage beside an unmarked closed bottle.",
+      "override_frontmatter": true
     },
     "products/plant-milks-soy-based": {
-      "hero_image": "/static/heroes/soy-plant-beverage.webp",
-      "hero_image_alt": "An unmarked bottle and glass of pale plant beverage with a separate dish of dry soybeans illustrating plant milks soy based product-format context."
+      "hero_image": "/static/heroes/product-plant-milks-soy-based-editorial.webp",
+      "hero_image_alt": "small glass of pale opaque soy-style beverage beside a plain closed unmarked bottle, generic beverage appearance.",
+      "override_frontmatter": true
     },
     "products/play-yards-and-gates": {
       "hero_image": "/static/heroes/play-yard-gate-empty.webp",
       "hero_image_alt": "An empty mesh play yard and a separate plain wooden gate panel illustrating play yards and gates product-format context."
     },
     "products/pork-product": {
-      "hero_image": "/static/heroes/pork-chops-bacon-slices.webp",
-      "hero_image_alt": "A raw bone-in pork chop and separate streaky bacon slices illustrating pork product product-format context."
+      "hero_image": "/static/heroes/product-pork-product-editorial.webp",
+      "hero_image_alt": "Plain raw pork chop portions and a small pork cut on a dark ceramic tray",
+      "override_frontmatter": true
     },
     "products/potpourri-sachets": {
-      "hero_image": "/static/heroes/potpourri-plain-sachet.webp",
-      "hero_image_alt": "Dried flower petals, wood shavings and botanical pieces beside a plain cloth sachet illustrating potpourri sachets product-format context."
+      "hero_image": "/static/heroes/product-potpourri-sachets-editorial.webp",
+      "hero_image_alt": "Dried petals, plain wood chips and botanical pieces in a shallow dark bowl beside a small plain fabric sachet.",
+      "override_frontmatter": true
     },
     "products/poultry-product": {
       "hero_image": "/static/heroes/meat-poultry-beef-chicken.webp",
@@ -3926,8 +3955,9 @@
       "override_frontmatter": true
     },
     "products/refined-sugar": {
-      "hero_image": "/static/heroes/white-sugar-granules.webp",
-      "hero_image_alt": "Fine white granulated sugar in an unmarked jar and dark ceramic dish illustrating refined sugar product-format context."
+      "hero_image": "/static/heroes/product-refined-sugar-editorial.webp",
+      "hero_image_alt": "Small ceramic dishes of white granulated sugar, brown sugar and a few plain sugar cubes.",
+      "override_frontmatter": true
     },
     "products/regulatory-crosswalk-field-findings": {
       "hero_image": "/static/heroes/research-glassware-notebook-sampling-spoon.webp",
@@ -3944,24 +3974,27 @@
       "override_frontmatter": true
     },
     "products/rice-beverages-rice-milk": {
-      "hero_image": "/static/heroes/rice-plant-beverage.webp",
-      "hero_image_alt": "An unmarked bottle and glass of pale plant beverage with a separate dish of uncooked rice grains illustrating rice beverages rice milk product-format context."
+      "hero_image": "/static/heroes/product-rice-beverages-rice-milk-editorial.webp",
+      "hero_image_alt": "small plain glass of pale opaque rice-style beverage beside an unmarked closed bottle, generic beverage appearance.",
+      "override_frontmatter": true
     },
     "products/rice-bulk-grain": {
       "hero_image": "/static/heroes/rice-grain-flour-noodles-cakes.webp",
       "hero_image_alt": "Rice grain, rice flour, rice noodles, puffed rice and rice cakes illustrating rice bulk grain product-format context."
     },
     "products/rice-grain-syrup": {
-      "hero_image": "/static/heroes/pancakes-amber-syrup.webp",
-      "hero_image_alt": "A stack of plain pancakes beside an unmarked bottle and dish of amber syrup illustrating rice grain syrup product-format context."
+      "hero_image": "/static/heroes/product-rice-grain-syrup-editorial.webp",
+      "hero_image_alt": "plain open jar of golden grain syrup beside a small ceramic dish and a plain spoon with a little syrup.",
+      "override_frontmatter": true
     },
     "products/rice-noodles": {
       "hero_image": "/static/heroes/rice-grain-flour-noodles-cakes.webp",
       "hero_image_alt": "Rice grain, rice flour, rice noodles, puffed rice and rice cakes illustrating rice noodles product-format context."
     },
     "products/rice-snacks-crackers": {
-      "hero_image": "/static/heroes/rice-grain-flour-noodles-cakes.webp",
-      "hero_image_alt": "Rice grain, rice flour, rice noodles, puffed rice and rice cakes illustrating rice snacks crackers product-format context."
+      "hero_image": "/static/heroes/product-rice-snacks-crackers-editorial.webp",
+      "hero_image_alt": "Plain rice cakes, thin rice crackers and small puffed rice snack pieces on a dark ceramic plate.",
+      "override_frontmatter": true
     },
     "products/rinse-aids": {
       "hero_image": "/static/heroes/product-rinse-aids-editorial.webp",
@@ -3974,8 +4007,9 @@
       "override_frontmatter": true
     },
     "products/root-tuber-vegetables": {
-      "hero_image": "/static/heroes/root-vegetables-carrots-beets-potatoes.webp",
-      "hero_image_alt": "Carrots, a beet, parsnips, sweet potato and potatoes illustrating root tuber vegetables product-format context."
+      "hero_image": "/static/heroes/product-root-tuber-vegetables-editorial.webp",
+      "hero_image_alt": "small arrangement of fresh carrots, potatoes, a sweet potato and beetroot on a dark ceramic tray.",
+      "override_frontmatter": true
     },
     "products/root-vegetable-purees": {
       "hero_image": "/static/heroes/infant-food-purees-unmarked-bowls.webp",
@@ -3991,20 +4025,23 @@
       "override_frontmatter": true
     },
     "products/scented-candles": {
-      "hero_image": "/static/heroes/candles-wax-blocks-unlit.webp",
-      "hero_image_alt": "Unmarked candle containers with unlit wicks beside plain wax-melt blocks illustrating scented candles product-format context."
+      "hero_image": "/static/heroes/product-scented-candles-editorial.webp",
+      "hero_image_alt": "Two plain unlit wax candles in simple unlabeled glass holders",
+      "override_frontmatter": true
     },
     "products/scented-wax-blocks-melts": {
-      "hero_image": "/static/heroes/candles-wax-blocks-unlit.webp",
-      "hero_image_alt": "Unmarked candle containers with unlit wicks beside plain wax-melt blocks illustrating scented wax blocks melts product-format context."
+      "hero_image": "/static/heroes/product-scented-wax-blocks-melts-editorial.webp",
+      "hero_image_alt": "Plain unlit wax cubes and simple wax melt discs in muted cream and burgundy on a dark ceramic tray.",
+      "override_frontmatter": true
     },
     "products/seafood": {
       "hero_image": "/static/heroes/salmon-fillet-portions.webp",
       "hero_image_alt": "Raw orange-pink salmon fillet portions with fine pale fat lines illustrating seafood product-format context."
     },
     "products/seaweed-kelp-foods": {
-      "hero_image": "/static/heroes/seaweed-dried-marine.webp",
-      "hero_image_alt": "Folded dark-green dried seaweed sheets and curled seaweed pieces illustrating seaweed kelp foods product-format context."
+      "hero_image": "/static/heroes/product-seaweed-kelp-foods-editorial.webp",
+      "hero_image_alt": "Plain dried nori sheets, loose dried wakame and a strip of dried kombu in small dark ceramic dishes.",
+      "override_frontmatter": true
     },
     "products/sensor-puff-releasers": {
       "hero_image": "/static/heroes/product-sensor-puff-releasers-editorial.webp",
@@ -4017,8 +4054,9 @@
       "override_frontmatter": true
     },
     "products/shaving-cream-gel-foam": {
-      "hero_image": "/static/heroes/cosmetic-cream-jars-tube.webp",
-      "hero_image_alt": "Two unmarked cosmetic cream jars, a squeeze tube and a dish of white cream illustrating shaving cream gel foam product-format context."
+      "hero_image": "/static/heroes/product-shaving-cream-gel-foam-editorial.webp",
+      "hero_image_alt": "plain capped shaving foam can beside a small ceramic dish of white shaving cream and an unmarked gel tube",
+      "override_frontmatter": true
     },
     "products/shellfish": {
       "hero_image": "/static/heroes/shrimp-shell-on-peeled.webp",
@@ -4034,8 +4072,9 @@
       "override_frontmatter": true
     },
     "products/soft-drinks-carbonated-beverages": {
-      "hero_image": "/static/heroes/cola-dark-carbonated-drink.webp",
-      "hero_image_alt": "An unmarked bottle and glass of dark carbonated drink illustrating soft drinks carbonated beverages product-format context."
+      "hero_image": "/static/heroes/product-soft-drinks-carbonated-beverages-editorial.webp",
+      "hero_image_alt": "plain unmarked glass soda bottle beside a glass of amber carbonated soft drink and a closed unmarked can.",
+      "override_frontmatter": true
     },
     "products/soups-broths-stocks": {
       "hero_image": "/static/heroes/product-soups-broths-stocks-editorial.webp",
@@ -4048,12 +4087,14 @@
       "override_frontmatter": true
     },
     "products/soy-sauce-fermented": {
-      "hero_image": "/static/heroes/soybeans-tofu-powder-sauce.webp",
-      "hero_image_alt": "Separate dishes of soybeans, tofu cubes, pale powder and dark soy sauce illustrating soy sauce fermented product-format context."
+      "hero_image": "/static/heroes/product-soy-sauce-fermented-editorial.webp",
+      "hero_image_alt": "small plain glass bottle of dark soy sauce beside a shallow ceramic dipping bowl and a plain capped bottle.",
+      "override_frontmatter": true
     },
     "products/sparkling-carbonated-water": {
-      "hero_image": "/static/heroes/carbonated-water-flavoring-vials.webp",
-      "hero_image_alt": "An unmarked bottle and glass of clear carbonated water beside two small liquid vials illustrating sparkling carbonated water product-format context."
+      "hero_image": "/static/heroes/product-sparkling-carbonated-water-editorial.webp",
+      "hero_image_alt": "plain clear unmarked water bottle beside a glass of clear sparkling water with subtle natural bubbles.",
+      "override_frontmatter": true
     },
     "products/spices": {
       "hero_image": "/static/heroes/spices-peppercorns-cinnamon-turmeric.webp",
@@ -4064,8 +4105,9 @@
       "hero_image_alt": "Spinach, kale, collard greens, romaine and iceberg lettuce illustrating spinach product-format context."
     },
     "products/sports-energy-drinks": {
-      "hero_image": "/static/heroes/energy-drink-unmarked-can-glass.webp",
-      "hero_image_alt": "An unmarked metal beverage can and a glass of pale amber fizzy liquid illustrating sports energy drinks product-format context."
+      "hero_image": "/static/heroes/product-sports-energy-drinks-editorial.webp",
+      "hero_image_alt": "Two plain unmarked beverage bottles and a glass of pale amber sports beverage",
+      "override_frontmatter": true
     },
     "products/strollers": {
       "hero_image": "/static/heroes/stroller-empty-burgundy.webp",
@@ -4082,16 +4124,18 @@
       "override_frontmatter": true
     },
     "products/sunflower-seed-butter": {
-      "hero_image": "/static/heroes/nut-seed-butters-almond-sunflower.webp",
-      "hero_image_alt": "Separate dishes of pale nut and seed butters beside almonds and sunflower seeds illustrating sunflower seed butter product-format context."
+      "hero_image": "/static/heroes/product-sunflower-seed-butter-editorial.webp",
+      "hero_image_alt": "open plain glass jar of pale tan sunflower seed butter beside a small ceramic dish and a plain spoon.",
+      "override_frontmatter": true
     },
     "products/sunflower-seeds": {
       "hero_image": "/static/heroes/edible-oils-olives-sunflower-seeds.webp",
       "hero_image_alt": "Unmarked bottles and dishes of golden and amber oils, whole olives and sunflower seeds illustrating sunflower seeds product-format context."
     },
     "products/supplements-algae-seaweed-based": {
-      "hero_image": "/static/heroes/seaweed-dried-marine.webp",
-      "hero_image_alt": "Folded dark-green dried seaweed sheets and curled seaweed pieces illustrating supplements algae seaweed based product-format context."
+      "hero_image": "/static/heroes/product-supplements-algae-seaweed-based-editorial.webp",
+      "hero_image_alt": "Unmarked supplement container with fine dark green algae supplement powder in a small dish with a plain scoop.",
+      "override_frontmatter": true
     },
     "products/supplements-amino-acids-isolates": {
       "hero_image": "/static/heroes/product-supplements-amino-acids-isolates-editorial.webp",
@@ -4099,16 +4143,19 @@
       "override_frontmatter": true
     },
     "products/supplements-bars-labeled": {
-      "hero_image": "/static/heroes/cereal-granola-bars-oats.webp",
-      "hero_image_alt": "Plain oat-and-grain cereal bars and a dish of rolled oats illustrating supplements bars labeled product-format context."
+      "hero_image": "/static/heroes/product-supplements-bars-labeled-editorial.webp",
+      "hero_image_alt": "Unmarked supplement container with two plain unwrapped supplement snack bars on a small ceramic plate.",
+      "override_frontmatter": true
     },
     "products/supplements-botanicals-herbs": {
-      "hero_image": "/static/heroes/herbs-fresh-dried-cumin-seeds.webp",
-      "hero_image_alt": "Fresh leafy herbs and delicate dill sprigs beside dishes of dried herbs and slender brown spice seeds illustrating supplements botanicals herbs product-format context."
+      "hero_image": "/static/heroes/product-supplements-botanicals-herbs-editorial.webp",
+      "hero_image_alt": "Unmarked supplement container with dried botanical pieces and muted brown botanical powder in two small dishes.",
+      "override_frontmatter": true
     },
     "products/supplements-clay-mineral-earth": {
-      "hero_image": "/static/heroes/mineral-earth-powders-unmarked.webp",
-      "hero_image_alt": "Separate dishes of pale mineral-like and earthy-brown powders beside an unmarked jar and mineral stone illustrating supplements clay mineral earth product-format context."
+      "hero_image": "/static/heroes/product-supplements-clay-mineral-earth-editorial.webp",
+      "hero_image_alt": "Unmarked supplement container with fine gray and brown mineral supplement powders in two shallow dishes.",
+      "override_frontmatter": true
     },
     "products/supplements-enzymes": {
       "hero_image": "/static/heroes/product-supplements-enzymes-editorial.webp",
@@ -4126,12 +4173,14 @@
       "override_frontmatter": true
     },
     "products/supplements-oil-based": {
-      "hero_image": "/static/heroes/golden-oil-unmarked-bottle.webp",
-      "hero_image_alt": "Golden edible oil in an unmarked glass bottle and a shallow dish illustrating supplements oil based product-format context."
+      "hero_image": "/static/heroes/product-supplements-oil-based-editorial.webp",
+      "hero_image_alt": "Unmarked supplement container with plain golden softgel capsules in a small dish.",
+      "override_frontmatter": true
     },
     "products/supplements-oral-liquids-droppers": {
-      "hero_image": "/static/heroes/oral-liquid-supplement-bottle-formats.webp",
-      "hero_image_alt": "Unmarked dropper, small shot-style and syrup-style bottles beside a dish of amber liquid illustrating supplements oral liquids droppers product-format context."
+      "hero_image": "/static/heroes/product-supplements-oral-liquids-droppers-editorial.webp",
+      "hero_image_alt": "Unmarked supplement container with two plain amber dropper bottles and a clean unmarked glass dropper.",
+      "override_frontmatter": true
     },
     "products/supplements-oral-liquids-shots": {
       "hero_image": "/static/heroes/oral-liquid-supplement-bottle-formats.webp",
@@ -10161,6 +10210,11 @@
     "products/frozen-desserts": {
       "hero_image": "/static/heroes/product-frozen-desserts-editorial.webp",
       "hero_image_alt": "small bowl holding plain frozen dessert scoops and a simple unmarked frozen dessert cup",
+      "override_frontmatter": true
+    },
+    "products/rice-puffs": {
+      "hero_image": "/static/heroes/product-rice-puffs-editorial.webp",
+      "hero_image_alt": "small ceramic bowl of plain puffed rice pieces, a few scattered puffed grains beside it.",
       "override_frontmatter": true
     }
   }

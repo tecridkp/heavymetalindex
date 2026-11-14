@@ -3968,225 +3968,325 @@
       "title": "plant milks non soy non rice",
       "previous_image": "/static/heroes/almond-plant-beverage.webp",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "scene": "Two plain glasses of pale opaque plant beverage beside an unmarked closed bottle. No soybeans, rice, ingredient labels or identifiable composition cues.",
-      "alt": "Two plain glasses of pale opaque plant beverage beside an unmarked closed bottle."
+      "alt": "Two plain glasses of pale opaque plant beverage beside an unmarked closed bottle.",
+      "path": "quartz/static/heroes/product-plant-milks-non-soy-non-rice-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-4fe21981-6c09-48e0-b40d-2fb5c8660289.png",
+      "batch": 107,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "plant-milks-soy-based",
       "title": "plant milks soy based",
       "previous_image": "/static/heroes/soy-plant-beverage.webp",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "scene": "A small glass of pale opaque soy-style beverage beside a plain closed unmarked bottle, generic beverage appearance.",
-      "alt": "small glass of pale opaque soy-style beverage beside a plain closed unmarked bottle, generic beverage appearance."
+      "alt": "small glass of pale opaque soy-style beverage beside a plain closed unmarked bottle, generic beverage appearance.",
+      "path": "quartz/static/heroes/product-plant-milks-soy-based-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-91509c4f-94d9-480b-8ab0-399f3f024f8b.png",
+      "batch": 107,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "pork-product",
       "title": "Pork",
       "previous_image": "/static/heroes/pork-chops-bacon-slices.webp",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "scene": "Plain raw pork chop portions and a small pork cut on a dark ceramic tray, no animals or blood pools.",
-      "alt": "Plain raw pork chop portions and a small pork cut on a dark ceramic tray"
+      "alt": "Plain raw pork chop portions and a small pork cut on a dark ceramic tray",
+      "path": "quartz/static/heroes/product-pork-product-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-0b5ea382-d709-4e9f-bed6-bc7ef74d4507.png",
+      "batch": 107,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "potpourri-sachets",
       "title": "Potpourri/sachets",
       "previous_image": "/static/heroes/potpourri-plain-sachet.webp",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "scene": "Dried petals, plain wood chips and botanical pieces in a shallow dark bowl beside a small plain fabric sachet.",
-      "alt": "Dried petals, plain wood chips and botanical pieces in a shallow dark bowl beside a small plain fabric sachet."
+      "alt": "Dried petals, plain wood chips and botanical pieces in a shallow dark bowl beside a small plain fabric sachet.",
+      "path": "quartz/static/heroes/product-potpourri-sachets-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-af2ac66c-1b8c-4624-a759-ca7c6969a6b9.png",
+      "batch": 107,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "refined-sugar",
       "title": "Refined sugars (cane, beet, brown)",
       "previous_image": "/static/heroes/white-sugar-granules.webp",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "scene": "Small ceramic dishes of white granulated sugar, brown sugar and a few plain sugar cubes.",
-      "alt": "Small ceramic dishes of white granulated sugar, brown sugar and a few plain sugar cubes."
+      "alt": "Small ceramic dishes of white granulated sugar, brown sugar and a few plain sugar cubes.",
+      "path": "quartz/static/heroes/product-refined-sugar-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-5254cf27-1646-482e-aa99-53b424b6fc32.png",
+      "batch": 107,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "rice-beverages-rice-milk",
       "title": "Rice beverages (rice milk)",
       "previous_image": "/static/heroes/rice-plant-beverage.webp",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "scene": "A small plain glass of pale opaque rice-style beverage beside an unmarked closed bottle, generic beverage appearance.",
-      "alt": "small plain glass of pale opaque rice-style beverage beside an unmarked closed bottle, generic beverage appearance."
+      "alt": "small plain glass of pale opaque rice-style beverage beside an unmarked closed bottle, generic beverage appearance.",
+      "path": "quartz/static/heroes/product-rice-beverages-rice-milk-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-69694182-5af7-4dbb-b410-9fd6ff9435a0.png",
+      "batch": 107,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "rice-grain-syrup",
       "title": "Rice and grain syrups",
       "previous_image": "/static/heroes/pancakes-amber-syrup.webp",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "scene": "A plain open jar of golden grain syrup beside a small ceramic dish and a plain spoon with a little syrup.",
-      "alt": "plain open jar of golden grain syrup beside a small ceramic dish and a plain spoon with a little syrup."
+      "alt": "plain open jar of golden grain syrup beside a small ceramic dish and a plain spoon with a little syrup.",
+      "path": "quartz/static/heroes/product-rice-grain-syrup-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-342e3bd7-980d-43ab-8739-e05ac8408187.png",
+      "batch": 107,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "rice-puffs",
       "title": "Rice Puffs",
       "previous_image": "/static/heroes/rice-grain-flour-noodles-cakes.webp",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "scene": "A small ceramic bowl of plain puffed rice pieces, a few scattered puffed grains beside it.",
-      "alt": "small ceramic bowl of plain puffed rice pieces, a few scattered puffed grains beside it."
+      "alt": "small ceramic bowl of plain puffed rice pieces, a few scattered puffed grains beside it.",
+      "path": "quartz/static/heroes/product-rice-puffs-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-f2a0cb0f-5f56-4a47-8454-d60d230709fb.png",
+      "batch": 107,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "rice-snacks-crackers",
       "title": "Rice snacks/crackers",
       "previous_image": "/static/heroes/rice-grain-flour-noodles-cakes.webp",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "scene": "Plain rice cakes, thin rice crackers and small puffed rice snack pieces on a dark ceramic plate.",
-      "alt": "Plain rice cakes, thin rice crackers and small puffed rice snack pieces on a dark ceramic plate."
+      "alt": "Plain rice cakes, thin rice crackers and small puffed rice snack pieces on a dark ceramic plate.",
+      "path": "quartz/static/heroes/product-rice-snacks-crackers-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-5510c1e4-a244-4355-b309-30af1eb83f55.png",
+      "batch": 107,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "root-tuber-vegetables",
       "title": "Root and Tuber Vegetables",
       "previous_image": "/static/heroes/root-vegetables-carrots-beets-potatoes.webp",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "scene": "A small arrangement of fresh carrots, potatoes, a sweet potato and beetroot on a dark ceramic tray.",
-      "alt": "small arrangement of fresh carrots, potatoes, a sweet potato and beetroot on a dark ceramic tray."
+      "alt": "small arrangement of fresh carrots, potatoes, a sweet potato and beetroot on a dark ceramic tray.",
+      "path": "quartz/static/heroes/product-root-tuber-vegetables-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-737548b7-4d93-4430-85c0-2909c0202dba.png",
+      "batch": 107,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "scented-candles",
       "title": "Scented candles",
       "previous_image": "/static/heroes/candles-wax-blocks-unlit.webp",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "scene": "Two plain unlit wax candles in simple unlabeled glass holders, no flames or smoke.",
-      "alt": "Two plain unlit wax candles in simple unlabeled glass holders"
+      "alt": "Two plain unlit wax candles in simple unlabeled glass holders",
+      "path": "quartz/static/heroes/product-scented-candles-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-5bd772e0-1836-49a6-8358-69657aa912d6.png",
+      "batch": 107,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "scented-wax-blocks-melts",
       "title": "Scented wax blocks/wax melts",
       "previous_image": "/static/heroes/candles-wax-blocks-unlit.webp",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "scene": "Plain unlit wax cubes and simple wax melt discs in muted cream and burgundy on a dark ceramic tray.",
-      "alt": "Plain unlit wax cubes and simple wax melt discs in muted cream and burgundy on a dark ceramic tray."
+      "alt": "Plain unlit wax cubes and simple wax melt discs in muted cream and burgundy on a dark ceramic tray.",
+      "path": "quartz/static/heroes/product-scented-wax-blocks-melts-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-50e3d186-bea3-4dd7-9d8a-91904537ba69.png",
+      "batch": 107,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "seaweed-kelp-foods",
       "title": "Seaweed/kelp foods (nori, wakame, kombu, dulse \u2014 as food products)",
       "previous_image": "/static/heroes/seaweed-dried-marine.webp",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "scene": "Plain dried nori sheets, loose dried wakame and a strip of dried kombu in small dark ceramic dishes.",
-      "alt": "Plain dried nori sheets, loose dried wakame and a strip of dried kombu in small dark ceramic dishes."
+      "alt": "Plain dried nori sheets, loose dried wakame and a strip of dried kombu in small dark ceramic dishes.",
+      "path": "quartz/static/heroes/product-seaweed-kelp-foods-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-86dd7e1b-ea7d-424b-9ea2-2498fe5c6229.png",
+      "batch": 107,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "shaving-cream-gel-foam",
       "title": "Shaving cream/gel/foam",
       "previous_image": "/static/heroes/cosmetic-cream-jars-tube.webp",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "scene": "A plain capped shaving foam can beside a small ceramic dish of white shaving cream and an unmarked gel tube, no razor use or face.",
-      "alt": "plain capped shaving foam can beside a small ceramic dish of white shaving cream and an unmarked gel tube"
+      "alt": "plain capped shaving foam can beside a small ceramic dish of white shaving cream and an unmarked gel tube",
+      "path": "quartz/static/heroes/product-shaving-cream-gel-foam-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-a611b6e4-1171-42f0-b191-bf3e1459d579.png",
+      "batch": 107,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "soft-drinks-carbonated-beverages",
       "title": "soft drinks carbonated beverages",
       "previous_image": "/static/heroes/cola-dark-carbonated-drink.webp",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "scene": "A plain unmarked glass soda bottle beside a glass of amber carbonated soft drink and a closed unmarked can.",
-      "alt": "plain unmarked glass soda bottle beside a glass of amber carbonated soft drink and a closed unmarked can."
+      "alt": "plain unmarked glass soda bottle beside a glass of amber carbonated soft drink and a closed unmarked can.",
+      "path": "quartz/static/heroes/product-soft-drinks-carbonated-beverages-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-3c0544cc-bcf8-4b72-838c-56bfab907f24.png",
+      "batch": 107,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "soy-sauce-fermented",
       "title": "Soy sauce and fermented sauces",
       "previous_image": "/static/heroes/soybeans-tofu-powder-sauce.webp",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "scene": "A small plain glass bottle of dark soy sauce beside a shallow ceramic dipping bowl and a plain capped bottle.",
-      "alt": "small plain glass bottle of dark soy sauce beside a shallow ceramic dipping bowl and a plain capped bottle."
+      "alt": "small plain glass bottle of dark soy sauce beside a shallow ceramic dipping bowl and a plain capped bottle.",
+      "path": "quartz/static/heroes/product-soy-sauce-fermented-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-82068d38-6077-4216-a104-8759d4f8c082.png",
+      "batch": 107,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "sparkling-carbonated-water",
       "title": "Sparkling/carbonated water (unflavored)",
       "previous_image": "/static/heroes/carbonated-water-flavoring-vials.webp",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "scene": "A plain clear unmarked water bottle beside a glass of clear sparkling water with subtle natural bubbles.",
-      "alt": "plain clear unmarked water bottle beside a glass of clear sparkling water with subtle natural bubbles."
+      "alt": "plain clear unmarked water bottle beside a glass of clear sparkling water with subtle natural bubbles.",
+      "path": "quartz/static/heroes/product-sparkling-carbonated-water-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-a351e066-e0ff-448b-8ee8-e4aadcd78784.png",
+      "batch": 107,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "sports-energy-drinks",
       "title": "sports energy drinks",
       "previous_image": "/static/heroes/energy-drink-unmarked-can-glass.webp",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "scene": "Two plain unmarked beverage bottles and a glass of pale amber sports beverage, no branding, sports people or performance symbols.",
-      "alt": "Two plain unmarked beverage bottles and a glass of pale amber sports beverage"
+      "alt": "Two plain unmarked beverage bottles and a glass of pale amber sports beverage",
+      "path": "quartz/static/heroes/product-sports-energy-drinks-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-85d01af3-7dad-40e6-8b65-e6f6c994882d.png",
+      "batch": 107,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "sunflower-seed-butter",
       "title": "Sunflower Seed Butter",
       "previous_image": "/static/heroes/nut-seed-butters-almond-sunflower.webp",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "scene": "An open plain glass jar of pale tan sunflower seed butter beside a small ceramic dish and a plain spoon.",
-      "alt": "open plain glass jar of pale tan sunflower seed butter beside a small ceramic dish and a plain spoon."
+      "alt": "open plain glass jar of pale tan sunflower seed butter beside a small ceramic dish and a plain spoon.",
+      "path": "quartz/static/heroes/product-sunflower-seed-butter-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-4bef2275-5485-4c57-88cf-f99a9e2772bf.png",
+      "batch": 107,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "supplements-algae-seaweed-based",
       "title": "Ingredient class \u2014 algae/seaweed-based",
       "previous_image": "/static/heroes/seaweed-dried-marine.webp",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "scene": "An unmarked closed supplement container beside fine dark green algae supplement powder in a small dish with a plain scoop. No ingredient names, labels, dosage cues, molecular diagrams or health claims.",
-      "alt": "Unmarked supplement container with fine dark green algae supplement powder in a small dish with a plain scoop."
+      "alt": "Unmarked supplement container with fine dark green algae supplement powder in a small dish with a plain scoop.",
+      "path": "quartz/static/heroes/product-supplements-algae-seaweed-based-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-21a98ca3-d21e-46f4-8a8f-7342f99938cf.png",
+      "batch": 107,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "supplements-bars-labeled",
       "title": "Food-like forms: bars (when labeled as supplement)",
       "previous_image": "/static/heroes/cereal-granola-bars-oats.webp",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "scene": "An unmarked closed supplement container beside two plain unwrapped supplement snack bars on a small ceramic plate. No ingredient names, labels, dosage cues, molecular diagrams or health claims.",
-      "alt": "Unmarked supplement container with two plain unwrapped supplement snack bars on a small ceramic plate."
+      "alt": "Unmarked supplement container with two plain unwrapped supplement snack bars on a small ceramic plate.",
+      "path": "quartz/static/heroes/product-supplements-bars-labeled-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-79669691-2664-4f1a-9952-2c40846a49de.png",
+      "batch": 107,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "supplements-botanicals-herbs",
       "title": "Ingredient class \u2014 botanicals/herbs/traditional formulas",
       "previous_image": "/static/heroes/herbs-fresh-dried-cumin-seeds.webp",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "scene": "An unmarked closed supplement container beside dried botanical pieces and muted brown botanical powder in two small dishes. No ingredient names, labels, dosage cues, molecular diagrams or health claims.",
-      "alt": "Unmarked supplement container with dried botanical pieces and muted brown botanical powder in two small dishes."
+      "alt": "Unmarked supplement container with dried botanical pieces and muted brown botanical powder in two small dishes.",
+      "path": "quartz/static/heroes/product-supplements-botanicals-herbs-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-20d2144e-0811-4b05-9ede-f9abf4d153eb.png",
+      "batch": 107,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "supplements-clay-mineral-earth",
       "title": "Ingredient class \u2014 clay/mineral/earth-derived (bentonite, diatomaceous earth, zeolite, shilajit) \u2014 Pb/As dirty",
       "previous_image": "/static/heroes/mineral-earth-powders-unmarked.webp",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "scene": "An unmarked closed supplement container beside fine gray and brown mineral supplement powders in two shallow dishes. No ingredient names, labels, dosage cues, molecular diagrams or health claims.",
-      "alt": "Unmarked supplement container with fine gray and brown mineral supplement powders in two shallow dishes."
+      "alt": "Unmarked supplement container with fine gray and brown mineral supplement powders in two shallow dishes.",
+      "path": "quartz/static/heroes/product-supplements-clay-mineral-earth-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-8d4f18b0-f7e9-48ad-b7ea-c3cedfc1c97f.png",
+      "batch": 107,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "supplements-oil-based",
       "title": "Ingredient class \u2014 oil-based supplements (fish oil/omega-3 and similar)",
       "previous_image": "/static/heroes/golden-oil-unmarked-bottle.webp",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "scene": "An unmarked closed supplement container beside plain golden softgel capsules in a small dish. No ingredient names, labels, dosage cues, molecular diagrams or health claims.",
-      "alt": "Unmarked supplement container with plain golden softgel capsules in a small dish."
+      "alt": "Unmarked supplement container with plain golden softgel capsules in a small dish.",
+      "path": "quartz/static/heroes/product-supplements-oil-based-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-ec581df7-fb0e-460f-b322-7b334102c980.png",
+      "batch": 107,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "supplements-oral-liquids-droppers",
       "title": "Oral liquids: droppers",
       "previous_image": "/static/heroes/oral-liquid-supplement-bottle-formats.webp",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "scene": "An unmarked closed supplement container beside two plain amber dropper bottles and a clean unmarked glass dropper. No ingredient names, labels, dosage cues, molecular diagrams or health claims.",
-      "alt": "Unmarked supplement container with two plain amber dropper bottles and a clean unmarked glass dropper."
+      "alt": "Unmarked supplement container with two plain amber dropper bottles and a clean unmarked glass dropper.",
+      "path": "quartz/static/heroes/product-supplements-oral-liquids-droppers-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-2d35f70e-c20e-4223-b295-bd09b5d85db0.png",
+      "batch": 107,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "supplements-oral-liquids-shots",
@@ -5073,6 +5173,11 @@
     {
       "batch": 11,
       "sha": "f3d98f552369757d3a77fd0c38fd7baf90005718",
+      "count": 25
+    },
+    {
+      "batch": 12,
+      "sha": "ad41edee3c7ac06cdee3ab7f1f0b4e3d313fe502",
       "count": 25
     }
   ],
