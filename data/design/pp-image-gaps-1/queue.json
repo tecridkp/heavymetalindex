@@ -718,225 +718,325 @@
       "title": "Infant Formula, RTF Liquid (Non-Soy)",
       "previous_image": "/static/heroes/liquid-formula-closed-unmarked-bottles.webp",
       "priority": 0,
-      "status": "pending",
+      "status": "done",
       "scene": "A plain sealed bottle of opaque pale infant formula beside a small clear glass of generic pale liquid and an empty unmarked feeding bottle. No graduations, ingredients, formula-making instructions or composition cues.",
-      "alt": "Plain bottles and a small glass of pale formula liquid."
+      "alt": "Plain bottles and a small glass of pale formula liquid.",
+      "path": "quartz/static/heroes/product-infant-formula-rtf-liquid-non-soy-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-3db1764a-487d-404d-ba3b-e637af99180b.png",
+      "batch": 97,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "infant-formula-rtf-liquid-soy-based",
       "title": "Infant Formula, RTF Liquid (Soy-Based)",
       "previous_image": "/static/heroes/soy-formula-powder-liquid-context.webp",
       "priority": 0,
-      "status": "pending",
+      "status": "done",
       "scene": "A plain sealed bottle of opaque pale infant formula beside a small clear glass of generic pale liquid and an empty unmarked feeding bottle. No graduations, ingredients, formula-making instructions or composition cues.",
-      "alt": "Plain bottles and a small glass of pale formula liquid."
+      "alt": "Plain bottles and a small glass of pale formula liquid.",
+      "path": "quartz/static/heroes/product-infant-formula-rtf-liquid-soy-based-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-b8a722a0-22de-48ea-97d9-3b945af6029d.png",
+      "batch": 97,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "infant-formula-rtf-soy",
       "title": "Infant Formula Rtf Soy",
       "previous_image": "/static/heroes/soy-formula-powder-liquid-context.webp",
       "priority": 0,
-      "status": "pending",
+      "status": "done",
       "scene": "A plain sealed bottle of opaque pale infant formula beside a small clear glass of generic pale liquid and an empty unmarked feeding bottle. No graduations, ingredients, formula-making instructions or composition cues.",
-      "alt": "Plain bottles and a small glass of pale formula liquid."
+      "alt": "Plain bottles and a small glass of pale formula liquid.",
+      "path": "quartz/static/heroes/product-infant-formula-rtf-soy-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-f30207ea-6557-4156-8f6b-fc8e0bcb4ba6.png",
+      "batch": 97,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "infant-formula-stage1",
       "title": "Infant Formula Stage 1",
       "previous_image": "/static/heroes/liquid-formula-closed-unmarked-bottles.webp",
       "priority": 0,
-      "status": "pending",
+      "status": "done",
       "scene": "A plain sealed bottle of opaque pale infant formula beside a small clear glass of generic pale liquid and an empty unmarked feeding bottle. No graduations, ingredients, formula-making instructions or composition cues.",
-      "alt": "Plain bottles and a small glass of pale formula liquid."
+      "alt": "Plain bottles and a small glass of pale formula liquid.",
+      "path": "quartz/static/heroes/product-infant-formula-stage1-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-10fbe6a9-9d6b-458d-84b4-cfb7fb5de0de.png",
+      "batch": 97,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "infant-juice",
       "title": "Infant Juice",
       "previous_image": "/static/heroes/citrus-oranges-tangerines-grapefruit-juice.webp",
       "priority": 0,
-      "status": "pending",
+      "status": "done",
       "scene": "Small plain glass of pale fruit juice beside a small capped unmarked juice bottle and a soft folded cloth. No fruit garnish or composition cue.",
-      "alt": "A small glass of juice beside an unmarked bottle."
+      "alt": "A small glass of juice beside an unmarked bottle.",
+      "path": "quartz/static/heroes/product-infant-juice-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-87c206b4-0cee-4433-98e4-c960ef84e8a8.png",
+      "batch": 97,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "infant-porridges-dairy",
       "title": "Infant Porridges Dairy",
       "previous_image": "/static/heroes/infant-cereal-rice-oats-porridge.webp",
       "priority": 0,
-      "status": "pending",
+      "status": "done",
       "scene": "A small ceramic bowl of smooth soft pale infant porridge, a little on a plain feeding spoon and a folded cloth. Generic appearance without ingredient garnishes or composition cues.",
-      "alt": "A small bowl of pale porridge beside a feeding spoon."
+      "alt": "A small bowl of pale porridge beside a feeding spoon.",
+      "path": "quartz/static/heroes/product-infant-porridges-dairy-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-40cd1de3-a03d-4427-86f5-121bccb0bafb.png",
+      "batch": 97,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "infant-porridges-dairy-free",
       "title": "Infant Porridges Dairy Free",
       "previous_image": "/static/heroes/infant-cereal-rice-oats-porridge.webp",
       "priority": 0,
-      "status": "pending",
+      "status": "done",
       "scene": "A small ceramic bowl of smooth soft pale infant porridge, a little on a plain feeding spoon and a folded cloth. Generic appearance without ingredient garnishes or composition cues.",
-      "alt": "A small bowl of pale porridge beside a feeding spoon."
+      "alt": "A small bowl of pale porridge beside a feeding spoon.",
+      "path": "quartz/static/heroes/product-infant-porridges-dairy-free-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-34c125b2-abe2-4922-b1ef-659119aecd64.png",
+      "batch": 97,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "infant-solid-foods-mixed",
       "title": "Infant Solid Foods Mixed",
       "previous_image": "/static/heroes/soft-grain-vegetable-food-bowls.webp",
       "priority": 0,
-      "status": "pending",
+      "status": "done",
       "scene": "A small ceramic bowl of soft cooked grain and finely diced vegetables, a plain child-size spoon and a small empty bowl.",
-      "alt": "A small bowl of soft grains and diced vegetables beside a spoon."
+      "alt": "A small bowl of soft grains and diced vegetables beside a spoon.",
+      "path": "quartz/static/heroes/product-infant-solid-foods-mixed-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-d6c6390c-0116-4807-a352-c053802a6b3c.png",
+      "batch": 97,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "mixed-meals-non-rice",
       "title": "Mixed Meals, Non-Rice",
       "previous_image": "/static/heroes/chili-beans-ground-beef.webp",
       "priority": 0,
-      "status": "pending",
+      "status": "done",
       "scene": "A small ceramic bowl of soft cooked pasta and diced vegetables with a small plain spoon; no rice.",
-      "alt": "A small bowl of cooked pasta and diced vegetables."
+      "alt": "A small bowl of cooked pasta and diced vegetables.",
+      "path": "quartz/static/heroes/product-mixed-meals-non-rice-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-26a55ff8-0288-428b-a373-1fac4a1a6a03.png",
+      "batch": 97,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "mixed-meals-rice-containing",
       "title": "Mixed Meals, Rice-Containing",
       "previous_image": "/static/heroes/soft-grain-vegetable-food-bowls.webp",
       "priority": 0,
-      "status": "pending",
+      "status": "done",
       "scene": "A small ceramic bowl of cooked rice and finely diced vegetables with a small plain spoon.",
-      "alt": "A small bowl of cooked rice and diced vegetables."
+      "alt": "A small bowl of cooked rice and diced vegetables.",
+      "path": "quartz/static/heroes/product-mixed-meals-rice-containing-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-489b8c98-56ce-4713-a09d-12292288d494.png",
+      "batch": 97,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "non-soy-protein-source",
       "title": "Non-soy protein sources",
       "previous_image": "/static/heroes/eggs-whole-cracked-boiled.webp",
       "priority": 0,
-      "status": "pending",
+      "status": "done",
       "scene": "Small ceramic dishes of generic pale protein powders beside plain unmarked closed powder containers. No soybeans or ingredient labels.",
-      "alt": "Small dishes of pale protein powders beside plain containers."
+      "alt": "Small dishes of pale protein powders beside plain containers.",
+      "path": "quartz/static/heroes/product-non-soy-protein-source-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-272384d4-ee75-447d-97df-7524cdd449c0.png",
+      "batch": 97,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "nutritional-beverage-child",
       "title": "Nutritional Beverage Child",
       "previous_image": "/static/heroes/shake-unmarked-bottle-glass.webp",
       "priority": 0,
-      "status": "pending",
+      "status": "done",
       "scene": "A small clear glass of opaque pale nutritional beverage beside a plain closed beverage carton without any markings, a small empty cup behind.",
-      "alt": "A glass of pale beverage beside a plain carton and small cup."
+      "alt": "A glass of pale beverage beside a plain carton and small cup.",
+      "path": "quartz/static/heroes/product-nutritional-beverage-child-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-b6849acb-bfbe-432f-878b-0c604e3097a4.png",
+      "batch": 97,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "pacifiers-and-sucking-teething-aids",
       "title": "Pacifiers and sucking/teething aids",
       "previous_image": "/static/heroes/pacifier-teething-ring-plain.webp",
       "priority": 0,
-      "status": "pending",
+      "status": "done",
       "scene": "Two plain silicone pacifiers and a simple muted cream teething ring on a dark ceramic tray. No motifs or lettering.",
-      "alt": "Plain silicone pacifiers and a teething ring on a tray."
+      "alt": "Plain silicone pacifiers and a teething ring on a tray.",
+      "path": "quartz/static/heroes/product-pacifiers-and-sucking-teething-aids-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-c7ca3a0f-56ed-4b43-8bdf-8e029d266b47.png",
+      "batch": 97,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "ready-to-feed-formula",
       "title": "Ready-to-feed infant formula",
       "previous_image": "/static/heroes/liquid-formula-closed-unmarked-bottles.webp",
       "priority": 0,
-      "status": "pending",
+      "status": "done",
       "scene": "A plain sealed bottle of opaque pale infant formula beside a small clear glass of generic pale liquid and an empty unmarked feeding bottle. No graduations, ingredients, formula-making instructions or composition cues.",
-      "alt": "Plain bottles and a small glass of pale formula liquid."
+      "alt": "Plain bottles and a small glass of pale formula liquid.",
+      "path": "quartz/static/heroes/product-ready-to-feed-formula-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-e2674ab5-aab5-438b-b9ae-814a48c5b8b9.png",
+      "batch": 97,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "teething-and-snacks-non-rice",
       "title": "Teething & Snacks (Non-Rice)",
       "previous_image": "/static/heroes/cereal-granola-bars-oats.webp",
       "priority": 0,
-      "status": "pending",
+      "status": "done",
       "scene": "Small plain oat-based teething biscuits and soft dissolvable oat snack pieces in a small ceramic bowl, one biscuit resting on the surface. No packaging or rice.",
-      "alt": "Small teething biscuits and cereal snack pieces in a ceramic bowl."
+      "alt": "Small teething biscuits and cereal snack pieces in a ceramic bowl.",
+      "path": "quartz/static/heroes/product-teething-and-snacks-non-rice-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-365f3c54-2ed6-4f27-907b-dc4535bbff94.png",
+      "batch": 97,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "teething-and-snacks-rice-based",
       "title": "Teething & Snacks (Rice-Based)",
       "previous_image": "/static/heroes/rice-grain-flour-noodles-cakes.webp",
       "priority": 0,
-      "status": "pending",
+      "status": "done",
       "scene": "Small plain rice teething wafers and puffed rice snack pieces in a ceramic bowl, one light wafer resting on the surface. No packaging.",
-      "alt": "Light teething wafers and puffed cereal snack pieces in a bowl."
+      "alt": "Light teething wafers and puffed cereal snack pieces in a bowl.",
+      "path": "quartz/static/heroes/product-teething-and-snacks-rice-based-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-bec8c8ea-9e25-41ff-ba4d-05046e2bfe65.png",
+      "batch": 97,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "teething-toys-teethers",
       "title": "Teething toys/teethers",
       "previous_image": "/static/heroes/pacifier-teething-ring-plain.webp",
       "priority": 0,
-      "status": "pending",
+      "status": "done",
       "scene": "Three simple silicone teething rings with gently textured surfaces in muted earth tones, empty and without lettering.",
-      "alt": "Simple textured silicone teething rings."
+      "alt": "Simple textured silicone teething rings.",
+      "path": "quartz/static/heroes/product-teething-toys-teethers-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-16ba740a-4bf1-4d15-8530-d3ed63f937bb.png",
+      "batch": 97,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "toy-pacifiers",
       "title": "Toy pacifiers (toy-designated)",
       "previous_image": "/static/heroes/pacifier-teething-ring-plain.webp",
       "priority": 0,
-      "status": "pending",
+      "status": "done",
       "scene": "Two oversized plain toy pacifiers for dolls, matte plastic shields and solid rubber teat shapes, with a plain small toy storage box behind. No dolls or faces.",
-      "alt": "Plain toy pacifiers beside a small unmarked box."
+      "alt": "Plain toy pacifiers beside a small unmarked box.",
+      "path": "quartz/static/heroes/product-toy-pacifiers-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-5891587f-9492-4eff-8ac1-c003971126c2.png",
+      "batch": 97,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "toys-stroller-carriage",
       "title": "Stroller/carriage toys",
       "previous_image": "/static/heroes/rattle-squeeze-bell-clip-toys.webp",
       "priority": 0,
-      "status": "pending",
+      "status": "done",
       "scene": "A simple stroller attachment bar with soft fabric rings and geometric hanging toys, detached and resting on the work surface. No faces or animal characters.",
-      "alt": "A stroller toy bar with fabric rings and geometric hanging toys."
+      "alt": "A stroller toy bar with fabric rings and geometric hanging toys.",
+      "path": "quartz/static/heroes/product-toys-stroller-carriage-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-086cdf13-6f8e-408e-b625-c0960c6c0ee6.png",
+      "batch": 97,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "all-purpose-cleaners",
       "title": "All-purpose cleaners",
       "previous_image": "/static/heroes/household-cleaner-bottles.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "Two plain unmarked all purpose cleaners containers, one trigger bottle and one capped bottle, beside a small folded cleaning cloth. No visible labels, use instructions, chemical mixing, pouring or cleaning-result demonstration.",
-      "alt": "Plain closed cleaner bottles beside a folded cloth."
+      "alt": "Plain closed cleaner bottles beside a folded cloth.",
+      "path": "quartz/static/heroes/product-all-purpose-cleaners-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-2d32d689-78ae-40b5-b10d-87a3482ee5cd.png",
+      "batch": 97,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "anti-wrinkle-wrinkle-release-products",
       "title": "Anti-wrinkle/wrinkle-release products",
       "previous_image": "/static/heroes/laundry-fabric-spray-sheets.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "A plain fabric mist spray bottle beside a neatly folded neutral shirt fabric swatch, no results or before-and-after.",
-      "alt": "plain fabric mist spray bottle beside a neatly folded neutral shirt fabric swatch"
+      "alt": "plain fabric mist spray bottle beside a neatly folded neutral shirt fabric swatch",
+      "path": "quartz/static/heroes/product-anti-wrinkle-wrinkle-release-products-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-40ee9800-64ef-4aa2-897d-3f919478877c.png",
+      "batch": 97,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "appliance-cleaners",
       "title": "Appliance cleaners (including stainless steel cleaners)",
       "previous_image": "/static/heroes/household-cleaner-bottles.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "Two plain unmarked appliance cleaners containers, one trigger bottle and one capped bottle, beside a small folded cleaning cloth. No visible labels, use instructions, chemical mixing, pouring or cleaning-result demonstration.",
-      "alt": "Plain closed cleaner bottles beside a folded cloth."
+      "alt": "Plain closed cleaner bottles beside a folded cloth.",
+      "path": "quartz/static/heroes/product-appliance-cleaners-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-1c1c4d34-b5c4-4dd5-bcbb-4636458c719d.png",
+      "batch": 97,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "automatic-puff-releasers",
       "title": "Automatic puff releasers",
       "previous_image": "/static/heroes/air-dispenser-refill-bottles.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "A plain unmarked automatic air freshener dispenser and a separate capped refill can, no spray or mist.",
-      "alt": "plain unmarked automatic air freshener dispenser and a separate capped refill can"
+      "alt": "plain unmarked automatic air freshener dispenser and a separate capped refill can",
+      "path": "quartz/static/heroes/product-automatic-puff-releasers-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-285193ab-4d11-4b48-a68c-1ca997911858.png",
+      "batch": 97,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "bathroom-tub-tile-cleaners",
       "title": "Bathroom/tub/tile cleaners",
       "previous_image": "/static/heroes/household-cleaner-bottles.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "Two plain unmarked bathroom tub tile cleaners containers, one trigger bottle and one capped bottle, beside a small folded cleaning cloth. No visible labels, use instructions, chemical mixing, pouring or cleaning-result demonstration.",
-      "alt": "Plain closed cleaner bottles beside a folded cloth."
+      "alt": "Plain closed cleaner bottles beside a folded cloth.",
+      "path": "quartz/static/heroes/product-bathroom-tub-tile-cleaners-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-693aaf8f-e0c6-43e9-a459-2dbdc3838d4a.png",
+      "batch": 97,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "bleaching-whitening-additives",
       "title": "Bleaching/whitening additives",
       "previous_image": "/static/heroes/household-cleaner-bottles.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "A plain opaque bleach-style bottle with closed cap beside a shallow dish of white laundry additive powder. No colored liquids or results.",
-      "alt": "plain opaque bleach-style bottle with closed cap beside a shallow dish of white laundry additive powder."
+      "alt": "plain opaque bleach-style bottle with closed cap beside a shallow dish of white laundry additive powder.",
+      "path": "quartz/static/heroes/product-bleaching-whitening-additives-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-b8fc49fd-c961-4add-a868-936c55afd8c1.png",
+      "batch": 97,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "body-hand-leave-on-skin-care",
@@ -958,7 +1058,7 @@
     },
     {
       "slug": "breakfast-cereal-non-rice",
-      "title": "Breakfast cereal — non-rice (wheat, oat, corn, mixed-grain)",
+      "title": "Breakfast cereal \u2014 non-rice (wheat, oat, corn, mixed-grain)",
       "previous_image": "/static/heroes/oats-porridge-granola-bran-cereals.webp",
       "priority": 1,
       "status": "pending",
@@ -1228,7 +1328,7 @@
     },
     {
       "slug": "fish-freshwater",
-      "title": "Fish — freshwater (tilapia, catfish, trout)",
+      "title": "Fish \u2014 freshwater (tilapia, catfish, trout)",
       "previous_image": "/static/heroes/catfish-whole-fillet.webp",
       "priority": 1,
       "status": "pending",
@@ -1237,7 +1337,7 @@
     },
     {
       "slug": "fish-marine-non-predatory",
-      "title": "Fish — marine, non-predatory (sardines, anchovies, salmon, cod)",
+      "title": "Fish \u2014 marine, non-predatory (sardines, anchovies, salmon, cod)",
       "previous_image": "/static/heroes/salmon-fillet-portions.webp",
       "priority": 1,
       "status": "pending",
@@ -1246,7 +1346,7 @@
     },
     {
       "slug": "fish-marine-predatory",
-      "title": "Fish — marine, predatory (tuna, swordfish, shark, king mackerel)",
+      "title": "Fish \u2014 marine, predatory (tuna, swordfish, shark, king mackerel)",
       "previous_image": "/static/heroes/billfish-steak-portions.webp",
       "priority": 1,
       "status": "pending",
@@ -1336,7 +1436,7 @@
     },
     {
       "slug": "grain-based-snacks",
-      "title": "Grain-based snacks (crackers, biscuits, cookies, popcorn, pretzels) — non-rice clean counterpart to rice-snacks",
+      "title": "Grain-based snacks (crackers, biscuits, cookies, popcorn, pretzels) \u2014 non-rice clean counterpart to rice-snacks",
       "previous_image": "/static/heroes/biscuits.webp",
       "priority": 1,
       "status": "pending",
@@ -1453,7 +1553,7 @@
     },
     {
       "slug": "makeup-body-paints-bases-fixatives",
-      "title": "Makeup — body/leg paints, bases, fixatives (including airbrush)",
+      "title": "Makeup \u2014 body/leg paints, bases, fixatives (including airbrush)",
       "previous_image": "/static/heroes/lip-balms-cosmetic-compacts.webp",
       "priority": 1,
       "status": "pending",
@@ -1462,7 +1562,7 @@
     },
     {
       "slug": "makeup-foundation-powders-blush",
-      "title": "Makeup — foundation, powders, blush/rouge",
+      "title": "Makeup \u2014 foundation, powders, blush/rouge",
       "previous_image": "/static/heroes/lip-balms-cosmetic-compacts.webp",
       "priority": 1,
       "status": "pending",
@@ -1804,7 +1904,7 @@
     },
     {
       "slug": "supplements-amino-acids-isolates",
-      "title": "Ingredient class — amino acids & isolates",
+      "title": "Ingredient class \u2014 amino acids & isolates",
       "previous_image": "/static/heroes/supplement-capsules-powder-jars.webp",
       "priority": 1,
       "status": "pending",
@@ -1813,7 +1913,7 @@
     },
     {
       "slug": "supplements-enzymes",
-      "title": "Ingredient class — enzymes",
+      "title": "Ingredient class \u2014 enzymes",
       "previous_image": "/static/heroes/supplement-capsules-powder-jars.webp",
       "priority": 1,
       "status": "pending",
@@ -1822,7 +1922,7 @@
     },
     {
       "slug": "supplements-greens-superfood",
-      "title": "Ingredient class — greens/superfood blends (Pb/Cd/iAs hyperaccumulator)",
+      "title": "Ingredient class \u2014 greens/superfood blends (Pb/Cd/iAs hyperaccumulator)",
       "previous_image": "/static/heroes/matcha-green-powder-tea.webp",
       "priority": 1,
       "status": "pending",
@@ -1831,7 +1931,7 @@
     },
     {
       "slug": "supplements-mushroom-fungal",
-      "title": "Ingredient class — mushroom/fungal extracts (lion's mane, reishi, cordyceps, chaga)",
+      "title": "Ingredient class \u2014 mushroom/fungal extracts (lion's mane, reishi, cordyceps, chaga)",
       "previous_image": "/static/heroes/mushrooms-fresh-button-oyster.webp",
       "priority": 1,
       "status": "pending",
@@ -1876,7 +1976,7 @@
     },
     {
       "slug": "supplements-probiotics",
-      "title": "Ingredient class — live microbials/probiotics",
+      "title": "Ingredient class \u2014 live microbials/probiotics",
       "previous_image": "/static/heroes/supplement-capsules-powder-jars.webp",
       "priority": 1,
       "status": "pending",
@@ -1894,7 +1994,7 @@
     },
     {
       "slug": "supplements-vitamin-mineral",
-      "title": "Ingredient class — vitamin/mineral (single, multi-mineral, multi-vitamin/mineral)",
+      "title": "Ingredient class \u2014 vitamin/mineral (single, multi-mineral, multi-vitamin/mineral)",
       "previous_image": "/static/heroes/supplement-capsules-powder-jars.webp",
       "priority": 1,
       "status": "pending",
@@ -2137,7 +2237,7 @@
     },
     {
       "slug": "breakfast-cereal-rice-based",
-      "title": "Breakfast cereal — rice-based (puffed rice, rice flakes, crisped rice)",
+      "title": "Breakfast cereal \u2014 rice-based (puffed rice, rice flakes, crisped rice)",
       "previous_image": "/static/heroes/crisped-rice-cereal-grains.webp",
       "priority": 2,
       "status": "pending",
@@ -2335,7 +2435,7 @@
     },
     {
       "slug": "cultivated-mushrooms",
-      "title": "Mushrooms — cultivated (button, cremini, portobello, oyster)",
+      "title": "Mushrooms \u2014 cultivated (button, cremini, portobello, oyster)",
       "previous_image": "/static/heroes/mushrooms-fresh-button-oyster.webp",
       "priority": 2,
       "status": "pending",
@@ -2353,7 +2453,7 @@
     },
     {
       "slug": "dairy-milk-cow",
-      "title": "Liquid milk — cow",
+      "title": "Liquid milk \u2014 cow",
       "previous_image": "/static/heroes/milk-cream-unmarked-can-bottle.webp",
       "priority": 2,
       "status": "pending",
@@ -2362,7 +2462,7 @@
     },
     {
       "slug": "dairy-milk-goat-sheep",
-      "title": "Liquid milk — goat / sheep / other ruminant",
+      "title": "Liquid milk \u2014 goat / sheep / other ruminant",
       "previous_image": "/static/heroes/milk-cream-unmarked-can-bottle.webp",
       "priority": 2,
       "status": "pending",
@@ -3073,7 +3173,7 @@
     },
     {
       "slug": "seaweed-kelp-foods",
-      "title": "Seaweed/kelp foods (nori, wakame, kombu, dulse — as food products)",
+      "title": "Seaweed/kelp foods (nori, wakame, kombu, dulse \u2014 as food products)",
       "previous_image": "/static/heroes/seaweed-dried-marine.webp",
       "priority": 2,
       "status": "pending",
@@ -3136,7 +3236,7 @@
     },
     {
       "slug": "supplements-algae-seaweed-based",
-      "title": "Ingredient class — algae/seaweed-based",
+      "title": "Ingredient class \u2014 algae/seaweed-based",
       "previous_image": "/static/heroes/seaweed-dried-marine.webp",
       "priority": 2,
       "status": "pending",
@@ -3154,7 +3254,7 @@
     },
     {
       "slug": "supplements-botanicals-herbs",
-      "title": "Ingredient class — botanicals/herbs/traditional formulas",
+      "title": "Ingredient class \u2014 botanicals/herbs/traditional formulas",
       "previous_image": "/static/heroes/herbs-fresh-dried-cumin-seeds.webp",
       "priority": 2,
       "status": "pending",
@@ -3163,7 +3263,7 @@
     },
     {
       "slug": "supplements-clay-mineral-earth",
-      "title": "Ingredient class — clay/mineral/earth-derived (bentonite, diatomaceous earth, zeolite, shilajit) — Pb/As dirty",
+      "title": "Ingredient class \u2014 clay/mineral/earth-derived (bentonite, diatomaceous earth, zeolite, shilajit) \u2014 Pb/As dirty",
       "previous_image": "/static/heroes/mineral-earth-powders-unmarked.webp",
       "priority": 2,
       "status": "pending",
@@ -3172,7 +3272,7 @@
     },
     {
       "slug": "supplements-oil-based",
-      "title": "Ingredient class — oil-based supplements (fish oil/omega-3 and similar)",
+      "title": "Ingredient class \u2014 oil-based supplements (fish oil/omega-3 and similar)",
       "previous_image": "/static/heroes/golden-oil-unmarked-bottle.webp",
       "priority": 2,
       "status": "pending",
@@ -3244,7 +3344,7 @@
     },
     {
       "slug": "supplements-protein-collagen-powders",
-      "title": "Ingredient class — protein/collagen powders",
+      "title": "Ingredient class \u2014 protein/collagen powders",
       "previous_image": "/static/heroes/dairy-butter-protein-powder-milk.webp",
       "priority": 2,
       "status": "pending",
@@ -3406,7 +3506,7 @@
     },
     {
       "slug": "traditional-eye-cosmetics",
-      "title": "Traditional/imported eye cosmetics (kohl, surma, kajal) — extreme-Pb platform",
+      "title": "Traditional/imported eye cosmetics (kohl, surma, kajal) \u2014 extreme-Pb platform",
       "previous_image": "/static/heroes/eye-cosmetics-compact-pencil.webp",
       "priority": 2,
       "status": "pending",
@@ -4023,6 +4123,11 @@
     {
       "batch": 1,
       "sha": "3c94319611cd33e308174bb00d55b44f443c9076",
+      "count": 25
+    },
+    {
+      "batch": 2,
+      "sha": "9bd72a2de788fb4758055ba2491bc7cbd19ff0d2",
       "count": 25
     }
   ],

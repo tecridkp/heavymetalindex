@@ -1,5 +1,30 @@
 {
   "attempt": "cua.createBrowserTab(\"iab\", \"http://127.0.0.1:8779/baby-cereals-dry-rice-based.html\", {visible:false})",
   "error": "The browser access host is unavailable",
-  "status": "browser-screenshots-unavailable; source masters inspected visually; actual HeroBand SSR source and alt checked"
+  "status": "recovered: native Chrome via cua.getApp",
+  "method": "Native Chrome responsive device toolbar, Width 1440 or 390, Height 900; actual HeroBand SSR with committed hero, article-layout and author-profile CSS. No production CSS changes.",
+  "limitations": "Hero-only preview has an empty article tree; snapshot zero counts are preview fixtures and are not evidence or final full-site acceptance.",
+  "samples": [
+    "products/baby-cereals-dry-rice-based",
+    "products/infant-formula-powder-non-soy"
+  ],
+  "result": "PASS: visible loaded artwork at desktop and phone widths; text remains readable; crop retains recognizable subject.",
+  "screenshots": [
+    {
+      "path": "data/design/pp-image-gaps-1/visuals/rice-cereal-phone-390.png",
+      "sha256": "20dab88217dfc79917f0fa2e503b30db5cd45055d1de43dbb20969dfc09645b7"
+    },
+    {
+      "path": "data/design/pp-image-gaps-1/visuals/rice-cereal-desktop-1440.png",
+      "sha256": "e7550e958e5d1ee369b7b95d6140a2cb4b9b19a24dde79a826e0b064f787362c"
+    },
+    {
+      "path": "data/design/pp-image-gaps-1/visuals/formula-desktop-1440.png",
+      "sha256": "69762c6795b32d4e36f49e5aa5dc0e186590be7526527c96b59af91c96a438ea"
+    },
+    {
+      "path": "data/design/pp-image-gaps-1/visuals/formula-phone-390.png",
+      "sha256": "d4a251d0bdd9432f00c9a8b124cb6bc9de3db17cd3c14b305c08770c1ba21632"
+    }
+  ]
 }

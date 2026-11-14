@@ -1,0 +1,688 @@
+{
+  "order": "PP-IMAGE-GAPS-CODEX-1",
+  "batch": 97,
+  "generationDate": "2026-11-14",
+  "generator": "Codex built-in image_gen tool",
+  "styleDocument": "docs/IMAGE-STYLE.md",
+  "commonPrompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene:",
+  "interpretation": "Conceptual editorial still lifes; not photographs of tested samples or analytical evidence.",
+  "assets": [
+    {
+      "slug": "infant-formula-rtf-liquid-non-soy",
+      "path": "quartz/static/heroes/product-infant-formula-rtf-liquid-non-soy-editorial.webp",
+      "url": "/static/heroes/product-infant-formula-rtf-liquid-non-soy-editorial.webp",
+      "original": "exec-3db1764a-487d-404d-ba3b-e637af99180b.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-3db1764a-487d-404d-ba3b-e637af99180b.png",
+      "originalSha256": "6e1e654f4c73fbf0d87e49a611aa9ec064a4f77171c7198ff888039375648d0b",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: A plain sealed bottle of opaque pale infant formula beside a small clear glass of generic pale liquid and an empty unmarked feeding bottle. No graduations, ingredients, formula-making instructions or composition cues. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "A plain sealed bottle of opaque pale infant formula beside a small clear glass of generic pale liquid and an empty unmarked feeding bottle. No graduations, ingredients, formula-making instructions or composition cues.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "a717c6675648c183c45a7b0275652dbdd37347fda106cc0b45c1eb487771d907",
+      "bytes": 55036,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/infant-formula-rtf-liquid-non-soy": {
+          "hero_image": "/static/heroes/product-infant-formula-rtf-liquid-non-soy-editorial.webp",
+          "hero_image_alt": "Plain bottles and a small glass of pale formula liquid.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "infant-formula-rtf-liquid-soy-based",
+      "path": "quartz/static/heroes/product-infant-formula-rtf-liquid-soy-based-editorial.webp",
+      "url": "/static/heroes/product-infant-formula-rtf-liquid-soy-based-editorial.webp",
+      "original": "exec-b8a722a0-22de-48ea-97d9-3b945af6029d.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-b8a722a0-22de-48ea-97d9-3b945af6029d.png",
+      "originalSha256": "3159f28ae5450504b946e33227d4ba75545520d1b87e8d0cef0341bd45886075",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: A plain sealed bottle of opaque pale infant formula beside a small clear glass of generic pale liquid and an empty unmarked feeding bottle. No graduations, ingredients, formula-making instructions or composition cues. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "A plain sealed bottle of opaque pale infant formula beside a small clear glass of generic pale liquid and an empty unmarked feeding bottle. No graduations, ingredients, formula-making instructions or composition cues.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "18a9d43fd6dfda4798f918b5a8b440149710f1da2c32d45e6c6c127438a3b5e6",
+      "bytes": 46408,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/infant-formula-rtf-liquid-soy-based": {
+          "hero_image": "/static/heroes/product-infant-formula-rtf-liquid-soy-based-editorial.webp",
+          "hero_image_alt": "Plain bottles and a small glass of pale formula liquid.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "infant-formula-rtf-soy",
+      "path": "quartz/static/heroes/product-infant-formula-rtf-soy-editorial.webp",
+      "url": "/static/heroes/product-infant-formula-rtf-soy-editorial.webp",
+      "original": "exec-f30207ea-6557-4156-8f6b-fc8e0bcb4ba6.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-f30207ea-6557-4156-8f6b-fc8e0bcb4ba6.png",
+      "originalSha256": "1975e4b49ae99d2ed22d11bc1492f4da2fab647444a950156675b1e265bfbdbb",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: A plain sealed bottle of opaque pale infant formula beside a small clear glass of generic pale liquid and an empty unmarked feeding bottle. No graduations, ingredients, formula-making instructions or composition cues. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "A plain sealed bottle of opaque pale infant formula beside a small clear glass of generic pale liquid and an empty unmarked feeding bottle. No graduations, ingredients, formula-making instructions or composition cues.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "9f9809592cf66bb457276f4c2d1bc05557665ed817008fce764c5b063f56daa3",
+      "bytes": 54248,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/infant-formula-rtf-soy": {
+          "hero_image": "/static/heroes/product-infant-formula-rtf-soy-editorial.webp",
+          "hero_image_alt": "Plain bottles and a small glass of pale formula liquid.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "infant-formula-stage1",
+      "path": "quartz/static/heroes/product-infant-formula-stage1-editorial.webp",
+      "url": "/static/heroes/product-infant-formula-stage1-editorial.webp",
+      "original": "exec-10fbe6a9-9d6b-458d-84b4-cfb7fb5de0de.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-10fbe6a9-9d6b-458d-84b4-cfb7fb5de0de.png",
+      "originalSha256": "dabb1377945e3d92694da5660615bce5a07926c9abbc06ef1488952cc6032d62",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: A plain sealed bottle of opaque pale infant formula beside a small clear glass of generic pale liquid and an empty unmarked feeding bottle. No graduations, ingredients, formula-making instructions or composition cues. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "A plain sealed bottle of opaque pale infant formula beside a small clear glass of generic pale liquid and an empty unmarked feeding bottle. No graduations, ingredients, formula-making instructions or composition cues.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "fb1a9be8028ee69af9dad68f3d73f170d7730be668cde15d879a2d5fa4a24432",
+      "bytes": 53746,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/infant-formula-stage1": {
+          "hero_image": "/static/heroes/product-infant-formula-stage1-editorial.webp",
+          "hero_image_alt": "Plain bottles and a small glass of pale formula liquid.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "infant-juice",
+      "path": "quartz/static/heroes/product-infant-juice-editorial.webp",
+      "url": "/static/heroes/product-infant-juice-editorial.webp",
+      "original": "exec-87c206b4-0cee-4433-98e4-c960ef84e8a8.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-87c206b4-0cee-4433-98e4-c960ef84e8a8.png",
+      "originalSha256": "75a25273d4261a81a566bc8e294c09279965d06d9065f2421779ba957208c134",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: Small plain glass of pale fruit juice beside a small capped unmarked juice bottle and a soft folded cloth. No fruit garnish or composition cue. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "Small plain glass of pale fruit juice beside a small capped unmarked juice bottle and a soft folded cloth. No fruit garnish or composition cue.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "88c5a69d5d5f2880dc819c55cfee580177b00895b7e4561bc8229e4ed00ba1cb",
+      "bytes": 59756,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/infant-juice": {
+          "hero_image": "/static/heroes/product-infant-juice-editorial.webp",
+          "hero_image_alt": "A small glass of juice beside an unmarked bottle.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "infant-porridges-dairy",
+      "path": "quartz/static/heroes/product-infant-porridges-dairy-editorial.webp",
+      "url": "/static/heroes/product-infant-porridges-dairy-editorial.webp",
+      "original": "exec-40cd1de3-a03d-4427-86f5-121bccb0bafb.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-40cd1de3-a03d-4427-86f5-121bccb0bafb.png",
+      "originalSha256": "bdf83d3534f3181b325f9398daafaa271704f4e9042b842227e11d01916346ae",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: A small ceramic bowl of smooth soft pale infant porridge, a little on a plain feeding spoon and a folded cloth. Generic appearance without ingredient garnishes or composition cues. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "A small ceramic bowl of smooth soft pale infant porridge, a little on a plain feeding spoon and a folded cloth. Generic appearance without ingredient garnishes or composition cues.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "d7a3e2d2570a56bca3cac8d78dbf9030ac3f3764f0ef9f6dc9900f42233633a5",
+      "bytes": 112362,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/infant-porridges-dairy": {
+          "hero_image": "/static/heroes/product-infant-porridges-dairy-editorial.webp",
+          "hero_image_alt": "A small bowl of pale porridge beside a feeding spoon.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "infant-porridges-dairy-free",
+      "path": "quartz/static/heroes/product-infant-porridges-dairy-free-editorial.webp",
+      "url": "/static/heroes/product-infant-porridges-dairy-free-editorial.webp",
+      "original": "exec-34c125b2-abe2-4922-b1ef-659119aecd64.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-34c125b2-abe2-4922-b1ef-659119aecd64.png",
+      "originalSha256": "89ab3a37ba0fabb74d2df45761876591fd986d2d0b71204729aae149d9e86f46",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: A small ceramic bowl of smooth soft pale infant porridge, a little on a plain feeding spoon and a folded cloth. Generic appearance without ingredient garnishes or composition cues. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "A small ceramic bowl of smooth soft pale infant porridge, a little on a plain feeding spoon and a folded cloth. Generic appearance without ingredient garnishes or composition cues.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "4597570bb4dfdbab3d67472480e70584951727a1f0e303dd14eaeb7686945974",
+      "bytes": 101134,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/infant-porridges-dairy-free": {
+          "hero_image": "/static/heroes/product-infant-porridges-dairy-free-editorial.webp",
+          "hero_image_alt": "A small bowl of pale porridge beside a feeding spoon.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "infant-solid-foods-mixed",
+      "path": "quartz/static/heroes/product-infant-solid-foods-mixed-editorial.webp",
+      "url": "/static/heroes/product-infant-solid-foods-mixed-editorial.webp",
+      "original": "exec-d6c6390c-0116-4807-a352-c053802a6b3c.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-d6c6390c-0116-4807-a352-c053802a6b3c.png",
+      "originalSha256": "b8c9de4515a2330cb7a0ca47c282e43273d52abab6df7d604a3f596f1ff9d23c",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: A small ceramic bowl of soft cooked grain and finely diced vegetables, a plain child-size spoon and a small empty bowl. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "A small ceramic bowl of soft cooked grain and finely diced vegetables, a plain child-size spoon and a small empty bowl.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "209a6128924c7904d4071ec5da3722b958a4f08da6131cfc1db241095ce8c8ee",
+      "bytes": 99948,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/infant-solid-foods-mixed": {
+          "hero_image": "/static/heroes/product-infant-solid-foods-mixed-editorial.webp",
+          "hero_image_alt": "A small bowl of soft grains and diced vegetables beside a spoon.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "mixed-meals-non-rice",
+      "path": "quartz/static/heroes/product-mixed-meals-non-rice-editorial.webp",
+      "url": "/static/heroes/product-mixed-meals-non-rice-editorial.webp",
+      "original": "exec-26a55ff8-0288-428b-a373-1fac4a1a6a03.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-26a55ff8-0288-428b-a373-1fac4a1a6a03.png",
+      "originalSha256": "c99ff420da8b0dbfb5bd335b76701ddf7d445c37ebcedc138a666d955cb8b5ef",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: A small ceramic bowl of soft cooked pasta and diced vegetables with a small plain spoon; no rice. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "A small ceramic bowl of soft cooked pasta and diced vegetables with a small plain spoon; no rice.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "49d49c127b1837e815df1e63531825053610817135064f18c114bca47998a927",
+      "bytes": 102958,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/mixed-meals-non-rice": {
+          "hero_image": "/static/heroes/product-mixed-meals-non-rice-editorial.webp",
+          "hero_image_alt": "A small bowl of cooked pasta and diced vegetables.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "mixed-meals-rice-containing",
+      "path": "quartz/static/heroes/product-mixed-meals-rice-containing-editorial.webp",
+      "url": "/static/heroes/product-mixed-meals-rice-containing-editorial.webp",
+      "original": "exec-489b8c98-56ce-4713-a09d-12292288d494.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-489b8c98-56ce-4713-a09d-12292288d494.png",
+      "originalSha256": "8c625f0817582cd3d623275687e894f1a67e98cec498165c5bb970c5cdb1d0f8",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: A small ceramic bowl of cooked rice and finely diced vegetables with a small plain spoon. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "A small ceramic bowl of cooked rice and finely diced vegetables with a small plain spoon.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "f25bed308a97ce0bd2de28aca493e6e6c9e0a9885d192eec3dd4279806d50361",
+      "bytes": 89446,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/mixed-meals-rice-containing": {
+          "hero_image": "/static/heroes/product-mixed-meals-rice-containing-editorial.webp",
+          "hero_image_alt": "A small bowl of cooked rice and diced vegetables.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "non-soy-protein-source",
+      "path": "quartz/static/heroes/product-non-soy-protein-source-editorial.webp",
+      "url": "/static/heroes/product-non-soy-protein-source-editorial.webp",
+      "original": "exec-272384d4-ee75-447d-97df-7524cdd449c0.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-272384d4-ee75-447d-97df-7524cdd449c0.png",
+      "originalSha256": "769c666aa048759f87a8917ab927158f38b6868136f11eb269bec139cf512985",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: Small ceramic dishes of generic pale protein powders beside plain unmarked closed powder containers. No soybeans or ingredient labels. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "Small ceramic dishes of generic pale protein powders beside plain unmarked closed powder containers. No soybeans or ingredient labels.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "d93f6fa32d9de84aa79a3b19f462eb7cdacaa109815acff768762bb0163b5016",
+      "bytes": 97118,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/non-soy-protein-source": {
+          "hero_image": "/static/heroes/product-non-soy-protein-source-editorial.webp",
+          "hero_image_alt": "Small dishes of pale protein powders beside plain containers.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "nutritional-beverage-child",
+      "path": "quartz/static/heroes/product-nutritional-beverage-child-editorial.webp",
+      "url": "/static/heroes/product-nutritional-beverage-child-editorial.webp",
+      "original": "exec-b6849acb-bfbe-432f-878b-0c604e3097a4.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-b6849acb-bfbe-432f-878b-0c604e3097a4.png",
+      "originalSha256": "348823606864c73ebfbde8101d212b1fcf8db94f581243a440cd365b32674d09",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: A small clear glass of opaque pale nutritional beverage beside a plain closed beverage carton without any markings, a small empty cup behind. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "A small clear glass of opaque pale nutritional beverage beside a plain closed beverage carton without any markings, a small empty cup behind.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "fbdcc0ae9bcf9b121b7ccfcce17177ddaa8dbf843a7e916ac0c3566d9a8672c6",
+      "bytes": 64468,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/nutritional-beverage-child": {
+          "hero_image": "/static/heroes/product-nutritional-beverage-child-editorial.webp",
+          "hero_image_alt": "A glass of pale beverage beside a plain carton and small cup.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "pacifiers-and-sucking-teething-aids",
+      "path": "quartz/static/heroes/product-pacifiers-and-sucking-teething-aids-editorial.webp",
+      "url": "/static/heroes/product-pacifiers-and-sucking-teething-aids-editorial.webp",
+      "original": "exec-c7ca3a0f-56ed-4b43-8bdf-8e029d266b47.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-c7ca3a0f-56ed-4b43-8bdf-8e029d266b47.png",
+      "originalSha256": "1e9cac33126f7cd8973d729be1fbf83a061d53b33b9c4ce11115f56b9e4877ed",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: Two plain silicone pacifiers and a simple muted cream teething ring on a dark ceramic tray. No motifs or lettering. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "Two plain silicone pacifiers and a simple muted cream teething ring on a dark ceramic tray. No motifs or lettering.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "060a564ecfedd14c3f85581fbe1183803ecb86dc3646f51e2480f0305c06687a",
+      "bytes": 99230,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/pacifiers-and-sucking-teething-aids": {
+          "hero_image": "/static/heroes/product-pacifiers-and-sucking-teething-aids-editorial.webp",
+          "hero_image_alt": "Plain silicone pacifiers and a teething ring on a tray.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "ready-to-feed-formula",
+      "path": "quartz/static/heroes/product-ready-to-feed-formula-editorial.webp",
+      "url": "/static/heroes/product-ready-to-feed-formula-editorial.webp",
+      "original": "exec-e2674ab5-aab5-438b-b9ae-814a48c5b8b9.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-e2674ab5-aab5-438b-b9ae-814a48c5b8b9.png",
+      "originalSha256": "6c15661172aa474b88d2af1040ae67614345f82a6e72e7e74857bc4a873a8e7d",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: A plain sealed bottle of opaque pale infant formula beside a small clear glass of generic pale liquid and an empty unmarked feeding bottle. No graduations, ingredients, formula-making instructions or composition cues. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "A plain sealed bottle of opaque pale infant formula beside a small clear glass of generic pale liquid and an empty unmarked feeding bottle. No graduations, ingredients, formula-making instructions or composition cues.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "103545597ce4e5554eeb5cf82d66f45dcacb0ba255d8d8e08e96e6dd26b20e99",
+      "bytes": 51126,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/ready-to-feed-formula": {
+          "hero_image": "/static/heroes/product-ready-to-feed-formula-editorial.webp",
+          "hero_image_alt": "Plain bottles and a small glass of pale formula liquid.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "teething-and-snacks-non-rice",
+      "path": "quartz/static/heroes/product-teething-and-snacks-non-rice-editorial.webp",
+      "url": "/static/heroes/product-teething-and-snacks-non-rice-editorial.webp",
+      "original": "exec-365f3c54-2ed6-4f27-907b-dc4535bbff94.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-365f3c54-2ed6-4f27-907b-dc4535bbff94.png",
+      "originalSha256": "811dca1e84837b7e3e0c865a2f63de07815cd2e398726f6a9304fe3b546ee53d",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: Small plain oat-based teething biscuits and soft dissolvable oat snack pieces in a small ceramic bowl, one biscuit resting on the surface. No packaging or rice. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "Small plain oat-based teething biscuits and soft dissolvable oat snack pieces in a small ceramic bowl, one biscuit resting on the surface. No packaging or rice.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "1d7b900cd3ec047eec4c1f8271e91c2eba3129c631d4de870498da8af00a7977",
+      "bytes": 108840,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/teething-and-snacks-non-rice": {
+          "hero_image": "/static/heroes/product-teething-and-snacks-non-rice-editorial.webp",
+          "hero_image_alt": "Small teething biscuits and cereal snack pieces in a ceramic bowl.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "teething-and-snacks-rice-based",
+      "path": "quartz/static/heroes/product-teething-and-snacks-rice-based-editorial.webp",
+      "url": "/static/heroes/product-teething-and-snacks-rice-based-editorial.webp",
+      "original": "exec-bec8c8ea-9e25-41ff-ba4d-05046e2bfe65.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-bec8c8ea-9e25-41ff-ba4d-05046e2bfe65.png",
+      "originalSha256": "358fe626e8ac98eff0e84117f5bdf8098348f0baf13e45d419c3bbd520cdc23c",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: Small plain rice teething wafers and puffed rice snack pieces in a ceramic bowl, one light wafer resting on the surface. No packaging. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "Small plain rice teething wafers and puffed rice snack pieces in a ceramic bowl, one light wafer resting on the surface. No packaging.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "06231828ab2b58940929409ab2381f54e4f46aa1e14ab1ceae13457a069e22d8",
+      "bytes": 117724,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/teething-and-snacks-rice-based": {
+          "hero_image": "/static/heroes/product-teething-and-snacks-rice-based-editorial.webp",
+          "hero_image_alt": "Light teething wafers and puffed cereal snack pieces in a bowl.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "teething-toys-teethers",
+      "path": "quartz/static/heroes/product-teething-toys-teethers-editorial.webp",
+      "url": "/static/heroes/product-teething-toys-teethers-editorial.webp",
+      "original": "exec-16ba740a-4bf1-4d15-8530-d3ed63f937bb.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-16ba740a-4bf1-4d15-8530-d3ed63f937bb.png",
+      "originalSha256": "75b2c882c8504a8925f0a4d79d8904404d93a5cc8e2da4bcd8774cb68fad3bd2",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: Three simple silicone teething rings with gently textured surfaces in muted earth tones, empty and without lettering. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "Three simple silicone teething rings with gently textured surfaces in muted earth tones, empty and without lettering.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "4a9cc4a8a67902beb58134e3e41d205dde50e9373f009ed2340209d987174c3d",
+      "bytes": 101932,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/teething-toys-teethers": {
+          "hero_image": "/static/heroes/product-teething-toys-teethers-editorial.webp",
+          "hero_image_alt": "Simple textured silicone teething rings.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "toy-pacifiers",
+      "path": "quartz/static/heroes/product-toy-pacifiers-editorial.webp",
+      "url": "/static/heroes/product-toy-pacifiers-editorial.webp",
+      "original": "exec-5891587f-9492-4eff-8ac1-c003971126c2.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-5891587f-9492-4eff-8ac1-c003971126c2.png",
+      "originalSha256": "c256247ba0ed0ccfeb5b45d1963553f3f07e333a187ed752cf47b7707e883d13",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: Two oversized plain toy pacifiers for dolls, matte plastic shields and solid rubber teat shapes, with a plain small toy storage box behind. No dolls or faces. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "Two oversized plain toy pacifiers for dolls, matte plastic shields and solid rubber teat shapes, with a plain small toy storage box behind. No dolls or faces.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "708ab195de103e327e71a3bded2bb408a2c7e4018a85dabdaf7262ea14a53ac0",
+      "bytes": 47876,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/toy-pacifiers": {
+          "hero_image": "/static/heroes/product-toy-pacifiers-editorial.webp",
+          "hero_image_alt": "Plain toy pacifiers beside a small unmarked box.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "toys-stroller-carriage",
+      "path": "quartz/static/heroes/product-toys-stroller-carriage-editorial.webp",
+      "url": "/static/heroes/product-toys-stroller-carriage-editorial.webp",
+      "original": "exec-086cdf13-6f8e-408e-b625-c0960c6c0ee6.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-086cdf13-6f8e-408e-b625-c0960c6c0ee6.png",
+      "originalSha256": "c41dc84021196f8e493979286ca8c12fa1b6966838efa59d1ab49c6bdf1c337e",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: A simple stroller attachment bar with soft fabric rings and geometric hanging toys, detached and resting on the work surface. No faces or animal characters. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "A simple stroller attachment bar with soft fabric rings and geometric hanging toys, detached and resting on the work surface. No faces or animal characters.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "330035d9add41468f2820cf07f399451cf8a24731c538baf72ead8d53fb4a4d5",
+      "bytes": 95660,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/toys-stroller-carriage": {
+          "hero_image": "/static/heroes/product-toys-stroller-carriage-editorial.webp",
+          "hero_image_alt": "A stroller toy bar with fabric rings and geometric hanging toys.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "all-purpose-cleaners",
+      "path": "quartz/static/heroes/product-all-purpose-cleaners-editorial.webp",
+      "url": "/static/heroes/product-all-purpose-cleaners-editorial.webp",
+      "original": "exec-2d32d689-78ae-40b5-b10d-87a3482ee5cd.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-2d32d689-78ae-40b5-b10d-87a3482ee5cd.png",
+      "originalSha256": "adb4ef08f7d3167a5cc2ab5bde0978b6c58685d77a9a200cbeb4e1329ff1bda9",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: Two plain unmarked all purpose cleaners containers, one trigger bottle and one capped bottle, beside a small folded cleaning cloth. No visible labels, use instructions, chemical mixing, pouring or cleaning-result demonstration. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "Two plain unmarked all purpose cleaners containers, one trigger bottle and one capped bottle, beside a small folded cleaning cloth. No visible labels, use instructions, chemical mixing, pouring or cleaning-result demonstration.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "b7a7c60cf55b32f875e69b86068739f41648bd8abfffbf20752a6bf593b46598",
+      "bytes": 57296,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/all-purpose-cleaners": {
+          "hero_image": "/static/heroes/product-all-purpose-cleaners-editorial.webp",
+          "hero_image_alt": "Plain closed cleaner bottles beside a folded cloth.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "anti-wrinkle-wrinkle-release-products",
+      "path": "quartz/static/heroes/product-anti-wrinkle-wrinkle-release-products-editorial.webp",
+      "url": "/static/heroes/product-anti-wrinkle-wrinkle-release-products-editorial.webp",
+      "original": "exec-40ee9800-64ef-4aa2-897d-3f919478877c.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-40ee9800-64ef-4aa2-897d-3f919478877c.png",
+      "originalSha256": "f9faf85189e5415e329232df8375f5ed31cd4727dd6621eaa85d3e6cedcb472c",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: A plain fabric mist spray bottle beside a neatly folded neutral shirt fabric swatch, no results or before-and-after. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "A plain fabric mist spray bottle beside a neatly folded neutral shirt fabric swatch, no results or before-and-after.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "a286efb6c7a33ca8728b4c29a8637f110976df153fffbdc3e994114d86e523a0",
+      "bytes": 81816,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/anti-wrinkle-wrinkle-release-products": {
+          "hero_image": "/static/heroes/product-anti-wrinkle-wrinkle-release-products-editorial.webp",
+          "hero_image_alt": "plain fabric mist spray bottle beside a neatly folded neutral shirt fabric swatch",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "appliance-cleaners",
+      "path": "quartz/static/heroes/product-appliance-cleaners-editorial.webp",
+      "url": "/static/heroes/product-appliance-cleaners-editorial.webp",
+      "original": "exec-1c1c4d34-b5c4-4dd5-bcbb-4636458c719d.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-1c1c4d34-b5c4-4dd5-bcbb-4636458c719d.png",
+      "originalSha256": "e5c6346f581b5c596700adcb1b014b5dd9678ce0303b0dd4455baf3613d31215",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: Two plain unmarked appliance cleaners containers, one trigger bottle and one capped bottle, beside a small folded cleaning cloth. No visible labels, use instructions, chemical mixing, pouring or cleaning-result demonstration. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "Two plain unmarked appliance cleaners containers, one trigger bottle and one capped bottle, beside a small folded cleaning cloth. No visible labels, use instructions, chemical mixing, pouring or cleaning-result demonstration.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "271b3dbb151ae207bc9061d9551b24cde5d1b9b046dc9e42bc11f9a36a8eaa1f",
+      "bytes": 65302,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/appliance-cleaners": {
+          "hero_image": "/static/heroes/product-appliance-cleaners-editorial.webp",
+          "hero_image_alt": "Plain closed cleaner bottles beside a folded cloth.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "automatic-puff-releasers",
+      "path": "quartz/static/heroes/product-automatic-puff-releasers-editorial.webp",
+      "url": "/static/heroes/product-automatic-puff-releasers-editorial.webp",
+      "original": "exec-285193ab-4d11-4b48-a68c-1ca997911858.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-285193ab-4d11-4b48-a68c-1ca997911858.png",
+      "originalSha256": "75c9368ec1be495c72ab6eecae41a16fd3564a0120296972d741ccccafc716b4",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: A plain unmarked automatic air freshener dispenser and a separate capped refill can, no spray or mist. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "A plain unmarked automatic air freshener dispenser and a separate capped refill can, no spray or mist.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "d5c02e8472d7b702dd691ca2328b487fcad962c9c55f47a6e5c8abbda4741351",
+      "bytes": 40000,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/automatic-puff-releasers": {
+          "hero_image": "/static/heroes/product-automatic-puff-releasers-editorial.webp",
+          "hero_image_alt": "plain unmarked automatic air freshener dispenser and a separate capped refill can",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "bathroom-tub-tile-cleaners",
+      "path": "quartz/static/heroes/product-bathroom-tub-tile-cleaners-editorial.webp",
+      "url": "/static/heroes/product-bathroom-tub-tile-cleaners-editorial.webp",
+      "original": "exec-693aaf8f-e0c6-43e9-a459-2dbdc3838d4a.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-693aaf8f-e0c6-43e9-a459-2dbdc3838d4a.png",
+      "originalSha256": "577e546304bc009371548f0c2081f95d1ba32f25475971b209611fbd88b10100",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: Two plain unmarked bathroom tub tile cleaners containers, one trigger bottle and one capped bottle, beside a small folded cleaning cloth. No visible labels, use instructions, chemical mixing, pouring or cleaning-result demonstration. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "Two plain unmarked bathroom tub tile cleaners containers, one trigger bottle and one capped bottle, beside a small folded cleaning cloth. No visible labels, use instructions, chemical mixing, pouring or cleaning-result demonstration.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "8eb191c8ec5c318d2b17c3ac1e363c37931f5f821bd2dd5a4da40acbcb1080fc",
+      "bytes": 57042,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/bathroom-tub-tile-cleaners": {
+          "hero_image": "/static/heroes/product-bathroom-tub-tile-cleaners-editorial.webp",
+          "hero_image_alt": "Plain closed cleaner bottles beside a folded cloth.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "bleaching-whitening-additives",
+      "path": "quartz/static/heroes/product-bleaching-whitening-additives-editorial.webp",
+      "url": "/static/heroes/product-bleaching-whitening-additives-editorial.webp",
+      "original": "exec-b8fc49fd-c961-4add-a868-936c55afd8c1.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-b8fc49fd-c961-4add-a868-936c55afd8c1.png",
+      "originalSha256": "f5758226c6a7daced1fd008fbba182580d5417d0305554e263cd1c345115eff8",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: A plain opaque bleach-style bottle with closed cap beside a shallow dish of white laundry additive powder. No colored liquids or results. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "A plain opaque bleach-style bottle with closed cap beside a shallow dish of white laundry additive powder. No colored liquids or results.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "b1603f18819374ade0bc8d2a418284366a7b244ddc34464236787bd4dcf21821",
+      "bytes": 56548,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/bleaching-whitening-additives": {
+          "hero_image": "/static/heroes/product-bleaching-whitening-additives-editorial.webp",
+          "hero_image_alt": "plain opaque bleach-style bottle with closed cap beside a shallow dish of white laundry additive powder.",
+          "override_frontmatter": true
+        }
+      }
+    }
+  ],
+  "pageCount": 25,
+  "uniqueNewAssetCount": 25
+}

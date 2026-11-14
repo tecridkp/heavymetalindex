@@ -362,7 +362,32 @@
     "/static/heroes/product-infant-formula-powder-non-soy-editorial.webp": "11a5f757d28b91056d13a6926148b0d93d748ba0a25a064e297bde73b18149a2",
     "/static/heroes/product-infant-formula-powder-soy-editorial.webp": "3d181b44a93d013a0f3b596f92bdce30207bbb51187baddce80a57c167d3742e",
     "/static/heroes/product-infant-formula-powder-soy-based-editorial.webp": "808ed7fc4d15cbe2157c8c97660388fd9d062c42664237ce5b8cfb439c0fd196",
-    "/static/heroes/product-infant-formula-rtf-dairy-editorial.webp": "77b137cdf20df8359f70f383418b0d0ad06b60f986a627c010e57e78c77d7470"
+    "/static/heroes/product-infant-formula-rtf-dairy-editorial.webp": "77b137cdf20df8359f70f383418b0d0ad06b60f986a627c010e57e78c77d7470",
+    "/static/heroes/product-infant-formula-rtf-liquid-non-soy-editorial.webp": "a717c6675648c183c45a7b0275652dbdd37347fda106cc0b45c1eb487771d907",
+    "/static/heroes/product-infant-formula-rtf-liquid-soy-based-editorial.webp": "18a9d43fd6dfda4798f918b5a8b440149710f1da2c32d45e6c6c127438a3b5e6",
+    "/static/heroes/product-infant-formula-rtf-soy-editorial.webp": "9f9809592cf66bb457276f4c2d1bc05557665ed817008fce764c5b063f56daa3",
+    "/static/heroes/product-infant-formula-stage1-editorial.webp": "fb1a9be8028ee69af9dad68f3d73f170d7730be668cde15d879a2d5fa4a24432",
+    "/static/heroes/product-infant-juice-editorial.webp": "88c5a69d5d5f2880dc819c55cfee580177b00895b7e4561bc8229e4ed00ba1cb",
+    "/static/heroes/product-infant-porridges-dairy-editorial.webp": "d7a3e2d2570a56bca3cac8d78dbf9030ac3f3764f0ef9f6dc9900f42233633a5",
+    "/static/heroes/product-infant-porridges-dairy-free-editorial.webp": "4597570bb4dfdbab3d67472480e70584951727a1f0e303dd14eaeb7686945974",
+    "/static/heroes/product-infant-solid-foods-mixed-editorial.webp": "209a6128924c7904d4071ec5da3722b958a4f08da6131cfc1db241095ce8c8ee",
+    "/static/heroes/product-mixed-meals-non-rice-editorial.webp": "49d49c127b1837e815df1e63531825053610817135064f18c114bca47998a927",
+    "/static/heroes/product-mixed-meals-rice-containing-editorial.webp": "f25bed308a97ce0bd2de28aca493e6e6c9e0a9885d192eec3dd4279806d50361",
+    "/static/heroes/product-non-soy-protein-source-editorial.webp": "d93f6fa32d9de84aa79a3b19f462eb7cdacaa109815acff768762bb0163b5016",
+    "/static/heroes/product-nutritional-beverage-child-editorial.webp": "fbdcc0ae9bcf9b121b7ccfcce17177ddaa8dbf843a7e916ac0c3566d9a8672c6",
+    "/static/heroes/product-pacifiers-and-sucking-teething-aids-editorial.webp": "060a564ecfedd14c3f85581fbe1183803ecb86dc3646f51e2480f0305c06687a",
+    "/static/heroes/product-ready-to-feed-formula-editorial.webp": "103545597ce4e5554eeb5cf82d66f45dcacb0ba255d8d8e08e96e6dd26b20e99",
+    "/static/heroes/product-teething-and-snacks-non-rice-editorial.webp": "1d7b900cd3ec047eec4c1f8271e91c2eba3129c631d4de870498da8af00a7977",
+    "/static/heroes/product-teething-and-snacks-rice-based-editorial.webp": "06231828ab2b58940929409ab2381f54e4f46aa1e14ab1ceae13457a069e22d8",
+    "/static/heroes/product-teething-toys-teethers-editorial.webp": "4a9cc4a8a67902beb58134e3e41d205dde50e9373f009ed2340209d987174c3d",
+    "/static/heroes/product-toy-pacifiers-editorial.webp": "708ab195de103e327e71a3bded2bb408a2c7e4018a85dabdaf7262ea14a53ac0",
+    "/static/heroes/product-toys-stroller-carriage-editorial.webp": "330035d9add41468f2820cf07f399451cf8a24731c538baf72ead8d53fb4a4d5",
+    "/static/heroes/product-all-purpose-cleaners-editorial.webp": "b7a7c60cf55b32f875e69b86068739f41648bd8abfffbf20752a6bf593b46598",
+    "/static/heroes/product-anti-wrinkle-wrinkle-release-products-editorial.webp": "a286efb6c7a33ca8728b4c29a8637f110976df153fffbdc3e994114d86e523a0",
+    "/static/heroes/product-appliance-cleaners-editorial.webp": "271b3dbb151ae207bc9061d9551b24cde5d1b9b046dc9e42bc11f9a36a8eaa1f",
+    "/static/heroes/product-automatic-puff-releasers-editorial.webp": "d5c02e8472d7b702dd691ca2328b487fcad962c9c55f47a6e5c8abbda4741351",
+    "/static/heroes/product-bathroom-tub-tile-cleaners-editorial.webp": "8eb191c8ec5c318d2b17c3ac1e363c37931f5f821bd2dd5a4da40acbcb1080fc",
+    "/static/heroes/product-bleaching-whitening-additives-editorial.webp": "b1603f18819374ade0bc8d2a418284366a7b244ddc34464236787bd4dcf21821"
   },
   "pages": {
     "about": {
@@ -2286,24 +2311,27 @@
       "hero_image_alt": "An unmarked air-product dispenser beside closed refill containers and a sealed refill pod illustrating air product refill materials product-format context."
     },
     "products/all-purpose-cleaners": {
-      "hero_image": "/static/heroes/household-cleaner-bottles.webp",
-      "hero_image_alt": "Unmarked spray and squeeze bottles with a folded cloth, stainless-steel panel and ceramic tile illustrating all purpose cleaners product-format context."
+      "hero_image": "/static/heroes/product-all-purpose-cleaners-editorial.webp",
+      "hero_image_alt": "Plain closed cleaner bottles beside a folded cloth.",
+      "override_frontmatter": true
     },
     "products/anti-static-products": {
       "hero_image": "/static/heroes/laundry-fabric-spray-sheets.webp",
       "hero_image_alt": "An unmarked spray bottle beside folded neutral fabric and plain laundry sheets illustrating anti static products product-format context."
     },
     "products/anti-wrinkle-wrinkle-release-products": {
-      "hero_image": "/static/heroes/laundry-fabric-spray-sheets.webp",
-      "hero_image_alt": "An unmarked spray bottle beside folded neutral fabric and plain laundry sheets illustrating anti wrinkle wrinkle release products product-format context."
+      "hero_image": "/static/heroes/product-anti-wrinkle-wrinkle-release-products-editorial.webp",
+      "hero_image_alt": "plain fabric mist spray bottle beside a neatly folded neutral shirt fabric swatch",
+      "override_frontmatter": true
     },
     "products/antiperspirant": {
       "hero_image": "/static/heroes/antiperspirant-stick-rollon.webp",
       "hero_image_alt": "An unmarked underarm stick container and a roll-on bottle with its roller ball visible illustrating antiperspirant product-format context."
     },
     "products/appliance-cleaners": {
-      "hero_image": "/static/heroes/household-cleaner-bottles.webp",
-      "hero_image_alt": "Unmarked spray and squeeze bottles with a folded cloth, stainless-steel panel and ceramic tile illustrating appliance cleaners product-format context."
+      "hero_image": "/static/heroes/product-appliance-cleaners-editorial.webp",
+      "hero_image_alt": "Plain closed cleaner bottles beside a folded cloth.",
+      "override_frontmatter": true
     },
     "products/art-craft-materials": {
       "hero_image": "/static/heroes/art-craft-unmarked-materials.webp",
@@ -2314,8 +2342,9 @@
       "hero_image_alt": "Plain detergent tablets, a dish of white powder and an unmarked bottle beside a clean plate illustrating automatic dishwasher detergents product-format context."
     },
     "products/automatic-puff-releasers": {
-      "hero_image": "/static/heroes/air-dispenser-refill-bottles.webp",
-      "hero_image_alt": "An unmarked air-product dispenser beside closed refill containers and a sealed refill pod illustrating automatic puff releasers product-format context."
+      "hero_image": "/static/heroes/product-automatic-puff-releasers-editorial.webp",
+      "hero_image_alt": "plain unmarked automatic air freshener dispenser and a separate capped refill can",
+      "override_frontmatter": true
     },
     "products/baby-cereals-dry-non-rice": {
       "hero_image": "/static/heroes/product-baby-cereals-dry-non-rice-editorial.webp",
@@ -2385,8 +2414,9 @@
       "hero_image_alt": "Plain soap bars beside an unmarked pump bottle and closed squeeze bottle illustrating bathing soaps product-format context."
     },
     "products/bathroom-tub-tile-cleaners": {
-      "hero_image": "/static/heroes/household-cleaner-bottles.webp",
-      "hero_image_alt": "Unmarked spray and squeeze bottles with a folded cloth, stainless-steel panel and ceramic tile illustrating bathroom tub tile cleaners product-format context."
+      "hero_image": "/static/heroes/product-bathroom-tub-tile-cleaners-editorial.webp",
+      "hero_image_alt": "Plain closed cleaner bottles beside a folded cloth.",
+      "override_frontmatter": true
     },
     "products/beef-product": {
       "hero_image": "/static/heroes/beef-raw-cuts.webp",
@@ -2402,8 +2432,9 @@
       "override_frontmatter": true
     },
     "products/bleaching-whitening-additives": {
-      "hero_image": "/static/heroes/household-cleaner-bottles.webp",
-      "hero_image_alt": "Unmarked spray and squeeze bottles with a folded cloth, stainless-steel panel and ceramic tile illustrating bleaching whitening additives product-format context."
+      "hero_image": "/static/heroes/product-bleaching-whitening-additives-editorial.webp",
+      "hero_image_alt": "plain opaque bleach-style bottle with closed cap beside a shallow dish of white laundry additive powder.",
+      "override_frontmatter": true
     },
     "products/body-hand-leave-on-skin-care": {
       "hero_image": "/static/heroes/cosmetic-cream-jars-tube.webp",
@@ -3115,20 +3146,24 @@
       "override_frontmatter": true
     },
     "products/infant-formula-rtf-liquid-non-soy": {
-      "hero_image": "/static/heroes/liquid-formula-closed-unmarked-bottles.webp",
-      "hero_image_alt": "Two closed unmarked feeding bottles and a sealed container illustrating infant Formula, RTF Liquid (Non-Soy) product-format context."
+      "hero_image": "/static/heroes/product-infant-formula-rtf-liquid-non-soy-editorial.webp",
+      "hero_image_alt": "Plain bottles and a small glass of pale formula liquid.",
+      "override_frontmatter": true
     },
     "products/infant-formula-rtf-liquid-soy-based": {
-      "hero_image": "/static/heroes/soy-formula-powder-liquid-context.webp",
-      "hero_image_alt": "Unmarked powdered and liquid formula containers with a separate dish of soybeans illustrating infant Formula, RTF Liquid (Soy-Based) product-format context."
+      "hero_image": "/static/heroes/product-infant-formula-rtf-liquid-soy-based-editorial.webp",
+      "hero_image_alt": "Plain bottles and a small glass of pale formula liquid.",
+      "override_frontmatter": true
     },
     "products/infant-formula-rtf-soy": {
-      "hero_image": "/static/heroes/soy-formula-powder-liquid-context.webp",
-      "hero_image_alt": "Unmarked powdered and liquid formula containers with a separate dish of soybeans illustrating infant Formula Rtf Soy product-format context."
+      "hero_image": "/static/heroes/product-infant-formula-rtf-soy-editorial.webp",
+      "hero_image_alt": "Plain bottles and a small glass of pale formula liquid.",
+      "override_frontmatter": true
     },
     "products/infant-formula-stage1": {
-      "hero_image": "/static/heroes/liquid-formula-closed-unmarked-bottles.webp",
-      "hero_image_alt": "Two closed unmarked feeding bottles and a sealed container illustrating infant Formula Stage1 product-format context."
+      "hero_image": "/static/heroes/product-infant-formula-stage1-editorial.webp",
+      "hero_image_alt": "Plain bottles and a small glass of pale formula liquid.",
+      "override_frontmatter": true
     },
     "products/infant-formula": {
       "hero_image": "/static/heroes/product-infant-formula-editorial.webp",
@@ -3136,24 +3171,28 @@
       "override_frontmatter": true
     },
     "products/infant-juice": {
-      "hero_image": "/static/heroes/citrus-oranges-tangerines-grapefruit-juice.webp",
-      "hero_image_alt": "Orange, clementine, tangerine, grapefruit and citrus juices illustrating infant juice product-format context."
+      "hero_image": "/static/heroes/product-infant-juice-editorial.webp",
+      "hero_image_alt": "A small glass of juice beside an unmarked bottle.",
+      "override_frontmatter": true
     },
     "products/infant-porridges-dairy-free": {
-      "hero_image": "/static/heroes/infant-cereal-rice-oats-porridge.webp",
-      "hero_image_alt": "Dry rice and oat cereals, rice grains, rolled oats and smooth porridge illustrating infant Porridges Dairy Free product-format context."
+      "hero_image": "/static/heroes/product-infant-porridges-dairy-free-editorial.webp",
+      "hero_image_alt": "A small bowl of pale porridge beside a feeding spoon.",
+      "override_frontmatter": true
     },
     "products/infant-porridges-dairy": {
-      "hero_image": "/static/heroes/infant-cereal-rice-oats-porridge.webp",
-      "hero_image_alt": "Dry rice and oat cereals, rice grains, rolled oats and smooth porridge illustrating infant porridges dairy product-format context."
+      "hero_image": "/static/heroes/product-infant-porridges-dairy-editorial.webp",
+      "hero_image_alt": "A small bowl of pale porridge beside a feeding spoon.",
+      "override_frontmatter": true
     },
     "products/infant-rice-cereal": {
       "hero_image": "/static/heroes/arsenic-rice-water-soil.webp",
       "hero_image_alt": "Uncooked rice in a shallow ceramic dish, scattered rice grains, a clear glass of water and dark soil illustrating infant rice cereal product-format context."
     },
     "products/infant-solid-foods-mixed": {
-      "hero_image": "/static/heroes/soft-grain-vegetable-food-bowls.webp",
-      "hero_image_alt": "Separate bowls of soft cooked grains with small vegetable and pale meat pieces illustrating infant solid foods mixed product-format context."
+      "hero_image": "/static/heroes/product-infant-solid-foods-mixed-editorial.webp",
+      "hero_image_alt": "A small bowl of soft grains and diced vegetables beside a spoon.",
+      "override_frontmatter": true
     },
     "products/instant-air-refreshment-sprays": {
       "hero_image": "/static/heroes/household-cleaner-bottles.webp",
@@ -3265,16 +3304,18 @@
       "hero_image_alt": "A water bottle, drinking glass and polyester fabric illustrating mineral water product-format context."
     },
     "products/mixed-meals-non-rice": {
-      "hero_image": "/static/heroes/chili-beans-ground-beef.webp",
-      "hero_image_alt": "A bowl of chili with red beans and cooked ground-meat pieces beside a dish of beans illustrating mixed meals non rice product-format context."
+      "hero_image": "/static/heroes/product-mixed-meals-non-rice-editorial.webp",
+      "hero_image_alt": "A small bowl of cooked pasta and diced vegetables.",
+      "override_frontmatter": true
     },
     "products/mixed-meals-prepared-foods": {
       "hero_image": "/static/heroes/soft-grain-vegetable-food-bowls.webp",
       "hero_image_alt": "Separate bowls of soft cooked grains with small vegetable and pale meat pieces illustrating mixed meals prepared foods product-format context."
     },
     "products/mixed-meals-rice-containing": {
-      "hero_image": "/static/heroes/soft-grain-vegetable-food-bowls.webp",
-      "hero_image_alt": "Separate bowls of soft cooked grains with small vegetable and pale meat pieces illustrating mixed meals rice containing product-format context."
+      "hero_image": "/static/heroes/product-mixed-meals-rice-containing-editorial.webp",
+      "hero_image_alt": "A small bowl of cooked rice and diced vegetables.",
+      "override_frontmatter": true
     },
     "products/mouthwash-oral-rinse": {
       "hero_image": "/static/heroes/mouthwash-unmarked-bottle-cap.webp",
@@ -3301,8 +3342,9 @@
       "hero_image_alt": "Separate dishes of pale nut and seed butters beside almonds and sunflower seeds illustrating nut seed butters other product-format context."
     },
     "products/nutritional-beverage-child": {
-      "hero_image": "/static/heroes/shake-unmarked-bottle-glass.webp",
-      "hero_image_alt": "An unmarked beverage bottle and a glass of smooth pale beige shake illustrating nutritional beverage child product-format context."
+      "hero_image": "/static/heroes/product-nutritional-beverage-child-editorial.webp",
+      "hero_image_alt": "A glass of pale beverage beside a plain carton and small cup.",
+      "override_frontmatter": true
     },
     "products/nuts-seeds-other": {
       "hero_image": "/static/heroes/nuts-seeds-cashews-almonds-walnuts.webp",
@@ -3337,8 +3379,9 @@
       "hero_image_alt": "Unmarked spray and squeeze bottles with a folded cloth, stainless-steel panel and ceramic tile illustrating oven grill bbq cleaners product-format context."
     },
     "products/pacifiers-and-sucking-teething-aids": {
-      "hero_image": "/static/heroes/pacifier-teething-ring-plain.webp",
-      "hero_image_alt": "A plain oatmeal pacifier and a separate burgundy teething ring illustrating pacifiers and sucking teething aids product-format context."
+      "hero_image": "/static/heroes/product-pacifiers-and-sucking-teething-aids-editorial.webp",
+      "hero_image_alt": "Plain silicone pacifiers and a teething ring on a tray.",
+      "override_frontmatter": true
     },
     "products/pasta-rice-based": {
       "hero_image": "/static/heroes/rice-grain-flour-noodles-cakes.webp",
@@ -3769,16 +3812,19 @@
       "hero_image_alt": "Fine muted-green matcha powder and a plain bowl of green tea illustrating tea product-format context."
     },
     "products/teething-and-snacks-non-rice": {
-      "hero_image": "/static/heroes/cereal-granola-bars-oats.webp",
-      "hero_image_alt": "Plain oat-and-grain cereal bars and a dish of rolled oats illustrating teething and snacks non rice product-format context."
+      "hero_image": "/static/heroes/product-teething-and-snacks-non-rice-editorial.webp",
+      "hero_image_alt": "Small teething biscuits and cereal snack pieces in a ceramic bowl.",
+      "override_frontmatter": true
     },
     "products/teething-and-snacks-rice-based": {
-      "hero_image": "/static/heroes/rice-grain-flour-noodles-cakes.webp",
-      "hero_image_alt": "Rice grain, rice flour, rice noodles, puffed rice and rice cakes illustrating teething and snacks rice based product-format context."
+      "hero_image": "/static/heroes/product-teething-and-snacks-rice-based-editorial.webp",
+      "hero_image_alt": "Light teething wafers and puffed cereal snack pieces in a bowl.",
+      "override_frontmatter": true
     },
     "products/teething-toys-teethers": {
-      "hero_image": "/static/heroes/pacifier-teething-ring-plain.webp",
-      "hero_image_alt": "A plain oatmeal pacifier and a separate burgundy teething ring illustrating teething toys teethers product-format context."
+      "hero_image": "/static/heroes/product-teething-toys-teethers-editorial.webp",
+      "hero_image_alt": "Simple textured silicone teething rings.",
+      "override_frontmatter": true
     },
     "products/toilet-bowl-cleaners": {
       "hero_image": "/static/heroes/household-cleaner-bottles.webp",
@@ -3805,8 +3851,9 @@
       "hero_image_alt": "An empty plain wooden toy-storage chest with its lid partly open illustrating toy chests product-format context."
     },
     "products/toy-pacifiers": {
-      "hero_image": "/static/heroes/pacifier-teething-ring-plain.webp",
-      "hero_image_alt": "A plain oatmeal pacifier and a separate burgundy teething ring illustrating toy pacifiers product-format context."
+      "hero_image": "/static/heroes/product-toy-pacifiers-editorial.webp",
+      "hero_image_alt": "Plain toy pacifiers beside a small unmarked box.",
+      "override_frontmatter": true
     },
     "products/toys-attached-cribs-playpens": {
       "hero_image": "/static/heroes/toy-mobile-plain-rings.webp",
@@ -3857,8 +3904,9 @@
       "hero_image_alt": "A wooden rattle, soft squeeze ball, small toy bell and clip-on rings illustrating toys squeeze product-format context."
     },
     "products/toys-stroller-carriage": {
-      "hero_image": "/static/heroes/rattle-squeeze-bell-clip-toys.webp",
-      "hero_image_alt": "A wooden rattle, soft squeeze ball, small toy bell and clip-on rings illustrating toys stroller carriage product-format context."
+      "hero_image": "/static/heroes/product-toys-stroller-carriage-editorial.webp",
+      "hero_image_alt": "A stroller toy bar with fabric rings and geometric hanging toys.",
+      "override_frontmatter": true
     },
     "products/toys-stuffed-bean-bag": {
       "hero_image": "/static/heroes/fibrous-craft-soft-toy-materials.webp",
@@ -9609,8 +9657,14 @@
       "hero_image_alt": "A glass of pale plant-based beverage with almonds illustrating plant-based beverages product-format context."
     },
     "products/ready-to-feed-formula": {
-      "hero_image": "/static/heroes/liquid-formula-closed-unmarked-bottles.webp",
-      "hero_image_alt": "Closed unmarked bottles of liquid infant formula illustrating ready-to-feed formula product-format context."
+      "hero_image": "/static/heroes/product-ready-to-feed-formula-editorial.webp",
+      "hero_image_alt": "Plain bottles and a small glass of pale formula liquid.",
+      "override_frontmatter": true
+    },
+    "products/non-soy-protein-source": {
+      "hero_image": "/static/heroes/product-non-soy-protein-source-editorial.webp",
+      "hero_image_alt": "Small dishes of pale protein powders beside plain containers.",
+      "override_frontmatter": true
     }
   }
 }
