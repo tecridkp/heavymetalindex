@@ -1368,225 +1368,325 @@
       "title": "Dried Fruit",
       "previous_image": "/static/heroes/berries-grapes-raisins.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "Dried apricots, raisins and prunes in three small dark ceramic dishes.",
-      "alt": "Dried apricots, raisins and prunes in three small dark ceramic dishes."
+      "alt": "Dried apricots, raisins and prunes in three small dark ceramic dishes.",
+      "path": "quartz/static/heroes/product-dried-fruit-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-22fda773-ccf0-47b2-bb37-b7004274dc8d.png",
+      "batch": 99,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "dusting-talc-powders-adult",
       "title": "Dusting/talc powders (adult)",
       "previous_image": "/static/heroes/baking-powder-unmarked-jar.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "A plain unmarked perforated powder shaker beside a shallow ceramic dish of fine white body powder.",
-      "alt": "plain unmarked perforated powder shaker beside a shallow ceramic dish of fine white body powder."
+      "alt": "plain unmarked perforated powder shaker beside a shallow ceramic dish of fine white body powder.",
+      "path": "quartz/static/heroes/product-dusting-talc-powders-adult-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-326952b7-3278-4f94-9ee3-2164845f12f5.png",
+      "batch": 99,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "exfoliants-scrubs",
       "title": "Exfoliants/scrubs (body, facial)",
       "previous_image": "/static/heroes/cosmetic-cream-jars-tube.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "A plain unmarked tube and small open jar of gently textured body scrub beside a folded soft cloth, representing generic exfoliants scrubs products. No people, readable packaging, claims or results.",
-      "alt": "A plain cosmetic tube and open jar beside a folded cloth."
+      "alt": "A plain cosmetic tube and open jar beside a folded cloth.",
+      "path": "quartz/static/heroes/product-exfoliants-scrubs-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-aa514d80-026f-4266-8005-be0a3dc10751.png",
+      "batch": 99,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "face-neck-leave-on-skin-care",
       "title": "Face/neck leave-on skin care (moisturizers, serums, night creams, leave-on masks)",
       "previous_image": "/static/heroes/cosmetic-cream-jars-tube.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "A plain unmarked tube and small open jar of neutral white cosmetic cream beside a folded soft cloth, representing generic face neck leave on skin care products. No people, readable packaging, claims or results.",
-      "alt": "A plain cosmetic tube and open jar beside a folded cloth."
+      "alt": "A plain cosmetic tube and open jar beside a folded cloth.",
+      "path": "quartz/static/heroes/product-face-neck-leave-on-skin-care-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-c1db2206-5949-4a4e-a5b8-b2f2acb96d34.png",
+      "batch": 99,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "face-paint",
       "title": "Face Paint",
       "previous_image": "/static/heroes/art-craft-unmarked-materials.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "Small plain face-paint pots in muted colors beside two plain paint brushes and a clean dark ceramic palette, no faces.",
-      "alt": "Small plain face-paint pots in muted colors beside two plain paint brushes and a clean dark ceramic palette"
+      "alt": "Small plain face-paint pots in muted colors beside two plain paint brushes and a clean dark ceramic palette",
+      "path": "quartz/static/heroes/product-face-paint-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-b1adf625-97f3-4cfc-a06f-d0237e5fe971.png",
+      "batch": 99,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "facial-cleansers",
       "title": "Facial cleansers (foaming, cream, gel, oil, micellar)",
       "previous_image": "/static/heroes/washing-soap-bars-pump-bottles.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "Plain unmarked facial cleansers bottles and a small dish of neutral cleansing gel beside a folded soft washcloth. No people, readable packaging or results.",
-      "alt": "Unmarked wash bottles and a small dish of gel beside a washcloth."
+      "alt": "Unmarked wash bottles and a small dish of gel beside a washcloth.",
+      "path": "quartz/static/heroes/product-facial-cleansers-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-234664eb-3d85-4ed5-966b-bfb23568141c.png",
+      "batch": 99,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "feminine-deodorants",
       "title": "Feminine deodorants (leave-on and rinse-off)",
       "previous_image": "/static/heroes/washing-soap-bars-pump-bottles.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "Plain unmarked feminine deodorants bottles and a small dish of neutral cleansing gel beside a folded soft washcloth. No people, readable packaging or results.",
-      "alt": "Unmarked wash bottles and a small dish of gel beside a washcloth."
+      "alt": "Unmarked wash bottles and a small dish of gel beside a washcloth.",
+      "path": "quartz/static/heroes/product-feminine-deodorants-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-917f16e9-e96b-4b9d-9e0b-88dabc37cc75.png",
+      "batch": 99,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "fish-freshwater",
       "title": "Fish \u2014 freshwater (tilapia, catfish, trout)",
       "previous_image": "/static/heroes/catfish-whole-fillet.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "A small whole trout and a pale freshwater fish fillet on a dark ceramic tray, no labels or markings.",
-      "alt": "small whole trout and a pale freshwater fish fillet on a dark ceramic tray"
+      "alt": "small whole trout and a pale freshwater fish fillet on a dark ceramic tray",
+      "path": "quartz/static/heroes/product-fish-freshwater-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-fc2810d6-2cef-4033-a2e4-230fb0dd498d.png",
+      "batch": 99,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "fish-marine-non-predatory",
       "title": "Fish \u2014 marine, non-predatory (sardines, anchovies, salmon, cod)",
       "previous_image": "/static/heroes/salmon-fillet-portions.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "Small whole sardines and a salmon fillet on a dark ceramic tray beside a plain coastal stone.",
-      "alt": "Small whole sardines and a salmon fillet on a dark ceramic tray beside a plain coastal stone."
+      "alt": "Small whole sardines and a salmon fillet on a dark ceramic tray beside a plain coastal stone.",
+      "path": "quartz/static/heroes/product-fish-marine-non-predatory-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-e63c5493-b1f2-48b0-9b3a-7e0e503b7f92.png",
+      "batch": 99,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "fish-marine-predatory",
       "title": "Fish \u2014 marine, predatory (tuna, swordfish, shark, king mackerel)",
       "previous_image": "/static/heroes/billfish-steak-portions.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "A simple tuna steak and a swordfish steak on a dark ceramic tray, no whole sharks or dramatic imagery.",
-      "alt": "simple tuna steak and a swordfish steak on a dark ceramic tray"
+      "alt": "simple tuna steak and a swordfish steak on a dark ceramic tray",
+      "path": "quartz/static/heroes/product-fish-marine-predatory-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-e409e5d4-2fcc-46b8-8835-20077e724470.png",
+      "batch": 99,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "fish-sauce",
       "title": "Fish sauce",
       "previous_image": "/static/heroes/amber-liquid-condiment-bottle.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "A small plain clear bottle of amber fish sauce, a shallow ceramic dipping dish and a plain capped bottle behind.",
-      "alt": "small plain clear bottle of amber fish sauce, a shallow ceramic dipping dish and a plain capped bottle behind."
+      "alt": "small plain clear bottle of amber fish sauce, a shallow ceramic dipping dish and a plain capped bottle behind.",
+      "path": "quartz/static/heroes/product-fish-sauce-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-098a6ff9-ed6d-4ee0-ba49-c94f3bba562f.png",
+      "batch": 99,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "flavored-waters",
       "title": "flavored waters",
       "previous_image": "/static/heroes/carbonated-water-flavoring-vials.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "A plain clear glass bottle and a glass of clear water, with a few subtle citrus slices beside the glass.",
-      "alt": "plain clear glass bottle and a glass of clear water, with a few subtle citrus slices beside the glass."
+      "alt": "plain clear glass bottle and a glass of clear water, with a few subtle citrus slices beside the glass.",
+      "path": "quartz/static/heroes/product-flavored-waters-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-5ae9c771-bc60-46ec-97f8-4672cb882c19.png",
+      "batch": 99,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "floor-cleaners-hard-surface",
       "title": "Floor cleaners (hard surface)",
       "previous_image": "/static/heroes/household-cleaner-bottles.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "Two plain unmarked floor cleaners hard surface containers, one trigger bottle and one capped bottle, beside a small folded cleaning cloth. No visible labels, use instructions, chemical mixing, pouring or cleaning-result demonstration.",
-      "alt": "Plain closed cleaner bottles beside a folded cloth."
+      "alt": "Plain closed cleaner bottles beside a folded cloth.",
+      "path": "quartz/static/heroes/product-floor-cleaners-hard-surface-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-76f179c2-5156-4b61-9b4c-f89aa0513917.png",
+      "batch": 99,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "floor-finishes-strippers",
       "title": "Floor finishes & strippers (if included in HMTc scope)",
       "previous_image": "/static/heroes/household-cleaner-bottles.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "Two plain closed floor-care bottles beside a small neutral wood flooring sample and a folded cloth, no application or results.",
-      "alt": "Two plain closed floor-care bottles beside a small neutral wood flooring sample and a folded cloth"
+      "alt": "Two plain closed floor-care bottles beside a small neutral wood flooring sample and a folded cloth",
+      "path": "quartz/static/heroes/product-floor-finishes-strippers-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-6511bd23-9a62-4644-909d-5acbf28965b3.png",
+      "batch": 99,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "food-packaging-plastic-tubs",
       "title": "Plastic tubs",
       "previous_image": "/static/heroes/food-storage-containers-lids-pouch.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "Plain empty food-grade plastic tubs with detached matching lids on the dark surface.",
-      "alt": "Plain empty food-grade plastic tubs with detached matching lids on the dark surface."
+      "alt": "Plain empty food-grade plastic tubs with detached matching lids on the dark surface.",
+      "path": "quartz/static/heroes/product-food-packaging-plastic-tubs-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-df2cf372-b07b-43bf-b6e9-601931bf4fa4.png",
+      "batch": 99,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "fresh-fish",
       "title": "Fresh Fish",
       "previous_image": "/static/heroes/salmon-fillet-portions.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "A simple whole fresh fish and a small pale fish fillet on a dark ceramic tray.",
-      "alt": "simple whole fresh fish and a small pale fish fillet on a dark ceramic tray."
+      "alt": "simple whole fresh fish and a small pale fish fillet on a dark ceramic tray.",
+      "path": "quartz/static/heroes/product-fresh-fish-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-d26f5166-9950-4ee8-a368-14ecfd60ccfc.png",
+      "batch": 99,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "fruit-juices-non-apple",
       "title": "fruit juices non apple",
       "previous_image": "/static/heroes/citrus-oranges-tangerines-grapefruit-juice.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "Two plain glasses of orange and deep purple fruit juice beside small unmarked juice bottles.",
-      "alt": "Two plain glasses of orange and deep purple fruit juice beside small unmarked juice bottles."
+      "alt": "Two plain glasses of orange and deep purple fruit juice beside small unmarked juice bottles.",
+      "path": "quartz/static/heroes/product-fruit-juices-non-apple-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-c9795f6f-5673-4843-b36d-433d45119018.png",
+      "batch": 99,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "game-meats",
       "title": "Game meats (venison, bison, rabbit)",
       "previous_image": "/static/heroes/beef-raw-cuts.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "Plain raw venison-style lean meat cuts and a small raw game-meat portion on a dark ceramic tray. No animals, carcasses, blood pools or hunting objects.",
-      "alt": "Plain raw venison-style lean meat cuts and a small raw game-meat portion on a dark ceramic tray."
+      "alt": "Plain raw venison-style lean meat cuts and a small raw game-meat portion on a dark ceramic tray.",
+      "path": "quartz/static/heroes/product-game-meats-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-5b89d16d-eeb4-49f6-85ad-affdf274a4ff.png",
+      "batch": 99,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "glucose-solutions",
       "title": "Glucose Solutions",
       "previous_image": "/static/heroes/clear-solution-unmarked-bottle.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "A plain clear sealed bottle of colorless liquid beside a small clear glass and an unmarked shallow glass dish.",
-      "alt": "plain clear sealed bottle of colorless liquid beside a small clear glass and an unmarked shallow glass dish."
+      "alt": "plain clear sealed bottle of colorless liquid beside a small clear glass and an unmarked shallow glass dish.",
+      "path": "quartz/static/heroes/product-glucose-solutions-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-b225b463-bb65-4005-a7ca-c691190f992e.png",
+      "batch": 99,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "grain-based-snacks",
       "title": "Grain-based snacks (crackers, biscuits, cookies, popcorn, pretzels) \u2014 non-rice clean counterpart to rice-snacks",
       "previous_image": "/static/heroes/biscuits.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "A shallow ceramic bowl of plain wheat crackers and pretzel twists beside a few small biscuits. No rice cakes.",
-      "alt": "shallow ceramic bowl of plain wheat crackers and pretzel twists beside a few small biscuits."
+      "alt": "shallow ceramic bowl of plain wheat crackers and pretzel twists beside a few small biscuits.",
+      "path": "quartz/static/heroes/product-grain-based-snacks-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-983993ec-3827-45e2-b381-f992b85377e9.png",
+      "batch": 99,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "gravies",
       "title": "Gravies",
       "previous_image": "/static/heroes/broccoli-soup-brown-gravy.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "A small dark ceramic gravy boat of brown gravy, a shallow dish of pale gravy and a plain spoon.",
-      "alt": "small dark ceramic gravy boat of brown gravy, a shallow dish of pale gravy and a plain spoon."
+      "alt": "small dark ceramic gravy boat of brown gravy, a shallow dish of pale gravy and a plain spoon.",
+      "path": "quartz/static/heroes/product-gravies-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-46f3edde-84f7-4141-b1a0-28882477070e.png",
+      "batch": 99,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "gummies-jellies",
       "title": "Gummies and jelly sweets",
       "previous_image": "/static/heroes/fruit-ice-pop-jelly-hard-candy.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "Small translucent fruit-shaped jelly sweets and simple round gummies in muted amber and burgundy in a small ceramic dish.",
-      "alt": "Small translucent fruit-shaped jelly sweets and simple round gummies in muted amber and burgundy in a small ceramic dish."
+      "alt": "Small translucent fruit-shaped jelly sweets and simple round gummies in muted amber and burgundy in a small ceramic dish.",
+      "path": "quartz/static/heroes/product-gummies-jellies-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-59ec31fd-cf29-4d95-ba04-07ee589d6d2d.png",
+      "batch": 99,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "hair-dye-rinse-off",
       "title": "Hair dye/color rinses (rinse-off after processing)",
       "previous_image": "/static/heroes/washing-soap-bars-pump-bottles.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "Plain unmarked hair-color rinse bottles beside a small empty ceramic bowl and a tint brush. No people, mixing or results.",
-      "alt": "Plain unmarked hair-color rinse bottles beside a small empty ceramic bowl and a tint brush."
+      "alt": "Plain unmarked hair-color rinse bottles beside a small empty ceramic bowl and a tint brush.",
+      "path": "quartz/static/heroes/product-hair-dye-rinse-off-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-8e9d7eb9-c2c5-4ed0-b8d0-9d8cf2b68f3d.png",
+      "batch": 99,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "hair-removal-products",
       "title": "Hair removal products (depilatory creams)",
       "previous_image": "/static/heroes/cosmetic-cream-jars-tube.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "A plain closed depilatory cream tube beside a small plastic application spatula and an unmarked cream jar, no skin or use demonstration.",
-      "alt": "plain closed depilatory cream tube beside a small plastic application spatula and an unmarked cream jar"
+      "alt": "plain closed depilatory cream tube beside a small plastic application spatula and an unmarked cream jar",
+      "path": "quartz/static/heroes/product-hair-removal-products-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-74e29690-4fb6-481c-abfa-ffb2d73c3d9e.png",
+      "batch": 99,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "instant-air-refreshment-sprays",
       "title": "Instant air refreshment sprays (aerosol cans, trigger sprays)",
       "previous_image": "/static/heroes/household-cleaner-bottles.webp",
       "priority": 1,
-      "status": "pending",
+      "status": "done",
       "scene": "Two plain unmarked air freshener spray cans and a plain trigger spray bottle, closed, no mist or use demonstration.",
-      "alt": "Two plain unmarked air freshener spray cans and a plain trigger spray bottle, closed"
+      "alt": "Two plain unmarked air freshener spray cans and a plain trigger spray bottle, closed",
+      "path": "quartz/static/heroes/product-instant-air-refreshment-sprays-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-30d81622-29ec-4206-86e4-c4db978375da.png",
+      "batch": 99,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "intimate-washes-cleansers",
@@ -4233,6 +4333,11 @@
     {
       "batch": 3,
       "sha": "b2fe0db409d734bebe3e18f0dfe06b423ec3b66f",
+      "count": 25
+    },
+    {
+      "batch": 4,
+      "sha": "896320e4177abfa6f202cc12ae8a64d5ad6bcc96",
       "count": 25
     }
   ],

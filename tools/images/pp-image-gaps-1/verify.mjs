@@ -20,6 +20,7 @@ for(const x of done){
  const manifest=JSON.parse(fs.readFileSync(`data/design/image-batch-${x.batch}.json`,'utf8'));const a=manifest.assets.find(a=>a.slug===x.slug);assert.equal(a.sha256,h);assert.equal(a.quality,85);assert.equal(a.prompt.startsWith(manifest.commonPrompt+' '),true);assert.equal(a.originalSha256,hash(a.originalArchive));assert(a.originalWidth>=2164&&a.originalHeight>=721);
  assert(fs.statSync(x.path).size<256000,`Large asset requires review: ${x.slug}`);
 }
+const originalAssetChanges=execFileSync('git',['diff','0fb8d5b5b','--name-only','--diff-filter=MDR','--','quartz/static/heroes'],{encoding:'utf8'});assert.equal(originalAssetChanges,'','Original hero asset bytes/paths must remain untouched');
 const prose=execFileSync('git',['diff','0fb8d5b5b','--name-only','--','wiki'],{encoding:'utf8'});assert.equal(prose,'','Wiki files must remain untouched');
 const result={date:new Date().toISOString(),checked:done.length,uniqueAssets:hashes.size,untouchedAssignments:Object.keys(base.pages).length-allowed.size,checks:'Registry/hash/format/dimensions/opaque/XMP/source resolution/prompt prefix/provenance/exclusions/unique bytes/file size/no wiki edits',visualReviewRequired:done.filter(x=>!x.visual_review?.startsWith('pass')).map(x=>x.slug),status:'PASS'};
 fs.writeFileSync('data/design/pp-image-gaps-1/verification.json',JSON.stringify(result,null,2)+'\n');console.log(JSON.stringify(result,null,2));

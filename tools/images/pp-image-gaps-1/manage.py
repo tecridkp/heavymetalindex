@@ -13,7 +13,7 @@ def report(s, final=None):
  done=[x for x in s['queue'] if x['status']=='done']; failed=[x for x in s['queue'] if x['status']=='failed']
  lines=['PP-IMAGE-GAPS-CODEX-1', 'Updated: '+datetime.datetime.now().astimezone().isoformat(), 'Worktree: '+str(ROOT), 'Branch: hmi/pp-images-1', 'Base: 0fb8d5b5b', f'Counts: done {len(done)}, skipped {len(s["skipped"])}, failed {len(failed)}, remaining {len(s["queue"])-len(done)-len(failed)}', 'Batch commits:']
  lines += [f'  Batch {c["batch"]}: {c["sha"]} ({c["count"]} images)' for c in s['commits']] or ['  none yet']
- lines += ['Slugs done:']+[x['slug'] for x in done]+['Sample image paths (up to 5):']+[str(ROOT/x['path']) for x in done[:5]]
+ lines += ['Slugs done:']+[x['slug'] for x in done]+['Sample image paths (up to 5):']+[str(ROOT/x['path']) for slug in ['infant-formula-powder-non-soy','baby-cereals-dry-rice-based','baby-wipes','dairy-condensed-evaporated','all-purpose-cleaners'] for x in done if x['slug']==slug][:5]
  lines += ['Scope/provenance: data/design/pp-image-gaps-1/queue.json; data/design/image-batch-95.json onward.', 'No page prose, ingredient files, existing image bytes, credentials, pushes, PRs, merges or deployments changed.']
  lines += [final or s.get('blocker') or 'IN PROGRESS']
  RESULT.write_text('\n'.join(lines)+'\n')

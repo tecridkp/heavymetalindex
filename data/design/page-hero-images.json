@@ -412,7 +412,32 @@
     "/static/heroes/product-dietary-supplements-editorial.webp": "2dff11e15e340300dedb32b1944f1cc67437a905c4207c694e42ef1bfa55cc44",
     "/static/heroes/product-dish-soaps-manual-editorial.webp": "cbb27865ad8fc822898a157df8060effe198c422ae4d8ce4b04017a057866630",
     "/static/heroes/product-disinfectants-sanitizers-editorial.webp": "0f698eefbe80186579f0e3f407b01daae58ed1cdbb541224dc14886c5c7f115d",
-    "/static/heroes/product-drain-maintainers-cleaners-editorial.webp": "99c7c26c17ab87fd27ca277c6f8e13f6f9fd383a058e101068be470d31265809"
+    "/static/heroes/product-drain-maintainers-cleaners-editorial.webp": "99c7c26c17ab87fd27ca277c6f8e13f6f9fd383a058e101068be470d31265809",
+    "/static/heroes/product-dried-fruit-editorial.webp": "571550217be14d13e02d6fd1b1933b455b304c6b7a1cd0225b8d947a515dfb9a",
+    "/static/heroes/product-dusting-talc-powders-adult-editorial.webp": "528468199d91a5e8c2a19d0e506672ce35ce5095ec3c365d370a14004f73bab1",
+    "/static/heroes/product-exfoliants-scrubs-editorial.webp": "1c82a9746a3bd256d764a0195ef63c9c9b049da100d668355b358e952e79056a",
+    "/static/heroes/product-face-neck-leave-on-skin-care-editorial.webp": "e3efa7f37a631eb8cf87df6111861c9f9bc23a37171001bc9502ba1cde2f6ce7",
+    "/static/heroes/product-face-paint-editorial.webp": "3b83558fd0cd6b3cb4c74dfbc445860a32956af9c1d2d38799ce65986169631d",
+    "/static/heroes/product-facial-cleansers-editorial.webp": "8ce6e1d26c91894d2fa11eed52d6559686d4de6851a907c0ad0e3e65a8f438de",
+    "/static/heroes/product-feminine-deodorants-editorial.webp": "727e4c3ea7965da3f55bff8537e40d68a5a0dca66168452463fa2ae273cc531f",
+    "/static/heroes/product-fish-freshwater-editorial.webp": "6ffd6d292250c636db99969a93d7b57842d675c65c370df430639973f27583ef",
+    "/static/heroes/product-fish-marine-non-predatory-editorial.webp": "121400d2b52877471144e172564a4946618ca39184f5137a70efc0896c9b5620",
+    "/static/heroes/product-fish-marine-predatory-editorial.webp": "6fa7922f0499c6168a40f28e557cd398628f4d92b90f5172cbffbc76edad25fb",
+    "/static/heroes/product-fish-sauce-editorial.webp": "03a248aad4582804282d89e430d34c275fec3e4b40e6e83f8b8a396df15de4a0",
+    "/static/heroes/product-flavored-waters-editorial.webp": "7773a07f3021290f48e3690f26ce6953647bc5173865306cceb3eac08b7bf0aa",
+    "/static/heroes/product-floor-cleaners-hard-surface-editorial.webp": "098faa4250dd7914bace9884907e992699b271c88fc87312c61e669a41608e16",
+    "/static/heroes/product-floor-finishes-strippers-editorial.webp": "b8f2a3d52bd26064617f81fe13c5625649570f28d79cae1282bf881e6d9c1db4",
+    "/static/heroes/product-food-packaging-plastic-tubs-editorial.webp": "3bf95f1afa314e1b31a20503eb83af5a998dfa5cff3115c4f1c974b2fc88c279",
+    "/static/heroes/product-fresh-fish-editorial.webp": "4024b23d428d9db2a23223b0b93affbe0a141cb84150fb4def0c33edeced200a",
+    "/static/heroes/product-fruit-juices-non-apple-editorial.webp": "618cefc90a209aaf163e3975f455a9f8c9cb90705bad818d8e7868bc4c90a96b",
+    "/static/heroes/product-game-meats-editorial.webp": "b682b0608a00222ac47d0e26e06274fd7252a1e56ff63f2dc472cb2321f034e5",
+    "/static/heroes/product-glucose-solutions-editorial.webp": "e6cdd696d58731f93b63d7133caabd676bc6b4df2fc6255514bdfa5a65df523c",
+    "/static/heroes/product-grain-based-snacks-editorial.webp": "a47aaaa2c7d9c37ed33036969a70f7d954fea86f95e59b5e1dc3e8735e4fda53",
+    "/static/heroes/product-gravies-editorial.webp": "29443e85327ffb5915650e928fc37ae060bd2b2dc850d3e8c35c1ec39b3ff2a5",
+    "/static/heroes/product-gummies-jellies-editorial.webp": "00f668b379fc03a2aba34f976402f9dff566f78e7249e78057e1082185f4132a",
+    "/static/heroes/product-hair-dye-rinse-off-editorial.webp": "9ce238c1ded831e075e56370d03c7940ca1acaa82ca3b63b4c92df45965e0a9e",
+    "/static/heroes/product-hair-removal-products-editorial.webp": "9e84efd691725da73c5fb654f64b7cd68c00c65a4bcf0b2c5ffe1a01ce4341a4",
+    "/static/heroes/product-instant-air-refreshment-sprays-editorial.webp": "55923bd0311cb8990a9d119fd54bcb4b79d6b9f3466793a74544dc0c25cfb8dc"
   },
   "pages": {
     "about": {
@@ -2784,16 +2809,18 @@
       "override_frontmatter": true
     },
     "products/dried-fruit": {
-      "hero_image": "/static/heroes/berries-grapes-raisins.webp",
-      "hero_image_alt": "Blueberries, raspberries, strawberries, grapes and raisins illustrating dried fruit product-format context."
+      "hero_image": "/static/heroes/product-dried-fruit-editorial.webp",
+      "hero_image_alt": "Dried apricots, raisins and prunes in three small dark ceramic dishes.",
+      "override_frontmatter": true
     },
     "products/dusting-powder-cornstarch-adult": {
       "hero_image": "/static/heroes/baking-powder-unmarked-jar.webp",
       "hero_image_alt": "An unmarked glass jar and ceramic dish of fine white powder with a plain metal spoon illustrating dusting powder cornstarch adult product-format context."
     },
     "products/dusting-talc-powders-adult": {
-      "hero_image": "/static/heroes/baking-powder-unmarked-jar.webp",
-      "hero_image_alt": "An unmarked glass jar and ceramic dish of fine white powder with a plain metal spoon illustrating dusting talc powders adult product-format context."
+      "hero_image": "/static/heroes/product-dusting-talc-powders-adult-editorial.webp",
+      "hero_image_alt": "plain unmarked perforated powder shaker beside a shallow ceramic dish of fine white body powder.",
+      "override_frontmatter": true
     },
     "products/eggs-product": {
       "hero_image": "/static/heroes/eggs-whole-cracked-boiled.webp",
@@ -2804,8 +2831,9 @@
       "hero_image_alt": "An unmarked plug-in fragrance device with visible prongs and a separate refill bottle illustrating electric plug in evaporators product-format context."
     },
     "products/exfoliants-scrubs": {
-      "hero_image": "/static/heroes/cosmetic-cream-jars-tube.webp",
-      "hero_image_alt": "Two unmarked cosmetic cream jars, a squeeze tube and a dish of white cream illustrating exfoliants scrubs product-format context."
+      "hero_image": "/static/heroes/product-exfoliants-scrubs-editorial.webp",
+      "hero_image_alt": "A plain cosmetic tube and open jar beside a folded cloth.",
+      "override_frontmatter": true
     },
     "products/eye-makeup": {
       "hero_image": "/static/heroes/eye-cosmetics-compact-pencil.webp",
@@ -2832,24 +2860,28 @@
       "hero_image_alt": "An unmarked spray bottle beside folded neutral fabric and plain laundry sheets illustrating fabric softeners product-format context."
     },
     "products/face-neck-leave-on-skin-care": {
-      "hero_image": "/static/heroes/cosmetic-cream-jars-tube.webp",
-      "hero_image_alt": "Two unmarked cosmetic cream jars, a squeeze tube and a dish of white cream illustrating face neck leave on skin care product-format context."
+      "hero_image": "/static/heroes/product-face-neck-leave-on-skin-care-editorial.webp",
+      "hero_image_alt": "A plain cosmetic tube and open jar beside a folded cloth.",
+      "override_frontmatter": true
     },
     "products/face-paint": {
-      "hero_image": "/static/heroes/art-craft-unmarked-materials.webp",
-      "hero_image_alt": "Unmarked paint pots, colored pencils, markers, modeling clay and a glue bottle illustrating face paint product-format context."
+      "hero_image": "/static/heroes/product-face-paint-editorial.webp",
+      "hero_image_alt": "Small plain face-paint pots in muted colors beside two plain paint brushes and a clean dark ceramic palette",
+      "override_frontmatter": true
     },
     "products/facial-cleansers": {
-      "hero_image": "/static/heroes/washing-soap-bars-pump-bottles.webp",
-      "hero_image_alt": "Plain soap bars beside an unmarked pump bottle and closed squeeze bottle illustrating facial cleansers product-format context."
+      "hero_image": "/static/heroes/product-facial-cleansers-editorial.webp",
+      "hero_image_alt": "Unmarked wash bottles and a small dish of gel beside a washcloth.",
+      "override_frontmatter": true
     },
     "products/feeding-accessories-child-sized": {
       "hero_image": "/static/heroes/feeding-accessories-small-bowls-spoons.webp",
       "hero_image_alt": "A plain small bowl, shallow plate, cup and simple spoons illustrating feeding accessories child sized product-format context."
     },
     "products/feminine-deodorants": {
-      "hero_image": "/static/heroes/washing-soap-bars-pump-bottles.webp",
-      "hero_image_alt": "Plain soap bars beside an unmarked pump bottle and closed squeeze bottle illustrating feminine deodorants product-format context."
+      "hero_image": "/static/heroes/product-feminine-deodorants-editorial.webp",
+      "hero_image_alt": "Unmarked wash bottles and a small dish of gel beside a washcloth.",
+      "override_frontmatter": true
     },
     "products/feminine-wipes": {
       "hero_image": "/static/heroes/wipes-unmarked-pack.webp",
@@ -2869,32 +2901,39 @@
       "override_frontmatter": true
     },
     "products/fish-freshwater": {
-      "hero_image": "/static/heroes/catfish-whole-fillet.webp",
-      "hero_image_alt": "A whole catfish with natural barbels and a pale fish fillet illustrating fish freshwater product-format context."
+      "hero_image": "/static/heroes/product-fish-freshwater-editorial.webp",
+      "hero_image_alt": "small whole trout and a pale freshwater fish fillet on a dark ceramic tray",
+      "override_frontmatter": true
     },
     "products/fish-marine-non-predatory": {
-      "hero_image": "/static/heroes/salmon-fillet-portions.webp",
-      "hero_image_alt": "Raw orange-pink salmon fillet portions with fine pale fat lines illustrating fish marine non predatory product-format context."
+      "hero_image": "/static/heroes/product-fish-marine-non-predatory-editorial.webp",
+      "hero_image_alt": "Small whole sardines and a salmon fillet on a dark ceramic tray beside a plain coastal stone.",
+      "override_frontmatter": true
     },
     "products/fish-marine-predatory": {
-      "hero_image": "/static/heroes/billfish-steak-portions.webp",
-      "hero_image_alt": "Pale pinkish-white billfish steak portions with dark skin edges illustrating fish marine predatory product-format context."
+      "hero_image": "/static/heroes/product-fish-marine-predatory-editorial.webp",
+      "hero_image_alt": "simple tuna steak and a swordfish steak on a dark ceramic tray",
+      "override_frontmatter": true
     },
     "products/fish-sauce": {
-      "hero_image": "/static/heroes/amber-liquid-condiment-bottle.webp",
-      "hero_image_alt": "An unmarked glass bottle and a small dish of transparent amber-brown condiment liquid illustrating fish sauce product-format context."
+      "hero_image": "/static/heroes/product-fish-sauce-editorial.webp",
+      "hero_image_alt": "small plain clear bottle of amber fish sauce, a shallow ceramic dipping dish and a plain capped bottle behind.",
+      "override_frontmatter": true
     },
     "products/flavored-waters": {
-      "hero_image": "/static/heroes/carbonated-water-flavoring-vials.webp",
-      "hero_image_alt": "An unmarked bottle and glass of clear carbonated water beside two small liquid vials illustrating flavored waters product-format context."
+      "hero_image": "/static/heroes/product-flavored-waters-editorial.webp",
+      "hero_image_alt": "plain clear glass bottle and a glass of clear water, with a few subtle citrus slices beside the glass.",
+      "override_frontmatter": true
     },
     "products/floor-cleaners-hard-surface": {
-      "hero_image": "/static/heroes/household-cleaner-bottles.webp",
-      "hero_image_alt": "Unmarked spray and squeeze bottles with a folded cloth, stainless-steel panel and ceramic tile illustrating floor cleaners hard surface product-format context."
+      "hero_image": "/static/heroes/product-floor-cleaners-hard-surface-editorial.webp",
+      "hero_image_alt": "Plain closed cleaner bottles beside a folded cloth.",
+      "override_frontmatter": true
     },
     "products/floor-finishes-strippers": {
-      "hero_image": "/static/heroes/household-cleaner-bottles.webp",
-      "hero_image_alt": "Unmarked spray and squeeze bottles with a folded cloth, stainless-steel panel and ceramic tile illustrating floor finishes strippers product-format context."
+      "hero_image": "/static/heroes/product-floor-finishes-strippers-editorial.webp",
+      "hero_image_alt": "Two plain closed floor-care bottles beside a small neutral wood flooring sample and a folded cloth",
+      "override_frontmatter": true
     },
     "products/floss-interdental-cleaners": {
       "hero_image": "/static/heroes/floss-interdental-cleaners.webp",
@@ -2929,8 +2968,9 @@
       "hero_image_alt": "An empty unmarked pouch, clear packaging film, foil roll and plain paperboard carton illustrating food packaging paperboard cartons product-format context."
     },
     "products/food-packaging-plastic-tubs": {
-      "hero_image": "/static/heroes/food-storage-containers-lids-pouch.webp",
-      "hero_image_alt": "Empty clear and translucent food containers, a flexible pouch, separate lids and sealing rings illustrating food packaging plastic tubs product-format context."
+      "hero_image": "/static/heroes/product-food-packaging-plastic-tubs-editorial.webp",
+      "hero_image_alt": "Plain empty food-grade plastic tubs with detached matching lids on the dark surface.",
+      "override_frontmatter": true
     },
     "products/food-prep-blender-jars": {
       "hero_image": "/static/heroes/blender-processor-empty-jars.webp",
@@ -2965,8 +3005,9 @@
       "hero_image_alt": "Plain unmarked clear and amber perfume-style bottles with spray or stopper tops illustrating fragrance preparations product-format context."
     },
     "products/fresh-fish": {
-      "hero_image": "/static/heroes/salmon-fillet-portions.webp",
-      "hero_image_alt": "Raw orange-pink salmon fillet portions with fine pale fat lines illustrating fresh fish product-format context."
+      "hero_image": "/static/heroes/product-fresh-fish-editorial.webp",
+      "hero_image_alt": "simple whole fresh fish and a small pale fish fillet on a dark ceramic tray.",
+      "override_frontmatter": true
     },
     "products/fresh-fruit": {
       "hero_image": "/static/heroes/orchard-fruit-apples-pears-stone-fruit.webp",
@@ -2981,8 +3022,9 @@
       "hero_image_alt": "A glass of apple juice, a bowl of applesauce, a slice of apple pie and a whole apple illustrating fruit juices apple containing product-format context."
     },
     "products/fruit-juices-non-apple": {
-      "hero_image": "/static/heroes/citrus-oranges-tangerines-grapefruit-juice.webp",
-      "hero_image_alt": "Orange, clementine, tangerine, grapefruit and citrus juices illustrating fruit juices non apple product-format context."
+      "hero_image": "/static/heroes/product-fruit-juices-non-apple-editorial.webp",
+      "hero_image_alt": "Two plain glasses of orange and deep purple fruit juice beside small unmarked juice bottles.",
+      "override_frontmatter": true
     },
     "products/fruit-purees": {
       "hero_image": "/static/heroes/infant-food-purees-unmarked-bowls.webp",
@@ -2993,32 +3035,38 @@
       "hero_image_alt": "An unwrapped fruit ice pop, small jelly-candy cubes and separate amber and red hard candies illustrating fruit snacks product-format context."
     },
     "products/game-meats": {
-      "hero_image": "/static/heroes/beef-raw-cuts.webp",
-      "hero_image_alt": "Two unseasoned raw red-meat cuts with pale fat marbling illustrating game meats product-format context."
+      "hero_image": "/static/heroes/product-game-meats-editorial.webp",
+      "hero_image_alt": "Plain raw venison-style lean meat cuts and a small raw game-meat portion on a dark ceramic tray.",
+      "override_frontmatter": true
     },
     "products/gel-diffusers": {
       "hero_image": "/static/heroes/gel-oil-fragrance-diffusers.webp",
       "hero_image_alt": "A jar of pale translucent gel, a ceramic diffuser dish on an unpowered warming base and an unmarked refill bottle illustrating gel diffusers product-format context."
     },
     "products/glucose-solutions": {
-      "hero_image": "/static/heroes/clear-solution-unmarked-bottle.webp",
-      "hero_image_alt": "A sealed unmarked clear solution bottle and a separate closed vial containing colorless liquid illustrating glucose solutions product-format context."
+      "hero_image": "/static/heroes/product-glucose-solutions-editorial.webp",
+      "hero_image_alt": "plain clear sealed bottle of colorless liquid beside a small clear glass and an unmarked shallow glass dish.",
+      "override_frontmatter": true
     },
     "products/grain-based-snacks": {
-      "hero_image": "/static/heroes/biscuits.webp",
-      "hero_image_alt": "A stack of plain round golden biscuits on a dark plate, with one broken biscuit and crumbs."
+      "hero_image": "/static/heroes/product-grain-based-snacks-editorial.webp",
+      "hero_image_alt": "shallow ceramic bowl of plain wheat crackers and pretzel twists beside a few small biscuits.",
+      "override_frontmatter": true
     },
     "products/gummies-jellies": {
-      "hero_image": "/static/heroes/fruit-ice-pop-jelly-hard-candy.webp",
-      "hero_image_alt": "An unwrapped fruit ice pop, small jelly-candy cubes and separate amber and red hard candies illustrating gummies jellies product-format context."
+      "hero_image": "/static/heroes/product-gummies-jellies-editorial.webp",
+      "hero_image_alt": "Small translucent fruit-shaped jelly sweets and simple round gummies in muted amber and burgundy in a small ceramic dish.",
+      "override_frontmatter": true
     },
     "products/hair-dye-rinse-off": {
-      "hero_image": "/static/heroes/washing-soap-bars-pump-bottles.webp",
-      "hero_image_alt": "Plain soap bars beside an unmarked pump bottle and closed squeeze bottle illustrating hair dye rinse off product-format context."
+      "hero_image": "/static/heroes/product-hair-dye-rinse-off-editorial.webp",
+      "hero_image_alt": "Plain unmarked hair-color rinse bottles beside a small empty ceramic bowl and a tint brush.",
+      "override_frontmatter": true
     },
     "products/hair-removal-products": {
-      "hero_image": "/static/heroes/cosmetic-cream-jars-tube.webp",
-      "hero_image_alt": "Two unmarked cosmetic cream jars, a squeeze tube and a dish of white cream illustrating hair removal products product-format context."
+      "hero_image": "/static/heroes/product-hair-removal-products-editorial.webp",
+      "hero_image_alt": "plain closed depilatory cream tube beside a small plastic application spatula and an unmarked cream jar",
+      "override_frontmatter": true
     },
     "products/hand-soap": {
       "hero_image": "/static/heroes/washing-soap-bars-pump-bottles.webp",
@@ -3245,8 +3293,9 @@
       "override_frontmatter": true
     },
     "products/instant-air-refreshment-sprays": {
-      "hero_image": "/static/heroes/household-cleaner-bottles.webp",
-      "hero_image_alt": "Unmarked spray and squeeze bottles with a folded cloth, stainless-steel panel and ceramic tile illustrating instant air refreshment sprays product-format context."
+      "hero_image": "/static/heroes/product-instant-air-refreshment-sprays-editorial.webp",
+      "hero_image_alt": "Two plain unmarked air freshener spray cans and a plain trigger spray bottle, closed",
+      "override_frontmatter": true
     },
     "products/intimate-washes-cleansers": {
       "hero_image": "/static/heroes/washing-soap-bars-pump-bottles.webp",
@@ -9714,6 +9763,11 @@
     "products/non-soy-protein-source": {
       "hero_image": "/static/heroes/product-non-soy-protein-source-editorial.webp",
       "hero_image_alt": "Small dishes of pale protein powders beside plain containers.",
+      "override_frontmatter": true
+    },
+    "products/gravies": {
+      "hero_image": "/static/heroes/product-gravies-editorial.webp",
+      "hero_image_alt": "small dark ceramic gravy boat of brown gravy, a shallow dish of pale gravy and a plain spoon.",
       "override_frontmatter": true
     }
   }
