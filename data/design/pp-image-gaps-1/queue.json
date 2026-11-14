@@ -2668,225 +2668,325 @@
       "title": "Anti-static products (liquid and sheets)",
       "previous_image": "/static/heroes/laundry-fabric-spray-sheets.webp",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "scene": "A plain capped fabric spray bottle and a small folded stack of white anti-static dryer sheets.",
-      "alt": "plain capped fabric spray bottle and a small folded stack of white anti-static dryer sheets."
+      "alt": "plain capped fabric spray bottle and a small folded stack of white anti-static dryer sheets.",
+      "path": "quartz/static/heroes/product-anti-static-products-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-73cabf1d-2079-40f4-b446-22c4f8950c03.png",
+      "batch": 103,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "antiperspirant",
       "title": "Antiperspirant (Al-salt, dirty sibling of r9 deodorant)",
       "previous_image": "/static/heroes/antiperspirant-stick-rollon.webp",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "scene": "A plain antiperspirant stick with cap removed beside an unmarked roll-on bottle, no labels or efficacy cues.",
-      "alt": "plain antiperspirant stick with cap removed beside an unmarked roll-on bottle"
+      "alt": "plain antiperspirant stick with cap removed beside an unmarked roll-on bottle",
+      "path": "quartz/static/heroes/product-antiperspirant-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-d91f3160-c913-4b7a-b7bd-cf21aa74e13c.png",
+      "batch": 103,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "art-craft-materials",
       "title": "Art & craft materials (paints, markers, crayons, colored pencils, inks, adhesives/glues, modeling clay, putties/gels/slimes, glitter/pigments, jewelry/craft kits)",
       "previous_image": "/static/heroes/art-craft-unmarked-materials.webp",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "scene": "Plain crayons, colored pencils, small unmarked paint pots, a plain glue bottle and a small lump of modeling clay on a dark tray, no drawings or lettering.",
-      "alt": "Plain crayons, colored pencils, small unmarked paint pots, a plain glue bottle and a small lump of modeling clay on a dark tray"
+      "alt": "Plain crayons, colored pencils, small unmarked paint pots, a plain glue bottle and a small lump of modeling clay on a dark tray",
+      "path": "quartz/static/heroes/product-art-craft-materials-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-269274fa-a278-4fd7-b07f-ef6f3d471c6c.png",
+      "batch": 103,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "automatic-dishwasher-detergents",
       "title": "Automatic dishwasher detergents",
       "previous_image": "/static/heroes/dishwasher-tablets-powder.webp",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "scene": "Plain dishwasher detergent tablets beside a small dish of white detergent powder and a plain closed container.",
-      "alt": "Plain dishwasher detergent tablets beside a small dish of white detergent powder and a plain closed container."
+      "alt": "Plain dishwasher detergent tablets beside a small dish of white detergent powder and a plain closed container.",
+      "path": "quartz/static/heroes/product-automatic-dishwasher-detergents-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-41b83bd9-82d0-47b6-8074-171f14fadc0b.png",
+      "batch": 103,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "bakeware",
       "title": "Bakeware",
       "previous_image": "/static/heroes/bakeware-metal-ceramic.webp",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "scene": "A plain metal loaf tin and a small ceramic baking dish on the charcoal surface, empty.",
-      "alt": "plain metal loaf tin and a small ceramic baking dish on the charcoal surface, empty."
+      "alt": "plain metal loaf tin and a small ceramic baking dish on the charcoal surface, empty.",
+      "path": "quartz/static/heroes/product-bakeware-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-055e1102-83b1-444b-9706-477cb57ca6ec.png",
+      "batch": 103,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "bar-bath-soap",
       "title": "Bar/bath soap (body-cleansing bars, toilet soap; medicated/skin-lightening bars cross-link advisory)",
       "previous_image": "/static/heroes/washing-soap-bars-pump-bottles.webp",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "scene": "Two simple plain soap bars on a small dark ceramic soap dish beside a folded washcloth, no embossing or text.",
-      "alt": "Two simple plain soap bars on a small dark ceramic soap dish beside a folded washcloth"
+      "alt": "Two simple plain soap bars on a small dark ceramic soap dish beside a folded washcloth",
+      "path": "quartz/static/heroes/product-bar-bath-soap-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-4303b583-5388-4540-b704-d65a1c7ed32a.png",
+      "batch": 103,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "bottled-drinking-water",
       "title": "Bottled drinking water (purified, spring, artesian)",
       "previous_image": "/static/heroes/antimony-water-polyester.webp",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "scene": "Two clear plain water bottles without labels or volume markings beside a clean glass of water.",
-      "alt": "Two clear plain water bottles without labels or volume markings beside a clean glass of water."
+      "alt": "Two clear plain water bottles without labels or volume markings beside a clean glass of water.",
+      "path": "quartz/static/heroes/product-bottled-drinking-water-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-9aa6051e-0a8d-4d28-8cf7-60cb82eff984.png",
+      "batch": 103,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "bread-and-baked-goods",
       "title": "Bread and baked goods",
       "previous_image": "/static/heroes/wheat-grain-flour-bread.webp",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "scene": "A simple small bread loaf, two cut bread slices and a plain unglazed roll on a dark ceramic board.",
-      "alt": "simple small bread loaf, two cut bread slices and a plain unglazed roll on a dark ceramic board."
+      "alt": "simple small bread loaf, two cut bread slices and a plain unglazed roll on a dark ceramic board.",
+      "path": "quartz/static/heroes/product-bread-and-baked-goods-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-337084e2-eaa4-45b1-9ef8-c30d8e9e0154.png",
+      "batch": 103,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "breakfast-cereal-rice-based",
       "title": "Breakfast cereal \u2014 rice-based (puffed rice, rice flakes, crisped rice)",
       "previous_image": "/static/heroes/crisped-rice-cereal-grains.webp",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "scene": "A small bowl of puffed rice breakfast cereal and a shallow dish of plain crisped rice flakes.",
-      "alt": "small bowl of puffed rice breakfast cereal and a shallow dish of plain crisped rice flakes."
+      "alt": "small bowl of puffed rice breakfast cereal and a shallow dish of plain crisped rice flakes.",
+      "path": "quartz/static/heroes/product-breakfast-cereal-rice-based-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-e6f7e0ab-9dd5-46fa-94c1-848bcf33d338.png",
+      "batch": 103,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "breakfast-cereals",
       "title": "Breakfast Cereals",
       "previous_image": "/static/heroes/oats-porridge-granola-bran-cereals.webp",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "scene": "Two small bowls of plain breakfast flakes and oat ring cereal beside an empty ceramic breakfast bowl.",
-      "alt": "Two small bowls of plain breakfast flakes and oat ring cereal beside an empty ceramic breakfast bowl."
+      "alt": "Two small bowls of plain breakfast flakes and oat ring cereal beside an empty ceramic breakfast bowl.",
+      "path": "quartz/static/heroes/product-breakfast-cereals-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-1149fae9-8e7d-49f0-be6d-81308063bcb4.png",
+      "batch": 103,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "breath-fresheners",
       "title": "Breath fresheners (sprays/strips/lozenges)",
       "previous_image": "/static/heroes/breath-freshener-spray-strips-lozenges.webp",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "scene": "A small plain breath spray bottle beside a few translucent breath strips and simple lozenges on a dark dish.",
-      "alt": "small plain breath spray bottle beside a few translucent breath strips and simple lozenges on a dark dish."
+      "alt": "small plain breath spray bottle beside a few translucent breath strips and simple lozenges on a dark dish.",
+      "path": "quartz/static/heroes/product-breath-fresheners-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-bf2898ee-c422-4f31-b404-d1740dc95e9a.png",
+      "batch": 103,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "broccoli-cheese-soup",
       "title": "Broccoli cheese soup",
       "previous_image": "/static/heroes/broccoli-soup-brown-gravy.webp",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "scene": "A small ceramic bowl of creamy broccoli cheese soup with visible small broccoli pieces, a plain spoon beside it.",
-      "alt": "small ceramic bowl of creamy broccoli cheese soup with visible small broccoli pieces, a plain spoon beside it."
+      "alt": "small ceramic bowl of creamy broccoli cheese soup with visible small broccoli pieces, a plain spoon beside it.",
+      "path": "quartz/static/heroes/product-broccoli-cheese-soup-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-33b2b095-96c2-45f2-bfce-c65dbc023bc1.png",
+      "batch": 103,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "butter-and-ghee",
       "title": "Butter and ghee",
       "previous_image": "/static/heroes/dairy-butter-protein-powder-milk.webp",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "scene": "A plain block of pale yellow butter and a small open unmarked glass jar of golden ghee on a dark ceramic tray.",
-      "alt": "plain block of pale yellow butter and a small open unmarked glass jar of golden ghee on a dark ceramic tray."
+      "alt": "plain block of pale yellow butter and a small open unmarked glass jar of golden ghee on a dark ceramic tray.",
+      "path": "quartz/static/heroes/product-butter-and-ghee-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-3e38cc4d-7ec9-4b00-a3a6-fb66fafc9b9b.png",
+      "batch": 103,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "cannabis-flower",
       "title": "Cannabis flower / dried herb",
       "previous_image": "/static/heroes/cannabis-dried-flower-unmarked-bottle.webp",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "scene": "A small plain open glass jar of dried cannabis flower and a few loose dry flower pieces on a dark ceramic dish, no smoking equipment.",
-      "alt": "small plain open glass jar of dried cannabis flower and a few loose dry flower pieces on a dark ceramic dish"
+      "alt": "small plain open glass jar of dried cannabis flower and a few loose dry flower pieces on a dark ceramic dish",
+      "path": "quartz/static/heroes/product-cannabis-flower-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-9f3d321a-7fcc-49d8-b4f2-4ee28be9a723.png",
+      "batch": 103,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "cannabis-products",
       "title": "Cannabis, Hemp & CBD Products (HMTc Category 25 master)",
       "previous_image": "/static/heroes/cannabis-dried-flower-unmarked-bottle.webp",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "scene": "A plain closed botanical dropper bottle beside a small jar of dried cannabis flower and a closed unmarked balm tin.",
-      "alt": "plain closed botanical dropper bottle beside a small jar of dried cannabis flower and a closed unmarked balm tin."
+      "alt": "plain closed botanical dropper bottle beside a small jar of dried cannabis flower and a closed unmarked balm tin.",
+      "path": "quartz/static/heroes/product-cannabis-products-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-f855b517-16de-4821-8e0d-b00a96f96709.png",
+      "batch": 103,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "canned-foods-general",
       "title": "Canned Foods, General",
       "previous_image": "/static/heroes/canned-vegetables-corn-green-beans-mushrooms.webp",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "scene": "Three plain unmarked food cans, one open showing vegetables, one with a loose plain lid and one closed can.",
-      "alt": "Three plain unmarked food cans, one open showing vegetables, one with a loose plain lid and one closed can."
+      "alt": "Three plain unmarked food cans, one open showing vegetables, one with a loose plain lid and one closed can.",
+      "path": "quartz/static/heroes/product-canned-foods-general-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-72bb2699-0534-48e7-a959-32a84dff4a50.png",
+      "batch": 103,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "canned-meats",
       "title": "Canned meats (with tin flag)",
       "previous_image": "/static/heroes/canned-meat-unmarked-tin.webp",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "scene": "An open plain unmarked food can with compact cooked meat pieces beside a small dish of the canned meat and a plain lid.",
-      "alt": "open plain unmarked food can with compact cooked meat pieces beside a small dish of the canned meat and a plain lid."
+      "alt": "open plain unmarked food can with compact cooked meat pieces beside a small dish of the canned meat and a plain lid.",
+      "path": "quartz/static/heroes/product-canned-meats-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-c2a62043-cb24-4ef7-939f-b7440440c83c.png",
+      "batch": 103,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "canned-seafood",
       "title": "Canned seafood (with tin flag)",
       "previous_image": "/static/heroes/canned-spaghetti-tuna.webp",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "scene": "An open unmarked tin of fish pieces beside a small dish of flaked canned fish and a plain metal lid.",
-      "alt": "open unmarked tin of fish pieces beside a small dish of flaked canned fish and a plain metal lid."
+      "alt": "open unmarked tin of fish pieces beside a small dish of flaked canned fish and a plain metal lid.",
+      "path": "quartz/static/heroes/product-canned-seafood-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-7fab35c0-416d-4275-be64-a77ec6ed63af.png",
+      "batch": 103,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "chicken-broth",
       "title": "Chicken broth",
       "previous_image": "/static/heroes/chicken-broth-noodle-soup.webp",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "scene": "A simple ceramic bowl of clear golden chicken broth, a plain ladle and an unmarked closed broth carton.",
-      "alt": "simple ceramic bowl of clear golden chicken broth, a plain ladle and an unmarked closed broth carton."
+      "alt": "simple ceramic bowl of clear golden chicken broth, a plain ladle and an unmarked closed broth carton.",
+      "path": "quartz/static/heroes/product-chicken-broth-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-df1647a2-4745-4d36-af07-6cb77611b08c.png",
+      "batch": 103,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "chicken-noodle-soup",
       "title": "Chicken noodle soup",
       "previous_image": "/static/heroes/chicken-broth-noodle-soup.webp",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "scene": "A small ceramic bowl of clear chicken noodle soup with small chicken pieces, noodles and diced vegetables, a plain spoon.",
-      "alt": "small ceramic bowl of clear chicken noodle soup with small chicken pieces, noodles and diced vegetables, a plain spoon."
+      "alt": "small ceramic bowl of clear chicken noodle soup with small chicken pieces, noodles and diced vegetables, a plain spoon.",
+      "path": "quartz/static/heroes/product-chicken-noodle-soup-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-0e7e4986-341f-44a6-abd8-f35e050defc2.png",
+      "batch": 103,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "cleaning-wipes-household",
       "title": "Cleaning wipes (household surface wipes)",
       "previous_image": "/static/heroes/wipes-unmarked-pack.webp",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "scene": "An open plain household cleaning wipes canister with a single white nonwoven wipe and a folded wipe beside it.",
-      "alt": "open plain household cleaning wipes canister with a single white nonwoven wipe and a folded wipe beside it."
+      "alt": "open plain household cleaning wipes canister with a single white nonwoven wipe and a folded wipe beside it.",
+      "path": "quartz/static/heroes/product-cleaning-wipes-household-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-31fe0621-4345-4f36-8aee-4769175c34f5.png",
+      "batch": 103,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "cocoa-beverage-mixes",
       "title": "Cocoa/hot-chocolate beverage mixes and malted drink powders",
       "previous_image": "/static/heroes/cocoa-beverage-powder-cup.webp",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "scene": "A ceramic dish of brown cocoa beverage powder, a simple scoop and a plain mug of warm cocoa.",
-      "alt": "ceramic dish of brown cocoa beverage powder, a simple scoop and a plain mug of warm cocoa."
+      "alt": "ceramic dish of brown cocoa beverage powder, a simple scoop and a plain mug of warm cocoa.",
+      "path": "quartz/static/heroes/product-cocoa-beverage-mixes-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-be9fd47d-730f-48a1-a215-83b17573b245.png",
+      "batch": 103,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "condiments-general",
       "title": "Condiments (hot sauce, soy sauce, mustard, ketchup, mayonnaise, salsa)",
       "previous_image": "/static/heroes/condiments-ketchup-mayonnaise-vinaigrette.webp",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "scene": "Small plain jars and ceramic dishes holding red tomato sauce, yellow mustard and brown soy sauce.",
-      "alt": "Small plain jars and ceramic dishes holding red tomato sauce, yellow mustard and brown soy sauce."
+      "alt": "Small plain jars and ceramic dishes holding red tomato sauce, yellow mustard and brown soy sauce.",
+      "path": "quartz/static/heroes/product-condiments-general-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-0521360e-52a9-47f1-b176-0f4527a95413.png",
+      "batch": 103,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "confectionery-candy",
       "title": "Candy and confectionery (hard candy, caramels, imported/ethnic sweets)",
       "previous_image": "/static/heroes/fruit-ice-pop-jelly-hard-candy.webp",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "scene": "Simple unwrapped hard candies, caramel pieces and plain sugar sweets in a small ceramic bowl, no wrappers or symbols.",
-      "alt": "Simple unwrapped hard candies, caramel pieces and plain sugar sweets in a small ceramic bowl"
+      "alt": "Simple unwrapped hard candies, caramel pieces and plain sugar sweets in a small ceramic bowl",
+      "path": "quartz/static/heroes/product-confectionery-candy-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-b7ff670e-c6a1-4b2a-afe2-6169c0095942.png",
+      "batch": 103,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "cookware-ceramic-coated",
       "title": "Ceramic-coated cookware",
       "previous_image": "/static/heroes/cookware-coated-pans.webp",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "scene": "A plain ceramic-coated frying pan with a pale interior and a simple matching lid, empty.",
-      "alt": "plain ceramic-coated frying pan with a pale interior and a simple matching lid, empty."
+      "alt": "plain ceramic-coated frying pan with a pale interior and a simple matching lid, empty.",
+      "path": "quartz/static/heroes/product-cookware-ceramic-coated-editorial.webp",
+      "master": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-706bf720-617c-4775-be54-da78280441a1.png",
+      "batch": 103,
+      "visual_review": "pass: subject fit, dark left half, center-right objects, no visible text/brands/people/results; master viewed in conversation"
     },
     {
       "slug": "cookware-metal-alloy",
@@ -4653,6 +4753,11 @@
     {
       "batch": 7,
       "sha": "204eebe899c9c76efd89191fdf49478459cc9d68",
+      "count": 25
+    },
+    {
+      "batch": 8,
+      "sha": "120da33af370dc71ad43e00d906cfc4058ab9483",
       "count": 25
     }
   ],

@@ -512,7 +512,32 @@
     "/static/heroes/product-whitening-products-editorial.webp": "3d03ce738e2af2d8a4fa814592682ef8512c2f441b2df516f13f7cb545fe7234",
     "/static/heroes/product-window-glass-mirror-cleaners-editorial.webp": "5a19dd7a3d625670aa6a58d049280e517f4efc498765b712a4c0f07f7ae0eafc",
     "/static/heroes/product-aas-injectable-editorial.webp": "e43bc2ac3aa8d65c925435ebca68af3a2ed0de66727c675898d8b287d331937a",
-    "/static/heroes/product-air-product-refill-materials-editorial.webp": "91caa611920048bf8799d44670b99422fe3f7ff37d4930c955e252b7da2adeac"
+    "/static/heroes/product-air-product-refill-materials-editorial.webp": "91caa611920048bf8799d44670b99422fe3f7ff37d4930c955e252b7da2adeac",
+    "/static/heroes/product-anti-static-products-editorial.webp": "da383ae3c0835bc01fe145aa87e87def715a0e2c2e63b1a8ea830ca0a40587c3",
+    "/static/heroes/product-antiperspirant-editorial.webp": "e46473cadd1c419eebf394cff4b4bc90b8eb5b321871081330adf68aefa04031",
+    "/static/heroes/product-art-craft-materials-editorial.webp": "59fecfdf80fed37c689d823d069bfb4b55a02f322d64100895946700d9bd5f3f",
+    "/static/heroes/product-automatic-dishwasher-detergents-editorial.webp": "0cc66f9ab28cca2b5081afd387c46f01a451a9f60f2dc378a87122f86465552c",
+    "/static/heroes/product-bakeware-editorial.webp": "b0f83d84da3762fc21b4763b5589cbf299a8395b14882372259cc0a709ffcddf",
+    "/static/heroes/product-bar-bath-soap-editorial.webp": "0b8c60324817d316c788f94d4e73d5b0be30ead4f67d16a67f79c2d7e742fbcd",
+    "/static/heroes/product-bottled-drinking-water-editorial.webp": "8878213000d95da0ffe34f3cc1374af3260629eb049fc05c0078d5bda153f252",
+    "/static/heroes/product-bread-and-baked-goods-editorial.webp": "fa5e0181ccbdee0be870eee59e81e1623ecf6345ea99a93d5e3deed4eba8fe1d",
+    "/static/heroes/product-breakfast-cereal-rice-based-editorial.webp": "e00c257016b4b2ba9625b627a5ca7f7f8c6e81051599db67042bdb0f3775d293",
+    "/static/heroes/product-breakfast-cereals-editorial.webp": "e68c920a0201577957eb3152f3e6bcbad7152c978d507e2777384e381e0f1223",
+    "/static/heroes/product-breath-fresheners-editorial.webp": "c32f6dc07c4dd316a568ac67ee1c52d53f00445ae7f9ae5f260e384448fc7e20",
+    "/static/heroes/product-broccoli-cheese-soup-editorial.webp": "a2583adcf60d1283219b0dd9b51b35c60facb84c84e4e1f8b4418df0548cb8fc",
+    "/static/heroes/product-butter-and-ghee-editorial.webp": "9ca92a800e1726d7eb1c168205d2a99dba01ff2663bb0ee4031b748c5a9d3084",
+    "/static/heroes/product-cannabis-flower-editorial.webp": "c78eb3b883b7f7de1c2e7e95f9509f385f7caf7443225764abd7c8c91bae0a61",
+    "/static/heroes/product-cannabis-products-editorial.webp": "2f2f5f1705a1d2eeb92972c10192007b9f50b569403f9e10bd8717f522324b7d",
+    "/static/heroes/product-canned-foods-general-editorial.webp": "ead13e86354b122f4cc958f37eed97bbdc247bbc0586a1a53e835fbd1cb97a0c",
+    "/static/heroes/product-canned-meats-editorial.webp": "1421c6ab3bfd7e0feaeb08fa02e55faabceed30574e04650949de4fdf24bfd27",
+    "/static/heroes/product-canned-seafood-editorial.webp": "53b21c5b85aa071dbc7bff5cdf810397f82e48a426ac6698552b6262ce021cfe",
+    "/static/heroes/product-chicken-broth-editorial.webp": "db2a178391fa3487286ceda06f104ebbbf6328789c296c9f3966da7a596279db",
+    "/static/heroes/product-chicken-noodle-soup-editorial.webp": "370cded7a40c3b7fee02846476c78c666c1700d27a7483ac4433bc1c73825af1",
+    "/static/heroes/product-cleaning-wipes-household-editorial.webp": "131f5290c6a2ba369fd8aaad8a2e8442b20d038b8dba7b23463a632d72c701af",
+    "/static/heroes/product-cocoa-beverage-mixes-editorial.webp": "8666a76f23fb93d89db9dc6b46aad2d26714ee26e3bf6118adf1b985ab20945f",
+    "/static/heroes/product-condiments-general-editorial.webp": "cd6010b25eaa2dcc10f0ce48a2c50d0d399523a6852622da8500864e51fa0282",
+    "/static/heroes/product-confectionery-candy-editorial.webp": "18f44d0184003e8b851e6bfc76b5cffa39734dfc930efd817887bd112dc0f68a",
+    "/static/heroes/product-cookware-ceramic-coated-editorial.webp": "2b4eb4fa5c81eae14332e0434e1221ddf369d0b6b535a9d24d176c31845103ba"
   },
   "pages": {
     "about": {
@@ -2443,8 +2468,9 @@
       "override_frontmatter": true
     },
     "products/anti-static-products": {
-      "hero_image": "/static/heroes/laundry-fabric-spray-sheets.webp",
-      "hero_image_alt": "An unmarked spray bottle beside folded neutral fabric and plain laundry sheets illustrating anti static products product-format context."
+      "hero_image": "/static/heroes/product-anti-static-products-editorial.webp",
+      "hero_image_alt": "plain capped fabric spray bottle and a small folded stack of white anti-static dryer sheets.",
+      "override_frontmatter": true
     },
     "products/anti-wrinkle-wrinkle-release-products": {
       "hero_image": "/static/heroes/product-anti-wrinkle-wrinkle-release-products-editorial.webp",
@@ -2452,8 +2478,9 @@
       "override_frontmatter": true
     },
     "products/antiperspirant": {
-      "hero_image": "/static/heroes/antiperspirant-stick-rollon.webp",
-      "hero_image_alt": "An unmarked underarm stick container and a roll-on bottle with its roller ball visible illustrating antiperspirant product-format context."
+      "hero_image": "/static/heroes/product-antiperspirant-editorial.webp",
+      "hero_image_alt": "plain antiperspirant stick with cap removed beside an unmarked roll-on bottle",
+      "override_frontmatter": true
     },
     "products/appliance-cleaners": {
       "hero_image": "/static/heroes/product-appliance-cleaners-editorial.webp",
@@ -2461,12 +2488,14 @@
       "override_frontmatter": true
     },
     "products/art-craft-materials": {
-      "hero_image": "/static/heroes/art-craft-unmarked-materials.webp",
-      "hero_image_alt": "Unmarked paint pots, colored pencils, markers, modeling clay and a glue bottle illustrating art craft materials product-format context."
+      "hero_image": "/static/heroes/product-art-craft-materials-editorial.webp",
+      "hero_image_alt": "Plain crayons, colored pencils, small unmarked paint pots, a plain glue bottle and a small lump of modeling clay on a dark tray",
+      "override_frontmatter": true
     },
     "products/automatic-dishwasher-detergents": {
-      "hero_image": "/static/heroes/dishwasher-tablets-powder.webp",
-      "hero_image_alt": "Plain detergent tablets, a dish of white powder and an unmarked bottle beside a clean plate illustrating automatic dishwasher detergents product-format context."
+      "hero_image": "/static/heroes/product-automatic-dishwasher-detergents-editorial.webp",
+      "hero_image_alt": "Plain dishwasher detergent tablets beside a small dish of white detergent powder and a plain closed container.",
+      "override_frontmatter": true
     },
     "products/automatic-puff-releasers": {
       "hero_image": "/static/heroes/product-automatic-puff-releasers-editorial.webp",
@@ -2529,12 +2558,14 @@
       "override_frontmatter": true
     },
     "products/bakeware": {
-      "hero_image": "/static/heroes/bakeware-metal-ceramic.webp",
-      "hero_image_alt": "A metal loaf tin, shallow baking tray and ceramic baking dish illustrating bakeware product-format context."
+      "hero_image": "/static/heroes/product-bakeware-editorial.webp",
+      "hero_image_alt": "plain metal loaf tin and a small ceramic baking dish on the charcoal surface, empty.",
+      "override_frontmatter": true
     },
     "products/bar-bath-soap": {
-      "hero_image": "/static/heroes/washing-soap-bars-pump-bottles.webp",
-      "hero_image_alt": "Plain soap bars beside an unmarked pump bottle and closed squeeze bottle illustrating bar bath soap product-format context."
+      "hero_image": "/static/heroes/product-bar-bath-soap-editorial.webp",
+      "hero_image_alt": "Two simple plain soap bars on a small dark ceramic soap dish beside a folded washcloth",
+      "override_frontmatter": true
     },
     "products/bathing-soaps": {
       "hero_image": "/static/heroes/washing-soap-bars-pump-bottles.webp",
@@ -2574,16 +2605,18 @@
       "override_frontmatter": true
     },
     "products/bottled-drinking-water": {
-      "hero_image": "/static/heroes/antimony-water-polyester.webp",
-      "hero_image_alt": "A water bottle, drinking glass and polyester fabric illustrating bottled drinking water product-format context."
+      "hero_image": "/static/heroes/product-bottled-drinking-water-editorial.webp",
+      "hero_image_alt": "Two clear plain water bottles without labels or volume markings beside a clean glass of water.",
+      "override_frontmatter": true
     },
     "products/bouillon-seasoning-blends": {
       "hero_image": "/static/heroes/bouillon-cubes-seasoning-powder.webp",
       "hero_image_alt": "Unwrapped tan bouillon cubes beside a dish of golden-brown seasoning powder illustrating bouillon seasoning blends product-format context."
     },
     "products/bread-and-baked-goods": {
-      "hero_image": "/static/heroes/wheat-grain-flour-bread.webp",
-      "hero_image_alt": "Wheat ears and grain, wheat flour, white bread and whole wheat bread illustrating bread and baked goods product-format context."
+      "hero_image": "/static/heroes/product-bread-and-baked-goods-editorial.webp",
+      "hero_image_alt": "simple small bread loaf, two cut bread slices and a plain unglazed roll on a dark ceramic board.",
+      "override_frontmatter": true
     },
     "products/breakfast-cereal-non-rice": {
       "hero_image": "/static/heroes/product-breakfast-cereal-non-rice-editorial.webp",
@@ -2591,20 +2624,24 @@
       "override_frontmatter": true
     },
     "products/breakfast-cereal-rice-based": {
-      "hero_image": "/static/heroes/crisped-rice-cereal-grains.webp",
-      "hero_image_alt": "A bowl of light crisped-rice cereal and a separate dish of uncooked rice illustrating breakfast cereal rice based product-format context."
+      "hero_image": "/static/heroes/product-breakfast-cereal-rice-based-editorial.webp",
+      "hero_image_alt": "small bowl of puffed rice breakfast cereal and a shallow dish of plain crisped rice flakes.",
+      "override_frontmatter": true
     },
     "products/breakfast-cereals": {
-      "hero_image": "/static/heroes/oats-porridge-granola-bran-cereals.webp",
-      "hero_image_alt": "Rolled oats, oatmeal, granola, oat rings and bran cereal with raisins illustrating breakfast cereals product-format context."
+      "hero_image": "/static/heroes/product-breakfast-cereals-editorial.webp",
+      "hero_image_alt": "Two small bowls of plain breakfast flakes and oat ring cereal beside an empty ceramic breakfast bowl.",
+      "override_frontmatter": true
     },
     "products/breath-fresheners": {
-      "hero_image": "/static/heroes/breath-freshener-spray-strips-lozenges.webp",
-      "hero_image_alt": "An unmarked small spray bottle, plain white lozenges and thin translucent strips illustrating breath fresheners product-format context."
+      "hero_image": "/static/heroes/product-breath-fresheners-editorial.webp",
+      "hero_image_alt": "small plain breath spray bottle beside a few translucent breath strips and simple lozenges on a dark dish.",
+      "override_frontmatter": true
     },
     "products/butter-and-ghee": {
-      "hero_image": "/static/heroes/dairy-butter-protein-powder-milk.webp",
-      "hero_image_alt": "A butter block, an unmarked jar of fine pale powder and a glass of milk illustrating butter and ghee product-format context."
+      "hero_image": "/static/heroes/product-butter-and-ghee-editorial.webp",
+      "hero_image_alt": "plain block of pale yellow butter and a small open unmarked glass jar of golden ghee on a dark ceramic tray.",
+      "override_frontmatter": true
     },
     "products/cannabis-concentrates": {
       "hero_image": "/static/heroes/product-cannabis-concentrates-editorial.webp",
@@ -2617,12 +2654,14 @@
       "override_frontmatter": true
     },
     "products/cannabis-flower": {
-      "hero_image": "/static/heroes/cannabis-dried-flower-unmarked-bottle.webp",
-      "hero_image_alt": "Dried cannabis flower buds beside a closed unmarked amber jar illustrating cannabis flower product-format context."
+      "hero_image": "/static/heroes/product-cannabis-flower-editorial.webp",
+      "hero_image_alt": "small plain open glass jar of dried cannabis flower and a few loose dry flower pieces on a dark ceramic dish",
+      "override_frontmatter": true
     },
     "products/cannabis-products": {
-      "hero_image": "/static/heroes/cannabis-dried-flower-unmarked-bottle.webp",
-      "hero_image_alt": "Dried cannabis flower buds beside a closed unmarked amber jar illustrating cannabis products product-format context."
+      "hero_image": "/static/heroes/product-cannabis-products-editorial.webp",
+      "hero_image_alt": "plain closed botanical dropper bottle beside a small jar of dried cannabis flower and a closed unmarked balm tin.",
+      "override_frontmatter": true
     },
     "products/cannabis-tinctures-oils": {
       "hero_image": "/static/heroes/product-cannabis-tinctures-oils-editorial.webp",
@@ -2640,16 +2679,19 @@
       "override_frontmatter": true
     },
     "products/canned-foods-general": {
-      "hero_image": "/static/heroes/canned-vegetables-corn-green-beans-mushrooms.webp",
-      "hero_image_alt": "Unmarked open cans of sweetcorn, cut green beans and sliced mushrooms illustrating canned foods general product-format context."
+      "hero_image": "/static/heroes/product-canned-foods-general-editorial.webp",
+      "hero_image_alt": "Three plain unmarked food cans, one open showing vegetables, one with a loose plain lid and one closed can.",
+      "override_frontmatter": true
     },
     "products/canned-meats": {
-      "hero_image": "/static/heroes/canned-meat-unmarked-tin.webp",
-      "hero_image_alt": "An unmarked open tin and a separate dish of pale shredded cooked meat illustrating canned meats product-format context."
+      "hero_image": "/static/heroes/product-canned-meats-editorial.webp",
+      "hero_image_alt": "open plain unmarked food can with compact cooked meat pieces beside a small dish of the canned meat and a plain lid.",
+      "override_frontmatter": true
     },
     "products/canned-seafood": {
-      "hero_image": "/static/heroes/canned-spaghetti-tuna.webp",
-      "hero_image_alt": "Separate unmarked cans of spaghetti in tomato sauce and pale flaked fish illustrating canned seafood product-format context."
+      "hero_image": "/static/heroes/product-canned-seafood-editorial.webp",
+      "hero_image_alt": "open unmarked tin of fish pieces beside a small dish of flaked canned fish and a plain metal lid.",
+      "override_frontmatter": true
     },
     "products/capillary-reed-wood-diffusers": {
       "hero_image": "/static/heroes/reed-diffuser-unmarked-bottle.webp",
@@ -2726,20 +2768,23 @@
       "hero_image_alt": "Plain metal snaps, a short zipper and buttons beside folded neutral fabric illustrating clasps fasteners infant products product-format context."
     },
     "products/cleaning-wipes-household": {
-      "hero_image": "/static/heroes/wipes-unmarked-pack.webp",
-      "hero_image_alt": "An unmarked wipe pack with one white wipe protruding and folded wipes beside it illustrating cleaning wipes household product-format context."
+      "hero_image": "/static/heroes/product-cleaning-wipes-household-editorial.webp",
+      "hero_image_alt": "open plain household cleaning wipes canister with a single white nonwoven wipe and a folded wipe beside it.",
+      "override_frontmatter": true
     },
     "products/cocoa-beverage-mixes": {
-      "hero_image": "/static/heroes/cocoa-beverage-powder-cup.webp",
-      "hero_image_alt": "Brown cocoa beverage-mix powder in a dish and unmarked jar beside a cup of pale hot chocolate illustrating cocoa beverage mixes product-format context."
+      "hero_image": "/static/heroes/product-cocoa-beverage-mixes-editorial.webp",
+      "hero_image_alt": "ceramic dish of brown cocoa beverage powder, a simple scoop and a plain mug of warm cocoa.",
+      "override_frontmatter": true
     },
     "products/coffee": {
       "hero_image": "/static/heroes/coffee-beans-ground-cup.webp",
       "hero_image_alt": "Roasted coffee beans, a dish of ground coffee and a plain cup of black coffee illustrating coffee product-format context."
     },
     "products/condiments-general": {
-      "hero_image": "/static/heroes/condiments-ketchup-mayonnaise-vinaigrette.webp",
-      "hero_image_alt": "Separate dishes of ketchup, mayonnaise and herb-flecked vinaigrette with an unmarked dressing bottle illustrating condiments general product-format context."
+      "hero_image": "/static/heroes/product-condiments-general-editorial.webp",
+      "hero_image_alt": "Small plain jars and ceramic dishes holding red tomato sauce, yellow mustard and brown soy sauce.",
+      "override_frontmatter": true
     },
     "products/conditioner-adult-rinse-out": {
       "hero_image": "/static/heroes/product-conditioner-adult-rinse-out-editorial.webp",
@@ -2747,8 +2792,9 @@
       "override_frontmatter": true
     },
     "products/confectionery-candy": {
-      "hero_image": "/static/heroes/fruit-ice-pop-jelly-hard-candy.webp",
-      "hero_image_alt": "An unwrapped fruit ice pop, small jelly-candy cubes and separate amber and red hard candies illustrating confectionery candy product-format context."
+      "hero_image": "/static/heroes/product-confectionery-candy-editorial.webp",
+      "hero_image_alt": "Simple unwrapped hard candies, caramel pieces and plain sugar sweets in a small ceramic bowl",
+      "override_frontmatter": true
     },
     "products/cooking-oils-other": {
       "hero_image": "/static/heroes/product-cooking-oils-other-editorial.webp",
@@ -2756,8 +2802,9 @@
       "override_frontmatter": true
     },
     "products/cookware-ceramic-coated": {
-      "hero_image": "/static/heroes/cookware-coated-pans.webp",
-      "hero_image_alt": "Separate shallow frying pans with pale and dark smooth interiors illustrating cookware ceramic coated product-format context."
+      "hero_image": "/static/heroes/product-cookware-ceramic-coated-editorial.webp",
+      "hero_image_alt": "plain ceramic-coated frying pan with a pale interior and a simple matching lid, empty.",
+      "override_frontmatter": true
     },
     "products/cookware-metal-alloy": {
       "hero_image": "/static/heroes/cookware-stainless-castiron-copper.webp",
@@ -9933,6 +9980,21 @@
     "products/vitamin-mineral-premix": {
       "hero_image": "/static/heroes/product-vitamin-mineral-premix-editorial.webp",
       "hero_image_alt": "shallow ceramic dish of fine pale premix powder, a small stainless scoop and a plain sealed powder container.",
+      "override_frontmatter": true
+    },
+    "products/broccoli-cheese-soup": {
+      "hero_image": "/static/heroes/product-broccoli-cheese-soup-editorial.webp",
+      "hero_image_alt": "small ceramic bowl of creamy broccoli cheese soup with visible small broccoli pieces, a plain spoon beside it.",
+      "override_frontmatter": true
+    },
+    "products/chicken-broth": {
+      "hero_image": "/static/heroes/product-chicken-broth-editorial.webp",
+      "hero_image_alt": "simple ceramic bowl of clear golden chicken broth, a plain ladle and an unmarked closed broth carton.",
+      "override_frontmatter": true
+    },
+    "products/chicken-noodle-soup": {
+      "hero_image": "/static/heroes/product-chicken-noodle-soup-editorial.webp",
+      "hero_image_alt": "small ceramic bowl of clear chicken noodle soup with small chicken pieces, noodles and diced vegetables, a plain spoon.",
       "override_frontmatter": true
     }
   }

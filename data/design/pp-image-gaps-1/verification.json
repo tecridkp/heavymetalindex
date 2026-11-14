@@ -1,8 +1,8 @@
 {
-  "date": "2026-11-14T11:09:47.887Z",
-  "checked": 200,
-  "uniqueAssets": 200,
-  "untouchedAssignments": 2099,
+  "date": "2026-11-14T11:21:08.010Z",
+  "checked": 225,
+  "uniqueAssets": 225,
+  "untouchedAssignments": 2074,
   "checks": "Registry/hash/format/dimensions/opaque/XMP/source resolution/prompt prefix/provenance/exclusions/unique bytes/file size/no wiki edits",
   "visualReviewRequired": [],
   "status": "PASS"
