@@ -1,0 +1,852 @@
+{
+  "method": "hmi-pooled-reference-v2",
+  "frozen": "2026-10-22",
+  "admission": [
+    {
+      "finding": "ifns:fsa2016-infant-food-formula-metals-survey:Pb:36",
+      "source": "fsa2016-infant-food-formula-metals-survey",
+      "analyte": "Pb",
+      "reference_id": null,
+      "reason": "A range describes spread or an extreme, not a central value that can be placed against a reference.",
+      "level": null,
+      "target": null,
+      "contributes": false
+    },
+    {
+      "finding": "ifns:fsa2016-infant-food-formula-metals-survey:Pb:42",
+      "source": "fsa2016-infant-food-formula-metals-survey",
+      "analyte": "Pb",
+      "reference_id": null,
+      "reason": "A range describes spread or an extreme, not a central value that can be placed against a reference.",
+      "level": null,
+      "target": null,
+      "contributes": false
+    },
+    {
+      "finding": "ifns:fsa2016-infant-food-formula-metals-survey:Pb:44",
+      "source": "fsa2016-infant-food-formula-metals-survey",
+      "analyte": "Pb",
+      "reference_id": "hmi-pooled-reference-v2:infant-formula-powder-non-soy-57f58984803d:270fa731d088",
+      "reason": "Only 1 reference unit is available; at least four are required by this descriptive display rule.",
+      "level": null,
+      "target": {
+        "lower": 6.5,
+        "upper": 6.5,
+        "exact": true,
+        "statistic": "mean"
+      },
+      "contributes": false
+    },
+    {
+      "finding": "ifns:fda2026-infant-formula-toxic-elements-special-survey:Pb:9",
+      "source": "fda2026-infant-formula-toxic-elements-special-survey",
+      "analyte": "Pb",
+      "reference_id": "hmi-pooled-reference-v2:infant-formula-powder-non-soy-57f58984803d:270fa731d088",
+      "reason": "Only 1 reference unit is available; at least four are required by this descriptive display rule.",
+      "level": null,
+      "target": {
+        "lower": 0.3,
+        "upper": 0.3,
+        "exact": true,
+        "statistic": "median"
+      },
+      "contributes": true
+    },
+    {
+      "finding": "ifns:fda2026-infant-formula-toxic-elements-special-survey:Pb:13",
+      "source": "fda2026-infant-formula-toxic-elements-special-survey",
+      "analyte": "Pb",
+      "reference_id": null,
+      "reason": "A percentile describes spread or an extreme, not a central value that can be placed against a reference.",
+      "level": null,
+      "target": null,
+      "contributes": false
+    },
+    {
+      "finding": "ifns:su2020-infant-formula-china-toxic-elements:Pb:26",
+      "source": "su2020-infant-formula-china-toxic-elements",
+      "analyte": "Pb",
+      "reference_id": null,
+      "reason": "The source does not state whether results are fresh or dry weight, so no reference applies.",
+      "level": null,
+      "target": null,
+      "contributes": false
+    },
+    {
+      "finding": "ifns:almeida2022-brazil-infant-formula-toxic-metals:Pb:32",
+      "source": "almeida2022-brazil-infant-formula-toxic-metals",
+      "analyte": "Pb",
+      "reference_id": null,
+      "reason": "A range describes spread or an extreme, not a central value that can be placed against a reference.",
+      "level": null,
+      "target": null,
+      "contributes": false
+    },
+    {
+      "finding": "ifns:fda2026-infant-formula-mini-market-basket:Pb:16",
+      "source": "fda2026-infant-formula-mini-market-basket",
+      "analyte": "Pb",
+      "reference_id": "hmi-pooled-reference-v2:infant-formula-powder-non-soy-c48ad204c737:a8f7a839c8ad",
+      "reason": "Only 3 reference unit is available; at least four are required by this descriptive display rule.",
+      "level": null,
+      "target": {
+        "lower": 1.8,
+        "upper": 1.8,
+        "exact": true,
+        "statistic": "median"
+      },
+      "contributes": true
+    },
+    {
+      "finding": "ifns:fda2026-infant-formula-mini-market-basket:Pb:23",
+      "source": "fda2026-infant-formula-mini-market-basket",
+      "analyte": "Pb",
+      "reference_id": "hmi-pooled-reference-v2:infant-formula-powder-non-soy-c48ad204c737:a8f7a839c8ad",
+      "reason": "Only 3 reference unit is available; at least four are required by this descriptive display rule.",
+      "level": null,
+      "target": {
+        "lower": 1.5,
+        "upper": 1.5,
+        "exact": true,
+        "statistic": "median"
+      },
+      "contributes": true
+    },
+    {
+      "finding": "ifns:fda2026-infant-formula-mini-market-basket:Pb:20",
+      "source": "fda2026-infant-formula-mini-market-basket",
+      "analyte": "Pb",
+      "reference_id": null,
+      "reason": "A percentile describes spread or an extreme, not a central value that can be placed against a reference.",
+      "level": null,
+      "target": null,
+      "contributes": false
+    },
+    {
+      "finding": "ifns:fda2026-infant-formula-toxic-elements-special-survey:Pb:2",
+      "source": "fda2026-infant-formula-toxic-elements-special-survey",
+      "analyte": "Pb",
+      "reference_id": "hmi-pooled-reference-v2:infant-formula-powder-non-soy-c48ad204c737:a8f7a839c8ad",
+      "reason": "Only 3 reference unit is available; at least four are required by this descriptive display rule.",
+      "level": null,
+      "target": {
+        "lower": 0.2,
+        "upper": 0.2,
+        "exact": true,
+        "statistic": "median"
+      },
+      "contributes": true
+    },
+    {
+      "finding": "ifns:fda2026-infant-formula-toxic-elements-special-survey:Pb:6",
+      "source": "fda2026-infant-formula-toxic-elements-special-survey",
+      "analyte": "Pb",
+      "reference_id": null,
+      "reason": "A percentile describes spread or an extreme, not a central value that can be placed against a reference.",
+      "level": null,
+      "target": null,
+      "contributes": false
+    },
+    {
+      "finding": "ifns:fsa2016-infant-food-formula-metals-survey:Cd:37",
+      "source": "fsa2016-infant-food-formula-metals-survey",
+      "analyte": "Cd",
+      "reference_id": null,
+      "reason": "A range describes spread or an extreme, not a central value that can be placed against a reference.",
+      "level": null,
+      "target": null,
+      "contributes": false
+    },
+    {
+      "finding": "ifns:fsa2016-infant-food-formula-metals-survey:Cd:43",
+      "source": "fsa2016-infant-food-formula-metals-survey",
+      "analyte": "Cd",
+      "reference_id": "hmi-pooled-reference-v2:infant-formula-powder-non-soy-8fd5d74eaace:e0d49f65a481",
+      "reason": "Only 1 reference unit is available; at least four are required by this descriptive display rule.",
+      "level": null,
+      "target": {
+        "lower": 3,
+        "upper": 3,
+        "exact": true,
+        "statistic": "mean"
+      },
+      "contributes": false
+    },
+    {
+      "finding": "ifns:fsa2016-infant-food-formula-metals-survey:Cd:45",
+      "source": "fsa2016-infant-food-formula-metals-survey",
+      "analyte": "Cd",
+      "reference_id": null,
+      "reason": "A range describes spread or an extreme, not a central value that can be placed against a reference.",
+      "level": null,
+      "target": null,
+      "contributes": false
+    },
+    {
+      "finding": "ifns:fda2026-infant-formula-toxic-elements-special-survey:Cd:10",
+      "source": "fda2026-infant-formula-toxic-elements-special-survey",
+      "analyte": "Cd",
+      "reference_id": "hmi-pooled-reference-v2:infant-formula-powder-non-soy-8fd5d74eaace:e0d49f65a481",
+      "reason": "Only 1 reference unit is available; at least four are required by this descriptive display rule.",
+      "level": null,
+      "target": {
+        "lower": 0.145,
+        "upper": 0.145,
+        "exact": true,
+        "statistic": "median"
+      },
+      "contributes": true
+    },
+    {
+      "finding": "ifns:fda2026-infant-formula-toxic-elements-special-survey:Cd:14",
+      "source": "fda2026-infant-formula-toxic-elements-special-survey",
+      "analyte": "Cd",
+      "reference_id": null,
+      "reason": "A percentile describes spread or an extreme, not a central value that can be placed against a reference.",
+      "level": null,
+      "target": null,
+      "contributes": false
+    },
+    {
+      "finding": "ifns:su2020-infant-formula-china-toxic-elements:Cd:27",
+      "source": "su2020-infant-formula-china-toxic-elements",
+      "analyte": "Cd",
+      "reference_id": null,
+      "reason": "The source does not state whether results are fresh or dry weight, so no reference applies.",
+      "level": null,
+      "target": null,
+      "contributes": false
+    },
+    {
+      "finding": "ifns:almeida2022-brazil-infant-formula-toxic-metals:Cd:31",
+      "source": "almeida2022-brazil-infant-formula-toxic-metals",
+      "analyte": "Cd",
+      "reference_id": null,
+      "reason": "A range describes spread or an extreme, not a central value that can be placed against a reference.",
+      "level": null,
+      "target": null,
+      "contributes": false
+    },
+    {
+      "finding": "ifns:dabeka1987-canada-infant-formula-lead-cadmium:Cd:51",
+      "source": "dabeka1987-canada-infant-formula-lead-cadmium",
+      "analyte": "Cd",
+      "reference_id": "hmi-pooled-reference-v2:infant-formula-powder-non-soy-973a030af991:fe02873bebe4",
+      "reason": null,
+      "level": "moderate",
+      "target": {
+        "lower": 0.6,
+        "upper": 0.6,
+        "exact": true,
+        "statistic": "median"
+      },
+      "contributes": true
+    },
+    {
+      "finding": "ifns:fda2026-infant-formula-mini-market-basket:Cd:17",
+      "source": "fda2026-infant-formula-mini-market-basket",
+      "analyte": "Cd",
+      "reference_id": "hmi-pooled-reference-v2:infant-formula-powder-non-soy-973a030af991:fe02873bebe4",
+      "reason": "Reporting bounds or insufficient reference spread prevent a stable Low / Moderate / High classification.",
+      "level": null,
+      "target": {
+        "lower": 0,
+        "upper": 2.2,
+        "exact": false,
+        "statistic": "non-detect bounds"
+      },
+      "contributes": true
+    },
+    {
+      "finding": "ifns:fda2026-infant-formula-mini-market-basket:Cd:24",
+      "source": "fda2026-infant-formula-mini-market-basket",
+      "analyte": "Cd",
+      "reference_id": "hmi-pooled-reference-v2:infant-formula-powder-non-soy-973a030af991:fe02873bebe4",
+      "reason": "Reporting bounds or insufficient reference spread prevent a stable Low / Moderate / High classification.",
+      "level": null,
+      "target": {
+        "lower": 0,
+        "upper": 2.2,
+        "exact": false,
+        "statistic": "non-detect bounds"
+      },
+      "contributes": true
+    },
+    {
+      "finding": "ifns:fda2026-infant-formula-mini-market-basket:Cd:21",
+      "source": "fda2026-infant-formula-mini-market-basket",
+      "analyte": "Cd",
+      "reference_id": null,
+      "reason": "A percentile describes spread or an extreme, not a central value that can be placed against a reference.",
+      "level": null,
+      "target": null,
+      "contributes": false
+    },
+    {
+      "finding": "ifns:fda2026-infant-formula-toxic-elements-special-survey:Cd:3",
+      "source": "fda2026-infant-formula-toxic-elements-special-survey",
+      "analyte": "Cd",
+      "reference_id": "hmi-pooled-reference-v2:infant-formula-powder-non-soy-973a030af991:fe02873bebe4",
+      "reason": null,
+      "level": "moderate",
+      "target": {
+        "lower": 0.2,
+        "upper": 0.2,
+        "exact": true,
+        "statistic": "median"
+      },
+      "contributes": true
+    },
+    {
+      "finding": "ifns:fda2026-infant-formula-toxic-elements-special-survey:Cd:7",
+      "source": "fda2026-infant-formula-toxic-elements-special-survey",
+      "analyte": "Cd",
+      "reference_id": null,
+      "reason": "A percentile describes spread or an extreme, not a central value that can be placed against a reference.",
+      "level": null,
+      "target": null,
+      "contributes": false
+    },
+    {
+      "finding": "ifns:fsa2016-infant-food-formula-metals-survey:tAs:38",
+      "source": "fsa2016-infant-food-formula-metals-survey",
+      "analyte": "tAs",
+      "reference_id": null,
+      "reason": "A range describes spread or an extreme, not a central value that can be placed against a reference.",
+      "level": null,
+      "target": null,
+      "contributes": false
+    },
+    {
+      "finding": "ifns:fsa2016-infant-food-formula-metals-survey:tAs:46",
+      "source": "fsa2016-infant-food-formula-metals-survey",
+      "analyte": "tAs",
+      "reference_id": "hmi-pooled-reference-v2:infant-formula-powder-non-soy-556200a83d38:c87d6a36fdad",
+      "reason": "Only 1 reference unit is available; at least four are required by this descriptive display rule.",
+      "level": null,
+      "target": {
+        "lower": 9,
+        "upper": 9,
+        "exact": true,
+        "statistic": "mean"
+      },
+      "contributes": false
+    },
+    {
+      "finding": "ifns:fda2026-infant-formula-toxic-elements-special-survey:tAs:8",
+      "source": "fda2026-infant-formula-toxic-elements-special-survey",
+      "analyte": "tAs",
+      "reference_id": "hmi-pooled-reference-v2:infant-formula-powder-non-soy-556200a83d38:c87d6a36fdad",
+      "reason": "Only 1 reference unit is available; at least four are required by this descriptive display rule.",
+      "level": null,
+      "target": {
+        "lower": 0.7,
+        "upper": 0.7,
+        "exact": true,
+        "statistic": "median"
+      },
+      "contributes": true
+    },
+    {
+      "finding": "ifns:fda2026-infant-formula-toxic-elements-special-survey:tAs:12",
+      "source": "fda2026-infant-formula-toxic-elements-special-survey",
+      "analyte": "tAs",
+      "reference_id": null,
+      "reason": "A percentile describes spread or an extreme, not a central value that can be placed against a reference.",
+      "level": null,
+      "target": null,
+      "contributes": false
+    },
+    {
+      "finding": "ifns:jackson2012-arsenic-speciation-infant-formulas-first-foods:tAs:50",
+      "source": "jackson2012-arsenic-speciation-infant-formulas-first-foods",
+      "analyte": "tAs",
+      "reference_id": null,
+      "reason": "The source does not state whether results are fresh or dry weight, so no reference applies.",
+      "level": null,
+      "target": null,
+      "contributes": false
+    },
+    {
+      "finding": "ifns:su2020-infant-formula-china-toxic-elements:tAs:28",
+      "source": "su2020-infant-formula-china-toxic-elements",
+      "analyte": "tAs",
+      "reference_id": null,
+      "reason": "The source does not state whether results are fresh or dry weight, so no reference applies.",
+      "level": null,
+      "target": null,
+      "contributes": false
+    },
+    {
+      "finding": "ifns:almeida2022-brazil-infant-formula-toxic-metals:tAs:30",
+      "source": "almeida2022-brazil-infant-formula-toxic-metals",
+      "analyte": "tAs",
+      "reference_id": null,
+      "reason": "A range describes spread or an extreme, not a central value that can be placed against a reference.",
+      "level": null,
+      "target": null,
+      "contributes": false
+    },
+    {
+      "finding": "ifns:fda2026-infant-formula-mini-market-basket:tAs:15",
+      "source": "fda2026-infant-formula-mini-market-basket",
+      "analyte": "tAs",
+      "reference_id": "hmi-pooled-reference-v2:infant-formula-powder-non-soy-3c3908ade77f:c16f420bd487",
+      "reason": "Only 3 reference unit is available; at least four are required by this descriptive display rule.",
+      "level": null,
+      "target": {
+        "lower": 3.75,
+        "upper": 3.75,
+        "exact": true,
+        "statistic": "median"
+      },
+      "contributes": true
+    },
+    {
+      "finding": "ifns:fda2026-infant-formula-mini-market-basket:tAs:22",
+      "source": "fda2026-infant-formula-mini-market-basket",
+      "analyte": "tAs",
+      "reference_id": "hmi-pooled-reference-v2:infant-formula-powder-non-soy-3c3908ade77f:c16f420bd487",
+      "reason": "Only 3 reference unit is available; at least four are required by this descriptive display rule.",
+      "level": null,
+      "target": {
+        "lower": 3.8,
+        "upper": 3.8,
+        "exact": true,
+        "statistic": "median"
+      },
+      "contributes": true
+    },
+    {
+      "finding": "ifns:fda2026-infant-formula-mini-market-basket:tAs:19",
+      "source": "fda2026-infant-formula-mini-market-basket",
+      "analyte": "tAs",
+      "reference_id": null,
+      "reason": "A percentile describes spread or an extreme, not a central value that can be placed against a reference.",
+      "level": null,
+      "target": null,
+      "contributes": false
+    },
+    {
+      "finding": "ifns:fda2026-infant-formula-toxic-elements-special-survey:tAs:1",
+      "source": "fda2026-infant-formula-toxic-elements-special-survey",
+      "analyte": "tAs",
+      "reference_id": "hmi-pooled-reference-v2:infant-formula-powder-non-soy-3c3908ade77f:c16f420bd487",
+      "reason": "Only 3 reference unit is available; at least four are required by this descriptive display rule.",
+      "level": null,
+      "target": {
+        "lower": 0.4,
+        "upper": 0.4,
+        "exact": true,
+        "statistic": "median"
+      },
+      "contributes": true
+    },
+    {
+      "finding": "ifns:fda2026-infant-formula-toxic-elements-special-survey:tAs:5",
+      "source": "fda2026-infant-formula-toxic-elements-special-survey",
+      "analyte": "tAs",
+      "reference_id": null,
+      "reason": "A percentile describes spread or an extreme, not a central value that can be placed against a reference.",
+      "level": null,
+      "target": null,
+      "contributes": false
+    },
+    {
+      "finding": "ifns:fsa2016-infant-food-formula-metals-survey:iAs:39",
+      "source": "fsa2016-infant-food-formula-metals-survey",
+      "analyte": "iAs",
+      "reference_id": null,
+      "reason": "A range describes spread or an extreme, not a central value that can be placed against a reference.",
+      "level": null,
+      "target": null,
+      "contributes": false
+    },
+    {
+      "finding": "ifns:fsa2016-infant-food-formula-metals-survey:iAs:47",
+      "source": "fsa2016-infant-food-formula-metals-survey",
+      "analyte": "iAs",
+      "reference_id": null,
+      "reason": "A range describes spread or an extreme, not a central value that can be placed against a reference.",
+      "level": null,
+      "target": null,
+      "contributes": false
+    },
+    {
+      "finding": "ifns:fda2026-infant-formula-toxic-elements-special-survey:tHg:11",
+      "source": "fda2026-infant-formula-toxic-elements-special-survey",
+      "analyte": "tHg",
+      "reference_id": null,
+      "reason": "The source reports no numerical value or limit for this result; its position cannot be identified.",
+      "level": null,
+      "target": null,
+      "contributes": false
+    },
+    {
+      "finding": "ifns:almeida2022-brazil-infant-formula-toxic-metals:tHg:35",
+      "source": "almeida2022-brazil-infant-formula-toxic-metals",
+      "analyte": "tHg",
+      "reference_id": null,
+      "reason": "The source reports no numerical value or limit for this result; its position cannot be identified.",
+      "level": null,
+      "target": null,
+      "contributes": false
+    },
+    {
+      "finding": "ifns:fda2026-infant-formula-mini-market-basket:tHg:18",
+      "source": "fda2026-infant-formula-mini-market-basket",
+      "analyte": "tHg",
+      "reference_id": "hmi-pooled-reference-v2:infant-formula-powder-non-soy-2561e4feb92d:5297f0340c72",
+      "reason": "Only 3 reference unit is available; at least four are required by this descriptive display rule.",
+      "level": null,
+      "target": {
+        "lower": 0,
+        "upper": 1.2,
+        "exact": false,
+        "statistic": "non-detect bounds"
+      },
+      "contributes": true
+    },
+    {
+      "finding": "ifns:fda2026-infant-formula-mini-market-basket:tHg:25",
+      "source": "fda2026-infant-formula-mini-market-basket",
+      "analyte": "tHg",
+      "reference_id": "hmi-pooled-reference-v2:infant-formula-powder-non-soy-2561e4feb92d:5297f0340c72",
+      "reason": "Only 3 reference unit is available; at least four are required by this descriptive display rule.",
+      "level": null,
+      "target": {
+        "lower": 0,
+        "upper": 1.2,
+        "exact": false,
+        "statistic": "non-detect bounds"
+      },
+      "contributes": true
+    },
+    {
+      "finding": "ifns:fda2026-infant-formula-toxic-elements-special-survey:tHg:4",
+      "source": "fda2026-infant-formula-toxic-elements-special-survey",
+      "analyte": "tHg",
+      "reference_id": "hmi-pooled-reference-v2:infant-formula-powder-non-soy-2561e4feb92d:5297f0340c72",
+      "reason": "Only 3 reference unit is available; at least four are required by this descriptive display rule.",
+      "level": null,
+      "target": {
+        "lower": 0,
+        "upper": 0,
+        "exact": true,
+        "statistic": "median"
+      },
+      "contributes": true
+    },
+    {
+      "finding": "ifns:fsa2016-infant-food-formula-metals-survey:Ni:41",
+      "source": "fsa2016-infant-food-formula-metals-survey",
+      "analyte": "Ni",
+      "reference_id": null,
+      "reason": "A range describes spread or an extreme, not a central value that can be placed against a reference.",
+      "level": null,
+      "target": null,
+      "contributes": false
+    },
+    {
+      "finding": "ifns:fsa2016-infant-food-formula-metals-survey:Ni:49",
+      "source": "fsa2016-infant-food-formula-metals-survey",
+      "analyte": "Ni",
+      "reference_id": null,
+      "reason": "A range describes spread or an extreme, not a central value that can be placed against a reference.",
+      "level": null,
+      "target": null,
+      "contributes": false
+    },
+    {
+      "finding": "ifns:su2020-infant-formula-china-toxic-elements:Cr:29",
+      "source": "su2020-infant-formula-china-toxic-elements",
+      "analyte": "Cr",
+      "reference_id": null,
+      "reason": "The source does not state whether results are fresh or dry weight, so no reference applies.",
+      "level": null,
+      "target": null,
+      "contributes": false
+    },
+    {
+      "finding": "ifns:soares2000-chromium-vi-powdered-milk-formulas:Cr-VI:52",
+      "source": "soares2000-chromium-vi-powdered-milk-formulas",
+      "analyte": "Cr-VI",
+      "reference_id": null,
+      "reason": "A range describes spread or an extreme, not a central value that can be placed against a reference.",
+      "level": null,
+      "target": null,
+      "contributes": false
+    },
+    {
+      "finding": "ifns:fsa2016-infant-food-formula-metals-survey:Al:40",
+      "source": "fsa2016-infant-food-formula-metals-survey",
+      "analyte": "Al",
+      "reference_id": null,
+      "reason": "A range describes spread or an extreme, not a central value that can be placed against a reference.",
+      "level": null,
+      "target": null,
+      "contributes": false
+    },
+    {
+      "finding": "ifns:fsa2016-infant-food-formula-metals-survey:Al:48",
+      "source": "fsa2016-infant-food-formula-metals-survey",
+      "analyte": "Al",
+      "reference_id": null,
+      "reason": "No compatible reference units for non-soy powdered infant formula, as sold and aluminum on this basis.",
+      "level": null,
+      "target": null,
+      "contributes": false
+    },
+    {
+      "finding": "ifns:almeida2022-brazil-infant-formula-toxic-metals:Al:33",
+      "source": "almeida2022-brazil-infant-formula-toxic-metals",
+      "analyte": "Al",
+      "reference_id": null,
+      "reason": "A range describes spread or an extreme, not a central value that can be placed against a reference.",
+      "level": null,
+      "target": null,
+      "contributes": false
+    },
+    {
+      "finding": "ifns:almeida2022-brazil-infant-formula-toxic-metals:Sn:34",
+      "source": "almeida2022-brazil-infant-formula-toxic-metals",
+      "analyte": "Sn",
+      "reference_id": null,
+      "reason": "A range describes spread or an extreme, not a central value that can be placed against a reference.",
+      "level": null,
+      "target": null,
+      "contributes": false
+    }
+  ],
+  "unit_audit": [
+    {
+      "unit": "ifns:fsa2016-infant-food-formula-metals-survey:Pb:36",
+      "admitted": false,
+      "reason": "a range is not an observed subgroup median or sample value"
+    },
+    {
+      "unit": "ifns:fsa2016-infant-food-formula-metals-survey:Pb:42",
+      "admitted": false,
+      "reason": "a range is not an observed subgroup median or sample value"
+    },
+    {
+      "unit": "ifns:fsa2016-infant-food-formula-metals-survey:Pb:44",
+      "admitted": false,
+      "reason": "a mean is not an observed subgroup median or sample value"
+    },
+    {
+      "unit": "ifns:fda2026-infant-formula-toxic-elements-special-survey:Pb:13",
+      "admitted": false,
+      "reason": "a percentile is not an observed subgroup median or sample value"
+    },
+    {
+      "unit": "ifns:su2020-infant-formula-china-toxic-elements:Pb:26",
+      "admitted": false,
+      "reason": "a mean is not an observed subgroup median or sample value"
+    },
+    {
+      "unit": "ifns:almeida2022-brazil-infant-formula-toxic-metals:Pb:32",
+      "admitted": false,
+      "reason": "a range is not an observed subgroup median or sample value"
+    },
+    {
+      "unit": "ifns:fda2026-infant-formula-mini-market-basket:Pb:20",
+      "admitted": false,
+      "reason": "a percentile is not an observed subgroup median or sample value"
+    },
+    {
+      "unit": "ifns:fda2026-infant-formula-toxic-elements-special-survey:Pb:6",
+      "admitted": false,
+      "reason": "a percentile is not an observed subgroup median or sample value"
+    },
+    {
+      "unit": "ifns:fsa2016-infant-food-formula-metals-survey:Cd:37",
+      "admitted": false,
+      "reason": "a range is not an observed subgroup median or sample value"
+    },
+    {
+      "unit": "ifns:fsa2016-infant-food-formula-metals-survey:Cd:43",
+      "admitted": false,
+      "reason": "a mean is not an observed subgroup median or sample value"
+    },
+    {
+      "unit": "ifns:fsa2016-infant-food-formula-metals-survey:Cd:45",
+      "admitted": false,
+      "reason": "a range is not an observed subgroup median or sample value"
+    },
+    {
+      "unit": "ifns:fda2026-infant-formula-toxic-elements-special-survey:Cd:14",
+      "admitted": false,
+      "reason": "a percentile is not an observed subgroup median or sample value"
+    },
+    {
+      "unit": "ifns:su2020-infant-formula-china-toxic-elements:Cd:27",
+      "admitted": false,
+      "reason": "a mean is not an observed subgroup median or sample value"
+    },
+    {
+      "unit": "ifns:almeida2022-brazil-infant-formula-toxic-metals:Cd:31",
+      "admitted": false,
+      "reason": "a range is not an observed subgroup median or sample value"
+    },
+    {
+      "unit": "ifns:fda2026-infant-formula-mini-market-basket:Cd:21",
+      "admitted": false,
+      "reason": "a percentile is not an observed subgroup median or sample value"
+    },
+    {
+      "unit": "ifns:fda2026-infant-formula-toxic-elements-special-survey:Cd:7",
+      "admitted": false,
+      "reason": "a percentile is not an observed subgroup median or sample value"
+    },
+    {
+      "unit": "ifns:fsa2016-infant-food-formula-metals-survey:tAs:38",
+      "admitted": false,
+      "reason": "a range is not an observed subgroup median or sample value"
+    },
+    {
+      "unit": "ifns:fsa2016-infant-food-formula-metals-survey:tAs:46",
+      "admitted": false,
+      "reason": "a mean is not an observed subgroup median or sample value"
+    },
+    {
+      "unit": "ifns:fda2026-infant-formula-toxic-elements-special-survey:tAs:12",
+      "admitted": false,
+      "reason": "a percentile is not an observed subgroup median or sample value"
+    },
+    {
+      "unit": "ifns:jackson2012-arsenic-speciation-infant-formulas-first-foods:tAs:50",
+      "admitted": false,
+      "reason": "a mean is not an observed subgroup median or sample value"
+    },
+    {
+      "unit": "ifns:su2020-infant-formula-china-toxic-elements:tAs:28",
+      "admitted": false,
+      "reason": "a mean is not an observed subgroup median or sample value"
+    },
+    {
+      "unit": "ifns:almeida2022-brazil-infant-formula-toxic-metals:tAs:30",
+      "admitted": false,
+      "reason": "a range is not an observed subgroup median or sample value"
+    },
+    {
+      "unit": "ifns:fda2026-infant-formula-mini-market-basket:tAs:19",
+      "admitted": false,
+      "reason": "a percentile is not an observed subgroup median or sample value"
+    },
+    {
+      "unit": "ifns:fda2026-infant-formula-toxic-elements-special-survey:tAs:5",
+      "admitted": false,
+      "reason": "a percentile is not an observed subgroup median or sample value"
+    },
+    {
+      "unit": "ifns:fsa2016-infant-food-formula-metals-survey:iAs:39",
+      "admitted": false,
+      "reason": "a range is not an observed subgroup median or sample value"
+    },
+    {
+      "unit": "ifns:fsa2016-infant-food-formula-metals-survey:iAs:47",
+      "admitted": false,
+      "reason": "a range is not an observed subgroup median or sample value"
+    },
+    {
+      "unit": "ifns:fda2026-infant-formula-toxic-elements-special-survey:tHg:11",
+      "admitted": false,
+      "reason": "not detected without a numeric value or reporting limit"
+    },
+    {
+      "unit": "ifns:almeida2022-brazil-infant-formula-toxic-metals:tHg:35",
+      "admitted": false,
+      "reason": "not detected without a numeric value or reporting limit"
+    },
+    {
+      "unit": "ifns:fsa2016-infant-food-formula-metals-survey:Ni:41",
+      "admitted": false,
+      "reason": "a range is not an observed subgroup median or sample value"
+    },
+    {
+      "unit": "ifns:fsa2016-infant-food-formula-metals-survey:Ni:49",
+      "admitted": false,
+      "reason": "a range is not an observed subgroup median or sample value"
+    },
+    {
+      "unit": "ifns:su2020-infant-formula-china-toxic-elements:Cr:29",
+      "admitted": false,
+      "reason": "a mean is not an observed subgroup median or sample value"
+    },
+    {
+      "unit": "ifns:soares2000-chromium-vi-powdered-milk-formulas:Cr-VI:52",
+      "admitted": false,
+      "reason": "a range is not an observed subgroup median or sample value"
+    },
+    {
+      "unit": "ifns:fsa2016-infant-food-formula-metals-survey:Al:40",
+      "admitted": false,
+      "reason": "a range is not an observed subgroup median or sample value"
+    },
+    {
+      "unit": "ifns:fsa2016-infant-food-formula-metals-survey:Al:48",
+      "admitted": false,
+      "reason": "a mean is not an observed subgroup median or sample value"
+    },
+    {
+      "unit": "ifns:almeida2022-brazil-infant-formula-toxic-metals:Al:33",
+      "admitted": false,
+      "reason": "a range is not an observed subgroup median or sample value"
+    },
+    {
+      "unit": "ifns:almeida2022-brazil-infant-formula-toxic-metals:Sn:34",
+      "admitted": false,
+      "reason": "a range is not an observed subgroup median or sample value"
+    }
+  ],
+  "unit_counts": {
+    "Pb|infant-formula-powder-non-soy: Non-soy powdered infant formula, as sold|As sold, as eaten or fresh weight": {
+      "units": 1,
+      "families": [
+        "fda2026-infant-formula-toxic-elements-special-survey"
+      ]
+    },
+    "Pb|infant-formula-powder-non-soy: Non-soy powdered infant formula, powder or ground|As sold, as eaten or fresh weight": {
+      "units": 3,
+      "families": [
+        "fda2026-infant-formula-mini-market-basket",
+        "fda2026-infant-formula-toxic-elements-special-survey"
+      ]
+    },
+    "Cd|infant-formula-powder-non-soy: Non-soy powdered infant formula, as sold|As sold, as eaten or fresh weight": {
+      "units": 1,
+      "families": [
+        "fda2026-infant-formula-toxic-elements-special-survey"
+      ]
+    },
+    "Cd|infant-formula-powder-non-soy: Non-soy powdered infant formula, powder or ground|As sold, as eaten or fresh weight": {
+      "units": 4,
+      "families": [
+        "dabeka1987-canada-infant-formula-lead-cadmium",
+        "fda2026-infant-formula-mini-market-basket",
+        "fda2026-infant-formula-toxic-elements-special-survey"
+      ]
+    },
+    "tAs|infant-formula-powder-non-soy: Non-soy powdered infant formula, as sold|As sold, as eaten or fresh weight": {
+      "units": 1,
+      "families": [
+        "fda2026-infant-formula-toxic-elements-special-survey"
+      ]
+    },
+    "tAs|infant-formula-powder-non-soy: Non-soy powdered infant formula, powder or ground|As sold, as eaten or fresh weight": {
+      "units": 3,
+      "families": [
+        "fda2026-infant-formula-mini-market-basket",
+        "fda2026-infant-formula-toxic-elements-special-survey"
+      ]
+    },
+    "tHg|infant-formula-powder-non-soy: Non-soy powdered infant formula, powder or ground|As sold, as eaten or fresh weight": {
+      "units": 3,
+      "families": [
+        "fda2026-infant-formula-mini-market-basket",
+        "fda2026-infant-formula-toxic-elements-special-survey"
+      ]
+    }
+  }
+}

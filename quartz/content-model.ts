@@ -67,7 +67,7 @@ export const CONTENT_MODEL: { types: TypeModel[] } = {
         },
         { id: "vuln", label: "Populations", direct: true, children: [{ id: "vuln", patterns: [/^vulnerable populations$/i] }] },
         { id: "open", label: "Questions", direct: true, children: [{ id: "open", patterns: [/^open questions$/i] }] },
-        { id: "faq", label: "FAQs", direct: true, children: [{ id: "faq", patterns: [/^(frequently asked questions|faqs?)$/i] }] },
+        { id: "faq", label: "FAQs", direct: true, children: [{ id: "faq", patterns: [/^(frequently asked questions|faqs?)$/i, /\bheavy metal faqs$/i, /\bfaqs$/i] }] },
       ],
     },
     // ----------------------------------------------------------- INGREDIENT
@@ -147,6 +147,7 @@ export const CONTENT_MODEL: { types: TypeModel[] } = {
           ],
         },
         { id: "enforcement", label: "Enforcement", children: [{ id: "recalls", patterns: [/recall/i, /enforcement/i] }] },
+        { id: "faq", label: "FAQs", direct: true, children: [{ id: "faq", patterns: [/\bheavy metal faqs$/i, /^(frequently asked questions|faqs?)$/i, /\bfaqs$/i] }] },
       ],
     },
     // ----------------------------------------------- REGULATOR (flat, no nesting)
@@ -239,7 +240,7 @@ export function modelForType(type: string | undefined, slug: string, contract?: 
         { id: "assessment", patterns: [/^(?:requirements, evidence assessment|evidence review, methods and research gaps)/i] },
       ] },
       { id: "universal-faqs", label: "FAQs", direct: true, children: [
-        { id: "universal-faqs", patterns: [/^(?:universal|rice(?: and heavy metals?)?) faqs$/i, /^faqs$/i] },
+        { id: "universal-faqs", patterns: [/^(?:universal|rice(?: and heavy metals?)?) faqs$/i, /\bheavy metal faqs$/i, /\bfaqs$/i] },
       ] },
     ] }
   }

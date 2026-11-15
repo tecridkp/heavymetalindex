@@ -1,5 +1,23 @@
 const maxLabelLength = 48
 
+/** Strip a trailing Markdown heading attribute such as "{#faqs}". */
+export function headingTextWithoutAttr(text: string): string {
+  return text.replace(/\s*\{#[^}]+\}\s*$/, "").replace(/\s+/g, " ").trim()
+}
+
+/** True for FAQ section headings, including "<Product> Heavy Metal FAQs". */
+export function isFaqHeading(text: string): boolean {
+  const compact = headingTextWithoutAttr(text)
+  return /(?:heavy metal\s+)?faqs$/i.test(compact) || /^frequently asked questions$/i.test(compact)
+}
+
+/** Canonical in-page anchor for a product or ingredient FAQ section. */
+export const FAQ_ANCHOR = "faqs"
+
+export function faqAnchorIfNeeded(text: string): string | undefined {
+  return isFaqHeading(text) ? FAQ_ANCHOR : undefined
+}
+
 /** Compact navigation text only; callers retain the original heading and anchor. */
 export function getTocLabel(
   heading: string,
@@ -15,6 +33,10 @@ export function getTocLabel(
       if (typeof value === "string" && value.trim()) return value.trim()
     }
   }
+
+  // Canonical style: the left sidebar always says "FAQs", even when the body
+  // heading is the long "<Product> Heavy Metal FAQs" title.
+  if (isFaqHeading(heading) || isFaqHeading(preferredLabel)) return "FAQs"
 
   const label = preferredLabel
     .replace(/^(?:\d+[.)]|\d+(?:\.\d+)+\.?)\s+/, "")

@@ -60,3 +60,36 @@ test("existing product labels are retained and malformed overrides cannot hide n
     assert.equal(getTocLabel("Limitations", "limits", labels), "Limitations")
   }
 })
+
+test("FAQ section headings always use the short sidebar label FAQs", () => {
+  assert.equal(getTocLabel("FAQs", "faqs"), "FAQs")
+  assert.equal(
+    getTocLabel("Non-Soy Infant Formula Heavy Metal FAQs", "non-soy-infant-formula-heavy-metal-faqs"),
+    "FAQs",
+  )
+  assert.equal(
+    getTocLabel(
+      "Infant formula, non-soy (cow's milk and goat's milk powders; ready-to-feed limited) FAQs",
+      "infant-formula-non-soy-faqs",
+    ),
+    "FAQs",
+  )
+  // Typography plugins may turn apostrophes into curly marks; the rule still holds.
+  assert.equal(
+    getTocLabel(
+      "Infant formula, non-soy (cow’s milk and goat’s milk powders; ready-to-feed limited) FAQs",
+      "infant-formula-non-soy-faqs",
+    ),
+    "FAQs",
+  )
+  assert.equal(getTocLabel("Universal FAQs", "universal-faqs"), "FAQs")
+  assert.equal(
+    getTocLabel("Non-Soy Infant Formula Heavy Metal FAQs {#faqs}", "faqs"),
+    "FAQs",
+  )
+  // An explicit override still wins.
+  assert.equal(
+    getTocLabel("Non-Soy Infant Formula Heavy Metal FAQs", "faqs", { faqs: "Questions" }),
+    "Questions",
+  )
+})

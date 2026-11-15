@@ -1,0 +1,316 @@
+{
+  "page": "products/infant-formula-powder-non-soy",
+  "intro": "The binding limits come from the European Union. Codex has a lead limit only. China has a lead limit and a tin limit (GB 2762-2025, in force from 2 September 2026, replacing GB 2762-2022 with the same formula rows). The United States has no formula-specific metal limit or action level, and California's baby food disclosure law excludes infant formula. Values are as printed in each instrument; milligram values are converted to µg/kg for comparison.",
+  "follow_up": "No Codex maximum level for cadmium or arsenic in infant formula was found in the 2025 edition, no Chinese GB 2762-2025 row for formula cadmium or inorganic arsenic was found, and no separate EU cadmium row for goat's milk formula was found (the cadmium rows name cows' milk proteins, cow's milk protein hydrolysates and soy protein isolates). The lead and inorganic arsenic rows are written by product form, not by protein base, so they apply to goat's milk powder. GB 2762-2025 Table 4 lists a total arsenic limit of 0.5 mg/kg for milk powder and modified milk powder; it has no infant formula row, and whether it reaches formula has not been confirmed.<sup class=\"cite\">[[sources/chinanhc2025-gb-2762-contaminants|7]]</sup>",
+  "rows": [
+    {
+      "id": "limit-01",
+      "jurisdiction": "[[regulators/eu-commission|European Union]]",
+      "instrument": "[[regulations/eu2023-contaminants-maximum-levels|Regulation (EU) 2023/915, 3.1.24.1]]",
+      "metal": "Lead",
+      "value": "20",
+      "unit": "µg/kg",
+      "basis": "Infant formulae, follow-on formulae, young-child formulae, placed on the market as powder",
+      "status": "Binding",
+      "citation": "<sup class=\"cite\">[[sources/eu2023-915-lead-infant-young-child-foods|2]]</sup>",
+      "form": "Powder"
+    },
+    {
+      "id": "limit-02",
+      "jurisdiction": "[[regulators/eu-commission|European Union]]",
+      "instrument": "[[regulations/eu2023-contaminants-maximum-levels|Regulation (EU) 2023/915, 3.1.24.2]]",
+      "metal": "Lead",
+      "value": "10",
+      "unit": "µg/kg",
+      "basis": "Same, placed on the market as liquid",
+      "status": "Binding",
+      "citation": "<sup class=\"cite\">[[sources/eu2023-915-lead-infant-young-child-foods|2]]</sup>",
+      "form": "Liquid"
+    },
+    {
+      "id": "limit-03",
+      "jurisdiction": "[[regulators/eu-commission|European Union]]",
+      "instrument": "[[regulations/eu-2023-915-cadmium|Regulation (EU) 2023/915, 3.2.17.1]]",
+      "metal": "Cadmium",
+      "value": "10",
+      "unit": "µg/kg",
+      "basis": "Powder manufactured from cows' milk proteins or cow's milk protein hydrolysates",
+      "status": "Binding",
+      "citation": "<sup class=\"cite\">[[sources/eu2023-915-lead-infant-young-child-foods|2]]</sup>",
+      "form": "Powder"
+    },
+    {
+      "id": "limit-04",
+      "jurisdiction": "[[regulators/eu-commission|European Union]]",
+      "instrument": "[[regulations/eu-2023-915-cadmium|Regulation (EU) 2023/915, 3.2.17.2]]",
+      "metal": "Cadmium",
+      "value": "5",
+      "unit": "µg/kg",
+      "basis": "Liquid manufactured from cows' milk proteins or hydrolysates",
+      "status": "Binding",
+      "citation": "<sup class=\"cite\">[[sources/eu2023-915-lead-infant-young-child-foods|2]]</sup>",
+      "form": "Liquid"
+    },
+    {
+      "id": "limit-05",
+      "jurisdiction": "[[regulators/eu-commission|European Union]]",
+      "instrument": "[[regulations/eu-2023-915-cadmium|Regulation (EU) 2023/915, 3.2.17.3]]",
+      "metal": "Cadmium",
+      "value": "20",
+      "unit": "µg/kg",
+      "basis": "Powder manufactured from soy protein isolates (EXCLUDED soy row, shown for contrast)",
+      "status": "Binding",
+      "citation": "<sup class=\"cite\">[[sources/eu2023-915-lead-infant-young-child-foods|2]]</sup>",
+      "form": "Soy powder (contrast)"
+    },
+    {
+      "id": "limit-06",
+      "jurisdiction": "[[regulators/eu-commission|European Union]]",
+      "instrument": "[[regulations/eu2023-contaminants-maximum-levels|Regulation (EU) 2023/915, 3.4.2.1]]",
+      "metal": "Inorganic arsenic",
+      "value": "20",
+      "unit": "µg/kg",
+      "basis": "Powder, product as placed on the market",
+      "status": "Binding",
+      "citation": "<sup class=\"cite\">[[sources/eu2023-915-lead-infant-young-child-foods|2]]</sup>",
+      "form": "Powder"
+    },
+    {
+      "id": "limit-07",
+      "jurisdiction": "[[regulators/eu-commission|European Union]]",
+      "instrument": "[[regulations/eu2023-contaminants-maximum-levels|Regulation (EU) 2023/915, 3.4.2.2]]",
+      "metal": "Inorganic arsenic",
+      "value": "10",
+      "unit": "µg/kg",
+      "basis": "Liquid, product as placed on the market",
+      "status": "Binding",
+      "citation": "<sup class=\"cite\">[[sources/eu2023-915-lead-infant-young-child-foods|2]]</sup>",
+      "form": "Liquid"
+    },
+    {
+      "id": "limit-08",
+      "jurisdiction": "[[regulators/eu-commission|European Union]]",
+      "instrument": "[[regulations/eu2023-contaminants-maximum-levels|Regulation (EU) 2023/915, 3.5.3]]",
+      "metal": "Tin",
+      "value": "50",
+      "unit": "mg/kg",
+      "basis": "Canned infant formulae, except canned dried and canned powdered products",
+      "status": "Binding",
+      "citation": "<sup class=\"cite\">[[sources/eu2023-915-lead-infant-young-child-foods|2]]</sup>",
+      "form": "Canned"
+    },
+    {
+      "id": "limit-09",
+      "jurisdiction": "[[regulators/eu-commission|European Union]]",
+      "instrument": "[[regulations/eu2023-contaminants-maximum-levels|Regulation (EU) 2023/915, 3.6.13.1]]",
+      "metal": "Nickel",
+      "value": "0.25",
+      "unit": "mg/kg",
+      "basis": "Powder, product as placed on the market, except soy-protein-isolate products",
+      "status": "Binding",
+      "citation": "<sup class=\"cite\">[[sources/eu2023-915-lead-infant-young-child-foods|2]]</sup>",
+      "form": "Powder"
+    },
+    {
+      "id": "limit-10",
+      "jurisdiction": "[[regulators/eu-commission|European Union]]",
+      "instrument": "[[regulations/eu2023-contaminants-maximum-levels|Regulation (EU) 2023/915, 3.6.13.3]]",
+      "metal": "Nickel",
+      "value": "0.10",
+      "unit": "mg/kg",
+      "basis": "Liquid, product as placed on the market",
+      "status": "Binding",
+      "citation": "<sup class=\"cite\">[[sources/eu2023-915-lead-infant-young-child-foods|2]]</sup>",
+      "form": "Liquid"
+    },
+    {
+      "id": "limit-11",
+      "jurisdiction": "[[regulators/eu-commission|European Union]]",
+      "instrument": "[[regulations/eu2023-contaminants-maximum-levels|Regulation (EU) 2023/915, 3.6.13.2]]",
+      "metal": "Nickel",
+      "value": "0.40",
+      "unit": "mg/kg",
+      "basis": "Powder manufactured from soy protein isolates (EXCLUDED soy row, shown for contrast)",
+      "status": "Binding",
+      "citation": "<sup class=\"cite\">[[sources/eu2023-915-lead-infant-young-child-foods|2]]</sup>",
+      "form": "Soy powder (contrast)"
+    },
+    {
+      "id": "limit-12",
+      "jurisdiction": "[[regulators/codex|Codex Alimentarius]]",
+      "instrument": "[[regulations/codex-cxs-193-1995-lead|CXS 193-1995, lead table]]",
+      "metal": "Lead",
+      "value": "10",
+      "unit": "µg/kg",
+      "basis": "Infant formula, formula for special medical purposes for infants and follow-up formula, as consumed",
+      "status": "International standard",
+      "citation": "<sup class=\"cite\">[[sources/codex-cxs-193-1995|6]]</sup>",
+      "form": "As consumed"
+    },
+    {
+      "id": "limit-13",
+      "jurisdiction": "China, NHC and SAMR",
+      "instrument": "[[regulations/china-gb-2762-2025-contaminants|GB 2762-2025, Table 1]]",
+      "metal": "Lead",
+      "value": "80",
+      "unit": "µg/kg",
+      "basis": "Infant and young-child formula, solid product basis; liquid formula converted at 8 to 1",
+      "status": "Binding from 2 Sep 2026",
+      "citation": "<sup class=\"cite\">[[sources/chinanhc2025-gb-2762-contaminants|7]]</sup>",
+      "form": "Solid product"
+    },
+    {
+      "id": "limit-14",
+      "jurisdiction": "China, NHC and SAMR",
+      "instrument": "[[regulations/china-gb-2762-2025-contaminants|GB 2762-2025, Table 5]]",
+      "metal": "Tin",
+      "value": "50",
+      "unit": "mg/kg",
+      "basis": "Infant and young-child formula in tinplate containers",
+      "status": "Binding from 2 Sep 2026",
+      "citation": "<sup class=\"cite\">[[sources/chinanhc2025-gb-2762-contaminants|7]]</sup>",
+      "form": "Tinplate containers"
+    },
+    {
+      "id": "limit-15",
+      "jurisdiction": "[[regulators/us-fda|United States, FDA]]",
+      "instrument": "[[regulations/fda-closer-to-zero|Closer to Zero action levels]]",
+      "metal": "Lead, cadmium, inorganic arsenic",
+      "value": "None for formula",
+      "unit": "n/a",
+      "basis": "The FDA action level table lists only processed baby food and juice pairs; FDA says it is working toward action levels for formula",
+      "status": "No limit",
+      "citation": "<sup class=\"cite\">[[sources/fda-closer-to-zero|8]]</sup><sup class=\"cite\">[[sources/fda2026-infant-formula-toxic-elements-special-survey|1]]</sup>",
+      "form": "Formula"
+    },
+    {
+      "id": "limit-16",
+      "jurisdiction": "[[regulators/us-fda|United States, FDA]]",
+      "instrument": "[[regulations/fda2025-lead-processed-baby-foods|Lead action levels, January 2025]]",
+      "metal": "Lead",
+      "value": "Excluded",
+      "unit": "n/a",
+      "basis": "The guidance does not apply to infant formula",
+      "status": "Guidance (excluded)",
+      "citation": "<sup class=\"cite\">[[sources/fda2025-lead-action-levels-baby-food|9]]</sup>",
+      "form": "Infant formula"
+    },
+    {
+      "id": "limit-17",
+      "jurisdiction": "California",
+      "instrument": "Health and Safety Code 110962 (AB 899)",
+      "metal": "Arsenic, cadmium, lead, mercury",
+      "value": "Disclosure, no limit",
+      "unit": "n/a",
+      "basis": "Testing and website disclosure for baby food; infant formula is outside the definition, toddler formula is inside",
+      "status": "Disclosure law",
+      "citation": "<sup class=\"cite\">[[sources/cdph2023-california-ab-899-baby-food-metals|5]]</sup>",
+      "form": "Baby food"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-0",
+      "jurisdiction": "[[regulators/eu-commission|European Union]]",
+      "instruments": [
+        {
+          "target": "regulations/eu2023-contaminants-maximum-levels",
+          "label": "Regulation (EU) 2023/915"
+        },
+        {
+          "target": "regulations/eu-2023-915-cadmium",
+          "label": "cadmium provisions"
+        }
+      ],
+      "status": "Binding",
+      "citations": [
+        "<sup class=\"cite\">[[sources/eu2023-915-lead-infant-young-child-foods|2]]</sup>"
+      ],
+      "row_ids": [
+        "limit-01",
+        "limit-02",
+        "limit-03",
+        "limit-04",
+        "limit-05",
+        "limit-06",
+        "limit-07",
+        "limit-08",
+        "limit-09",
+        "limit-10",
+        "limit-11"
+      ],
+      "contrast_label": "Soy contrast only: excluded from this non-soy product scope; EU instrument, status and citation above apply.",
+      "contrast_row_ids": [
+        "limit-05",
+        "limit-11"
+      ]
+    },
+    {
+      "id": "group-1",
+      "jurisdiction": "[[regulators/codex|Codex Alimentarius]]",
+      "instruments": [
+        {
+          "target": "regulations/codex-cxs-193-1995-lead",
+          "label": "CXS 193-1995"
+        }
+      ],
+      "status": "International standard",
+      "citations": [
+        "<sup class=\"cite\">[[sources/codex-cxs-193-1995|6]]</sup>"
+      ],
+      "row_ids": [
+        "limit-12"
+      ],
+      "contrast_label": null,
+      "contrast_row_ids": []
+    },
+    {
+      "id": "group-2",
+      "jurisdiction": "China, NHC and SAMR",
+      "instruments": [
+        {
+          "target": "regulations/china-gb-2762-2025-contaminants",
+          "label": "GB 2762-2025"
+        }
+      ],
+      "status": "Binding from 2 Sep 2026",
+      "citations": [
+        "<sup class=\"cite\">[[sources/chinanhc2025-gb-2762-contaminants|7]]</sup>"
+      ],
+      "row_ids": [
+        "limit-13",
+        "limit-14"
+      ],
+      "contrast_label": null,
+      "contrast_row_ids": []
+    },
+    {
+      "id": "group-3",
+      "jurisdiction": "[[regulators/us-fda|United States, FDA]]",
+      "instruments": [],
+      "status": null,
+      "citations": [],
+      "row_ids": [
+        "limit-15",
+        "limit-16"
+      ],
+      "contrast_label": null,
+      "contrast_row_ids": [],
+      "row_citations": true
+    },
+    {
+      "id": "group-4",
+      "jurisdiction": "California",
+      "instruments": [],
+      "status": null,
+      "citations": [
+        "<sup class=\"cite\">[[sources/cdph2023-california-ab-899-baby-food-metals|5]]</sup>"
+      ],
+      "row_ids": [
+        "limit-17"
+      ],
+      "contrast_label": null,
+      "contrast_row_ids": []
+    }
+  ]
+}

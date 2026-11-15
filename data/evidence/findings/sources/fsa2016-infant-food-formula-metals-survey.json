@@ -1,0 +1,16 @@
+{
+  "source_id": "fsa2016-infant-food-formula-metals-survey",
+  "disposition": "occurrence_extracted",
+  "study": {
+    "design": "Government surveillance",
+    "method": "ICP-MS",
+    "period": {
+      "from": 2013,
+      "to": 2014,
+      "as_reported": "2013-2014"
+    },
+    "basis": "as_sold",
+    "sampling_unit": "samples",
+    "site_context": "market"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "source_id": "soares2000-chromium-vi-powdered-milk-formulas",
+  "disposition": "occurrence_extracted",
+  "study": {
+    "design": "University study",
+    "method": "ETAAS after ion exchange",
+    "period": {
+      "from": 2000,
+      "to": 2000
+    },
+    "basis": "as_sold",
+    "sampling_unit": "brands",
+    "site_context": "market"
+  }
+}

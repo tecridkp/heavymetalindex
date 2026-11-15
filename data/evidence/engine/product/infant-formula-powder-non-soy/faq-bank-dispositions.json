@@ -1,0 +1,108 @@
+{
+  "selected_count": 3,
+  "bank": [
+    {
+      "id": "ING-FAQ-01",
+      "status": "selected",
+      "question": "What heavy metals are found in non-soy powdered infant formula?",
+      "answer_locator": "What heavy metals are found in non-soy powdered infant formula?",
+      "primary_locator": "Occurrence table",
+      "source_keys": [
+        "fsa2016-infant-food-formula-metals-survey",
+        "fda2026-infant-formula-toxic-elements-special-survey",
+        "su2020-infant-formula-china-toxic-elements",
+        "almeida2022-brazil-infant-formula-toxic-metals"
+      ]
+    },
+    {
+      "id": "ING-FAQ-02",
+      "status": "not_applicable",
+      "reason": "No study compares exposed and ordinary settings for this food."
+    },
+    {
+      "id": "ING-FAQ-03",
+      "status": "not_applicable",
+      "reason": "No study in the ledger compares organic and conventional production for metals."
+    },
+    {
+      "id": "ING-FAQ-04",
+      "status": "not_applicable",
+      "reason": "No two forms have comparable eligible references for the same metal."
+    },
+    {
+      "id": "ING-FAQ-05",
+      "status": "not_applicable",
+      "reason": "No comparable regional medians or same-study group comparisons."
+    },
+    {
+      "id": "ING-FAQ-06",
+      "status": "not_applicable",
+      "reason": "Derived products have their own pages."
+    },
+    {
+      "id": "ING-FAQ-07",
+      "status": "deferred",
+      "reason": "No exposure assessment in the ledger."
+    },
+    {
+      "id": "ING-FAQ-08",
+      "status": "deferred",
+      "reason": "No limit verified from primary text for this page."
+    },
+    {
+      "id": "ING-FAQ-09",
+      "status": "selected",
+      "question": "Does processing change heavy metals in non-soy powdered infant formula?",
+      "answer_locator": "Does processing change heavy metals in non-soy powdered infant formula?",
+      "primary_locator": "Same-study form contrasts",
+      "source_keys": [
+        "fda2026-infant-formula-toxic-elements-special-survey"
+      ]
+    },
+    {
+      "id": "ING-FAQ-10",
+      "status": "selected",
+      "question": "How much of the arsenic in non-soy powdered infant formula is inorganic?",
+      "answer_locator": "How much of the arsenic in non-soy powdered infant formula is inorganic?",
+      "primary_locator": "Inorganic arsenic rows",
+      "source_keys": [
+        "fsa2016-infant-food-formula-metals-survey"
+      ]
+    },
+    {
+      "id": "ING-FAQ-11",
+      "status": "deferred",
+      "reason": "Needs a direct comparison or authoritative guidance that the ledger does not contain for this food."
+    },
+    {
+      "id": "ING-FAQ-12",
+      "status": "deferred",
+      "reason": "Needs a direct comparison or authoritative guidance that the ledger does not contain for this food."
+    },
+    {
+      "id": "ING-FAQ-13",
+      "status": "deferred",
+      "reason": "Needs a direct comparison or authoritative guidance that the ledger does not contain for this food."
+    },
+    {
+      "id": "ING-FAQ-14",
+      "status": "deferred",
+      "reason": "Needs a direct comparison or authoritative guidance that the ledger does not contain for this food."
+    },
+    {
+      "id": "ING-FAQ-15",
+      "status": "deferred",
+      "reason": "Needs a direct comparison or authoritative guidance that the ledger does not contain for this food."
+    },
+    {
+      "id": "ING-FAQ-16",
+      "status": "deferred",
+      "reason": "Needs a direct comparison or authoritative guidance that the ledger does not contain for this food."
+    },
+    {
+      "id": "ING-FAQ-17",
+      "status": "deferred",
+      "reason": "Needs a direct comparison or authoritative guidance that the ledger does not contain for this food."
+    }
+  ]
+}

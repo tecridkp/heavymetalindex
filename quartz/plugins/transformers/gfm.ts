@@ -3,6 +3,30 @@ import smartypants from "remark-smartypants"
 import { QuartzTransformerPlugin } from "../types"
 import rehypeSlug from "rehype-slug"
 import rehypeAutolinkHeadings from "rehype-autolink-headings"
+import { visit } from "unist-util-visit"
+import { faqAnchorIfNeeded, headingTextWithoutAttr } from "../../util/tocLabels"
+
+
+/** Keep the on-page FAQ anchor stable at #faqs for every product and ingredient page. */
+function rehypeFaqHeadingId() {
+  return (tree: unknown) => {
+    visit(tree as never, "element", (node: any) => {
+      if (typeof node?.tagName !== "string" || !/^h[1-6]$/.test(node.tagName)) return
+      const text = headingTextWithoutAttr(collectText(node))
+      const anchor = faqAnchorIfNeeded(text)
+      if (!anchor) return
+      node.properties = node.properties ?? {}
+      node.properties.id = anchor
+    })
+  }
+}
+
+function collectText(node: any): string {
+  if (!node) return ""
+  if (node.type === "text") return String(node.value ?? "")
+  if (Array.isArray(node.children)) return node.children.map(collectText).join("")
+  return ""
+}
 
 export interface Options {
   enableSmartyPants: boolean
@@ -25,6 +49,7 @@ export const GitHubFlavoredMarkdown: QuartzTransformerPlugin<Partial<Options>> =
       if (opts.linkHeadings) {
         return [
           rehypeSlug,
+          rehypeFaqHeadingId,
           [
             rehypeAutolinkHeadings,
             {

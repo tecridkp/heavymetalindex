@@ -200,6 +200,11 @@ Use the occurrence, intervention, measurement and regulatory record requirements
 
 After the twelve core sections retain `## References`, `## Sources`, and `## Update history` where their existing generators require them. References identify works actually cited; Sources may additionally list routed context, explicitly distinguished from evidence included in a synthesis. A large source legend does not establish search completeness or certainty.
 
+
+## Canonical product-page style (15 November 2026)
+
+The visual canon for product FAQs and Limits-by-market tables is recorded in `docs/contracts/product-canonical-style.md`. In short: the sidebar says FAQs; the body heading is `<Product> Heavy Metal FAQs` with a stable `#faqs` anchor; desktop Limits tables are three columns with grouped jurisdiction header rows and a body-text-size value; at 800px and narrower the Limits table becomes the approved stacked labeled cards. Generate Limits HTML only through `renderLimits()` in `tools/render-limits-table.mjs`.
+
 ## Review and acceptance
 
 All 36 question IDs must resolve in the page-question record. Every complete-page answer must meet the shared review gates, including traceable scope, searches, applicability, uncertainty and actual review attribution. Structural checks and passage-level scientific review are separate. No minimum source count, mandatory effect size or mandatory positive conclusion applies.

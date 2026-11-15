@@ -350,6 +350,26 @@ export const defaultHeadings = (family, T) => {
     : { summary: `${T} overview`, identity: `What counts as ${t}`, occurrence: `Heavy metal contamination profile of ${t}`, pathways: `How metals reach ${t}`, variation: 'Which forms and regions measured lower', processing: 'Processing, cooking and preparation', controls: `Mitigation for ${t}`, tradeoffs: 'Trade-offs and limits of controls', testing: `Testing ${t} for metals`, procurement: `Buying and verifying ${t}`, product: `Exposure from ${t}`, assessment: 'Evidence review and remaining gaps' };
 };
 
+/** Title-case a short product name ("non-soy infant formula" -> "Non-Soy Infant Formula"). */
+export function titleCaseProductName(name) {
+  return String(name || '').trim().split(/\s+/).map((word) =>
+    word.split('-').map((part) => part ? part[0].toUpperCase() + part.slice(1).toLowerCase() : part).join('-')
+  ).join(' ');
+}
+
+/** Body FAQ heading is "<Product> Heavy Metal FAQs". The sidebar still says "FAQs". */
+export function heavyMetalFaqHeading(F, evidence) {
+  const fm = evidence?.wiki?.fm ?? {};
+  const explicit = typeof fm.faq_product_title === 'string' ? fm.faq_product_title.trim() : '';
+  const display = typeof fm.display_title === 'string' ? fm.display_title.trim() : '';
+  const raw = explicit
+    || (display && !/\(/.test(display) ? display : '')
+    || (F.t && F.t !== F.title ? F.t : '')
+    || F.t
+    || F.title;
+  return `${titleCaseProductName(raw)} Heavy Metal FAQs`;
+}
+
 export function buildSynthesis(evidence, occ, register) {
   const F = pageFacts(evidence, occ), { family, slug } = evidence.page;
   // Product pilot pages head their sections with the plain product name (HMI-PRODUCT-PILOT-2 rule 8).
@@ -360,7 +380,7 @@ export function buildSynthesis(evidence, occ, register) {
   const s = { synthesis_id: `engine-${family}-${slug}-v1`, family, slug, title: F.title, display_title: F.title, version: 1, date: process.env.HMI_BUILD_DATE || '2026-10-22',
     description: `${capital(listJoin(F.decision.length ? F.decision.map(analyteWord) : F.analytes.map(analyteWord)))} in ${F.t}: monitoring results, studies, references by form and basis, limits, testing and controls.`,
     lede: '', article_lede: false, citation_style: 'compact', citation_placement: 'sentence', sections: [], section_headings: headings,
-    universal_faqs: { title: `${F.title} FAQs`, aliases: [] },
+    universal_faqs: { title: heavyMetalFaqHeading(F, evidence), aliases: [] },
     scope: { analytes: listJoin(F.analytes), material_form: listJoin(F.forms.map(f => f.label)), basis: 'As reported; µg/kg; no moisture conversion', geography_market: 'Reporting region, purchase market or growing area as each source reports',
       period: 'Source collection years where reported; unreported dates stay unknown', stage: 'Growing area, processing, retail and release testing', population_route: 'Dietary ingestion', comparator_outcome: 'HMI references by form and basis; same-study site, sampling and form contrasts' },
     search: { status: 'in_progress', scope: `Every source record and indexed dataset row that names ${F.t}`, protocol_ref: `data/evidence/engine/${family}/${slug}/evidence-ledger.json`, record_refs: [`data/evidence/engine/${family}/${slug}/synthesis.json`],

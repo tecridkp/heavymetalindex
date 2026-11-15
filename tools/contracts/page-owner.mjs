@@ -277,6 +277,7 @@ const owners = new Set([
   "data/evidence/syntheses/ingredient-wheat-v1.json",
   "data/evidence/syntheses/pilot-cadmium-v1.json",
   "data/evidence/syntheses/pilot-infant-formula-powder-non-soy-v1.json",
+  "data/evidence/engine/product/infant-formula-powder-non-soy/synthesis.json",
   "data/evidence/syntheses/pilot-rice-v1.json",
 ]);
 export function contractOwnsPage(raw) {

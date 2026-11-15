@@ -183,3 +183,128 @@ body:is([data-slug="ingredients/spinach"], [data-slug="mitigation/remediation-ev
 @media (max-width: 560px) {
   .hmi-auth-hero { margin: -32px -24px 28px; }
 }
+
+/* Canonical evidence and limits tables. The stacked labeled-card treatment
+   was piloted on ingredients/spinach and mitigation/remediation-evidence
+   (HMI-EVIDENCE-SECTION-1). It is now shared so every product Limits-by-market
+   table can inherit it. Emit table.hmi-evidence-table with data-label on each
+   cell (see tools/render-limits-table.mjs). */
+.hmi-evidence-table { width: 100%; table-layout: fixed; }
+.hmi-evidence-table :is(th, td) { white-space: normal; overflow-wrap: anywhere; vertical-align: top; }
+.hmi-limits-table { max-width: 100%; border: 0; box-shadow: none; }
+.hmi-limits-table caption { text-align: left; }
+.hmi-limits-table tbody th[scope="row"] { font-weight: 400; }
+.hmi-limits-table .limits-original-note { display: inline-block; }
+.hmi-evidence-table tr[data-limits-group] th,
+.hmi-evidence-table tr[data-limits-contrast] th {
+  background: #faf6f7;
+  color: #75233f;
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: none;
+  letter-spacing: 0;
+  text-align: left;
+}
+@media (max-width: 800px) {
+  .hmi-table-scroll:has(.hmi-evidence-table),
+  .table-container:has(> .hmi-evidence-table),
+  .hmi-limits-table:has(.hmi-evidence-table) { overflow: visible; }
+  .hmi-evidence-table { display: block; margin: 0; padding: 0; }
+  .hmi-evidence-table colgroup { display: none; }
+  .hmi-evidence-table caption {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    margin: 0 0 12px;
+    padding: 0;
+    text-align: left;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+  .hmi-evidence-table thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+  .hmi-evidence-table tbody { display: grid; gap: 16px; }
+  .hmi-evidence-table tr {
+    display: block;
+    border: 1px solid #ddd2d6;
+    border-radius: 4px;
+    padding: 12px 14px;
+    background: #fffdfb;
+  }
+  .hmi-evidence-table :is(th, td) {
+    display: block;
+    min-width: 0;
+    width: auto;
+    padding: 10px 0;
+    border: 0;
+    background: transparent;
+  }
+  .hmi-evidence-table tr :is(th, td) + :is(th, td) { border-top: 1px solid #e3d9dc; }
+  .hmi-evidence-table :is(th, td)[data-label]::before {
+    content: attr(data-label);
+    display: block;
+    margin-bottom: 4px;
+    font-weight: 600;
+    color: #75233f;
+  }
+  .hmi-evidence-table tr[data-limits-group],
+  .hmi-evidence-table tr[data-limits-contrast] {
+    display: block;
+    width: 100%;
+    border: 0;
+    border-radius: 0;
+    padding: 4px 2px 0;
+    background: transparent;
+  }
+  .hmi-evidence-table tr[data-limits-group] th,
+  .hmi-evidence-table tr[data-limits-contrast] th {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    padding: 8px 0 0;
+    border: 0;
+    background: transparent;
+    color: #75233f;
+    font-size: 13px;
+    font-weight: 700;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+  .hmi-evidence-table tr[data-limits-group] th::before,
+  .hmi-evidence-table tr[data-limits-contrast] th::before { content: none; }
+}
+
+// Separate desktop presentation leaves the approved mobile table untouched.
+.limits-mobile { display: contents; }
+.hmi-limits-desktop { display: none; }
+@media (min-width: 801px) {
+  .limits-mobile { display: none; }
+  .wiki-content .hmi-limits-desktop {
+    display: block;
+    max-width: 100%;
+    margin-block: 12px 24px;
+    table { display: table; padding: 0; overflow: visible; width: 100%; min-width: 0; border-collapse: collapse; border: 0; box-shadow: none; }
+    caption { text-align: left; padding: 0 0 18px; font-size: 13px; line-height: 1.6; color: #665a60; }
+    :is(th, td) { min-width: 0; padding: 14px 12px; border: 1px solid #e3d9dc; font-size: 14px; line-height: 1.6; }
+    thead th { background: #fffdfb; color: #665a60; font-size: 11px; letter-spacing: .06em; text-align: left; }
+    tbody th[scope="row"] { font-weight: 400; }
+    tbody th[scope="row"] strong { font-weight: 600; color: #49323c; }
+    tr[data-limits-group] th { padding-block: 16px; background: #faf0f3; font-size: 14px; }
+    tr[data-limits-contrast] th { font-size: 12px; }
+    .limits-form, .limits-unit, .limits-native, .limits-provision { display: block; }
+    .limits-form { margin-top: 4px; font-size: 13px; color: #665a60; }
+    .limits-amount { font-variant-numeric: tabular-nums; }
+    .limits-amount strong { font-size: 14px; line-height: 1.6; color: #75233f; font-weight: 600; }
+    .limits-unit, .limits-native { font-size: 12px; color: #665a60; }
+    .limits-native { margin-top: 6px; }
+    .limits-provision { margin-top: 8px; font-size: 12px; color: #665a60; }
+  }
+}
