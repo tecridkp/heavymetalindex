@@ -23,6 +23,7 @@ sunset_date: null
 source_url: https://www.fda.gov/regulatory-information/search-fda-guidance-documents/guidance-industry-action-levels-lead-processed-food-intended-babies-and-young-children
 source_refs: ["[[sources/fda-ctz-Pb-babyfood-2025]]"]
 title: "FDA Closer to Zero — 10 ppb Lead Action Level for Processed Baby Food (Fruits, Non-Root Vegetables, Mixtures, Yogurts, Custards/Puddings, Single-Ingredient Meats)"
+hero_title: "FDA Closer to Zero — 10 ppb Lead Action Level for Processed Baby Food"
 dek: "US FDA guidance sets a lead action level for selected processed foods intended for babies and young children, including fruits, vegetables, mixtures, yogurts and meats."
 wiki_doi: null
 updated: 2026-11-16

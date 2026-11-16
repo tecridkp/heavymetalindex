@@ -309,6 +309,8 @@ Use `type: regulation` for an individual instrument or scoped action level and `
 4. **Interpretation and sources.** Explain legal effect and how the authority uses the value. Identify the role of any health benchmark, exposure estimate, or analytical method and retain its original units. Link specific claims and comparisons to the primary document, section or table. Preserve the page’s References, Sources and update history apparatus.
 5. **FAQs.** Add useful, source-backed questions after the substantive sections and before Sources. Use `## FAQs` followed by `###` question headings ending in `?`. Quartz renders these as the shared accordion. Keep the direct answer and consequential qualifications visible in the main article.
 
+Use the optional `hero_title` for a concise masthead and breadcrumb when a regulation’s record title is long. Keep the authority, topic, and distinguishing value or instrument in the short title. Put detailed product scope in **At a glance** and the body.
+
 The sidebar uses a fixed, ordered list of short labels for each page type. Only sections present on the page appear. Use descriptive article headings and keep their anchors stable. Match headings to the roles in `quartz/content-model.ts`. The collapsed **Details** group keeps links to additional or uncommon sections.
 
 For individual thresholds, keep `limit_value`, `limit_unit`, `metal`, and `matrix` aligned with the source. Use `indexed_scope_label` for the reader-facing scope and `indexed_value_label` for the actual instrument terminology. Preserve native units and exact values, and label any conversions. Existing records without an `indexed_summary` use their recorded scope in the brief.

@@ -235,11 +235,15 @@ export default (() => {
     const rawTitle = (typeof fm.title === "string" && fm.title) || parts[parts.length - 1] || ""
     if (!rawTitle) return null
 
+    const heroTitle = section === "regulations" && !isIndex && typeof fm.hero_title === "string"
+      ? fm.hero_title.trim() || rawTitle
+      : rawTitle
+
     // v3 renders "Lead (Pb)" — the symbol belongs in the title, not in a glyph.
     const symbol = typeof fm.symbol === "string" ? fm.symbol : undefined
     const title =
       foodHeading(fm) ||
-      plainMetalText(symbol && /^[A-Z][a-z]?$/.test(symbol) && !rawTitle.includes("(") ? `${rawTitle} (${symbol})` : rawTitle)
+      plainMetalText(symbol && /^[A-Z][a-z]?$/.test(symbol) && !heroTitle.includes("(") ? `${heroTitle} (${symbol})` : heroTitle)
 
     const screen = section ? screenFor(parts) : { crumb: "", badge: "" }
     // Frontmatter still overrides, per the component's contract — but it now
@@ -252,7 +256,7 @@ export default (() => {
     // a "if leaf === crumb then …" fallback: that would mask the duplication
     // the gate asserts against, and a section this map has not learned yet
     // should fail loudly rather than render a repaired-looking crumb.
-    const leaf = screen.leaf ?? rawTitle
+    const leaf = screen.leaf ?? heroTitle
 
     let dek =
       (typeof fm.dek === "string" && fm.dek) ||
