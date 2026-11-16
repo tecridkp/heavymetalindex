@@ -1,5 +1,4 @@
-.regulation-brief,
-.regulation-context {
+.regulation-brief {
   --reg-rule: var(--line, #e8e1db);
   --reg-muted: var(--muted, #736b6e);
   --reg-accent: var(--burg, #7b153b);
@@ -34,22 +33,6 @@
     outline-offset: 3px;
   }
 
-  &.regulation-context h2 {
-    color: var(--dark);
-    font-family: var(--headerFont);
-    font-size: clamp(1.45rem, 3vw, 1.95rem);
-    line-height: 1.18;
-  }
-
-  .regulation-context-grid h3 {
-    color: var(--reg-muted);
-    font-family: var(--bodyFont);
-    font-size: .72rem;
-    font-weight: 700;
-    line-height: 1.4;
-    letter-spacing: .055em;
-    text-transform: uppercase;
-  }
 }
 
 .regulation-brief .regulation-brief-head {
@@ -156,29 +139,4 @@
 
 .regulation-shortcuts {
   margin-top: .95rem;
-}
-
-.regulation-context {
-  margin: 2.5rem 0 1.7rem;
-  padding-top: 1.1rem;
-  border-top: 2px solid var(--reg-accent);
-}
-
-.regulation-context-grid {
-  margin-top: 1rem;
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
-  gap: .75rem;
-
-  > div {
-    min-width: 0;
-    padding: .85rem .95rem;
-    border: 1px solid var(--reg-rule);
-    border-radius: var(--radius-lg);
-    background: var(--light);
-  }
-
-  h3 { margin-bottom: .4rem; }
-  li + li { border-top: 1px solid var(--reg-rule); }
-  li a { display: block; padding: .45rem 0; font-size: .88rem; line-height: 1.4; }
 }

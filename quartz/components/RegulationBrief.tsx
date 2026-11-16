@@ -3,7 +3,6 @@ import type { Element, Node, Root } from "hast"
 import type { QuartzPluginData } from "../plugins/vfile"
 import { FullSlug, resolveRelative } from "../util/path"
 import { metalLabel } from "../../tools/lib/metal-names.mjs"
-import { relatedByCategory } from "./relatedGraph"
 import type { QuartzComponent, QuartzComponentConstructor } from "./types"
 import style from "./styles/regulationBrief.scss"
 
@@ -160,50 +159,4 @@ const Brief: QuartzComponent = ({ fileData, allFiles, tree }) => {
 }
 Brief.css = style
 
-const Context: QuartzComponent = ({ fileData, allFiles }) => {
-  const fm = regulationMetadata(fileData)
-  if (!fm || !fileData.slug) return null
-  const from = fileData.slug
-  const related = relatedByCategory({ fileData, allFiles })
-  const selected = strings(fm.index_context).flatMap((ref) => {
-    const file = allFiles.find((candidate) => candidate.slug === targetSlug(ref))
-    return file?.slug && file.frontmatter
-      ? [{ href: resolveRelative(from, file.slug), label: file.frontmatter.title, cat: file.slug.split("/")[0] }]
-      : []
-  })
-  const numericActions = new Set<string>(strings(fm.indexed_actions).map((ref) => resolveRelative(from, targetSlug(ref) as FullSlug)))
-  const groups = [
-    ["regulations", "Related instruments"],
-    ["products", "Product evidence"],
-    ["ingredients", "Ingredient evidence"],
-    ["metals", "Metal profiles"],
-  ].flatMap(([key, label]) => {
-    const links = [
-      ...selected.filter((link) => link.cat === key),
-      ...(related.get(key) ?? [])
-        .filter((link) => link.topical && !numericActions.has(link.href))
-        .sort((a, b) => Number(b.outbound) - Number(a.outbound) || a.order - b.order),
-    ].filter((link, i, links) => links.findIndex((other) => other.href === link.href) === i).slice(0, 4)
-    return links.length ? [{ label, links }] : []
-  })
-  if (!groups.length) return null
-
-  return (
-    <section class="regulation-context popover-hint" aria-labelledby="regulation-context-title">
-      <h2 id="regulation-context-title">Explore the Index</h2>
-      <div class="regulation-context-grid">
-        {groups.map(({ label, links }) => (
-          <div key={label}>
-            <h3>{label}</h3>
-            <ul>{links.map(({ href, label }) => (
-              <li key={href}><a class="internal" href={href}>{label} <span aria-hidden="true">→</span></a></li>
-            ))}</ul>
-          </div>
-        ))}
-      </div>
-    </section>
-  )
-}
-
 export const RegulationBrief = (() => Brief) satisfies QuartzComponentConstructor
-export const RegulationContext = (() => Context) satisfies QuartzComponentConstructor

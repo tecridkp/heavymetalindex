@@ -50,7 +50,6 @@ export const sharedPageComponents: SharedLayout = {
     // Self-gates to type === "brand-pre-screen-tool" (null everywhere else).
     // Lives here, visible, instead of the hidden beforeBody `.page-header`.
     Component.BrandPreScreenTool(),
-    Component.RegulationContext(),
     Component.Corrections(),
     Component.RelatedIngredients(),
     // The citation apparatus: "how to cite" + Copy/BibTeX/RIS + evidence packet

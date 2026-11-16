@@ -14,13 +14,6 @@ indexed_actions:
   - regulations/fda-ctz-Pb-rootveg-20ppb
   - regulations/fda-ctz-Pb-cereal-20ppb
   - regulations/fda-iAs-rice-cereal-100ppb
-index_context:
-  - regulations/fda2025-lead-processed-baby-foods
-  - regulations/eu-2023-915-lead-infant-young-child-foods
-  - products/lead-benchmark-context
-  - products/fruit-purees
-  - products/root-vegetable-purees
-  - products/baby-cereals-dry-rice-based
 sunset_date: null
 title: "FDA Closer to Zero — Program Overview"
 dek: "A US FDA program reducing childhood dietary exposure to lead, cadmium, inorganic arsenic and mercury through action levels for foods consumed by babies and young children."
