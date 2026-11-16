@@ -24,7 +24,7 @@ sunset_date: null
 source_url: https://www.fda.gov/regulatory-information/search-fda-guidance-documents/guidance-industry-action-levels-lead-processed-food-intended-babies-and-young-children
 source_refs: ["[[sources/fda-ctz-Pb-babyfood-2025]]"]
 title: "FDA Closer to Zero — 10 ppb Lead Action Level for Processed Baby Food (Fruits, Non-Root Vegetables, Mixtures, Yogurts, Custards/Puddings, Single-Ingredient Meats)"
-hero_title: "FDA Closer to Zero — 10 ppb Lead Action Level for Processed Baby Food"
+hero_title: "FDA Closer to Zero \u2014 10 ppb Lead Action Level for Processed Baby Food"
 dek: "US FDA guidance sets a lead action level for selected processed foods intended for babies and young children, including fruits, vegetables, mixtures, yogurts and meats."
 wiki_doi: null
 updated: 2026-11-16
@@ -62,7 +62,7 @@ Suppose a laboratory reports **12 µg/kg of lead (12 ppb)** in a packaged purée
 | Product | FDA lead action level | How 12 µg/kg compares |
 | --- | --- | --- |
 | Carrot-only purée | 20 ppb, single-ingredient root vegetable | Below the action level |
-| Carrot–apple purée | 10 ppb, mixture | Above the action level |
+| Carrot and apple purée | 10 ppb, mixture | Above the action level |
 
 The comparison tells you where the tested sample falls relative to the applicable action level. FDA also weighs factors such as confidence in the measurement when considering enforcement. A child's total lead exposure depends on how much they eat and on other sources of lead ([[sources/fda-ctz-Pb-babyfood-2025|FDA final lead guidance]]).
 
