@@ -18,6 +18,7 @@ indexed_summary: >-
   and single-ingredient meats. Single-ingredient root vegetables and dry infant
   cereals each have a separate 20 ppb action level.
 status: finalized
+status_label: Final guidance
 effective_date: null
 sunset_date: null
 source_url: https://www.fda.gov/regulatory-information/search-fda-guidance-documents/guidance-industry-action-levels-lead-processed-food-intended-babies-and-young-children

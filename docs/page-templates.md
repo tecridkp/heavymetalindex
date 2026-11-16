@@ -311,6 +311,8 @@ Use `type: regulation` for an individual instrument or scoped action level and `
 
 Use the optional `hero_title` for a concise masthead and breadcrumb when a regulation’s record title is long. Keep the authority, topic, and distinguishing value or instrument in the short title. Put detailed product scope in **At a glance** and the body.
 
+The hero snapshot shows jurisdiction, issuing authority, and instrument status when documented. Use `status_label` for a concise status grounded in the primary source, such as “Final guidance.” For mixed, uncertain, or unavailable statuses, give the detail in the article. Dates, thresholds, and legal effect belong in **At a glance** or the body. Citation totals and document-type counts belong with the references.
+
 The sidebar uses a fixed, ordered list of short labels for each page type. Only sections present on the page appear. Use descriptive article headings and keep their anchors stable. Match headings to the roles in `quartz/content-model.ts`. The collapsed **Details** group keeps links to additional or uncommon sections.
 
 For individual thresholds, keep `limit_value`, `limit_unit`, `metal`, and `matrix` aligned with the source. Use `indexed_scope_label` for the reader-facing scope and `indexed_value_label` for the actual instrument terminology. Preserve native units and exact values, and label any conversions. Existing records without an `indexed_summary` use their recorded scope in the brief.
