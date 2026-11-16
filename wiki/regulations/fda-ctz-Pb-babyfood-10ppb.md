@@ -10,14 +10,22 @@ limit_value: 10
 limit_unit: ppb
 indexed_value_label: FDA action level
 indexed_scope_label: Fruits, non-root vegetables, mixtures, yogurts, custards and puddings, and single-ingredient meats
+indexed_summary: >-
+  In January 2025, the U.S. Food and Drug Administration issued a nonbinding
+  action level of 10 ppb (10 µg/kg) for lead in certain packaged foods marketed
+  for babies and children under two. It covers fruit, vegetables other than
+  single-ingredient root vegetables, mixtures, yogurt, custards and puddings,
+  and single-ingredient meats. Single-ingredient root vegetables and dry infant
+  cereals each have a separate 20 ppb action level.
 status: finalized
 effective_date: null
 sunset_date: null
+source_url: https://www.fda.gov/regulatory-information/search-fda-guidance-documents/guidance-industry-action-levels-lead-processed-food-intended-babies-and-young-children
 source_refs: ["[[sources/fda-ctz-Pb-babyfood-2025]]"]
 title: "FDA Closer to Zero — 10 ppb Lead Action Level for Processed Baby Food (Fruits, Non-Root Vegetables, Mixtures, Yogurts, Custards/Puddings, Single-Ingredient Meats)"
 dek: "US FDA guidance sets a lead action level for selected processed foods intended for babies and young children, including fruits, vegetables, mixtures, yogurts and meats."
 wiki_doi: null
-updated: 2026-05-03
+updated: 2026-11-16
 audience: [regulator, educator]
 hero_image: /static/heroes/infant-food-purees-unmarked-bowls.webp
 hero_image_alt: "Five unmarked ceramic bowls of smooth pureed foods illustrating fda ctz Pb babyfood 10ppb research context."
@@ -44,6 +52,17 @@ Limit parameters from [[sources/fda-ctz-Pb-babyfood-2025|FDA CTZ Pb 2025]]:
 | Basis | Whole sample, as sold |
 | Analytical method | Inductively coupled plasma mass spectrometry (ICP-MS) |
 | Sample composition | 12 randomly selected subsamples from a single lot, per Toxic Elements Program protocol |
+
+### Worked lab result example
+
+Suppose a laboratory reports **12 µg/kg of lead (12 ppb)** in a packaged purée as sold, marketed for children under two. The ingredients determine which FDA action level applies.
+
+| Product | FDA lead action level | How 12 µg/kg compares |
+| --- | --- | --- |
+| Carrot-only purée | 20 ppb, single-ingredient root vegetable | Below the action level |
+| Carrot–apple purée | 10 ppb, mixture | Above the action level |
+
+The comparison tells you where the tested sample falls relative to the applicable action level. FDA also weighs factors such as confidence in the measurement when considering enforcement. A child's total lead exposure depends on how much they eat and on other sources of lead ([[sources/fda-ctz-Pb-babyfood-2025|FDA final lead guidance]]).
 
 ## Enforcement posture
 
@@ -77,7 +96,7 @@ Exposure reduction: 19 percent ([[sources/fda-ctz-Pb-babyfood-2025|FDA CTZ Pb 20
 
 ## Reference value context
 
-The action level was selected to ensure dietary exposure from the covered foods does not cause consumers to exceed FDA's Interim Reference Level for dietary lead. The IRL is 2.2 µg/day for children, updated in 2022 from an earlier 2018 value of 3 µg/day ([[sources/fda-ctz-Pb-babyfood-2025|FDA CTZ Pb 2025]]). It is derived from the CDC blood lead reference value of 3.5 µg/dL ([[sources/cdc-blood-lead-reference-value|CDC BLRV]]) and dietary conversion factors, with an additional 10x safety factor to account for variability in the conversion of dietary lead to blood lead ([[sources/fda-ctz-Pb-babyfood-2025|FDA CTZ Pb 2025]]). FDA notes that no safe level of lead exposure has been identified for children's health; the IRL serves as a benchmark for evaluating the potential for adverse effects of dietary lead exposure, including neurodevelopmental effects ([[sources/fda-ctz-Pb-babyfood-2025|FDA CTZ Pb 2025]]).
+FDA used its Interim Reference Level (IRL) for dietary lead as a benchmark when modeling exposure at the 90th percentile of food consumption. It also assessed how often sampled products fell at or below the proposed action level. FDA aimed to reduce dietary lead exposure and the likelihood of exceeding the IRL ([[sources/fda-ctz-Pb-babyfood-2025|FDA final lead guidance]]). The IRL is 2.2 µg/day for children, updated in 2022 from an earlier 2018 value of 3 µg/day ([[sources/fda-ctz-Pb-babyfood-2025|FDA CTZ Pb 2025]]). It is derived from the CDC blood lead reference value of 3.5 µg/dL ([[sources/cdc-blood-lead-reference-value|CDC BLRV]]) and dietary conversion factors, with an additional 10x safety factor to account for variability in the conversion of dietary lead to blood lead ([[sources/fda-ctz-Pb-babyfood-2025|FDA CTZ Pb 2025]]). FDA notes that no safe level of lead exposure has been identified for children's health; the IRL serves as a benchmark for evaluating the potential for adverse effects of dietary lead exposure, including neurodevelopmental effects ([[sources/fda-ctz-Pb-babyfood-2025|FDA CTZ Pb 2025]]).
 
 ## History
 

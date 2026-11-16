@@ -72,7 +72,7 @@ const Brief: QuartzComponent = ({ fileData, allFiles, tree }) => {
     .find((file) => file?.slug?.startsWith("sources/"))
   const sourceHref = sourceUrl || (source?.slug && resolveRelative(from, source.slug))
   const successor = targets.get(targetSlug(text(fm.superseded_by)))
-  const scopes = text(fm.indexed_scope_label) || unique([...strings(fm.matrices), ...strings(fm.matrix)])
+  const summary = text(fm.indexed_summary) || text(fm.indexed_scope_label) || unique([...strings(fm.matrices), ...strings(fm.matrix)])
     .map((scope) => sentenceCase(readable(scope))).join("; ")
   const shortcuts = (fileData.toc ?? []).filter((section) =>
     /^(scope\b|rules established\b|comparison\b|sources$)/i.test(section.text),
@@ -113,7 +113,7 @@ const Brief: QuartzComponent = ({ fileData, allFiles, tree }) => {
           </a>
         )}
       </div>
-      {scopes && <p>{scopes}</p>}
+      {summary && <p>{summary}</p>}
       {facets.length > 0 && (
         <ul class="regulation-facts">
           {facets.map(({ label, lines }) => (
