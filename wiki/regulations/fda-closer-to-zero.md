@@ -7,6 +7,13 @@ program: Closer to Zero
 metals: [Pb, Cd, iAs, tHg]
 matrices: [food-for-babies-and-young-children]
 indexed_scope_label: Foods commonly consumed by babies and young children
+indexed_summary: >-
+  Closer to Zero is the U.S. Food and Drug Administration's program to reduce
+  children's dietary exposure to lead, cadmium, inorganic arsenic, and mercury.
+  FDA issues guidance by contaminant and food category. The January 2025 final
+  lead guidance sets nonbinding action levels of 10 ppb for specified packaged
+  foods marketed for children under two and 20 ppb each for single-ingredient
+  root-vegetable foods and dry infant cereals.
 effective_date: 2021-04-01
 source_url: https://www.fda.gov/food/environmental-contaminants-food/closer-zero-reducing-childhood-exposure-heavy-metals-foods
 indexed_actions:
@@ -30,17 +37,28 @@ hero_image_alt: "Five unmarked ceramic bowls of smooth pureed foods illustrating
 
 Closer to Zero is the US Food and Drug Administration's program to reduce childhood dietary exposure to lead, cadmium, inorganic arsenic, and mercury by setting action levels for foods commonly consumed by babies and young children under two years of age ([[sources/fda-ctz-Pb-babyfood-2025|FDA CTZ Pb 2025]]). The program launched in April 2021 and is iterative by design: FDA collects occurrence data through its Toxic Elements Program and Total Diet Study, publishes draft action levels for industry comment, finalizes guidance, then uses the finalized levels in enforcement decisions under 21 CFR 109.6(d) and section 402(a)(1) of the Federal Food, Drug, and Cosmetic Act ([[sources/fda-ctz-Pb-babyfood-2025|FDA CTZ Pb 2025]]).
 
-The program frames its thresholds against FDA's Interim Reference Levels for dietary exposure, which are themselves derived from the underlying public-health reference values each metal has accumulated (for lead, the CDC blood lead reference value of 3.5 µg/dL ([[sources/cdc-blood-lead-reference-value|CDC BLRV]]); cadmium, inorganic arsenic, and mercury reference values from the corresponding FDA Closer to Zero documents are not yet in the library). Action levels are chosen such that industry achievability, defined as the share of samples in FDA's combined Toxic Elements Program and targeted-survey data at or below the level, lands in the 90th to 95th percentile range ([[sources/fda-ctz-Pb-babyfood-2025|FDA CTZ Pb 2025]]). This achievability framing is consistent with the approach the Codex Committee on Contaminants in Foods uses to recommend reductions in maximum levels when samples traded internationally have contaminant concentrations at or below proposed new MLs ([[sources/codex-cccf17-2024|Codex CCCF17 2024]]).
+When developing the January 2025 lead guidance, FDA considered modeled dietary exposure, the dietary lead Interim Reference Level, and how often samples in the relevant food category met the proposed level. FDA calls that share of samples achievability. The Codex Committee on Contaminants in Foods also considers how frequently sampled foods meet proposed levels when evaluating changes to its maximum levels ([[sources/fda-ctz-Pb-babyfood-2025|FDA final lead guidance]]; [[sources/codex-cccf17-2024|Codex CCCF17 2024]]).
 
 ## Scope
 
-The January 2025 lead guidance addresses processed foods (packaged foods in jars, pouches, tubs, or boxes) intended for babies and young children less than two years of age. That guidance does not cover raw agricultural commodities, homemade foods, snack foods (arrowroot cookies, puffs, rusks, teething biscuits, grain-based or freeze-dried snacks), infant formula, beverages including toddler drinks, or juices. Juices and grain-based snacks are addressed through separate guidance tracks. The USDA Food Safety Inspection Service is consulted on single-ingredient meats and meat-containing mixtures ([[sources/fda-ctz-Pb-babyfood-2025|FDA CTZ Pb 2025]]).
+The January 2025 lead guidance addresses processed foods (packaged foods in jars, pouches, tubs, or boxes) intended for babies and young children less than two years of age. That guidance does not cover raw agricultural commodities, homemade foods, snack foods (arrowroot cookies, puffs, rusks, teething biscuits, grain-based or freeze-dried snacks), infant formula, beverages including toddler drinks, or juices. FDA addresses lead in juice through a separate guidance track. The USDA Food Safety Inspection Service is consulted on single-ingredient meats and meat-containing mixtures ([[sources/fda-ctz-Pb-babyfood-2025|FDA CTZ Pb 2025]]).
 
 ## Rules established under this program
 
 The [[regulations/fda2025-lead-processed-baby-foods|January 2025 lead guidance]] establishes three action levels for distinct categories of packaged baby food. FDA considers the applicable level alongside other factors, including confidence in the measurement, in deciding whether to take enforcement action. The guidance contains nonbinding recommendations ([[sources/fda-ctz-Pb-babyfood-2025|FDA final guidance]]).
 
 The separate [[regulations/fda-iAs-rice-cereal-100ppb|100 ppb action level for inorganic arsenic in infant rice cereal]] was finalized in 2020. The FDA's [October 2026 cadmium guidance](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/action-levels-cadmium-processed-food-intended-babies-and-young-children-draft-guidance-industry) remains a draft for public comment. FDA is targeting 2027 for draft guidance on inorganic arsenic in the broader processed baby-food category. The agency currently gives lower priority to mercury action levels for that category, based on its monitoring results ([FDA Closer to Zero program](https://www.fda.gov/food/environmental-contaminants-food/closer-zero-reducing-childhood-exposure-heavy-metals-foods)).
+
+### Worked example: dry infant rice cereal and rice puffs
+
+A dry rice cereal marketed for infants and a rice puff marketed as a toddler snack can share the same grain. Identify the food category and the contaminant on the test report before choosing the applicable action level.
+
+| Product | Applicable FDA guidance |
+| --- | --- |
+| Dry infant rice cereal | [[regulations/fda-ctz-Pb-cereal-20ppb|20 ppb lead]] under the final lead guidance for dry infant cereal. The separate [[regulations/fda-iAs-rice-cereal-100ppb|100 ppb inorganic arsenic]] guidance covers infant rice cereal. |
+| Rice puff marketed as a toddler snack | The 2025 lead guidance excludes grain-based snacks, and the 2020 inorganic arsenic action level applies specifically to infant rice cereal. |
+
+Read the product category in the [[sources/fda-ctz-Pb-babyfood-2025|FDA final lead guidance]] or the [[sources/fda2020-ias-infant-rice-cereal-guidance|FDA infant rice cereal guidance]] before comparing a lab result.
 
 ## History
 
@@ -50,7 +68,7 @@ The first set of finalized lead action levels under the program was issued in Ja
 
 ## Reference values underlying the program
 
-For lead, the operative reference is FDA's 2.2 µg/day IRL for children and 8.8 µg/day IRL for women of childbearing age ([[sources/fda-ctz-Pb-babyfood-2025|FDA CTZ Pb 2025]]), derived from the CDC blood lead reference value of 3.5 µg/dL and dietary-to-blood-lead conversion factors with a 10x safety factor for conversion variability ([[sources/cdc-blood-lead-reference-value|CDC BLRV]]; [[sources/fda-ctz-Pb-babyfood-2025|FDA CTZ Pb 2025]]). Reference values for cadmium, inorganic arsenic, and mercury under the CTZ framework will be recorded here when the respective guidance documents are ingested.
+For lead, FDA used dietary intake benchmarks of 2.2 µg/day IRL for children and 8.8 µg/day for women of childbearing age ([[sources/fda-ctz-Pb-babyfood-2025|FDA CTZ Pb 2025]]), derived from the CDC blood lead reference value of 3.5 µg/dL and dietary-to-blood-lead conversion factors with a 10x safety factor for conversion variability ([[sources/cdc-blood-lead-reference-value|CDC BLRV]]; [[sources/fda-ctz-Pb-babyfood-2025|FDA CTZ Pb 2025]]). In the 2025 lead guidance, FDA compared modeled exposure from the covered foods at the 90th percentile of consumption with the children’s benchmark. The IRL describes dietary intake in µg/day. A food action level describes concentration in µg/kg ([[sources/fda-ctz-Pb-babyfood-2025|FDA final lead guidance]]).
 
 ## Comparison to EU, Codex, and state rules
 
