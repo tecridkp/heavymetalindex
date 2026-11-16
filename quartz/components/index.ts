@@ -79,3 +79,4 @@ export {
 }
 
 export { default as RelatedIngredients } from "./RelatedIngredients"
+export { RegulationBrief, RegulationContext } from "./RegulationBrief"

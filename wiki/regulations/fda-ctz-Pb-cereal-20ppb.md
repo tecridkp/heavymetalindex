@@ -8,6 +8,8 @@ metal: Pb
 matrix: dry-infant-cereals
 limit_value: 20
 limit_unit: ppb
+indexed_value_label: FDA action level
+indexed_scope_label: Dry infant cereals
 status: finalized
 effective_date: null
 sunset_date: null

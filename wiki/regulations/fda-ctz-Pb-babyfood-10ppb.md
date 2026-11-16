@@ -8,6 +8,8 @@ metal: Pb
 matrix: processed-babyfood-fruits-vegetables-mixtures-yogurts-meats
 limit_value: 10
 limit_unit: ppb
+indexed_value_label: FDA action level
+indexed_scope_label: Fruits, non-root vegetables, mixtures, yogurts, custards and puddings, and single-ingredient meats
 status: finalized
 effective_date: null
 sunset_date: null

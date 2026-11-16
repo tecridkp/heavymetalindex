@@ -50,6 +50,7 @@ export const sharedPageComponents: SharedLayout = {
     // Self-gates to type === "brand-pre-screen-tool" (null everywhere else).
     // Lives here, visible, instead of the hidden beforeBody `.page-header`.
     Component.BrandPreScreenTool(),
+    Component.RegulationContext(),
     Component.Corrections(),
     Component.RelatedIngredients(),
     // The citation apparatus: "how to cite" + Copy/BibTeX/RIS + evidence packet
@@ -113,6 +114,7 @@ export const defaultContentPageLayout: PageLayout = {
   // self-gates to the one page whose type is "brand-pre-screen-tool".
   beforeBody: [
     Component.ProductEvidenceSummary(),
+    Component.RegulationBrief(),
   ],
   // Curated left rail (Examine-style): a slim search, the per-page section nav,
   // and a compact cross-reference count group. The global file-tree Explorer was

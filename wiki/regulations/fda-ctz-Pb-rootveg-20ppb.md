@@ -8,6 +8,8 @@ metal: Pb
 matrix: single-ingredient-root-vegetables-babyfood
 limit_value: 20
 limit_unit: ppb
+indexed_value_label: FDA action level
+indexed_scope_label: Single-ingredient root vegetables
 status: finalized
 effective_date: null
 sunset_date: null
