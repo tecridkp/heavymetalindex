@@ -311,7 +311,7 @@ Use `type: regulation` for an individual instrument or scoped action level and `
 
 Use the optional `hero_title` for a concise masthead and breadcrumb when a regulation’s record title is long. Keep the authority, topic, and distinguishing value or instrument in the short title. Put detailed product scope in **At a glance** and the body.
 
-The hero snapshot shows jurisdiction, issuing authority, and instrument status when documented. Use `status_label` for a concise status grounded in the primary source, such as “Final guidance.” For mixed, uncertain, or unavailable statuses, give the detail in the article. Dates, thresholds, and legal effect belong in **At a glance** or the body. Citation totals and document-type counts belong with the references.
+The hero snapshot shows jurisdiction, issuing authority, and instrument status when documented. Use `status_label` for a concise status grounded in the primary source, such as “Final guidance” or “In force.” The register’s legacy `in-force` code also covers scientific reference values, so its default display label is “Current.” For mixed, uncertain, or unavailable statuses, give the detail in the article. Dates, thresholds, and legal effect belong in **At a glance** or the body. Citation totals and document-type counts belong with the references.
 
 The sidebar uses a fixed, ordered list of short labels for each page type. Only sections present on the page appear. Use descriptive article headings and keep their anchors stable. Match headings to the roles in `quartz/content-model.ts`. The collapsed **Details** group keeps links to additional or uncommon sections.
 

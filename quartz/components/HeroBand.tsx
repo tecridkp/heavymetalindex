@@ -136,8 +136,9 @@ const regulatoryStatuses = new Map([
   ["finalized", "Finalized"],
   ["finalized-2025", "Finalized in 2025"],
   ["historical-as-described-in-source", "Historical"],
-  ["in-force", "In force"],
-  ["in-force-no-threshold", "In force"],
+  // The register also uses these codes for scientific reference values.
+  ["in-force", "Current"],
+  ["in-force-no-threshold", "Current"],
   ["superseded", "Superseded"],
   ["withdrawn", "Withdrawn"],
 ])
