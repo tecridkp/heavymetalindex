@@ -58,6 +58,20 @@ The [[regulations/eu-2023-915-lead-infant-young-child-foods|EU lead maximum leve
 
 For product-level evidence, see [[products/fruit-purees|fruit purees]], [[products/root-vegetable-purees|root-vegetable purees]], and [[products/baby-cereals-dry-rice-based|dry rice-based baby cereals]]. These pages connect measured concentrations to the food forms discussed in the FDA guidance.
 
+## FAQs
+
+### Does FDA use one action level for all baby foods?
+
+FDA sets action levels for particular metals and food categories. The January 2025 lead guidance assigns 10 ppb to its covered fruit, vegetable, mixture and other categories, and 20 ppb each to single-ingredient root vegetables and dry infant cereals ([[sources/fda-ctz-Pb-babyfood-2025|FDA final lead guidance]]).
+
+### Can both the lead and inorganic arsenic action levels apply to infant rice cereal?
+
+Yes. FDA's 20 ppb lead action level covers dry infant cereal, including dry infant rice cereal. Its separate 100 ppb inorganic arsenic action level covers infant rice cereal specifically. Each value applies to the metal named in its own guidance ([[sources/fda-ctz-Pb-babyfood-2025|FDA final lead guidance]]; [[sources/fda2020-ias-infant-rice-cereal-guidance|FDA infant rice cereal guidance]]).
+
+### How does FDA use an action level when considering enforcement?
+
+FDA can consider the action level for a covered food alongside other factors, including how confident it is in a measured result. The 2025 lead action levels are recommendations in final guidance, and FDA makes enforcement decisions case by case ([[sources/fda-ctz-Pb-babyfood-2025|FDA final lead guidance]]).
+
 ## Sources
 
 - [[sources/fda-ctz-Pb-babyfood-2025|FDA CTZ Pb 2025]] — FDA, 2025. Action Levels for Lead in Processed Food Intended for Babies and Young Children: Guidance for Industry (evidence tier A, US government work).

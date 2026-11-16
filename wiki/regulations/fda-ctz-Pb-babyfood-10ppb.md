@@ -92,6 +92,24 @@ For the Category 1 lead comparison layer, see [[products/lead-benchmark-context]
 - [[regulations/fda-closer-to-zero]]
 - [[regulations/fda2025-lead-processed-baby-foods]]
 
+## FAQs
+
+### Which products fall under the 10 ppb lead action level?
+
+The guidance covers packaged foods marketed for children younger than two, including fruit preparations, vegetables other than single-ingredient root vegetables, mixed foods, yogurt, custards, puddings and single-ingredient meats ([[sources/fda-ctz-Pb-babyfood-2025|FDA final lead guidance]]).
+
+### Which action level applies to a puree made only from carrots?
+
+FDA's 20 ppb category covers single-ingredient root-vegetable baby food, so it applies to a covered carrot-only puree. A covered puree that combines carrots with another food, such as apples, falls into the 10 ppb mixtures category ([[sources/fda-ctz-Pb-babyfood-2025|FDA final lead guidance]]).
+
+### Does the 10 ppb level cover infant formula?
+
+Infant formula falls outside the scope of this guidance, along with beverages, juices, and snack foods. The 10 ppb value applies only to the specified categories of processed foods for babies and young children ([[sources/fda-ctz-Pb-babyfood-2025|FDA final lead guidance]]).
+
+### What does 10 ppb mean on a lab report?
+
+For lead in this guidance, 10 parts per billion equals 10 micrograms of lead per kilogram of food. To compare a result with the action level, check that the report measures lead and that the tested product falls in the 10 ppb category ([[sources/fda-ctz-Pb-babyfood-2025|FDA final lead guidance]]).
+
 ## Sources
 
 - [[sources/fda-ctz-Pb-babyfood-2025|FDA CTZ Pb 2025]] (evidence tier A, US government work)
