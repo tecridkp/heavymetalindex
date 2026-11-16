@@ -42,9 +42,10 @@ function firstTableSection(tree: Node) {
   let section = ""
   for (const node of (tree as Root).children) {
     if (node.type !== "element") continue
-    const { tagName, properties } = node as Element
+    const { tagName, properties, children } = node as Element
     if (/^h[1-3]$/.test(tagName)) section = text(properties.id)
-    if (tagName === "table" && section && !/^(update-history|references|sources)$/.test(section)) {
+    const hasTable = tagName === "table" || children.some((child) => child.type === "element" && child.tagName === "table")
+    if (hasTable && section && !/^(update-history|references|sources)$/.test(section)) {
       return section
     }
   }
@@ -77,7 +78,7 @@ const Brief: QuartzComponent = ({ fileData, allFiles, tree }) => {
   const shortcuts = (fileData.toc ?? []).filter((section) =>
     /^(scope\b|rules established\b|comparison\b|sources$)/i.test(section.text),
   ).slice(0, 4)
-  const multiple = text(fm.limit_value) === "multiple"
+  const multiple = Array.isArray(fm.limit_value) || text(fm.limit_value) === "multiple"
   const limitHeading = fileData.toc?.find((section) =>
     /\b(exact limit|selected limits?|maximum levels|thresholds?|action levels|limit table)\b/i.test(section.text),
   )
