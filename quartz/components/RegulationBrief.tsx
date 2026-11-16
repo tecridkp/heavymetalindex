@@ -89,40 +89,43 @@ const Brief: QuartzComponent = ({ fileData, allFiles, tree }) => {
     const amount = entry && indexedValue(entry)
     return file?.slug && entry && amount ? [{ slug: file.slug, entry, amount }] : []
   })
-  const keyFacts: [string, string][] = [
-    ["Authority", text(fm.agency) || text(fm.authority)],
-    ["Jurisdiction", unique([...strings(fm.jurisdictions), ...strings(fm.jurisdiction)]).join(", ")],
-    ["Status", sentenceCase(readable(text(fm.status)))],
-    ["Legal effect", sentenceCase(readable(text(fm.binding_status)))],
-    ["Metals", metals(fm)],
-    [program ? "Launched" : "Effective date", date(fm.effective_date)],
-    ["Sunset date", date(fm.sunset_date)],
-  ]
+  const jurisdiction = unique([...strings(fm.jurisdictions), ...strings(fm.jurisdiction)]).join(", ")
+  const status = sentenceCase(readable(text(fm.status)))
+  const binding = sentenceCase(readable(text(fm.binding_status)))
+  const effective = date(fm.effective_date)
+  const sunset = date(fm.sunset_date)
+  const facets = [
+    { label: "Authority", lines: unique([text(fm.agency) || text(fm.authority), jurisdiction]).filter(Boolean) },
+    { label: "Metals", lines: [metals(fm)].filter(Boolean) },
+    { label: "Status and dates", lines: [
+      status, binding,
+      effective && `${program ? "Launched" : "Effective"} ${effective}`,
+      sunset && `Sunset ${sunset}`,
+    ].filter(Boolean) },
+  ].filter(({ lines }) => lines.length)
 
   return (
-    <section class="regulation-brief" aria-labelledby="regulation-brief-title">
+    <section class="hmi-quick-read regulation-brief" aria-labelledby="regulation-brief-title">
       <div class="regulation-brief-head">
-        <h2 id="regulation-brief-title">At a glance</h2>
+        <h2 class="hmi-quick-read-label" id="regulation-brief-title">At a glance</h2>
         {sourceHref && (
           <a class={sourceUrl ? "regulation-source" : "internal regulation-source"} href={sourceHref}>
             {sourceUrl ? "Source document" : "Source record"} <span aria-hidden="true">{sourceUrl ? "↗" : "→"}</span>
           </a>
         )}
       </div>
-      <dl class="regulation-facts">
-        {keyFacts.filter(([, detail]) => detail).map(([label, detail]) => (
-          <div key={label}><dt>{label}</dt><dd>{detail}</dd></div>
-        ))}
-      </dl>
-      {scopes && (
-        <dl class="regulation-scope">
-          <dt>Scope</dt><dd>{scopes}</dd>
-        </dl>
+      {scopes && <p>{scopes}</p>}
+      {facets.length > 0 && (
+        <ul class="regulation-facts">
+          {facets.map(({ label, lines }) => (
+            <li key={label}><strong>{label}</strong>{lines.map((line) => <div key={line}>{line}</div>)}</li>
+          ))}
+        </ul>
       )}
       {(value || (multiple && limitAnchor)) && (
         <div class="regulation-value">
           <div>
-            <span class="regulation-label">{text(fm.indexed_value_label) || "Indexed value"}</span>
+            <span class="hmi-quick-read-label">{text(fm.indexed_value_label) || "Indexed value"}</span>
             <strong>{value ? <>{value.value} <small>{value.unit}</small></> : "Multiple values by scope"}</strong>
           </div>
           {limitAnchor && <a href={`#${limitAnchor}`}>Read the threshold details <span aria-hidden="true">↓</span></a>}
@@ -134,7 +137,7 @@ const Brief: QuartzComponent = ({ fileData, allFiles, tree }) => {
       {actions.length > 0 && (
         <div class="regulation-actions">
           <h3>Indexed action levels</h3>
-          <ul>
+          <ol>
             {actions.map(({ slug, entry, amount }) => (
               <li key={slug}>
                 <Link from={from} to={slug}>
@@ -144,7 +147,7 @@ const Brief: QuartzComponent = ({ fileData, allFiles, tree }) => {
                 </Link>
               </li>
             ))}
-          </ul>
+          </ol>
         </div>
       )}
       {shortcuts.length > 0 && (

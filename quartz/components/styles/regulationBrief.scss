@@ -8,11 +8,11 @@
   color: var(--dark);
   font-family: var(--bodyFont);
 
-  h2, h3, p, dl, ul {
+  h2, h3, ol, ul {
     margin: 0;
   }
 
-  ul {
+  ol, ul {
     padding: 0;
     list-style: none;
   }
@@ -34,14 +34,14 @@
     outline-offset: 3px;
   }
 
-  h2 {
+  &.regulation-context h2 {
     color: var(--dark);
     font-family: var(--headerFont);
     font-size: clamp(1.45rem, 3vw, 1.95rem);
     line-height: 1.18;
   }
 
-  dt, .regulation-label, .regulation-context-grid h3 {
+  .regulation-context-grid h3 {
     color: var(--reg-muted);
     font-family: var(--bodyFont);
     font-size: .72rem;
@@ -52,19 +52,13 @@
   }
 }
 
-.regulation-brief {
-  margin-bottom: 2.75rem;
-  padding: 1.25rem clamp(1rem, 3vw, 1.65rem);
-  border: 1px solid var(--reg-rule);
-  border-top: 3px solid var(--reg-accent);
-  border-radius: var(--radius-lg);
-  background: var(--light);
+.regulation-brief .regulation-brief-head {
+  margin-bottom: 12px;
+}
 
-  dd {
-    margin: .3rem 0 0;
-    line-height: 1.45;
-    overflow-wrap: anywhere;
-  }
+.regulation-brief .hmi-quick-read-label {
+  line-height: 1.4;
+  font-weight: 500;
 }
 
 .regulation-brief-head,
@@ -88,32 +82,13 @@
   font-weight: 650;
 }
 
-.regulation-brief .regulation-facts {
-  margin-top: 1rem;
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr));
-  gap: 1px;
-  background: var(--reg-rule);
-  border-block: 1px solid var(--reg-rule);
-
-  > div {
-    min-width: 0;
-    padding: .8rem .85rem;
-    background: var(--light);
-  }
-}
-
-.regulation-brief .regulation-scope {
-  margin-top: .95rem;
-}
-
 .regulation-value {
   margin-top: 1rem;
   padding: .75rem .9rem;
   background: var(--burg-tint2, #fbf5f7);
   border-inline-start: 3px solid var(--reg-accent);
 
-  .regulation-label, strong {
+  .hmi-quick-read-label, strong {
     display: block;
   }
 
@@ -150,7 +125,7 @@
     border-top: 1px solid var(--reg-rule);
   }
 
-  ul { border-bottom: 1px solid var(--reg-rule); }
+  ol { border-bottom: 1px solid var(--reg-rule); }
 
   li a {
     display: grid;
