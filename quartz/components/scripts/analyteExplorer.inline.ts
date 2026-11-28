@@ -58,6 +58,26 @@ const infoResolvers=new WeakMap<HTMLElement,(button:HTMLButtonElement)=>Promise<
  * into the DOM *before* setupAnalyteExplorers runs so that the row count and
  * chunk-count validation inside that function see the full dataset.
  */
+function restoreAriaControls(root:HTMLElement):void {
+  root.querySelectorAll<HTMLButtonElement>('[data-toggle-analyte][data-aria-controls-stripped]').forEach(button=>{
+    const group=button.closest<HTMLTableSectionElement>('[data-analyte-group]');
+    if(!group)return;
+    const ids=Array.from(group.querySelectorAll<HTMLTableRowElement>('[data-occurrence-row]')).map(r=>r.id).filter(Boolean);
+    if(ids.length)button.setAttribute('aria-controls',ids.join(' '));
+    button.removeAttribute('data-aria-controls-stripped');
+  });
+  root.querySelectorAll<HTMLButtonElement>('.hmi-form-toggle[data-aria-controls-stripped]').forEach(button=>{
+    const formHead=button.closest<HTMLTableRowElement>('tr.hmi-form-group');
+    if(!formHead)return;
+    const form=formHead.dataset.formGroup;
+    if(!form)return;
+    const group=formHead.closest<HTMLTableSectionElement>('[data-analyte-group]');
+    if(!group)return;
+    const ids=Array.from(group.querySelectorAll<HTMLTableRowElement>('[data-occurrence-row]')).filter(r=>r.dataset.form===form).map(r=>r.id).filter(Boolean);
+    if(ids.length)button.setAttribute('aria-controls',ids.join(' '));
+    button.removeAttribute('data-aria-controls-stripped');
+  });
+}
 async function maybeLoadLazyRows():Promise<void> {
   const explorers=Array.from(document.querySelectorAll<HTMLElement>('[data-analyte-explorer][data-rows-src]'));
   if(!explorers.length)return;
@@ -77,8 +97,39 @@ async function maybeLoadLazyRows():Promise<void> {
           formHead.insertAdjacentHTML('afterend',formData.rows_html);
         }
       }
+      restoreAriaControls(root);
     }catch(e){
       console.warn('Could not load lazy occurrence rows:',e);
+    }
+    if(root.dataset.baselinesSrc){
+      try{
+        const bResponse=await fetch(new URL(root.dataset.baselinesSrc,window.location.href).href);
+        if(!bResponse.ok)throw Error(`Baselines data unavailable (${bResponse.status})`);
+        const bData=await bResponse.json() as{version:number;baselines:Record<string,string>;dots:Record<string,string>};
+        if(bData.version!==2)throw Error('Unknown baselines data version');
+        const fragment=document.createDocumentFragment();
+        for(const [,html] of Object.entries(bData.baselines)){
+          const wrapper=document.createElement('div');
+          wrapper.innerHTML=html;
+          const el=wrapper.firstElementChild as HTMLElement|null;
+          if(el){el.hidden=true;fragment.appendChild(el);}
+        }
+        root.appendChild(fragment);
+        for(const [key,dotsHtml] of Object.entries(bData.dots)){
+          const sepIdx=key.indexOf('||');
+          if(sepIdx<0)continue;
+          const analyte=key.slice(0,sepIdx),form=key.slice(sepIdx+2);
+          const tbody=root.querySelector<HTMLTableSectionElement>(`[data-analyte-group="${CSS.escape(analyte)}"]`);
+          if(!tbody)continue;
+          const formHead=tbody.querySelector<HTMLTableRowElement>(`tr.hmi-form-group[data-form-group="${CSS.escape(form)}"]`);
+          if(!formHead)continue;
+          const strip=formHead.querySelector<HTMLElement>('.hmi-form-strip');
+          if(!strip)continue;
+          strip.insertAdjacentHTML('beforeend',dotsHtml);
+        }
+      }catch(e){
+        console.warn('Could not load lazy baselines:',e);
+      }
     }
   }));
 }
@@ -153,10 +204,10 @@ function setupAnalyteExplorers() {
     const chunks=new Map<number,Promise<Chunk>>();
     function loadChunk(k:number) {
       if(!chunks.has(k))chunks.set(k,(async()=>{
-        const el=chunkEls[k],remote=await readSidecar(el) as {version:number;details:Packed;evidence:string[]}|null;
-        const inline=remote?null:Array.from(el.children).filter(child=>child.tagName!=='SCRIPT') as HTMLElement[];
+        const el=chunkEls[k],remote=await readSidecar(el) as {version:number;details:Packed;evidence?:string[]}|null;
+        const inline=Array.from(el.children).filter(child=>child.tagName!=='SCRIPT') as HTMLElement[];
         const details=unpackPayload(remote?remote.details:decodeInline(el.querySelector('script')!.textContent!)) as Details[];
-        const evidence=remote?remote.evidence:inline!;
+        const evidence=remote?.evidence??inline;
         if(details.length!==chunkLength(k,total,chunkSize)||details.length!==evidence.length||details.some(d=>!d?.drawer_views))throw Error('Invalid explorer chunk');
         return {details,evidence};
       })().catch(error=>{chunks.delete(k);throw error;}));
