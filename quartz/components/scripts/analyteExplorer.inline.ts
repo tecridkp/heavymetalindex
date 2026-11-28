@@ -52,6 +52,37 @@ async function readSidecar(el:HTMLElement):Promise<unknown> {
 }
 // Row info buttons without inline text resolve it from the row's drawer chunk.
 const infoResolvers=new WeakMap<HTMLElement,(button:HTMLButtonElement)=>Promise<string|undefined>>();
+/**
+ * For pages whose occurrence rows have been externalized to a static JSON
+ * sidecar (data-rows-src on the explorer root), fetch and re-inject the rows
+ * into the DOM *before* setupAnalyteExplorers runs so that the row count and
+ * chunk-count validation inside that function see the full dataset.
+ */
+async function maybeLoadLazyRows():Promise<void> {
+  const explorers=Array.from(document.querySelectorAll<HTMLElement>('[data-analyte-explorer][data-rows-src]'));
+  if(!explorers.length)return;
+  await Promise.all(explorers.map(async root=>{
+    if(root.dataset.explorerReady||!root.dataset.rowsSrc)return;
+    try{
+      const response=await fetch(new URL(root.dataset.rowsSrc,window.location.href).href);
+      if(!response.ok)throw Error(`Rows data unavailable (${response.status})`);
+      const data=await response.json() as{version:number;groups:{analyte:string;forms:{form:string;rows_html:string}[]}[]};
+      if(data.version!==1)throw Error('Unknown rows data version');
+      for(const group of data.groups){
+        const tbody=root.querySelector<HTMLTableSectionElement>(`[data-analyte-group="${CSS.escape(group.analyte)}"]`);
+        if(!tbody)continue;
+        for(const formData of group.forms){
+          const formHead=tbody.querySelector<HTMLTableRowElement>(`tr.hmi-form-group[data-form-group="${CSS.escape(formData.form)}"]`);
+          if(!formHead)continue;
+          formHead.insertAdjacentHTML('afterend',formData.rows_html);
+        }
+      }
+    }catch(e){
+      console.warn('Could not load lazy occurrence rows:',e);
+    }
+  }));
+}
+async function initAnalyteExplorers():Promise<void>{await maybeLoadLazyRows();setupAnalyteExplorers();}
 function setupAnalyteExplorers() {
   document.querySelectorAll<HTMLElement>("[data-analyte-explorer]").forEach((root) => {
     if (root.dataset.explorerReady) return;
@@ -446,9 +477,9 @@ function setupAnalyteExplorers() {
     });
   });
 }
-document.addEventListener("nav",setupAnalyteExplorers);
-if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",setupAnalyteExplorers,{once:true});
-else setupAnalyteExplorers();
+document.addEventListener("nav",initAnalyteExplorers);
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",initAnalyteExplorers,{once:true});
+else initAnalyteExplorers();
 
 function setupMitigationExplorers() {
   document.querySelectorAll<HTMLElement>('[data-mitigation-explorer]').forEach(root=>{
