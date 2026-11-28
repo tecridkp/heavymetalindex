@@ -78,10 +78,14 @@ function restoreAriaControls(root:HTMLElement):void {
     button.removeAttribute('data-aria-controls-stripped');
   });
 }
+const lazyLoads=new WeakMap<HTMLElement,Promise<void>>();
 async function maybeLoadLazyRows():Promise<void> {
   const explorers=Array.from(document.querySelectorAll<HTMLElement>('[data-analyte-explorer][data-rows-src]'));
   if(!explorers.length)return;
-  await Promise.all(explorers.map(async root=>{
+  // DOMContentLoaded and the Quartz nav event can both fire on first load: share one load per explorer so rows are never injected twice.
+  await Promise.all(explorers.map(root=>{let p=lazyLoads.get(root);if(!p){p=loadLazyRoot(root);lazyLoads.set(root,p);}return p;}));
+}
+async function loadLazyRoot(root:HTMLElement):Promise<void> {
     if(root.dataset.explorerReady||!root.dataset.rowsSrc)return;
     try{
       const response=await fetch(new URL(root.dataset.rowsSrc,window.location.href).href);
@@ -131,7 +135,6 @@ async function maybeLoadLazyRows():Promise<void> {
         console.warn('Could not load lazy baselines:',e);
       }
     }
-  }));
 }
 async function initAnalyteExplorers():Promise<void>{await maybeLoadLazyRows();setupAnalyteExplorers();}
 function setupAnalyteExplorers() {
