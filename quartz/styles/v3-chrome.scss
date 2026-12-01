@@ -124,6 +124,65 @@ footer.site-footer {
   }
 }
 
+.site-footer .site-footer-bottom.site-footer-bottom-home {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  // Leave room for the floating controls at the bottom of the homepage.
+  padding-bottom: max(5rem, calc(env(safe-area-inset-bottom) + 3.75rem));
+}
+
+.site-footer-bottom-home .site-footer-institute {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  justify-items: start;
+  width: min(100%, 20rem);
+  margin: 0.3rem 0 0.75rem;
+  overflow: hidden;
+
+  &:focus-visible {
+    outline: 2px solid white;
+    outline-offset: 4px;
+  }
+
+  // Trim the transparent horizontal padding to align the artwork with the text.
+  img {
+    grid-area: 1 / 1;
+    display: block;
+    width: 111%;
+    max-width: none;
+    height: auto;
+    aspect-ratio: 6.5;
+    object-fit: cover;
+    margin: 0 0 0 -5.5%;
+    border-radius: 0;
+  }
+
+  // Split in the transparent gap so recoloring the lettering preserves the yellow ICS mark.
+  .site-footer-institute-mark { clip-path: inset(0 67% 0 0); }
+  .site-footer-institute-wordmark {
+    clip-path: inset(0 0 0 33%);
+    filter: brightness(0) invert(1);
+  }
+}
+
+.site-footer-bottom-home .site-footer-reference {
+  justify-self: end;
+  max-width: 34rem;
+  text-align: right;
+}
+
+@media (max-width: 44rem) {
+  .site-footer .site-footer-bottom.site-footer-bottom-home {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .site-footer-bottom-home .site-footer-reference {
+    justify-self: start;
+    text-align: left;
+  }
+}
+
 /* ══ top bar (artifact 37-66) ═════════════════════════════════════════════
    v3's header declares font-weight on NO element — the 22px Lora wordmark, the
    13.5px nav items and the 12.5px Index Pro button are all 400. topNav.scss

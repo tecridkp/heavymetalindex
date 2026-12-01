@@ -64,6 +64,7 @@ const footerSections = [
 export default (() => {
   const Footer: QuartzComponent = ({ displayClass, fileData }: QuartzComponentProps) => {
     const year = new Date().getFullYear()
+    const isHome = fileData.slug === "index"
     return (
       <footer id="site-footer" class={`site-footer ${displayClass ?? ""}`}>
         <div class="site-footer-inner">
@@ -127,29 +128,29 @@ export default (() => {
             ))}
           </nav>
         </div>
-        <div class="site-footer-bottom">
-          {/*
-            Operator attribution, moved here from the TopNav masthead sub-line
-            (2026-07-27). This is the one-way operator statement per CLAUDE.md
-            Part 1/Part 2: attribution for who runs the Index, NOT an HMT&C
-            endorsement, and it names no certified brand. The footer is where a
-            reader looks for provenance; the masthead is for navigation.
-          */}
-          <p class="site-footer-operator">
-            Operated by the Institute of Contaminant Standards.
-          </p>
-          <p>© {year} Institute of Contaminant Standards (ICS). Heavy Metal Index is a public reference project.</p>
-          <p>Reference only. Not medical, legal, regulatory, or product-certification advice.</p>
-          {fileData.slug === "index" && (
-            <div class="site-footer-institute">
-              <img class="site-footer-institute-mark" {...instituteLogo} alt="" />
-              <img
-                class="site-footer-institute-wordmark"
-                {...instituteLogo}
-                alt="Institute of Contaminant Standards"
-              />
+        <div class={isHome ? "site-footer-bottom site-footer-bottom-home" : "site-footer-bottom"}>
+          {isHome ? (
+            <div class="site-footer-credit">
+              <p>Operated by</p>
+              <a class="site-footer-institute" href="https://contaminantstandards.com/">
+                <img class="site-footer-institute-mark" {...instituteLogo} alt="" />
+                <img
+                  class="site-footer-institute-wordmark"
+                  {...instituteLogo}
+                  alt="Institute of Contaminant Standards"
+                />
+              </a>
+              <p>© {year} Paleo Certified, Inc.</p>
             </div>
+          ) : (
+            <>
+              <p class="site-footer-operator">Operated by the Institute of Contaminant Standards.</p>
+              <p>© {year} Institute of Contaminant Standards (ICS). Heavy Metal Index is a public reference project.</p>
+            </>
           )}
+          <p class={isHome ? "site-footer-reference" : undefined}>
+            Reference only. Not medical, legal, regulatory, or product-certification advice.
+          </p>
         </div>
       </footer>
     )
