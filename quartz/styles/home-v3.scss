@@ -38,10 +38,14 @@
 
 .hmi-v3-hero-inner {
   box-sizing: border-box;
+  display: grid;
+  align-content: center;
   width: 100%;
   max-width: var(--article-max-width);
+  min-block-size: clamp(38rem, 72svh, 54rem);
   margin: 0 auto;
-  padding: clamp(56px, 6vw, 92px) var(--article-outer-gutter) clamp(58px, 5vw, 82px);
+  padding-block: clamp(72px, 8svh, 120px) clamp(112px, 15svh, 208px);
+  padding-inline: var(--article-outer-gutter);
 }
 
 .hmi-v3-hero-copy {
@@ -68,7 +72,7 @@
 }
 
 .hmi-v3-hero-dek {
-  margin: 24px auto 0;
+  margin: 28px auto 0;
   max-width: 64ch;
   font-size: 18px;
   line-height: 1.65;
@@ -76,7 +80,7 @@
 }
 
 .hmi-v3-hero-search {
-  margin: 32px auto 0;
+  margin: clamp(32px, 3.2vw, 46px) auto 0;
   max-width: 660px;
   text-align: left;
 
@@ -186,7 +190,7 @@
   align-items: center;
   justify-content: center;
   gap: 8px 18px;
-  margin: 16px 0 0;
+  margin: 22px 0 0;
   color: #ecd9e1;
   font-size: 0.875rem;
   line-height: 1.5;
@@ -248,35 +252,36 @@
 }
 
 .hmi-v3-workflow-inner {
-  padding-block: 20px clamp(78px, 10vw, 138px);
+  padding-block: clamp(60px, 5vw, 88px) clamp(112px, 12vw, 172px);
 }
 
 .hmi-v3-workflow-head {
-  max-width: 590px;
-  margin: 0 auto clamp(28px, 4vw, 58px);
+  max-width: 540px;
+  margin: 0 auto clamp(44px, 5.5vw, 84px);
   text-align: center;
 
   h2 {
-    color: #fffdfb;
-    font: 400 clamp(36px, 4.2vw, 60px)/1.1 Lora, serif;
+    color: #f2dfc4;
+    font: 400 clamp(26px, 2.9vw, 46px)/1.18 Lora, serif;
   }
 
   p {
-    margin: 16px 0 0;
-    color: #f3e4eb;
-    font-size: clamp(1rem, 1.4vw, 1.125rem);
+    margin: 14px 0 0;
+    color: #e4d0d9;
+    font-size: 1rem;
     line-height: 1.6;
+    text-wrap: balance;
   }
 }
 
 .hmi-v3-workflow-steps {
-  --workflow-gap: clamp(26px, 3.4vw, 54px);
+  --workflow-gap: clamp(34px, 4.2vw, 64px);
   display: grid;
-  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.4fr) minmax(0, 0.94fr);
+  grid-template-columns: minmax(0, 0.94fr) minmax(0, 1.36fr) minmax(0, 0.94fr);
   align-items: center;
   gap: var(--workflow-gap);
   margin: 0;
-  padding: 0 clamp(26px, 4vw, 64px);
+  padding: 0 clamp(18px, 2.8vw, 46px);
   list-style: none;
 }
 
@@ -460,9 +465,9 @@ body[data-slug="index"] .ask-index {
   }
 }
 
-@media (max-width: 940px) {
+@media (max-width: 1024px) {
   .hmi-v3-workflow-steps {
-    --workflow-gap: 26px;
+    --workflow-gap: 36px;
     grid-template-columns: minmax(0, 1fr);
     max-width: 570px;
     margin-inline: auto;
@@ -555,6 +560,13 @@ body[data-slug="index"] .ask-index {
 }
 
 @media (max-width: 800px) {
+  .hmi-v3-hero-inner {
+    min-block-size: auto;
+    padding-block: clamp(62px, 10svh, 104px) clamp(60px, 11svh, 100px);
+  }
+
+  .hmi-v3-workflow-inner { padding-block-start: 44px; }
+
   .hmi-v3-workflow-inner,
   .hmi-v3-start-inner { padding-inline: 24px; }
 
