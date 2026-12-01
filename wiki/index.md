@@ -85,6 +85,46 @@ hero_image_alt: "Unmarked glass laboratory vessels, a closed notebook, sampling 
   </div>
 </section>
 
+<section class="hmi-v3-use-case" aria-labelledby="hmi-home-use-case-title">
+  <div class="hmi-v3-use-case-inner">
+    <div class="hmi-v3-workflow-head">
+      <h2 id="hmi-home-use-case-title">From olive oil research to a published standard</h2>
+    </div>
+    <ol class="hmi-v3-workflow-steps" role="list" aria-label="How the olive oil standard cites inorganic arsenic research">
+      <li class="hmi-v3-workflow-step">
+        <p class="hmi-v3-workflow-label">Published research</p>
+        <h3>Measuring arsenic by form</h3>
+        <p>Bodur et al. (2023) tested two olive oil samples from a market in Istanbul for arsenite and arsenate.</p>
+        <a class="hmi-v3-workflow-link" href="https://www.sciencedirect.com/science/article/abs/pii/S0889157523004052">Read the study</a>
+      </li>
+      <li class="hmi-v3-workflow-step hmi-v3-workflow-finding">
+        <div class="hmi-v3-workflow-finding-head">
+          <div>
+            <p class="hmi-v3-workflow-label">Heavy Metal Index</p>
+            <h3>Inorganic arsenic results</h3>
+          </div>
+          <span class="hmi-v3-workflow-element" aria-hidden="true"></span>
+        </div>
+        <div class="hmi-v3-workflow-measures">
+          <dl class="hmi-v3-use-case-measures">
+            <div><dt>Arsenite</dt><dd>Below detection</dd></div>
+            <div><dt>Arsenate</dt><dd>Below detection</dd></div>
+          </dl>
+          <p class="hmi-v3-workflow-context">Results for the two samples under the study’s method.</p>
+        </div>
+        <a class="hmi-v3-workflow-link" href="/ingredients/olive-oil#heavy-metal-contamination-profile">Explore the Olive Oil profile</a>
+      </li>
+      <li class="hmi-v3-workflow-step">
+        <p class="hmi-v3-workflow-label">Heavy Metal Tested &amp; Certified</p>
+        <h3>Olive oil standard</h3>
+        <p>The standard cites this study in its discussion of inorganic arsenic. Its published requirement applies to total arsenic, which includes both forms.</p>
+        <a class="hmi-v3-workflow-link" href="https://heavymetalcertified.com/standards/olive-oil#occurrence-and-derivation-rationale">Read the standard’s rationale</a>
+      </li>
+    </ol>
+    <p class="hmi-v3-use-case-affiliation">Both projects are maintained by the Institute of Contaminant Standards.</p>
+  </div>
+</section>
+
 <section class="hmi-v3-start" aria-labelledby="hmi-home-start-title">
   <div class="hmi-v3-start-inner">
     <h2 id="hmi-home-start-title">Start here</h2>
@@ -119,20 +159,6 @@ hero_image_alt: "Unmarked glass laboratory vessels, a closed notebook, sampling 
         <span class="hmi-v3-start-d">Every document behind the Index, with extracted values, reported methods, and a file hash.</span>
       </a>
     </nav>
-  </div>
-</section>
-
-<section class="hmi-v3-use-case" aria-labelledby="hmi-home-use-case-title">
-  <div class="hmi-v3-use-case-inner">
-    <div class="hmi-v3-use-case-copy">
-      <h2 id="hmi-home-use-case-title">From evidence to a published standard</h2>
-      <p>Heavy Metal Tested &amp; Certified draws on the Index’s published research when developing product standards. Its olive oil standard cites the Index for what studies measured. The certification program publishes its limits and requirements separately.</p>
-      <p class="hmi-v3-use-case-affiliation">Both projects are maintained by the Institute of Contaminant Standards.</p>
-    </div>
-    <ol class="hmi-v3-use-case-path" role="list" aria-label="Olive oil example">
-      <li><a href="/ingredients/olive-oil"><span>Research evidence</span><strong>Olive oil profile</strong><span>Heavy Metal Index</span></a></li>
-      <li><a href="https://heavymetalcertified.com/standards/olive-oil"><span>Published standard</span><strong>Olive oil standard</strong><span>Heavy Metal Tested &amp; Certified</span></a></li>
-    </ol>
   </div>
 </section>
 
