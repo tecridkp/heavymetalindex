@@ -27,11 +27,13 @@ const VOID_TAGS = new Set([
 // has to be added here in the same commit. A batch-log section is not.
 const HOME_CHILD_CLASSES = new Set([
   "hmi-v3-hero",
+  "hmi-v3-workflow",
   "hmi-v3-start",
   "hmi-v3-split",
   "hmi-v3-registries",
   "hmi-home-metals",
   "hmi-v3-trust",
+  "hmi-v3-reader",
   "hmi-v3-rev",
 ])
 

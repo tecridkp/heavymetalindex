@@ -9,8 +9,7 @@ hero_image_alt: "Unmarked glass laboratory vessels, a closed notebook, sampling 
 
 <div class="hmi-v3-home">
 
-<section class="hmi-v3-hero hero-band--illustrated" aria-label="Heavy Metal Index">
-<img class="hero-background" src="/static/heroes/research-glassware-notebook-sampling-spoon.webp" alt="Unmarked glass laboratory vessels, a closed notebook, sampling spoon and empty specimen dish illustrating heavy metal index research context." width="2164" height="721" fetchpriority="high" decoding="async">
+<section class="hmi-v3-hero" aria-label="Heavy Metal Index">
   <div class="hmi-v3-hero-inner">
     <div class="hmi-v3-hero-copy">
       <h1>The reference library <span>for heavy metals.</span></h1>
@@ -51,39 +50,70 @@ hero_image_alt: "Unmarked glass laboratory vessels, a closed notebook, sampling 
   </div>
 </section>
 
-<section class="hmi-v3-start" aria-label="Start here">
+<section class="hmi-v3-workflow" aria-labelledby="hmi-home-workflow-title">
+  <div class="hmi-v3-workflow-grid" aria-hidden="true"></div>
+  <div class="hmi-v3-workflow-inner">
+    <h2 id="hmi-home-workflow-title">Follow the evidence</h2>
+    <ol class="hmi-v3-workflow-steps" role="list">
+      <li class="hmi-v3-workflow-step">
+        <h3>Find a topic</h3>
+        <div class="hmi-v3-workflow-links">
+          <a href="/metals">Metals</a>
+          <a href="/ingredients">Ingredients</a>
+          <a href="/products">Products</a>
+          <a href="/regulations">Regulations</a>
+        </div>
+      </li>
+      <li class="hmi-v3-workflow-step">
+        <h3>Read the findings</h3>
+        <p>Compare measurements and see where studies agree or differ.</p>
+        <div class="hmi-v3-workflow-links">
+          <a href="/ingredients/rice">Heavy metals in rice</a>
+        </div>
+      </li>
+      <li class="hmi-v3-workflow-step">
+        <h3>Check the source</h3>
+        <p>Open a cited study to see its methods, reported values, and original publication.</p>
+        <div class="hmi-v3-workflow-links">
+          <a href="/sources/carey2015-rice-arsenic-percolating-cooking">Arsenic and rice cooking (Carey et al., 2015)</a>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="hmi-v3-start" aria-labelledby="hmi-home-start-title">
   <div class="hmi-v3-start-inner">
-  <div class="hmi-v3-kicker">Start here</div>
-  <a class="hmi-v3-start-row" href="metals/lead/">
-    <span class="hmi-v3-start-t">Lead (Pb)</span>
-    <span class="hmi-v3-start-d">The metal for which no agency has identified a safe level in children, and what each body has set instead.</span>
-    <span class="hmi-v3-start-n">Metal profile</span>
-  </a>
-  <a class="hmi-v3-start-row" href="products/baby-cereals-dry-rice-based/">
-    <span class="hmi-v3-start-t">Baby cereal, rice-based</span>
-    <span class="hmi-v3-start-d">A category profile assembled from its inputs, at the highest intake per unit body weight in the food supply.</span>
-    <span class="hmi-v3-start-n">Product category</span>
-  </a>
-  <a class="hmi-v3-start-row" href="regulations/fda-closer-to-zero/">
-    <span class="hmi-v3-start-t">FDA Closer to Zero</span>
-    <span class="hmi-v3-start-d">Interim reference levels and matrix-specific action levels, with their legal status stated plainly.</span>
-    <span class="hmi-v3-start-n">Regulation</span>
-  </a>
-  <a class="hmi-v3-start-row" href="synthesis/">
-    <span class="hmi-v3-start-t">Synthesis findings</span>
-    <span class="hmi-v3-start-d">Where the corpus supports a conclusion across studies, graded, with the dissenting evidence named.</span>
-    <span class="hmi-v3-start-n">Synthesis</span>
-  </a>
-  <a class="hmi-v3-start-row" href="publications/">
-    <span class="hmi-v3-start-t">Publications</span>
-    <span class="hmi-v3-start-d">Every Heavy Metal Index scholarly work, with the author, the date, a DOI when one has been minted, and a direct PDF link. No login required.</span>
-    <span class="hmi-v3-start-n">Publications</span>
-  </a>
-  <a class="hmi-v3-start-row" href="sources/">
-    <span class="hmi-v3-start-t">The source archive</span>
-    <span class="hmi-v3-start-d">Every document behind the Index, with extracted values, reported methods, and a file hash.</span>
-    <span class="hmi-v3-start-n">Source records</span>
-  </a>
+    <h2 id="hmi-home-start-title">Start here</h2>
+    <div class="hmi-v3-start-grid">
+      <a class="hmi-v3-start-row" href="metals/lead/">
+        <span class="hmi-v3-start-n">Metal profile</span>
+        <span class="hmi-v3-start-t">Lead (Pb)</span>
+        <span class="hmi-v3-start-d">The metal for which no agency has identified a safe level in children, and what each body has set instead.</span>
+      </a>
+      <a class="hmi-v3-start-row" href="products/baby-cereals-dry-rice-based/">
+        <span class="hmi-v3-start-n">Product category</span>
+        <span class="hmi-v3-start-t">Baby cereal, rice-based</span>
+        <span class="hmi-v3-start-d">A category profile assembled from its inputs, at the highest intake per unit body weight in the food supply.</span>
+      </a>
+      <a class="hmi-v3-start-row" href="regulations/fda-closer-to-zero/">
+        <span class="hmi-v3-start-n">Regulation</span>
+        <span class="hmi-v3-start-t">FDA Closer to Zero</span>
+        <span class="hmi-v3-start-d">Interim reference levels and matrix-specific action levels, with their legal status stated plainly.</span>
+      </a>
+      <a class="hmi-v3-start-row" href="synthesis/">
+        <span class="hmi-v3-start-t">Synthesis findings</span>
+        <span class="hmi-v3-start-d">Where the corpus supports a conclusion across studies, graded, with the dissenting evidence named.</span>
+      </a>
+      <a class="hmi-v3-start-row" href="publications/">
+        <span class="hmi-v3-start-t">Publications</span>
+        <span class="hmi-v3-start-d">Every Heavy Metal Index scholarly work, with the author, the date, a DOI when one has been minted, and a direct PDF link. No login required.</span>
+      </a>
+      <a class="hmi-v3-start-row" href="sources/">
+        <span class="hmi-v3-start-t">The source archive</span>
+        <span class="hmi-v3-start-d">Every document behind the Index, with extracted values, reported methods, and a file hash.</span>
+      </a>
+    </div>
   </div>
 </section>
 
@@ -218,6 +248,16 @@ hero_image_alt: "Unmarked glass laboratory vessels, a closed notebook, sampling 
       <a href="errata/">Errata and revisions &rarr;</a>
     </div>
   </div>
+  </div>
+</section>
+
+<section class="hmi-v3-reader" aria-labelledby="hmi-home-reader-title">
+  <div class="hmi-v3-reader-inner">
+    <div>
+      <h2 id="hmi-home-reader-title">How do you use the Index?</h2>
+      <p>Tell the editorial team what you used it for and what you found helpful.</p>
+    </div>
+    <a class="hmi-v3-reader-link" href="mailto:karen@paleofoundation.com?subject=Heavy%20Metal%20Index%20reader%20experience">Share your experience</a>
   </div>
 </section>
 

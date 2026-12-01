@@ -16,6 +16,9 @@
    Lora at 600 and burgundy links, which is the single biggest reason the page
    read as "close but not it". */
 .hmi-v3-home {
+  --hmi-home-burgundy: #401326;
+  --hmi-home-paper: #fffdfb;
+
   h1, h2, h3, h4, h5 { font-weight: 400; margin: 0; }
   a { color: #1c43ad; text-decoration: none; }
   a:hover { color: #7b153b; text-decoration: underline; }
@@ -25,30 +28,14 @@
 
 /* ══ hero ══════════════════════════════════════════════════════════════ */
 .hmi-v3-hero {
-  // Karen's 2026-09-10 hero revision: directional light and a raised paper
-  // ledger. The rest of HOME A retains its original flat reference layout.
   position: relative;
   isolation: isolate;
   background:
-    radial-gradient(ellipse at 72% 28%, rgba(246, 236, 240, 0.08) 0, transparent 64%),
-    #7b153b;
+    linear-gradient(180deg, transparent 52%, var(--hmi-home-burgundy)),
+    radial-gradient(ellipse at 82% 30%, #a362793b, transparent 58%),
+    var(--hmi-home-burgundy);
   color: #fff;
   width: 100%;
-
-  &::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    z-index: -1;
-    pointer-events: none;
-    background: repeating-radial-gradient(
-      circle at 83% 42%,
-      transparent 0 91px,
-      rgba(246, 236, 240, 0.09) 92px 93px,
-      transparent 94px 148px
-    );
-    mask-image: linear-gradient(90deg, transparent 24%, #000 78%);
-  }
 }
 
 .hmi-v3-hero-inner {
@@ -57,7 +44,7 @@
   max-width: var(--article-max-width);
   min-height: var(--hero-min-height);
   margin: 0 auto;
-  padding: 80px var(--article-outer-gutter) 84px;
+  padding: 64px var(--article-outer-gutter) 60px;
   display: grid;
   grid-template-columns: minmax(0, 1.35fr) 400px;
   gap: 80px;
@@ -225,7 +212,7 @@
   align-items: baseline;
   justify-content: space-between;
   gap: 8px 16px;
-  padding: 22px 24px 18px;
+  padding: 18px 24px 14px;
   background: var(--burg-tint);
   border-bottom: 1px solid #eddfe4;
 }
@@ -243,14 +230,14 @@
   color: #736b6e;
 }
 
-.hmi-v3-ledger-body { padding: 8px 24px 22px; background: #fffdfb; }
+.hmi-v3-ledger-body { padding: 6px 24px 16px; background: #fffdfb; }
 
 .hmi-v3-ledger-row {
   display: flex;
   align-items: baseline;
   justify-content: space-between;
   gap: 14px;
-  padding: 12px 0;
+  padding: 9px 0;
   border-bottom: 1px dotted #cfc4c6;
 }
 
@@ -300,61 +287,239 @@
   span { font-size: 18px; line-height: 1; }
 }
 
+/* ══ evidence workflow ════════════════════════════════════════════════ */
+.hmi-v3-workflow {
+  position: relative;
+  isolation: isolate;
+  background: linear-gradient(
+    180deg,
+    var(--hmi-home-burgundy) 4%,
+    #5a2639 36%,
+    #996074 64%,
+    #dbc0c9 86%,
+    var(--hmi-home-paper) 100%
+  );
+}
+
+.hmi-v3-workflow-grid {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+  mask-image: linear-gradient(180deg, transparent 25%, #000 63%, #000 84%, transparent);
+
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 12% -45% 0;
+    background:
+      linear-gradient(90deg, #fffdfb38 1px, transparent 1px),
+      linear-gradient(0deg, #fffdfb38 1px, transparent 1px);
+    background-size: 64px 44px;
+    background-position: center bottom;
+    transform: perspective(360px) rotateX(52deg);
+    transform-origin: center bottom;
+  }
+}
+
+.hmi-v3-workflow-inner {
+  max-width: var(--article-max-width);
+  margin: 0 auto;
+  padding: 12px var(--article-outer-gutter) clamp(76px, 9vw, 132px);
+
+  h2 {
+    margin-bottom: 24px;
+    color: #fffdfb;
+    font: 400 clamp(30px, 3.3vw, 48px)/1.15 Lora, serif;
+  }
+}
+
+.hmi-v3-workflow-steps {
+  --workflow-gap: clamp(28px, 3.5vw, 56px);
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--workflow-gap);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.hmi-v3-workflow-step {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: clamp(18px, 2.2vw, 30px);
+  border: 1px solid #e8dce2;
+  border-radius: 6px;
+  background: var(--hmi-home-paper);
+  box-shadow: 0 14px 36px #40132624;
+
+  h3 {
+    color: #571a2c;
+    font: 400 clamp(21px, 2vw, 27px)/1.2 Lora, serif;
+  }
+
+  p {
+    margin: 10px 0 18px;
+    color: #55474d;
+    font-size: 1rem;
+    line-height: 1.55;
+  }
+
+  h3 + .hmi-v3-workflow-links { padding-top: 18px; }
+
+  & + &::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    right: 100%;
+    width: var(--workflow-gap);
+    height: 7px;
+    transform: translateY(-50%);
+    background:
+      radial-gradient(circle, #f8d275 55%, transparent 70%) left center / 7px 7px no-repeat,
+      radial-gradient(circle, #f8d275 55%, transparent 70%) right center / 7px 7px no-repeat,
+      linear-gradient(#f8d275, #f8d275) center / 100% 1px no-repeat;
+  }
+}
+
+.hmi-v3-workflow-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: auto;
+
+  a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 36px;
+    padding: 4px 10px;
+    border: 1px solid #e6d5dc;
+    border-radius: 3px;
+    background: #f9f1f4;
+    color: #5b0d2a;
+    font-size: 0.875rem;
+    line-height: 1.45;
+
+    &:hover { background: #f2e3e9; }
+    &:focus-visible { outline: 2px solid #7b153b; outline-offset: 3px; }
+  }
+}
+
+@media (max-width: 800px) {
+  .hmi-v3-workflow-inner { padding-inline: 24px; }
+
+  .hmi-v3-workflow-steps {
+    --workflow-gap: 24px;
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .hmi-v3-workflow-step + .hmi-v3-workflow-step::before {
+    top: calc(-1 * var(--workflow-gap));
+    right: auto;
+    left: 28px;
+    width: var(--workflow-gap);
+    transform: translate(-50%, calc(var(--workflow-gap) / 2 - 50%)) rotate(90deg);
+  }
+}
+
 /* ══ start here (v3 134-147) ══════════════════════════════════════════ */
 .hmi-v3-start {
-  background: #fffdfb;
+  background: var(--hmi-home-paper);
   border-bottom: 1px solid #e8e1db;
 }
 
 .hmi-v3-start-inner {
-  max-width: 1760px;
+  max-width: var(--article-max-width);
   margin: 0 auto;
-  padding: 64px 48px 72px;
+  padding: 12px var(--article-outer-gutter) 72px;
+
+  h2 {
+    margin-bottom: 24px;
+    color: #571a2c;
+    font: 400 clamp(30px, 3.3vw, 48px)/1.15 Lora, serif;
+  }
 }
 
-.hmi-v3-kicker {
-  font-family: "IBM Plex Mono", monospace;
-  font-size: 10px;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
-  color: #7b153b;
-  margin-bottom: 30px;
+.hmi-v3-start-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border-block-start: 1px solid #e8e1db;
+  border-inline-start: 1px solid #e8e1db;
 }
 
 .hmi-v3-start-row {
-  display: grid;
-  grid-template-columns: minmax(0, 340px) minmax(0, 1fr) 150px;
-  gap: 48px;
-  align-items: baseline;
-  padding: 26px 4px;
-  border-top: 1px solid #e8e1db;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  padding: clamp(18px, 2.2vw, 30px);
+  border-block-end: 1px solid #e8e1db;
+  border-inline-end: 1px solid #e8e1db;
   text-decoration: none;
 
   &:hover { background: #fbf5f7; text-decoration: none; }
+  &:focus-visible { outline: 2px solid #7b153b; outline-offset: -3px; }
 }
 
 .hmi-v3-start-t {
   font-family: Lora, serif;
   font-weight: 400;
-  font-size: 26px;
+  font-size: clamp(21px, 2vw, 27px);
   line-height: 1.2;
   color: #7b153b;
 }
 
 .hmi-v3-start-d {
-  font-size: 14.5px;
-  line-height: 1.65;
-  color: #736b6e;
+  font-size: 1rem;
+  line-height: 1.55;
+  color: #55474d;
 }
 
 .hmi-v3-start-n {
   font-family: "IBM Plex Mono", monospace;
-  font-size: 11px;
+  font-size: 0.8125rem;
   letter-spacing: 0.06em;
   text-transform: uppercase;
-  color: #a9a1a2;
-  text-align: right;
+  color: #785766;
 }
+
+/* ══ reader feedback ══════════════════════════════════════════════════ */
+.hmi-v3-reader { background: #f6ecf0; }
+
+.hmi-v3-reader-inner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px 36px;
+  max-width: var(--article-max-width);
+  margin: 0 auto;
+  padding: 48px var(--article-outer-gutter);
+
+  h2 { color: #571a2c; font: 400 clamp(26px, 3vw, 38px)/1.15 Lora, serif; }
+  p { margin: 10px 0 0; color: #55474d; font-size: 1rem; line-height: 1.55; }
+}
+
+.hmi-v3-home .hmi-v3-reader-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 8px 14px;
+  border: 1px solid #7b153b;
+  border-radius: 3px;
+  color: #5b0d2a;
+  font-size: 0.875rem;
+  text-decoration: none;
+
+  &:hover { background: #eddbe3; }
+  &:focus-visible { outline: 2px solid #7b153b; outline-offset: 3px; }
+  .external-icon { display: none; }
+}
+
+.hmi-v3-workflow-inner h2,
+.hmi-v3-start-inner h2,
+.hmi-v3-reader-inner h2 { padding-bottom: 0; border-bottom: 0; }
 
 /* ══ split bands (v3 149-161, 222-242) ════════════════════════════════ */
 .hmi-v3-split { background: #faf7f4; }
@@ -735,19 +900,12 @@
   .hmi-v3-hero-copy h1 { font-size: clamp(36px, 5.5vw, 56px); }
   .hmi-v3-hero-dek { font-size: 16px; }
   .hmi-v3-ledger { max-width: 500px; margin-right: 14px; }
-  .hmi-v3-hero::before { opacity: 0.5; }
 
   .hmi-v3-split-inner,
   .hmi-v3-faq .hmi-v3-split-inner {
     grid-template-columns: minmax(0, 1fr);
     gap: 28px;
     padding: 56px 24px;
-  }
-
-  .hmi-v3-start-row {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 8px;
-    padding: 20px 2px;
   }
 
   .hmi-v3-registries-inner {
@@ -762,6 +920,16 @@
 @media (max-width: 480px) {
   .hmi-v3-hero-links { flex-direction: column; }
   .hmi-v3-home .hmi-v3-hero-action { width: 100%; }
+}
+
+@media (max-width: 800px) {
+  .hmi-v3-start-inner,
+  .hmi-v3-reader-inner { padding-inline: 24px; }
+  .hmi-v3-start-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 540px) {
+  .hmi-v3-start-grid { grid-template-columns: minmax(0, 1fr); }
 }
 
 @media (prefers-reduced-motion: reduce) {
