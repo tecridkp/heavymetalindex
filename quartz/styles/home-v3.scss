@@ -209,10 +209,10 @@
   isolation: isolate;
   background: linear-gradient(
     180deg,
-    var(--hmi-home-burgundy) 4%,
-    #5a2639 36%,
-    #996074 64%,
-    #dbc0c9 86%,
+    var(--hmi-home-burgundy) 3%,
+    #4e253b 37%,
+    #936174 68%,
+    #d8b8c5 87%,
     var(--hmi-home-paper) 100%
   );
 }
@@ -223,67 +223,91 @@
   z-index: -1;
   overflow: hidden;
   pointer-events: none;
-  mask-image: linear-gradient(180deg, transparent 25%, #000 63%, #000 84%, transparent);
+  mask-image: linear-gradient(180deg, transparent 22%, #000 61%, #000 83%, transparent);
 
   &::before {
     content: "";
     position: absolute;
-    inset: 12% -45% 0;
+    inset: 6% -30% 0;
     background:
-      linear-gradient(90deg, #fffdfb38 1px, transparent 1px),
-      linear-gradient(0deg, #fffdfb38 1px, transparent 1px);
+      linear-gradient(90deg, #fffdfb56 1px, transparent 1px),
+      linear-gradient(0deg, #fffdfb56 1px, transparent 1px);
     background-size: 64px 44px;
     background-position: center bottom;
-    transform: perspective(360px) rotateX(52deg);
+    transform: perspective(440px) rotateX(49deg);
     transform-origin: center bottom;
   }
 }
 
-.hmi-v3-workflow-inner {
-  max-width: var(--article-max-width);
+.hmi-v3-workflow-inner,
+.hmi-v3-start-inner,
+.hmi-v3-use-case-inner {
+  box-sizing: border-box;
+  max-width: 1440px;
   margin: 0 auto;
-  padding: 12px var(--article-outer-gutter) clamp(76px, 9vw, 132px);
+  padding-inline: var(--article-outer-gutter);
+}
+
+.hmi-v3-workflow-inner {
+  padding-block: 20px clamp(78px, 10vw, 138px);
+}
+
+.hmi-v3-workflow-head {
+  max-width: 590px;
+  margin: 0 auto clamp(28px, 4vw, 58px);
+  text-align: center;
 
   h2 {
-    margin-bottom: 24px;
     color: #fffdfb;
-    font: 400 clamp(30px, 3.3vw, 48px)/1.15 Lora, serif;
+    font: 400 clamp(36px, 4.2vw, 60px)/1.1 Lora, serif;
+  }
+
+  p {
+    margin: 16px 0 0;
+    color: #f3e4eb;
+    font-size: clamp(1rem, 1.4vw, 1.125rem);
+    line-height: 1.6;
   }
 }
 
 .hmi-v3-workflow-steps {
-  --workflow-gap: clamp(28px, 3.5vw, 56px);
+  --workflow-gap: clamp(26px, 3.4vw, 54px);
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.4fr) minmax(0, 0.94fr);
+  align-items: center;
   gap: var(--workflow-gap);
   margin: 0;
-  padding: 0;
+  padding: clamp(26px, 4vw, 64px);
+  border: 1px solid #e4bccf5c;
+  border-radius: 22px;
+  background:
+    radial-gradient(ellipse at 50% 45%, #9a5c7636, transparent 67%),
+    radial-gradient(circle, #f4d0e137 1px, transparent 1.5px) center / 22px 22px,
+    linear-gradient(155deg, #2c1527, #422238);
+  box-shadow: 0 28px 80px #3516264d;
   list-style: none;
 }
 
 .hmi-v3-workflow-step {
   position: relative;
-  display: flex;
-  flex-direction: column;
-  padding: clamp(18px, 2.2vw, 30px);
-  border: 1px solid #e8dce2;
-  border-radius: 6px;
-  background: var(--hmi-home-paper);
-  box-shadow: 0 14px 36px #40132624;
+  min-width: 0;
+  padding: clamp(16px, 2vw, 27px);
+  border: 1px solid #986b825e;
+  border-radius: 13px;
+  background: #422437;
+  color: #f4e3ec;
+  box-shadow: 0 14px 28px #27101d50;
 
   h3 {
-    color: #571a2c;
-    font: 400 clamp(21px, 2vw, 27px)/1.2 Lora, serif;
+    color: #fffafc;
+    font: 400 clamp(21px, 2.1vw, 29px)/1.25 Lora, serif;
   }
 
   p {
-    margin: 10px 0 18px;
-    color: #55474d;
+    margin: 12px 0 0;
     font-size: 1rem;
-    line-height: 1.55;
+    line-height: 1.5;
   }
-
-  h3 + .hmi-v3-workflow-links { padding-top: 18px; }
 
   & + &::before {
     content: "";
@@ -291,113 +315,316 @@
     top: 50%;
     right: 100%;
     width: var(--workflow-gap);
-    height: 7px;
+    height: 8px;
     transform: translateY(-50%);
     background:
-      radial-gradient(circle, #f8d275 55%, transparent 70%) left center / 7px 7px no-repeat,
-      radial-gradient(circle, #f8d275 55%, transparent 70%) right center / 7px 7px no-repeat,
-      linear-gradient(#f8d275, #f8d275) center / 100% 1px no-repeat;
+      radial-gradient(circle, #f8d275 42%, transparent 62%) left center / 8px 8px no-repeat,
+      radial-gradient(circle, #f8d275 42%, transparent 62%) right center / 8px 8px no-repeat,
+      linear-gradient(90deg, #eab781, #f8d275) center / 100% 1px no-repeat;
   }
 }
 
-.hmi-v3-workflow-links {
+.hmi-v3-workflow-steps .hmi-v3-workflow-step > p { color: inherit; }
+
+.hmi-v3-workflow-step p.hmi-v3-workflow-label {
+  margin: 0 0 10px;
+  color: #e4bace;
+  font: 400 0.8125rem/1.35 "IBM Plex Mono", monospace;
+  letter-spacing: 0.04em;
+}
+
+.hmi-v3-workflow-question p.hmi-v3-workflow-prompt {
+  color: #fffafc;
+  font: 400 clamp(23px, 2.2vw, 31px)/1.23 Lora, serif;
+}
+
+.hmi-v3-workflow-source p.hmi-v3-workflow-byline {
+  color: #ead1df;
+  font-size: 0.875rem;
+}
+
+.hmi-v3-workflow-finding {
+  border-color: #e8ccd9;
+  background: var(--hmi-home-paper);
+  color: #51414a;
+
+  h3 { color: #481629; }
+  p.hmi-v3-workflow-label { color: #825068; }
+}
+
+.hmi-v3-workflow-finding-head {
   display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin-top: auto;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
 
-  a {
-    display: inline-flex;
-    align-items: center;
-    min-height: 36px;
-    padding: 4px 10px;
-    border: 1px solid #e6d5dc;
-    border-radius: 3px;
-    background: #f9f1f4;
-    color: #5b0d2a;
+.hmi-v3-workflow-element {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border: 1px solid #e5c4d2;
+  border-radius: 8px;
+  background: #f4e7ed;
+  color: #6b2341;
+  font: 400 1rem/1 "IBM Plex Mono", monospace;
+
+  &::before { content: "As"; }
+}
+
+.hmi-v3-workflow-measures {
+  margin-top: 20px;
+  padding: 14px;
+  border: 1px solid #eadce4;
+  border-radius: 9px;
+  background: #f7eff3;
+
+  > p:first-child {
+    margin: 0 0 12px;
+    color: #4a2d3e;
     font-size: 0.875rem;
-    line-height: 1.45;
+    font-weight: 600;
+  }
 
-    &:hover { background: #f2e3e9; }
-    &:focus-visible { outline: 2px solid #7b153b; outline-offset: 3px; }
+  .hmi-v3-workflow-context {
+    margin-top: 10px;
+    font-size: 0.8125rem;
   }
 }
 
-@media (max-width: 800px) {
-  .hmi-v3-workflow-inner { padding-inline: 24px; }
+.hmi-v3-workflow-measure {
+  display: grid;
+  grid-template-columns: 4.25ch minmax(28px, 1fr) max-content;
+  align-items: center;
+  gap: 9px;
+  min-height: 29px;
+  font: 400 0.875rem/1.4 "IBM Plex Mono", monospace;
 
+  span { white-space: nowrap; }
+
+  meter {
+    appearance: none;
+    width: 100%;
+    height: 8px;
+    border-radius: 4px;
+    background: #e9d8e1;
+  }
+
+  meter::-webkit-meter-bar {
+    height: 8px;
+    border: 0;
+    border-radius: 4px;
+    background: #e9d8e1;
+  }
+
+  meter::-webkit-meter-optimum-value {
+    border-radius: 4px;
+    background: #8c3d5f;
+  }
+
+  meter::-moz-meter-bar {
+    border-radius: 4px;
+    background: #8c3d5f;
+  }
+}
+
+.hmi-v3-home .hmi-v3-workflow-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin-top: 12px;
+  color: #fae19c;
+  font-size: 0.875rem;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+
+  &:hover { color: #fffdfb; }
+  &:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+}
+
+.hmi-v3-home .hmi-v3-workflow-finding .hmi-v3-workflow-link {
+  color: #73314e;
+
+  &:hover { color: #401326; }
+}
+
+@media (max-width: 940px) {
   .hmi-v3-workflow-steps {
-    --workflow-gap: 24px;
+    --workflow-gap: 26px;
     grid-template-columns: minmax(0, 1fr);
+    max-width: 570px;
+    margin-inline: auto;
   }
 
   .hmi-v3-workflow-step + .hmi-v3-workflow-step::before {
     top: calc(-1 * var(--workflow-gap));
     right: auto;
-    left: 28px;
-    width: var(--workflow-gap);
+    left: 50%;
     transform: translate(-50%, calc(var(--workflow-gap) / 2 - 50%)) rotate(90deg);
   }
 }
 
-/* ══ start here (v3 134-147) ══════════════════════════════════════════ */
+@media (max-width: 480px) {
+  .hmi-v3-workflow-steps {
+    padding: 15px;
+    border-radius: 16px;
+  }
+
+  .hmi-v3-workflow-measures { padding: 10px; }
+}
+
+/* ══ start here ════════════════════════════════════════════════════════ */
 .hmi-v3-start {
   background: var(--hmi-home-paper);
   border-bottom: 1px solid #e8e1db;
 }
 
 .hmi-v3-start-inner {
-  max-width: var(--article-max-width);
-  margin: 0 auto;
-  padding: 12px var(--article-outer-gutter) 72px;
+  padding-block: clamp(58px, 7vw, 96px) clamp(68px, 8vw, 108px);
 
   h2 {
-    margin-bottom: 24px;
+    margin-bottom: clamp(24px, 3.1vw, 44px);
     color: #571a2c;
-    font: 400 clamp(30px, 3.3vw, 48px)/1.15 Lora, serif;
+    font: 400 clamp(32px, 3.6vw, 50px)/1.15 Lora, serif;
   }
 }
 
-.hmi-v3-start-grid {
+.hmi-v3-start-grid,
+.hmi-v3-start-library {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  border-block-start: 1px solid #e8e1db;
-  border-inline-start: 1px solid #e8e1db;
+  gap: clamp(18px, 2.4vw, 34px);
 }
 
-.hmi-v3-start-row {
+.hmi-v3-start .hmi-v3-start-row {
   display: flex;
   flex-direction: column;
-  gap: 9px;
-  padding: clamp(18px, 2.2vw, 30px);
-  border-block-end: 1px solid #e8e1db;
-  border-inline-end: 1px solid #e8e1db;
+  gap: 12px;
+  padding: clamp(20px, 2.4vw, 34px);
+  border: 1px solid #e8dce2;
+  border-radius: 10px;
+  background: #faf4f6;
   text-decoration: none;
 
-  &:hover { background: #fbf5f7; text-decoration: none; }
-  &:focus-visible { outline: 2px solid #7b153b; outline-offset: -3px; }
+  &:hover { background: #f5e8ee; text-decoration: none; }
+  &:focus-visible { outline: 2px solid #7b153b; outline-offset: 3px; }
+}
+
+.hmi-v3-start-library {
+  margin-top: 28px;
+  padding-top: 22px;
+  border-top: 1px solid #e8e1db;
+
+  a {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 8px 0;
+    text-decoration: none;
+
+    &:hover .hmi-v3-start-t { text-decoration: underline; text-underline-offset: 4px; }
+    &:focus-visible { outline: 2px solid #7b153b; outline-offset: 4px; }
+  }
+
+  .hmi-v3-start-t { font-size: 1.25rem; }
 }
 
 .hmi-v3-start-t {
-  font-family: Lora, serif;
-  font-weight: 400;
-  font-size: clamp(21px, 2vw, 27px);
-  line-height: 1.2;
   color: #7b153b;
+  font: 400 clamp(23px, 2.2vw, 31px)/1.2 Lora, serif;
 }
 
 .hmi-v3-start-d {
+  color: #55474d;
   font-size: 1rem;
   line-height: 1.55;
-  color: #55474d;
 }
 
 .hmi-v3-start-n {
-  font-family: "IBM Plex Mono", monospace;
-  font-size: 0.8125rem;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
   color: #785766;
+  font: 400 0.8125rem/1.35 "IBM Plex Mono", monospace;
+  letter-spacing: 0.03em;
+}
+
+/* ══ downstream example ══════════════════════════════════════════════ */
+.hmi-v3-use-case { background: #f3eaef; }
+
+.hmi-v3-use-case-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  gap: clamp(28px, 6vw, 90px);
+  align-items: center;
+  padding-block: clamp(54px, 7vw, 94px);
+}
+
+.hmi-v3-use-case-copy {
+  h2 {
+    color: #571a2c;
+    font: 400 clamp(30px, 3.6vw, 48px)/1.14 Lora, serif;
+  }
+
+  p {
+    max-width: 57ch;
+    margin: 18px 0 0;
+    color: #4e3f47;
+    font-size: 1rem;
+    line-height: 1.65;
+  }
+
+  .hmi-v3-use-case-affiliation {
+    color: #694c5c;
+    font-size: 0.875rem;
+  }
+}
+
+.hmi-v3-use-case-path {
+  margin: 0;
+  padding: 0 0 0 24px;
+  border-left: 1px solid #c294a8;
+  list-style: none;
+
+  li + li { margin-top: 12px; }
+
+  a {
+    position: relative;
+    display: grid;
+    gap: 3px;
+    padding: 14px 16px;
+    border: 1px solid #e1cdd7;
+    border-radius: 7px;
+    background: var(--hmi-home-paper);
+    color: #593047;
+    font-size: 0.875rem;
+    line-height: 1.45;
+
+    &::before {
+      content: "";
+      position: absolute;
+      inset: 50% auto auto -29px;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #8d4263;
+      transform: translateY(-50%);
+    }
+
+    strong { color: #561b32; font: 400 1.375rem/1.25 Lora, serif; }
+    &:hover { background: #f9f2f6; text-decoration: none; }
+    &:hover strong { text-decoration: underline; text-underline-offset: 4px; }
+    &:focus-visible { outline: 2px solid #7b153b; outline-offset: 3px; }
+  }
+}
+
+@media (max-width: 800px) {
+  .hmi-v3-workflow-inner,
+  .hmi-v3-start-inner,
+  .hmi-v3-use-case-inner { padding-inline: 24px; }
+
+  .hmi-v3-start-grid,
+  .hmi-v3-start-library,
+  .hmi-v3-use-case-inner { grid-template-columns: minmax(0, 1fr); }
 }
 
 /* ══ reader feedback ══════════════════════════════════════════════════ */
@@ -435,6 +662,7 @@
 
 .hmi-v3-workflow-inner h2,
 .hmi-v3-start-inner h2,
+.hmi-v3-use-case-copy h2,
 .hmi-v3-reader-inner h2 { padding-bottom: 0; border-bottom: 0; }
 
 /* ══ split bands (v3 149-161, 222-242) ════════════════════════════════ */
@@ -826,13 +1054,7 @@
 }
 
 @media (max-width: 800px) {
-  .hmi-v3-start-inner,
   .hmi-v3-reader-inner { padding-inline: 24px; }
-  .hmi-v3-start-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-}
-
-@media (max-width: 540px) {
-  .hmi-v3-start-grid { grid-template-columns: minmax(0, 1fr); }
 }
 
 @media (prefers-reduced-motion: reduce) {

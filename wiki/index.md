@@ -40,30 +40,46 @@ hero_image_alt: "Unmarked glass laboratory vessels, a closed notebook, sampling 
 <section class="hmi-v3-workflow" aria-labelledby="hmi-home-workflow-title">
   <div class="hmi-v3-workflow-grid" aria-hidden="true"></div>
   <div class="hmi-v3-workflow-inner">
-    <h2 id="hmi-home-workflow-title">Follow the evidence</h2>
-    <ol class="hmi-v3-workflow-steps" role="list">
-      <li class="hmi-v3-workflow-step">
-        <h3>Find a topic</h3>
-        <div class="hmi-v3-workflow-links">
-          <a href="/metals">Metals</a>
-          <a href="/ingredients">Ingredients</a>
-          <a href="/products">Products</a>
-          <a href="/regulations">Regulations</a>
-        </div>
+    <div class="hmi-v3-workflow-head">
+      <h2 id="hmi-home-workflow-title">Follow the evidence</h2>
+      <p>Start with a question. See what researchers measured, how they measured it, and where the finding comes from.</p>
+    </div>
+    <ol class="hmi-v3-workflow-steps" role="list" aria-label="Example from the Rice ingredient profile">
+      <li class="hmi-v3-workflow-step hmi-v3-workflow-question">
+        <p class="hmi-v3-workflow-label">Research question</p>
+        <p class="hmi-v3-workflow-prompt">How does cooking affect inorganic arsenic in rice?</p>
+        <a class="hmi-v3-workflow-link" href="/ask?q=How%20does%20cooking%20affect%20inorganic%20arsenic%20in%20rice%3F">Try this question</a>
       </li>
-      <li class="hmi-v3-workflow-step">
-        <h3>Read the findings</h3>
-        <p>Compare measurements and see where studies agree or differ.</p>
-        <div class="hmi-v3-workflow-links">
-          <a href="/ingredients/rice">Heavy metals in rice</a>
+      <li class="hmi-v3-workflow-step hmi-v3-workflow-finding">
+        <div class="hmi-v3-workflow-finding-head">
+          <div>
+            <p class="hmi-v3-workflow-label">Rice ingredient profile</p>
+            <h3>Arsenic and cooking</h3>
+          </div>
+          <span class="hmi-v3-workflow-element" aria-hidden="true"></span>
         </div>
+        <div class="hmi-v3-workflow-measures">
+          <p>Mean inorganic arsenic removed</p>
+          <div class="hmi-v3-workflow-measure">
+            <span>3:1</span>
+            <meter min="0" max="100" value="29" aria-hidden="true"></meter>
+            <span>29 ± 5%</span>
+          </div>
+          <div class="hmi-v3-workflow-measure">
+            <span>12:1</span>
+            <meter min="0" max="100" value="57" aria-hidden="true"></meter>
+            <span>57 ± 5%</span>
+          </div>
+          <p class="hmi-v3-workflow-context">Water-to-rice ratios in one lab experiment with 12 rice samples.</p>
+        </div>
+        <a class="hmi-v3-workflow-link" href="/ingredients/rice">Explore the Rice profile</a>
       </li>
-      <li class="hmi-v3-workflow-step">
-        <h3>Check the source</h3>
-        <p>Open a cited study to see its methods, reported values, and original publication.</p>
-        <div class="hmi-v3-workflow-links">
-          <a href="/sources/carey2015-rice-arsenic-percolating-cooking">Arsenic and rice cooking (Carey et al., 2015)</a>
-        </div>
+      <li class="hmi-v3-workflow-step hmi-v3-workflow-source">
+        <p class="hmi-v3-workflow-label">Source record</p>
+        <h3>Rethinking rice preparation</h3>
+        <p class="hmi-v3-workflow-byline">Carey et al. · PLOS ONE · 2015</p>
+        <p>See the experimental setup and how the researchers measured arsenic.</p>
+        <a class="hmi-v3-workflow-link" href="/sources/carey2015-rice-arsenic-percolating-cooking">Read the source record</a>
       </li>
     </ol>
   </div>
@@ -88,19 +104,35 @@ hero_image_alt: "Unmarked glass laboratory vessels, a closed notebook, sampling 
         <span class="hmi-v3-start-t">FDA Closer to Zero</span>
         <span class="hmi-v3-start-d">Interim reference levels and matrix-specific action levels, with their legal status stated plainly.</span>
       </a>
-      <a class="hmi-v3-start-row" href="synthesis/">
+    </div>
+    <nav class="hmi-v3-start-library" aria-label="Research library">
+      <a href="synthesis/">
         <span class="hmi-v3-start-t">Synthesis findings</span>
         <span class="hmi-v3-start-d">Where the corpus supports a conclusion across studies, graded, with the dissenting evidence named.</span>
       </a>
-      <a class="hmi-v3-start-row" href="publications/">
+      <a href="publications/">
         <span class="hmi-v3-start-t">Publications</span>
         <span class="hmi-v3-start-d">Every Heavy Metal Index scholarly work, with the author, the date, a DOI when one has been minted, and a direct PDF link. No login required.</span>
       </a>
-      <a class="hmi-v3-start-row" href="sources/">
+      <a href="sources/">
         <span class="hmi-v3-start-t">The source archive</span>
         <span class="hmi-v3-start-d">Every document behind the Index, with extracted values, reported methods, and a file hash.</span>
       </a>
+    </nav>
+  </div>
+</section>
+
+<section class="hmi-v3-use-case" aria-labelledby="hmi-home-use-case-title">
+  <div class="hmi-v3-use-case-inner">
+    <div class="hmi-v3-use-case-copy">
+      <h2 id="hmi-home-use-case-title">From evidence to a published standard</h2>
+      <p>Heavy Metal Tested &amp; Certified draws on the Index’s published research when developing product standards. Its olive oil standard cites the Index for what studies measured. The certification program publishes its limits and requirements separately.</p>
+      <p class="hmi-v3-use-case-affiliation">Both projects are maintained by the Institute of Contaminant Standards.</p>
     </div>
+    <ol class="hmi-v3-use-case-path" role="list" aria-label="Olive oil example">
+      <li><a href="/ingredients/olive-oil"><span>Research evidence</span><strong>Olive oil profile</strong><span>Heavy Metal Index</span></a></li>
+      <li><a href="https://heavymetalcertified.com/standards/olive-oil"><span>Published standard</span><strong>Olive oil standard</strong><span>Heavy Metal Tested &amp; Certified</span></a></li>
+    </ol>
   </div>
 </section>
 
