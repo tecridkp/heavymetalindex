@@ -58,8 +58,8 @@
   justify-content: space-between;
   flex: none;
   padding: 0.7rem 0.75rem 0.7rem 1rem;
-  background: #8b2a4a;
-  color: #fff;
+  background: var(--marigold);
+  color: var(--burg-dark);
 }
 
 .ask-index-header h2 {
@@ -71,7 +71,7 @@
 .ask-index-header a {
   display: inline-block;
   margin-top: 0.25rem;
-  color: #fff;
+  color: inherit;
   font-size: 0.875rem;
   text-decoration: underline;
   text-underline-offset: 0.18em;
@@ -84,13 +84,13 @@
   border: 1px solid transparent;
   border-radius: 50%;
   background: transparent;
-  color: #fff;
+  color: inherit;
   cursor: pointer;
   font: 400 1.5rem/1 system-ui;
 }
 
 .ask-index-close:hover {
-  background: #701d39;
+  background: var(--marigold-hover);
 }
 
 .ask-index :focus-visible {
@@ -98,7 +98,10 @@
   outline-offset: 2px;
 }
 
-.ask-index-header :focus-visible,
+.ask-index-header :focus-visible {
+  outline-color: var(--burg-dark);
+}
+
 .ask-index-button:focus-visible {
   outline-color: #b94168;
   box-shadow: 0 0 0 2px white;
