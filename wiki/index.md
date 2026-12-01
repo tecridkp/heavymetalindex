@@ -26,27 +26,14 @@ hero_image_alt: "Unmarked glass laboratory vessels, a closed notebook, sampling 
           </div>
         </div>
       </div>
-    </div>
-
 <!-- BEGIN: hmi-corpus-counter -->
-<div class="hmi-v3-ledger" aria-label="Library at a glance">
-  <div class="hmi-v3-ledger-head">
-    <span class="hmi-v3-ledger-title">Library at a glance</span>
-    <span class="hmi-v3-ledger-refresh">UPDATED 2026-10-28</span>
-  </div>
-  <div class="hmi-v3-ledger-body">
-      <div class="hmi-v3-ledger-row"><span class="hmi-v3-ledger-k">Peer-reviewed studies</span><span class="hmi-v3-ledger-v">3,291</span></div>
-      <div class="hmi-v3-ledger-row"><span class="hmi-v3-ledger-k">Government reports and datasets</span><span class="hmi-v3-ledger-v">193</span></div>
-      <div class="hmi-v3-ledger-row"><span class="hmi-v3-ledger-k">Programmatic databases indexed</span><span class="hmi-v3-ledger-v">73</span></div>
-      <div class="hmi-v3-ledger-row"><span class="hmi-v3-ledger-k">A-tier curated sources</span><span class="hmi-v3-ledger-v">2,168</span></div>
-      <div class="hmi-v3-ledger-row"><span class="hmi-v3-ledger-k">Structured evidence records</span><span class="hmi-v3-ledger-v">10,609</span></div>
-      <div class="hmi-v3-ledger-row"><span class="hmi-v3-ledger-k">Jurisdictions covered</span><span class="hmi-v3-ledger-v">192</span></div>
-    <p class="hmi-v3-ledger-note">Source and evidence counts reflect the current collection.</p>
-  </div>
-  <a class="hmi-v3-ledger-coverage" href="coverage/">Explore coverage <span aria-hidden="true">&rarr;</span></a>
-</div>
+      <p class="hmi-v3-coverage-summary">
+        <span><strong>3,291</strong> peer-reviewed sources</span>
+        <span><strong>193</strong> government sources</span>
+        <a href="/coverage">Explore coverage</a>
+      </p>
 <!-- END: hmi-corpus-counter -->
-
+    </div>
   </div>
 </section>
 

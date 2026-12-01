@@ -183,13 +183,12 @@ if (fs.existsSync(routingAuditPath)) {
   counts.routing_rows = Math.max(text.split("\n").filter((line) => line.trim().length > 0).length - 1, 0)
 }
 
-const today = new Date().toISOString().slice(0, 10)
-const block = renderBlock(counts, today)
+const block = renderCoverageSummary(counts)
 const featureBlock = renderFeatureGrid(counts)
 
 const metalBlock = renderMetalRegistry()
 
-upsertHomepageBlock(homepagePath, block)
+upsertMarkerBlock(homepagePath, beginMarker, endMarker, block)
 upsertFeatureGridBlock(homepagePath, featureBlock)
 upsertMarkerBlock(homepagePath, metalBeginMarker, metalEndMarker, metalBlock)
 const homepageViolations = homepageLayoutViolations(fs.readFileSync(homepagePath, "utf8"))
@@ -204,31 +203,13 @@ console.log(
   `Wrote corpus counter: ${counts.source_pages_total} source pages (${counts.source_peer_reviewed} peer-reviewed, ${counts.source_government} government, ${counts.source_databases_indexed} databases, ${counts.source_evidence_tier_a} A-tier), ${counts.ingredient_pages} ingredients, ${counts.product_pages} products, ${counts.metal_pages} metals, ${counts.regulation_pages} regulations, ${counts.structured_value_records} structured records, ${counts.routing_rows} routing rows, ${counts.jurisdictions_indexed} jurisdictions.`,
 )
 
-function renderBlock(c, refreshDate) {
-  // v3 HOME A lines 116-129: a 6-row ledger inside the hero, not a 10-row dl.
-  const rows = [
-    ["Peer-reviewed studies", c.source_peer_reviewed],
-    ["Government reports and datasets", c.source_government],
-    ["Programmatic databases indexed", c.source_databases_indexed],
-    ["A-tier curated sources", c.source_evidence_tier_a],
-    ["Structured evidence records", c.structured_value_records],
-    ["Jurisdictions covered", c.jurisdictions_indexed],
-  ]
-  const body = rows
-    .map((r) => `      <div class="hmi-v3-ledger-row"><span class="hmi-v3-ledger-k">${r[0]}</span><span class="hmi-v3-ledger-v">${fmt(r[1])}</span></div>`)
-    .join("\n")
+function renderCoverageSummary(c) {
   return `${beginMarker}
-<div class="hmi-v3-ledger" aria-label="Library at a glance">
-  <div class="hmi-v3-ledger-head">
-    <span class="hmi-v3-ledger-title">Library at a glance</span>
-    <span class="hmi-v3-ledger-refresh">UPDATED ${refreshDate}</span>
-  </div>
-  <div class="hmi-v3-ledger-body">
-${body}
-    <p class="hmi-v3-ledger-note">Source and evidence counts reflect the current collection.</p>
-  </div>
-  <a class="hmi-v3-ledger-coverage" href="coverage/">Explore coverage <span aria-hidden="true">&rarr;</span></a>
-</div>
+      <p class="hmi-v3-coverage-summary">
+        <span><strong>${fmt(c.source_peer_reviewed)}</strong> peer-reviewed sources</span>
+        <span><strong>${fmt(c.source_government)}</strong> government sources</span>
+        <a href="/coverage">Explore coverage</a>
+      </p>
 ${endMarker}`
 }
 
@@ -289,36 +270,6 @@ function asArray(value) {
   if (Array.isArray(value)) return value
   if (value === null || value === undefined || value === "") return []
   return [value]
-}
-
-function upsertHomepageBlock(filePath, block) {
-  if (!fs.existsSync(filePath)) {
-    console.error(`Homepage not found at ${filePath}`)
-    process.exit(1)
-  }
-  const text = fs.readFileSync(filePath, "utf8")
-  const pattern = new RegExp(`${escapeRegExp(beginMarker)}[\\s\\S]*?${escapeRegExp(endMarker)}`)
-
-  let next
-  if (pattern.test(text)) {
-    // Function replacer: keep `$&`/`$1`/`$'`/`` $` `` in the generated block
-    // literal rather than letting String.replace treat them as backreferences
-    // (the source-legend idempotency bug class).
-    next = text.replace(pattern, () => block)
-  } else {
-    // Insert after the hero section, before the feature grid. If the hero
-    // section isn't where expected, append at the end of the file.
-    const heroEnd = text.indexOf("</section>", text.indexOf('class="hmi-home-hero"'))
-    if (heroEnd >= 0) {
-      const insertAt = heroEnd + "</section>".length
-      next = `${text.slice(0, insertAt)}\n\n${block}\n${text.slice(insertAt)}`
-    } else {
-      next = `${text.trimEnd()}\n\n${block}\n`
-    }
-  }
-
-  if (next === text) return
-  fs.writeFileSync(filePath, next, "utf8")
 }
 
 function upsertFeatureGridBlock(filePath, block) {
