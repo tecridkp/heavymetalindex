@@ -1,6 +1,13 @@
 import { QuartzComponent, QuartzComponentConstructor, QuartzComponentProps } from "./types"
 import style from "./styles/footer.scss"
 
+const instituteLogo = {
+  src: "/static/ics-logo-transparent.png",
+  width: 2170,
+  height: 725,
+  loading: "lazy",
+} as const
+
 // Columns and labels from "Heavy Metal Index v3.dc.html" footerCols (line 2389).
 // Surfaces with no published page are omitted. The change log is internal
 // and is not linked. "Structured exports" is the licensing page.
@@ -55,7 +62,7 @@ const footerSections = [
 ]
 
 export default (() => {
-  const Footer: QuartzComponent = ({ displayClass }: QuartzComponentProps) => {
+  const Footer: QuartzComponent = ({ displayClass, fileData }: QuartzComponentProps) => {
     const year = new Date().getFullYear()
     return (
       <footer id="site-footer" class={`site-footer ${displayClass ?? ""}`}>
@@ -133,6 +140,16 @@ export default (() => {
           </p>
           <p>© {year} Institute of Contaminant Standards (ICS). Heavy Metal Index is a public reference project.</p>
           <p>Reference only. Not medical, legal, regulatory, or product-certification advice.</p>
+          {fileData.slug === "index" && (
+            <div class="site-footer-institute">
+              <img class="site-footer-institute-mark" {...instituteLogo} alt="" />
+              <img
+                class="site-footer-institute-wordmark"
+                {...instituteLogo}
+                alt="Institute of Contaminant Standards"
+              />
+            </div>
+          )}
         </div>
       </footer>
     )

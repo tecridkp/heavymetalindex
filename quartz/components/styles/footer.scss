@@ -310,6 +310,37 @@ footer.site-footer {
   & a { color: rgba(255, 255, 255, 0.66); }
 }
 
+.site-footer-institute {
+  display: grid;
+  flex: 0 0 100%;
+  grid-template-columns: minmax(0, 1fr);
+  justify-items: center;
+  margin-top: 0.75rem;
+
+  img {
+    grid-area: 1 / 1;
+    display: block;
+    width: min(100%, 22rem);
+    height: auto;
+    aspect-ratio: 6.5;
+    object-fit: cover;
+    margin: 0;
+    border-radius: 0;
+  }
+
+  // Split in the transparent gap so recoloring the lettering preserves the yellow ICS mark.
+  .site-footer-institute-mark { clip-path: inset(0 67% 0 0); }
+  .site-footer-institute-wordmark {
+    clip-path: inset(0 0 0 33%);
+    filter: brightness(0) invert(1);
+  }
+
+  @media (max-width: 44rem) {
+    // Keep the wordmark above the fixed Ask the Index and scroll-to-top controls.
+    margin-bottom: max(3.5rem, env(safe-area-inset-bottom));
+  }
+}
+
 // NOTE: a `@media (max-width: 1149px)` block used to sit here, collapsing the
 // footer to one column with 24px padding. It was invented. v3's footer is a
 // plain inline style (artifact 1483 and 1500) with NO `w ?` ternary — every
