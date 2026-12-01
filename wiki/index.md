@@ -48,7 +48,8 @@ hero_image_alt: "Unmarked glass laboratory vessels, a closed notebook, sampling 
       <li class="hmi-v3-workflow-step hmi-v3-workflow-question">
         <p class="hmi-v3-workflow-label">Research question</p>
         <p class="hmi-v3-workflow-prompt">How does cooking affect inorganic arsenic in rice?</p>
-        <a class="hmi-v3-workflow-link" href="/ask?q=How%20does%20cooking%20affect%20inorganic%20arsenic%20in%20rice%3F">Try this question</a>
+        <button type="button" class="hmi-v3-workflow-link hmi-v3-workflow-trigger" aria-controls="ask-index-panel"
+          data-ask-index-question="How does cooking affect inorganic arsenic in rice?">Try this question</button>
       </li>
       <li class="hmi-v3-workflow-step hmi-v3-workflow-finding">
         <div class="hmi-v3-workflow-finding-head">
@@ -82,46 +83,6 @@ hero_image_alt: "Unmarked glass laboratory vessels, a closed notebook, sampling 
         <a class="hmi-v3-workflow-link" href="/sources/carey2015-rice-arsenic-percolating-cooking">Read the source record</a>
       </li>
     </ol>
-  </div>
-</section>
-
-<section class="hmi-v3-use-case" aria-labelledby="hmi-home-use-case-title">
-  <div class="hmi-v3-use-case-inner">
-    <div class="hmi-v3-workflow-head">
-      <h2 id="hmi-home-use-case-title">From olive oil research to a published standard</h2>
-    </div>
-    <ol class="hmi-v3-workflow-steps" role="list" aria-label="How the olive oil standard cites inorganic arsenic research">
-      <li class="hmi-v3-workflow-step">
-        <p class="hmi-v3-workflow-label">Published research</p>
-        <h3>Measuring arsenic by form</h3>
-        <p>Bodur et al. (2023) tested two olive oil samples from a market in Istanbul for arsenite and arsenate.</p>
-        <a class="hmi-v3-workflow-link" href="https://www.sciencedirect.com/science/article/abs/pii/S0889157523004052">Read the study</a>
-      </li>
-      <li class="hmi-v3-workflow-step hmi-v3-workflow-finding">
-        <div class="hmi-v3-workflow-finding-head">
-          <div>
-            <p class="hmi-v3-workflow-label">Heavy Metal Index</p>
-            <h3>Inorganic arsenic results</h3>
-          </div>
-          <span class="hmi-v3-workflow-element" aria-hidden="true"></span>
-        </div>
-        <div class="hmi-v3-workflow-measures">
-          <dl class="hmi-v3-use-case-measures">
-            <div><dt>Arsenite</dt><dd>Below detection</dd></div>
-            <div><dt>Arsenate</dt><dd>Below detection</dd></div>
-          </dl>
-          <p class="hmi-v3-workflow-context">Results for the two samples under the study’s method.</p>
-        </div>
-        <a class="hmi-v3-workflow-link" href="/ingredients/olive-oil#heavy-metal-contamination-profile">Explore the Olive Oil profile</a>
-      </li>
-      <li class="hmi-v3-workflow-step">
-        <p class="hmi-v3-workflow-label">Heavy Metal Tested &amp; Certified</p>
-        <h3>Olive oil standard</h3>
-        <p>The standard cites this study in its discussion of inorganic arsenic. Its published requirement applies to total arsenic, which includes both forms.</p>
-        <a class="hmi-v3-workflow-link" href="https://heavymetalcertified.com/standards/olive-oil#occurrence-and-derivation-rationale">Read the standard’s rationale</a>
-      </li>
-    </ol>
-    <p class="hmi-v3-use-case-affiliation">Both projects are maintained by the Institute of Contaminant Standards.</p>
   </div>
 </section>
 
@@ -293,16 +254,6 @@ hero_image_alt: "Unmarked glass laboratory vessels, a closed notebook, sampling 
       <a href="errata/">Errata and revisions &rarr;</a>
     </div>
   </div>
-  </div>
-</section>
-
-<section class="hmi-v3-reader" aria-labelledby="hmi-home-reader-title">
-  <div class="hmi-v3-reader-inner">
-    <div>
-      <h2 id="hmi-home-reader-title">How do you use the Index?</h2>
-      <p>Tell the editorial team what you used it for and what you found helpful.</p>
-    </div>
-    <a class="hmi-v3-reader-link" href="mailto:karen@paleofoundation.com?subject=Heavy%20Metal%20Index%20reader%20experience">Share your experience</a>
   </div>
 </section>
 

@@ -240,8 +240,7 @@
 }
 
 .hmi-v3-workflow-inner,
-.hmi-v3-start-inner,
-.hmi-v3-use-case-inner {
+.hmi-v3-start-inner {
   box-sizing: border-box;
   max-width: 1440px;
   margin: 0 auto;
@@ -272,21 +271,12 @@
 
 .hmi-v3-workflow-steps {
   --workflow-gap: clamp(26px, 3.4vw, 54px);
-  --workflow-connector: #f8d275;
-  --workflow-connector-start: #eab781;
   display: grid;
   grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.4fr) minmax(0, 0.94fr);
   align-items: center;
   gap: var(--workflow-gap);
   margin: 0;
-  padding: clamp(26px, 4vw, 64px);
-  border: 1px solid #e4bccf5c;
-  border-radius: 22px;
-  background:
-    radial-gradient(ellipse at 50% 45%, #9a5c7636, transparent 67%),
-    radial-gradient(circle, #f4d0e137 1px, transparent 1.5px) center / 22px 22px,
-    linear-gradient(155deg, #2c1527, #422238);
-  box-shadow: 0 28px 80px #3516264d;
+  padding: 0 clamp(26px, 4vw, 64px);
   list-style: none;
 }
 
@@ -298,7 +288,7 @@
   border-radius: 13px;
   background: #422437;
   color: #f4e3ec;
-  box-shadow: 0 14px 28px #27101d50;
+  box-shadow: 0 12px 24px -8px #2b11264d, 0 36px 64px -26px #25101ed0;
 
   h3 {
     color: #fffafc;
@@ -320,9 +310,9 @@
     height: 8px;
     transform: translateY(-50%);
     background:
-      radial-gradient(circle, var(--workflow-connector) 42%, transparent 62%) left center / 8px 8px no-repeat,
-      radial-gradient(circle, var(--workflow-connector) 42%, transparent 62%) right center / 8px 8px no-repeat,
-      linear-gradient(90deg, var(--workflow-connector-start), var(--workflow-connector)) center / 100% 1px no-repeat;
+      radial-gradient(circle, #f8d275 42%, transparent 62%) left center / 8px 8px no-repeat,
+      radial-gradient(circle, #f8d275 42%, transparent 62%) right center / 8px 8px no-repeat,
+      linear-gradient(90deg, #eab781, #f8d275) center / 100% 1px no-repeat;
   }
 }
 
@@ -446,10 +436,28 @@
   &:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
 }
 
+.hmi-v3-workflow-trigger {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  font-family: inherit;
+  cursor: pointer;
+}
+
 .hmi-v3-home .hmi-v3-workflow-finding .hmi-v3-workflow-link {
   color: #73314e;
 
   &:hover { color: #401326; }
+}
+
+body[data-slug="index"] .ask-index {
+  right: auto;
+  left: max(var(--ask-index-left, var(--ask-index-edge)), env(safe-area-inset-left));
+
+  .ask-index-panel {
+    right: auto;
+    left: 0;
+  }
 }
 
 @media (max-width: 940px) {
@@ -458,6 +466,7 @@
     grid-template-columns: minmax(0, 1fr);
     max-width: 570px;
     margin-inline: auto;
+    padding-inline: 0;
   }
 
   .hmi-v3-workflow-step + .hmi-v3-workflow-step::before {
@@ -469,11 +478,6 @@
 }
 
 @media (max-width: 480px) {
-  .hmi-v3-workflow-steps {
-    padding: 15px;
-    border-radius: 16px;
-  }
-
   .hmi-v3-workflow-measures { padding: 10px; }
 }
 
@@ -550,131 +554,16 @@
   letter-spacing: 0.03em;
 }
 
-/* ══ how the olive oil study is cited in the standard ════════════════ */
-.hmi-v3-use-case {
-  border-bottom: 1px solid #eee3e9;
-  background: var(--hmi-home-paper);
-
-  .hmi-v3-workflow-head {
-    max-width: 760px;
-    margin-bottom: clamp(28px, 4vw, 50px);
-
-    h2 {
-      color: #571a2c;
-      font: 400 clamp(32px, 3.7vw, 52px)/1.14 Lora, serif;
-    }
-  }
-
-  .hmi-v3-workflow-steps {
-    --workflow-connector: #8d4667;
-    --workflow-connector-start: #a15b7c;
-    border-color: #dfc7d4;
-    background:
-      radial-gradient(circle, #8b527247 1px, transparent 1.5px) center / 22px 22px,
-      linear-gradient(152deg, #f7eef3, #e9d2df);
-    box-shadow: 0 20px 56px #57274117;
-  }
-
-  .hmi-v3-workflow-step {
-    border-color: #dfc7d4;
-    background: #faeff5;
-    color: #4d3643;
-    box-shadow: 0 12px 26px #57274119;
-
-    h3 { color: #531d35; }
-    h3 > a[role="anchor"] { display: none; }
-    p.hmi-v3-workflow-label { color: #794762; }
-  }
-
-  .hmi-v3-workflow-finding { background: var(--hmi-home-paper); }
-}
-
-.hmi-v3-use-case-inner { padding-block: 20px clamp(52px, 6.5vw, 88px); }
-
-.hmi-v3-home .hmi-v3-use-case .hmi-v3-workflow-link {
-  color: #783452;
-
-  &:hover { color: #401326; }
-  .external-icon { display: none; }
-}
-
-.hmi-v3-use-case-measures {
-  margin: 0;
-
-  > div {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-between;
-    gap: 4px 12px;
-    padding-block: 8px;
-  }
-
-  > div + div { border-top: 1px solid #e6d5de; }
-
-  dt, dd {
-    margin: 0;
-    color: #513543;
-    font-size: 0.875rem;
-    line-height: 1.4;
-  }
-
-  dd { color: #73314e; font-family: "IBM Plex Mono", monospace; }
-}
-
-.hmi-v3-use-case .hmi-v3-use-case-affiliation {
-  max-width: none;
-  margin: 24px 0 0;
-  color: #6a4e5e;
-  text-align: center;
-  font-size: 0.875rem;
-}
-
 @media (max-width: 800px) {
   .hmi-v3-workflow-inner,
-  .hmi-v3-start-inner,
-  .hmi-v3-use-case-inner { padding-inline: 24px; }
+  .hmi-v3-start-inner { padding-inline: 24px; }
 
   .hmi-v3-start-grid,
   .hmi-v3-start-library { grid-template-columns: minmax(0, 1fr); }
 }
 
-/* ══ reader feedback ══════════════════════════════════════════════════ */
-.hmi-v3-reader { background: #f6ecf0; }
-
-.hmi-v3-reader-inner {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  align-items: center;
-  gap: 20px 36px;
-  max-width: var(--article-max-width);
-  margin: 0 auto;
-  padding: 48px var(--article-outer-gutter);
-
-  h2 { color: #571a2c; font: 400 clamp(26px, 3vw, 38px)/1.15 Lora, serif; }
-  p { margin: 10px 0 0; color: #55474d; font-size: 1rem; line-height: 1.55; }
-}
-
-.hmi-v3-home .hmi-v3-reader-link {
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
-  padding: 8px 14px;
-  border: 1px solid #7b153b;
-  border-radius: 3px;
-  color: #5b0d2a;
-  font-size: 0.875rem;
-  text-decoration: none;
-
-  &:hover { background: #eddbe3; }
-  &:focus-visible { outline: 2px solid #7b153b; outline-offset: 3px; }
-  .external-icon { display: none; }
-}
-
 .hmi-v3-workflow-inner h2,
-.hmi-v3-start-inner h2,
-.hmi-v3-use-case-inner h2,
-.hmi-v3-reader-inner h2 { padding-bottom: 0; border-bottom: 0; }
+.hmi-v3-start-inner h2 { padding-bottom: 0; border-bottom: 0; }
 
 /* ══ split bands (v3 149-161, 222-242) ════════════════════════════════ */
 .hmi-v3-split { background: #faf7f4; }
@@ -1062,10 +951,6 @@
 @media (max-width: 480px) {
   .hmi-v3-hero-links { flex-direction: column; }
   .hmi-v3-home .hmi-v3-hero-action { width: 100%; }
-}
-
-@media (max-width: 800px) {
-  .hmi-v3-reader-inner { padding-inline: 24px; }
 }
 
 @media (prefers-reduced-motion: reduce) {

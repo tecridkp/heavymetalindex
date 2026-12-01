@@ -29,12 +29,10 @@ const HOME_CHILD_CLASSES = new Set([
   "hmi-v3-hero",
   "hmi-v3-workflow",
   "hmi-v3-start",
-  "hmi-v3-use-case",
   "hmi-v3-split",
   "hmi-v3-registries",
   "hmi-home-metals",
   "hmi-v3-trust",
-  "hmi-v3-reader",
   "hmi-v3-rev",
 ])
 

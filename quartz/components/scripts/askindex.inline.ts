@@ -312,7 +312,9 @@ function setupLauncher(launcher: HTMLElement, signal: AbortSignal) {
   const panel = launcher.querySelector<HTMLElement>(".ask-index-panel")!
   const close = launcher.querySelector<HTMLButtonElement>(".ask-index-close")!
   const input = panel.querySelector("textarea")!
+  const example = document.querySelector<HTMLButtonElement>("[data-ask-index-question]")
   const viewport = window.visualViewport
+  let returnFocus = button
   const adjustToKeyboard = () => {
     if (!viewport || viewport.scale !== 1) return
     const offset = Math.max(0, window.innerHeight - viewport.height - viewport.offsetTop)
@@ -322,13 +324,22 @@ function setupLauncher(launcher: HTMLElement, signal: AbortSignal) {
     panel.hidden = !open
     button.setAttribute("aria-expanded", String(open))
     adjustToKeyboard()
-    const target = open ? (matchMedia("(pointer: coarse)").matches ? close : input) : button
+    const target = open ? (matchMedia("(pointer: coarse)").matches ? close : input) : returnFocus
     target.focus({ preventScroll: true })
   }
 
   viewport?.addEventListener("resize", adjustToKeyboard, { signal })
   viewport?.addEventListener("scroll", adjustToKeyboard, { signal })
-  button.addEventListener("click", () => toggle(panel.hidden), { signal })
+  button.addEventListener("click", () => {
+    returnFocus = button
+    toggle(panel.hidden)
+  }, { signal })
+  example?.addEventListener("click", () => {
+    const question = example.dataset.askIndexQuestion
+    if (question && !input.value.trim()) input.value = question.slice(0, input.maxLength)
+    returnFocus = example
+    toggle(true)
+  }, { signal })
   close.addEventListener("click", () => toggle(false), { signal })
   launcher.addEventListener("keydown", (event) => {
     if (event.key === "Escape" && !panel.hidden) {
