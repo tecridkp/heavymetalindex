@@ -156,12 +156,7 @@ export default ((_userOpts?: Partial<TopNavOptions>) => {
     )
   }
 
-  // TopNav owns the site's two global interactive affordances, so it carries
-  // their bundles. Quartz only emits css/afterDOMLoaded for components that
-  // appear in a quartz.layout.ts slot; the standalone Search and AskIndex
-  // components were dropped from the layout during the proof port, which
-  // silently un-shipped search.inline.ts and askindex.inline.ts and left the
-  // homepage search box and the /ask form with no handler at all.
+  // Register the shared search and Ask assets for the full page and floating panel.
   TopNav.css = [style, searchStyle, askStyle]
   TopNav.afterDOMLoaded = [script, searchScript, askScript]
   return TopNav
