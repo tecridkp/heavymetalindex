@@ -44,12 +44,12 @@ function measureRoute(home: HTMLElement, search: HTMLElement) {
   }
 
   cards(".hmi-v3-workflow-step")
-  heading("#hmi-home-start-title")
+  heading("#hmi-browse-title")
   cards(".hmi-browse-box")
   heading("#hmi-reference-title")
   cards(".hmi-v3-registry")
-  heading(".hmi-home-metals-head h2")
   heading(".hmi-v3-faq h2")
+  heading("#hmi-featured-title")
   const field = rect(search)
   const start = point(Math.min(box.width - 9, field.left + field.width + Math.min(64, box.width * .037)), field.top + field.height / 2)
   const path = new GuidePath(start)

@@ -89,43 +89,6 @@ hero_image_alt: "Unmarked glass laboratory vessels, a closed notebook, sampling 
   </div>
 </section>
 
-<section class="hmi-v3-start" aria-labelledby="hmi-home-start-title">
-  <div class="hmi-v3-start-inner">
-    <h2 id="hmi-home-start-title">Start here</h2>
-    <div class="hmi-v3-start-grid">
-      <a class="hmi-v3-start-row" href="metals/lead/">
-        <span class="hmi-v3-start-n">Metal profile</span>
-        <span class="hmi-v3-start-t">Lead (Pb)</span>
-        <span class="hmi-v3-start-d">The metal for which no agency has identified a safe level in children, and what each body has set instead.</span>
-      </a>
-      <a class="hmi-v3-start-row" href="products/baby-cereals-dry-rice-based/">
-        <span class="hmi-v3-start-n">Product category</span>
-        <span class="hmi-v3-start-t">Baby cereal, rice-based</span>
-        <span class="hmi-v3-start-d">A category profile assembled from its inputs, at the highest intake per unit body weight in the food supply.</span>
-      </a>
-      <a class="hmi-v3-start-row" href="regulations/fda-closer-to-zero/">
-        <span class="hmi-v3-start-n">Regulation</span>
-        <span class="hmi-v3-start-t">FDA Closer to Zero</span>
-        <span class="hmi-v3-start-d">Interim reference levels and matrix-specific action levels, with their legal status stated plainly.</span>
-      </a>
-    </div>
-    <nav class="hmi-v3-start-library" aria-label="Research library">
-      <a href="synthesis/">
-        <span class="hmi-v3-start-t">Synthesis findings</span>
-        <span class="hmi-v3-start-d">Where the corpus supports a conclusion across studies, graded, with the dissenting evidence named.</span>
-      </a>
-      <a href="publications/">
-        <span class="hmi-v3-start-t">Publications</span>
-        <span class="hmi-v3-start-d">Every Heavy Metal Index scholarly work, with the author, the date, a DOI when one has been minted, and a direct PDF link. No login required.</span>
-      </a>
-      <a href="sources/">
-        <span class="hmi-v3-start-t">The source archive</span>
-        <span class="hmi-v3-start-d">Every document behind the Index, with extracted values, reported methods, and a file hash.</span>
-      </a>
-    </nav>
-  </div>
-</section>
-
 <section class="hmi-v3-browse" aria-labelledby="hmi-browse-title">
   <div class="hmi-browse-inner">
     <h2 id="hmi-browse-title">Browse the index</h2>
@@ -216,70 +179,6 @@ hero_image_alt: "Unmarked glass laboratory vessels, a closed notebook, sampling 
 </section>
 <!-- END: hmi-feature-grid -->
 
-<!-- BEGIN: hmi-metal-registry -->
-<section class="hmi-home-metals" aria-label="Metal registry">
-  <div class="hmi-home-metals-head">
-    <h2>Metal registry</h2>
-    <a class="hmi-home-metals-all" href="metals/">All metals &rarr;</a>
-  </div>
-  <table class="hmi-metal-table">
-    <thead>
-      <tr><th>Metal</th><th>Sources</th><th>Reference value status</th><th>Driver matrices</th></tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td class="hmi-metal-name"><a href="metals/cadmium/">Cadmium</a> <span>Cd</span></td>
-        <td class="hmi-metal-n">2,103</td>
-        <td><span class="hmi-metal-tag hmi-metal-tag--value">EFSA TWI</span></td>
-        <td class="hmi-metal-drivers">Cocoa, leafy greens, root vegetables, offal</td>
-      </tr>
-      <tr>
-        <td class="hmi-metal-name"><a href="metals/lead/">Lead</a> <span>Pb</span></td>
-        <td class="hmi-metal-n">2,034</td>
-        <td><span class="hmi-metal-tag hmi-metal-tag--none">No tolerable intake</span></td>
-        <td class="hmi-metal-drivers">Cereals, root vegetables, spices, infant foods</td>
-      </tr>
-      <tr>
-        <td class="hmi-metal-name"><a href="metals/chromium/">Chromium</a> <span>Cr</span></td>
-        <td class="hmi-metal-n">1,017</td>
-        <td><span class="hmi-metal-tag hmi-metal-tag--species">Species-specific</span></td>
-        <td class="hmi-metal-drivers">Processing contact, drinking water</td>
-      </tr>
-      <tr>
-        <td class="hmi-metal-name"><a href="metals/nickel/">Nickel</a> <span>Ni</span></td>
-        <td class="hmi-metal-n">935</td>
-        <td><span class="hmi-metal-tag hmi-metal-tag--value">EU maximum levels</span></td>
-        <td class="hmi-metal-drivers">Legumes, nuts, cocoa, equipment contact</td>
-      </tr>
-      <tr>
-        <td class="hmi-metal-name"><a href="metals/aluminum/">Aluminum</a> <span>Al</span></td>
-        <td class="hmi-metal-n">585</td>
-        <td><span class="hmi-metal-tag hmi-metal-tag--value">EFSA TWI</span></td>
-        <td class="hmi-metal-drivers">Additives, packaging contact, botanicals</td>
-      </tr>
-      <tr>
-        <td class="hmi-metal-name"><a href="metals/arsenic-total/">Arsenic</a> <span>As</span></td>
-        <td class="hmi-metal-n">445</td>
-        <td><span class="hmi-metal-tag hmi-metal-tag--species">Species-specific</span></td>
-        <td class="hmi-metal-drivers">Rice, seaweed, drinking water, apple juice</td>
-      </tr>
-      <tr>
-        <td class="hmi-metal-name"><a href="metals/mercury-total/">Mercury</a> <span>Hg</span></td>
-        <td class="hmi-metal-n">315</td>
-        <td><span class="hmi-metal-tag hmi-metal-tag--value">JECFA PTWI, MeHg</span></td>
-        <td class="hmi-metal-drivers">Predatory fish, shellfish</td>
-      </tr>
-      <tr>
-        <td class="hmi-metal-name"><a href="metals/tin/">Tin</a> <span>Sn</span></td>
-        <td class="hmi-metal-n">239</td>
-        <td><span class="hmi-metal-tag hmi-metal-tag--species">Codex ML</span></td>
-        <td class="hmi-metal-drivers">Canned foods, acidic matrices</td>
-      </tr>
-    </tbody>
-  </table>
-</section>
-<!-- END: hmi-metal-registry -->
-
 <section class="hmi-v3-trust" aria-label="How the Index is kept honest">
   <div class="hmi-v3-trust-inner">
   <h2>How the Index is kept honest</h2>
@@ -339,62 +238,40 @@ hero_image_alt: "Unmarked glass laboratory vessels, a closed notebook, sampling 
   </div>
 </section>
 
-<!-- BEGIN: hmi-home-recently-updated -->
-<section class="hmi-v3-rev" data-no-cite aria-label="Recently revised">
-  <div class="hmi-v3-rev-inner">
-  <div class="hmi-v3-rev-head">
-    <h2>Recently revised</h2>
-    <a class="hmi-v3-rev-all" href="audits/">Full update history &rarr;</a>
-  </div>
-  <div class="hmi-v3-rev-grid">
-    <div class="hmi-v3-rev-row">
-      <time class="hmi-v3-rev-d" datetime="2026-10-16">16 Oct 2026</time>
-      <a class="hmi-v3-rev-t" href="metals/aluminum/">Aluminum</a>
-      <span class="hmi-v3-rev-k">Metal</span>
-    </div>
-    <div class="hmi-v3-rev-row">
-      <time class="hmi-v3-rev-d" datetime="2026-10-22">22 Oct 2026</time>
-      <a class="hmi-v3-rev-t" href="ingredients/algae/">Algae</a>
-      <span class="hmi-v3-rev-k">Ingredient</span>
-    </div>
-    <div class="hmi-v3-rev-row">
-      <time class="hmi-v3-rev-d" datetime="2026-10-15">15 Oct 2026</time>
-      <a class="hmi-v3-rev-t" href="products/art-craft-materials/">Art &amp; craft materials</a>
-      <span class="hmi-v3-rev-k">Product</span>
-    </div>
-    <div class="hmi-v3-rev-row">
-      <time class="hmi-v3-rev-d" datetime="2026-10-16">16 Oct 2026</time>
-      <a class="hmi-v3-rev-t" href="metals/cadmium/">Cadmium</a>
-      <span class="hmi-v3-rev-k">Metal</span>
-    </div>
-    <div class="hmi-v3-rev-row">
-      <time class="hmi-v3-rev-d" datetime="2026-10-22">22 Oct 2026</time>
-      <a class="hmi-v3-rev-t" href="ingredients/brassica/">Brassica vegetables</a>
-      <span class="hmi-v3-rev-k">Ingredient</span>
-    </div>
-    <div class="hmi-v3-rev-row">
-      <time class="hmi-v3-rev-d" datetime="2026-10-15">15 Oct 2026</time>
-      <a class="hmi-v3-rev-t" href="products/automatic-dishwasher-detergents/">Automatic dishwasher detergents</a>
-      <span class="hmi-v3-rev-k">Product</span>
-    </div>
-    <div class="hmi-v3-rev-row">
-      <time class="hmi-v3-rev-d" datetime="2026-10-16">16 Oct 2026</time>
-      <a class="hmi-v3-rev-t" href="metals/lead/">Lead</a>
-      <span class="hmi-v3-rev-k">Metal</span>
-    </div>
-    <div class="hmi-v3-rev-row">
-      <time class="hmi-v3-rev-d" datetime="2026-10-22">22 Oct 2026</time>
-      <a class="hmi-v3-rev-t" href="ingredients/cassava/">Cassava</a>
-      <span class="hmi-v3-rev-k">Ingredient</span>
-    </div>
-    <div class="hmi-v3-rev-row">
-      <time class="hmi-v3-rev-d" datetime="2026-10-15">15 Oct 2026</time>
-      <a class="hmi-v3-rev-t" href="products/baby-food/">Baby Food</a>
-      <span class="hmi-v3-rev-k">Product</span>
-    </div>
-  </div>
+<section class="hmi-v3-featured" aria-labelledby="hmi-featured-title">
+  <div class="hmi-featured-inner">
+    <h2 id="hmi-featured-title">From the evidence library</h2>
+    <ul class="hmi-featured-grid" role="list">
+      <li><a class="hmi-featured-card" href="/metals/nickel">
+        <img src="/static/heroes/nickel-legumes-nuts-cocoa.webp" alt="Lentils, nuts, oats and cocoa on a dark work surface." width="2164" height="721" loading="lazy" decoding="async">
+        <span class="hmi-featured-copy">
+          <span class="hmi-featured-title">Where does dietary nickel come from?</span>
+          <span class="hmi-featured-description">Explore the foods that contribute to nickel exposure and the evidence on sensitization.</span>
+        </span>
+      </a></li>
+      <li><a class="hmi-featured-card" href="/metals/lead">
+        <img src="/static/heroes/lead-food-soil-water.webp" alt="Wheat, carrots, dark soil and a glass of water." width="2164" height="727" loading="lazy" decoding="async">
+        <span class="hmi-featured-copy">
+          <span class="hmi-featured-title">How does lead reach food and water?</span>
+          <span class="hmi-featured-description">Trace exposure through food, water, soil and dust, and see how agencies assess it.</span>
+        </span>
+      </a></li>
+      <li><a class="hmi-featured-card" href="/ingredients/rice">
+        <img src="/static/heroes/rice-grain-flour-noodles-cakes.webp" alt="Bowls of rice and rice flour beside noodles and puffed rice." width="2164" height="721" loading="lazy" decoding="async">
+        <span class="hmi-featured-copy">
+          <span class="hmi-featured-title">What can cooking change about arsenic in rice?</span>
+          <span class="hmi-featured-description">Compare reported measurements across rice types and preparation methods.</span>
+        </span>
+      </a></li>
+      <li><a class="hmi-featured-card" href="/ingredients/cocoa">
+        <img src="/static/heroes/cadmium-cocoa-grains-crops.webp" alt="Dark chocolate, cocoa beans, wheat and spinach beside soil." width="2164" height="721" loading="lazy" decoding="async">
+        <span class="hmi-featured-copy">
+          <span class="hmi-featured-title">Why does cadmium vary across cocoa samples?</span>
+          <span class="hmi-featured-description">Follow the measurements across growing regions and forms of cocoa.</span>
+        </span>
+      </a></li>
+    </ul>
   </div>
 </section>
-<!-- END: hmi-home-recently-updated -->
 
 </div>

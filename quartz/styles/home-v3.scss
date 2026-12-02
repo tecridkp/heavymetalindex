@@ -252,8 +252,7 @@
   }
 }
 
-.hmi-v3-workflow-inner,
-.hmi-v3-start-inner {
+.hmi-v3-workflow-inner {
   box-sizing: border-box;
   max-width: 1440px;
   margin: 0 auto;
@@ -530,7 +529,8 @@ body[data-slug="index"]:not(.scrolled) .ask-index-button[aria-expanded="false"] 
 .hmi-v3-workflow-step[data-guide-current] { border-color: #d1a96c; }
 @media (prefers-reduced-motion: no-preference) {
   .hmi-guide-seat { transition: box-shadow 200ms ease-out, background-color 200ms; }
-  .hmi-v3-workflow-step, .hmi-browse-box { transition: border-color 200ms ease-out; }
+  .hmi-v3-workflow-step { transition: border-color 200ms ease-out; }
+  .hmi-browse-box, .hmi-featured-card { transition: background-color 200ms ease-out, border-color 200ms ease-out; }
 }
 
 @media (max-width: 1024px) {
@@ -556,79 +556,6 @@ body[data-slug="index"]:not(.scrolled) .ask-index-button[aria-expanded="false"] 
   .hmi-v3-workflow-measures { padding: 10px; }
 }
 
-/* ══ start here ════════════════════════════════════════════════════════ */
-.hmi-v3-start {
-  background: var(--hmi-home-paper);
-  border-bottom: 1px solid #e8e1db;
-}
-
-.hmi-v3-start-inner {
-  padding-block: clamp(58px, 7vw, 96px) clamp(68px, 8vw, 108px);
-
-  h2 {
-    margin-bottom: clamp(24px, 3.1vw, 44px);
-    color: #571a2c;
-    font: 400 clamp(32px, 3.6vw, 50px)/1.15 Lora, serif;
-  }
-}
-
-.hmi-v3-start-grid,
-.hmi-v3-start-library {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: clamp(18px, 2.4vw, 34px);
-}
-
-.hmi-v3-start .hmi-v3-start-row {
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-  padding: clamp(20px, 2.4vw, 34px);
-  border: 1px solid #e8dce2;
-  border-radius: 10px;
-  background: #faf4f6;
-  text-decoration: none;
-
-  &:hover { background: #f5e8ee; text-decoration: none; }
-  &:focus-visible { outline: 2px solid #7b153b; outline-offset: 3px; }
-}
-
-.hmi-v3-start-library {
-  margin-top: 28px;
-  padding-top: 22px;
-  border-top: 1px solid #e8e1db;
-
-  a {
-    display: flex;
-    flex-direction: column;
-    gap: 6px;
-    padding: 8px 0;
-    text-decoration: none;
-
-    &:hover .hmi-v3-start-t { text-decoration: underline; text-underline-offset: 4px; }
-    &:focus-visible { outline: 2px solid #7b153b; outline-offset: 4px; }
-  }
-
-  .hmi-v3-start-t { font-size: 1.25rem; }
-}
-
-.hmi-v3-start-t {
-  color: #7b153b;
-  font: 400 clamp(23px, 2.2vw, 31px)/1.2 Lora, serif;
-}
-
-.hmi-v3-start-d {
-  color: #55474d;
-  font-size: 1rem;
-  line-height: 1.55;
-}
-
-.hmi-v3-start-n {
-  color: #785766;
-  font: 400 0.8125rem/1.35 "IBM Plex Mono", monospace;
-  letter-spacing: 0.03em;
-}
-
 @media (max-width: 800px) {
   .hmi-v3-hero-inner {
     min-block-size: auto;
@@ -637,17 +564,13 @@ body[data-slug="index"]:not(.scrolled) .ask-index-button[aria-expanded="false"] 
 
   .hmi-v3-workflow-inner { padding-block-start: 44px; }
 
-  .hmi-v3-workflow-inner,
-  .hmi-v3-start-inner { padding-inline: 24px; }
+  .hmi-v3-workflow-inner { padding-inline: 24px; }
 
   .hmi-v3-workflow-steps { padding-left: 12px; }
 
-  .hmi-v3-start-grid,
-  .hmi-v3-start-library { grid-template-columns: minmax(0, 1fr); }
 }
 
-.hmi-v3-workflow-inner h2,
-.hmi-v3-start-inner h2 { padding-bottom: 0; border-bottom: 0; }
+.hmi-v3-workflow-inner h2 { padding-bottom: 0; border-bottom: 0; }
 
 /* ══ split bands (v3 149-161, 222-242) ════════════════════════════════ */
 .hmi-v3-split { background: #faf7f4; }
@@ -747,90 +670,109 @@ body[data-slug="index"]:not(.scrolled) .ask-index-button[aria-expanded="false"] 
   color: #736b6e;
 }
 
-/* The directory reads like an index plate: one elemental strip, then four shelves. */
-.hmi-v3-browse { background: #f7f2eb; color: #412735; }
-.hmi-browse-inner, .hmi-reference-inner, .hmi-v3-registries-inner {
+/* ══ browse the index ════════════════════════════════════════════════ */
+.hmi-v3-browse, .hmi-v3-featured { background: var(--hmi-home-paper); }
+
+.hmi-browse-inner,
+.hmi-featured-inner,
+.hmi-reference-inner,
+.hmi-v3-registries-inner {
   box-sizing: border-box;
   width: 100%;
   max-width: 1440px;
   margin-inline: auto;
   padding-inline: clamp(24px, 5vw, 76px);
 }
-.hmi-browse-inner { padding-block: clamp(52px, 6vw, 90px) clamp(62px, 7vw, 104px); }
-.hmi-v3-home .hmi-browse-inner > h2 {
-  margin: 0 0 clamp(30px, 3vw, 46px);
+
+.hmi-browse-inner, .hmi-featured-inner {
+  padding-block: clamp(58px, 7vw, 96px) clamp(68px, 8vw, 108px);
+}
+
+.hmi-v3-home .hmi-browse-inner > h2,
+.hmi-v3-home .hmi-featured-inner > h2 {
+  margin: 0 0 clamp(26px, 3.1vw, 44px);
   border: 0;
   padding: 0;
-  font: 400 clamp(34px, 3.6vw, 54px)/1.13 Lora, serif;
-  letter-spacing: -.035em;
   color: #571a2c;
+  font: 400 clamp(32px, 3.6vw, 50px)/1.15 Lora, serif;
 }
-.hmi-browse-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 30px 18px; }
+
+.hmi-browse-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(20px, 2.4vw, 34px);
+}
 .hmi-browse-box {
   position: relative;
   min-width: 0;
   margin: 0;
-  box-sizing: border-box;
-  padding: clamp(16px, 1.8vw, 26px);
-  background: #fffdf9;
-  border: 1px solid #d6c9bf;
-  border-radius: 4px;
-  color: #542037;
+  padding: clamp(20px, 2.4vw, 34px);
+  border: 1px solid #e8dce2;
+  border-radius: 10px;
+  background: #faf4f6;
+  color: #55474d;
+
+  &:hover, &:focus-within {
+    background: #f0e2f1;
+    border-color: #dac2d9;
+  }
 }
 .hmi-browse-box[data-guide-current] { border-color: #b38339; }
 .hmi-v3-home .hmi-browse-box h3 {
   margin: 0;
   padding: 0;
-  font: 400 clamp(21px, 1.85vw, 29px)/1.18 Lora, serif;
-  letter-spacing: -.026em;
+  color: #7b153b;
+  font: 400 clamp(23px, 2.05vw, 31px)/1.2 Lora, serif;
 }
-.hmi-browse-box h3 a { color: #571a2c; }
+.hmi-v3-home .hmi-browse-box h3 a { color: inherit; }
 .hmi-browse-box ul {
-  margin: 16px 0 0;
+  margin: 12px 0 0;
   padding: 0;
   list-style: none;
 }
 .hmi-browse-box li { margin: 0; padding: 0; }
-.hmi-browse-box li a {
+.hmi-v3-home .hmi-browse-box li a {
   display: inline-block;
   padding-block: 4px;
-  color: #5c4850;
-  font: 400 .9rem/1.45 Inter, sans-serif;
+  color: #55474d;
+  font: 400 1rem/1.48 Inter, sans-serif;
   text-decoration: underline;
-  text-decoration-color: #cbb8bc;
+  text-decoration-color: #baa3b0;
   text-underline-offset: 3px;
 }
-.hmi-browse-metals { grid-column: 1 / -1; padding-bottom: clamp(20px, 2.1vw, 32px); }
-.hmi-browse-metals-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+.hmi-browse-metals { grid-column: 1 / -1; }
+.hmi-browse-metals-heading { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 16px; }
 .hmi-v3-home .hmi-browse-all {
-  color: #67384c;
+  color: #7b153b;
   text-decoration: underline;
   text-underline-offset: 4px;
-  font: 400 .86rem/1.4 Inter, sans-serif;
+  font: 400 .9rem/1.45 Inter, sans-serif;
 }
 .hmi-browse-box .hmi-browse-elements {
   display: grid;
   grid-template-columns: repeat(6, minmax(0, 1fr));
   gap: 16px 0;
-  margin-top: 24px;
+  margin-top: 21px;
 }
-.hmi-browse-elements li { padding-left: clamp(12px, 2vw, 28px); border-left: 1px solid #e0d6cb; }
+.hmi-browse-elements li { padding-left: clamp(10px, 2vw, 26px); border-left: 1px solid #e4d4de; }
 .hmi-browse-elements li:first-child { padding-left: 0; border-left: 0; }
 .hmi-v3-home .hmi-browse-elements a {
   display: inline-grid;
-  gap: 7px;
+  gap: 6px;
   min-height: 48px;
   padding: 0;
-  color: #615057;
   text-decoration: none;
 }
 .hmi-browse-elements [data-symbol]::before { content: attr(data-symbol); }
 .hmi-browse-elements a span {
-  color: #64233d;
-  font: 400 clamp(28px, 2.6vw, 41px)/1 Lora, serif;
-  letter-spacing: -.04em;
+  color: #7b153b;
+  font: 400 clamp(25px, 2.55vw, 38px)/1 Lora, serif;
 }
-.hmi-v3-home .hmi-browse-box a:hover { color: #841f47; text-decoration: underline; text-underline-offset: 4px; }
+.hmi-v3-home .hmi-browse-box a:hover {
+  color: #63244d;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
 .hmi-v3-browse a:focus-visible, .hmi-v3-reference a:focus-visible, .hmi-v3-registry:focus-visible {
   outline: 2px solid currentColor;
   outline-offset: 3px;
@@ -901,93 +843,6 @@ body[data-slug="index"]:not(.scrolled) .ask-index-button[aria-expanded="false"] 
   .hmi-browse-grid { grid-template-columns: minmax(0, 1fr); gap: 22px; }
   .hmi-browse-box li a { padding-block: 6px; }
   .hmi-v3-registries .hmi-v3-registries-inner { padding: 60px 24px; column-gap: 22px; }
-}
-
-/* ══ metal registry (v3 177-204) ══════════════════════════════════════ */
-.hmi-home-metals {
-  background: #faf7f4;
-  max-width: 1760px;
-  margin: 0 auto;
-  padding: 88px 48px;
-}
-
-.hmi-home-metals-head {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  margin-bottom: 34px;
-
-  & h2 {
-    font-family: Lora, serif;
-    font-weight: 400;
-    font-size: 34px;
-    color: #2b1f24;
-    margin: 0;
-    border: 0;
-    padding: 0;
-  }
-}
-
-.hmi-home-metals-all {
-  font-family: "IBM Plex Mono", monospace;
-  font-size: 11px;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: #7b153b;
-}
-
-.hmi-metal-table {
-  width: 100%;
-  font-size: 14px;
-  border-collapse: collapse;
-
-  & th {
-    text-align: left;
-    padding: 0 16px 12px 0;
-    font-family: "IBM Plex Mono", monospace;
-    font-size: 9.5px;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
-    font-weight: 400;
-    color: #a9a1a2;
-    border-bottom: 1px solid #cfc4c6;
-  }
-
-  & td {
-    padding: 16px 16px 16px 0;
-    border-bottom: 1px solid #ece5e0;
-    vertical-align: top;
-  }
-}
-
-.hmi-metal-name {
-  white-space: nowrap;
-
-  & a { font-family: Lora, serif; font-weight: 400; font-size: 19px; color: #7b153b; }
-  & span { font-family: "IBM Plex Mono", monospace; font-size: 11px; color: #b7aeb0; }
-}
-
-.hmi-metal-n {
-  font-family: "IBM Plex Mono", monospace;
-  font-size: 13px;
-  color: #2b1f24;
-  font-variant-numeric: tabular-nums;
-}
-
-.hmi-metal-drivers { color: #736b6e; line-height: 1.5; }
-
-.hmi-metal-tag {
-  font-family: "IBM Plex Mono", monospace;
-  font-size: 9.5px;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  padding: 4px 8px;
-  border-radius: 2px;
-  white-space: nowrap;
-
-  &--none { background: #f6ecf0; color: #7b153b; }
-  &--value { background: #eef1f6; color: #1c43ad; }
-  &--species { background: #f4f0ec; color: #736b6e; }
 }
 
 /* ══ how the Index is kept honest (v3 206-220) ════════════════════════ */
@@ -1095,75 +950,69 @@ body[data-slug="index"]:not(.scrolled) .ask-index-button[aria-expanded="false"] 
   }
 }
 
-/* ══ recently revised (v3 244-259) ════════════════════════════════════ */
-.hmi-v3-rev {
-  background: #faf7f4;
-  border-top: 1px solid #e8e1db;
+/* ══ featured profiles ══════════════════════════════════════════════ */
+.hmi-v3-featured { border-top: 1px solid #e8e1db; }
+
+.hmi-featured-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(16px, 1.8vw, 26px);
+  list-style: none;
+  padding: 0;
+  margin: 0;
 }
 
-.hmi-v3-rev-inner {
-  max-width: 1760px;
-  margin: 0 auto;
-  padding: 72px 48px 80px;
-}
+.hmi-featured-grid > li { display: flex; min-width: 0; margin: 0; padding: 0; }
 
-.hmi-v3-rev-head {
-  margin: 0 0 26px;
+.hmi-v3-home .hmi-featured-card {
   display: flex;
-  align-items: baseline;
-  justify-content: space-between;
+  flex-direction: column;
+  width: 100%;
+  overflow: hidden;
+  background: #4b1526;
+  color: #f5dfac;
+  border-radius: 12px;
+  text-decoration: none;
 
-  & h2 {
-    font-family: Lora, serif;
-    font-weight: 400;
-    font-size: 26px;
-    color: #2b1f24;
+  &:hover {
+    color: #ffe6aa;
+    background: #5b1d32;
+    text-decoration: none;
+  }
+  &:focus-visible { outline: 2px solid #7b153b; outline-offset: 4px; }
+
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
     margin: 0;
     border: 0;
-    padding: 0;
+    border-radius: 0;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    object-position: right center;
   }
 }
 
-.hmi-v3-rev-all {
-  font-family: "IBM Plex Mono", monospace;
-  font-size: 10.5px;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: #7b153b;
-}
-
-.hmi-v3-rev-grid {
+.hmi-featured-copy {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 0 64px;
+  align-content: start;
+  gap: 12px;
+  padding: clamp(18px, 1.85vw, 26px);
 }
-
-.hmi-v3-rev-row {
-  display: grid;
-  grid-template-columns: 92px 1fr auto;
-  gap: 14px;
-  align-items: baseline;
-  padding: 12px 0;
-  border-bottom: 1px dotted #e0d8d2;
+.hmi-featured-title { font: 400 clamp(21px, 1.8vw, 28px)/1.2 Lora, serif; }
+.hmi-featured-card:hover .hmi-featured-title {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: .15em;
 }
+.hmi-featured-description { color: #f0dce2; font-size: .94rem; line-height: 1.55; }
 
-.hmi-v3-rev-d {
-  font-family: "IBM Plex Mono", monospace;
-  font-size: 10.5px;
-  color: #a9a1a2;
+@media (max-width: 1050px) {
+  .hmi-featured-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
-
-.hmi-v3-rev-t {
-  font-size: 13.5px;
-  color: #1c43ad;
-}
-
-.hmi-v3-rev-k {
-  font-family: "IBM Plex Mono", monospace;
-  font-size: 9.5px;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: #b7aeb0;
+@media (max-width: 535px) {
+  .hmi-featured-grid { grid-template-columns: minmax(0, 1fr); }
 }
 
 /* ══ narrow homepage layout ═══════════════════════════════════════════ */
@@ -1185,7 +1034,6 @@ body[data-slug="index"]:not(.scrolled) .ask-index-button[aria-expanded="false"] 
   }
 
   .hmi-v3-trust-grid { grid-template-columns: minmax(0, 1fr); gap: 36px; }
-  .hmi-v3-rev-grid { grid-template-columns: minmax(0, 1fr); }
 }
 
 @media (max-width: 480px) {
@@ -1197,79 +1045,21 @@ body[data-slug="index"]:not(.scrolled) .ask-index-button[aria-expanded="false"] 
   .hmi-v3-home .hmi-v3-hero-action { transition: none; }
 }
 
-/* ══ what v3's HOME A does NOT contain ════════════════════════════════
-   v3 ends at "Recently revised". The build additionally rendered a
-   .page-header above the hero and Component.RelatedPages()'s "See also" band
-   between the last section and the footer; neither exists in the design.
-   Unlayered, so this is authoritative without a specificity fight. */
+// Keep the article page header and related articles out of the homepage layout.
 .proof-home .page-header,
 .proof-home .hmi-related,
 .hmi-v3-home ~ .hmi-related,
 body:has(.hmi-v3-home) .hmi-related { display: none; }
 
-/* ══ neutralise legacy defaults the v3 rules are SILENT about ═════════
-   Layers make v3 win where v3 speaks. Where it says nothing, legacy still
-   fills in — the metal table's th inherited a solid #8b2a4a bar because these
-   rules never declared `background`. v3's table is text on a hairline. */
-.hmi-metal-table,
-.hmi-metal-table thead,
-.hmi-metal-table tbody,
-.hmi-metal-table tr,
-.hmi-metal-table th,
-.hmi-metal-table td {
-  background: none;
-  background-color: transparent;
-  color: inherit;
-}
-
-.hmi-metal-table th {
-  color: #a9a1a2;
-  border-top: 0;
-  border-left: 0;
-  border-right: 0;
-}
-
-.hmi-metal-table td {
-  border-top: 0;
-  border-left: 0;
-  border-right: 0;
-}
-
-.hmi-v3-home {
-  table { border-collapse: collapse; }
-}
-
-/* ══ link-colour precedence ═══════════════════════════════════════════
-   `.hmi-v3-home a { color: #1c43ad }` is (0,1,1) and beats a bare (0,1,0)
-   class, so the two burgundy "→" links were rendering link-blue. v3 uses blue
-   only for prose links and the recently-revised row titles; the section "all"
-   links are #8b2a4a (artifact lines 181, 248). Introduced when the global
-   link rule was added, and found by the element-level diff rather than by any
-   assertion I thought to write. */
-.hmi-v3-home .hmi-home-metals-all,
-.hmi-v3-home .hmi-v3-rev-all,
 .hmi-v3-home .hmi-v3-trust-col a {
   color: #7b153b;
-
   &:hover { color: #5b0d2a; }
 }
-
-/* ══ v3 must SPEAK for every property, not rely on a legacy killer ═════
-   Excluding these classes from proof-design's `a.internal { background/
-   border-radius/padding: 0 !important }` stopped the !important zeroing their
-   padding — but it also handed them back Quartz's internal-link pill, which is
-   why the registry cards grew a blush background and rounded corners. The rule
-   generalises: anywhere v3 is silent, something else fills in. */
-.hmi-v3-registry,
-.hmi-v3-start-row,
-.hmi-v3-rev-t,
-.hmi-v3-start-t {
-  background: none;
-  background-color: transparent;
+.hmi-v3-registry {
+  background: transparent;
   border-radius: 0;
+  padding: 18px 0 0;
 }
-
-.hmi-v3-registry { padding: 18px 0 0; }
 
 /* ══ weight ═══════════════════════════════════════════════════════════
    v3's HOME A declares font-weight on ZERO elements: everything is 400, via
