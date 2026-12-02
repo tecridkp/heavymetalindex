@@ -17,6 +17,8 @@
   --hmi-home-burgundy: #401326;
   --hmi-home-paper: #fffdfb;
   --hmi-home-cream: #f2dfc4;
+  position: relative;
+  isolation: isolate;
 
   h1, h2, h3, h4, h5 { font-weight: 400; margin: 0; }
   a { color: #1c43ad; text-decoration: none; }
@@ -47,6 +49,12 @@
   margin: 0 auto;
   padding-block: clamp(72px, 10svh, 144px);
   padding-inline: var(--article-outer-gutter);
+}
+
+.hmi-v3-home .hmi-v3-hero-inner {
+  // The standard 68px masthead has a 1px rule. Set this before hydration, too.
+  min-block-size: calc(100vh - var(--hmi-masthead-height, 69px));
+  min-block-size: calc(100dvh - var(--hmi-masthead-height, 69px));
 }
 
 .hmi-v3-hero-copy {
@@ -258,7 +266,7 @@
 
 .hmi-v3-workflow-head {
   max-width: 540px;
-  margin: 0 auto clamp(44px, 5.5vw, 84px);
+  margin: 0 auto clamp(100px, 8.5vw, 136px);
   text-align: center;
 
   h2 {
@@ -466,7 +474,66 @@ body[data-slug="index"] .ask-index {
   }
 }
 
+// The first screen is the search page. The reading guide and the floating
+// launcher enter only after the visitor begins to scroll.
+body[data-slug="index"]:not(.scrolled) .ask-index-button[aria-expanded="false"] {
+  visibility: hidden;
+}
+
+.hmi-v3-home > .hmi-evidence-guide {
+  position: absolute;
+  inset: 0 auto auto 0;
+  display: block;
+  width: 100%;
+  max-width: none;
+  overflow: hidden;
+  z-index: 2;
+  pointer-events: none;
+  opacity: 0;
+}
+
+.hmi-v3-home:has(.hmi-v3-hero-search.is-open) > .hmi-evidence-guide {
+  visibility: hidden;
+}
+
+.hmi-guide-trace {
+  fill: none;
+  stroke: url(#hmi-guide-ink);
+  stroke-width: 2.2;
+  stroke-linecap: round;
+  stroke-dasharray: 0.1 7;
+}
+
+.hmi-guide-station {
+  fill: var(--hmi-home-burgundy);
+  stroke: #f1ce84;
+  stroke-width: 1.4;
+}
+
+.hmi-guide-station.on-paper {
+  fill: var(--hmi-home-paper);
+  stroke: #936e48;
+}
+
+.hmi-guide-nib { fill: #f7d17c; stroke: #754d3b; stroke-width: 1; }
+.hmi-guide-pulse { fill: none; stroke: #efc370; stroke-width: 1; opacity: 0; }
+
+.hmi-v3-home[data-evidence-guide] .hmi-v3-workflow-step + .hmi-v3-workflow-step::before {
+  display: none;
+}
+
+.hmi-v3-workflow-step[data-guide-current] {
+  border-color: #e0b775;
+  box-shadow: 0 0 0 1px #e8bd712e, 0 18px 44px -20px #25101ec9;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .hmi-v3-workflow-step { transition: border-color 220ms ease, box-shadow 220ms ease; }
+}
+
 @media (max-width: 1024px) {
+  .hmi-v3-workflow-head { margin-bottom: clamp(48px, 7vw, 74px); }
+
   .hmi-v3-workflow-steps {
     --workflow-gap: 36px;
     grid-template-columns: minmax(0, 1fr);
@@ -570,6 +637,8 @@ body[data-slug="index"] .ask-index {
 
   .hmi-v3-workflow-inner,
   .hmi-v3-start-inner { padding-inline: 24px; }
+
+  .hmi-v3-workflow-steps { padding-left: 12px; }
 
   .hmi-v3-start-grid,
   .hmi-v3-start-library { grid-template-columns: minmax(0, 1fr); }

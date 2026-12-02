@@ -14,6 +14,8 @@ import searchScript from "./scripts/search.inline"
 import askStyle from "./styles/askindex.scss"
 // @ts-ignore — inline script, resolved by Quartz's esbuild loader
 import askScript from "./scripts/askindex.inline"
+// @ts-ignore — inline script, resolved by Quartz's esbuild loader
+import evidenceGuide from "./scripts/homeEvidenceGuide.inline"
 
 // Global, full-width, white sticky top bar. Rendered ONCE per page as the
 // shared `header` (quartz.layout.ts `sharedPageComponents.header = [TopNav()]`)
@@ -158,6 +160,6 @@ export default ((_userOpts?: Partial<TopNavOptions>) => {
 
   // Register the shared search and Ask assets for the full page and floating panel.
   TopNav.css = [style, searchStyle, askStyle]
-  TopNav.afterDOMLoaded = [script, searchScript, askScript]
+  TopNav.afterDOMLoaded = [script, searchScript, askScript, evidenceGuide]
   return TopNav
 }) satisfies QuartzComponentConstructor<TopNavOptions>
