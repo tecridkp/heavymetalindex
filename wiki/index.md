@@ -99,13 +99,37 @@ hero_image_alt: "Unmarked glass laboratory vessels, a closed notebook, sampling 
           <h3>Heavy metals</h3>
           <a class="hmi-browse-all" href="/metals/">All metal profiles</a>
         </div>
-        <ul class="hmi-browse-elements" aria-label="Metal profiles">
-          <li><a href="/metals/nickel"><span aria-hidden="true" data-symbol="Ni"></span>Nickel</a></li>
-          <li><a href="/metals/lead"><span aria-hidden="true" data-symbol="Pb"></span>Lead</a></li>
-          <li><a href="/metals/cadmium"><span aria-hidden="true" data-symbol="Cd"></span>Cadmium</a></li>
-          <li><a href="/metals/arsenic"><span aria-hidden="true" data-symbol="As"></span>Arsenic</a></li>
-          <li><a href="/metals/mercury"><span aria-hidden="true" data-symbol="Hg"></span>Mercury</a></li>
-          <li><a href="/metals/aluminum"><span aria-hidden="true" data-symbol="Al"></span>Aluminum</a></li>
+        <ul class="hmi-browse-elements" role="list" aria-label="Metal profiles">
+          <li><a class="hmi-metal-tile" href="/metals/nickel">
+            <span class="hmi-metal-tile-number" aria-hidden="true">28</span>
+            <span class="hmi-metal-tile-symbol" aria-hidden="true" data-symbol="Ni"></span>
+            <span class="hmi-metal-tile-name">Nickel</span>
+          </a></li>
+          <li><a class="hmi-metal-tile" href="/metals/lead">
+            <span class="hmi-metal-tile-number" aria-hidden="true">82</span>
+            <span class="hmi-metal-tile-symbol" aria-hidden="true" data-symbol="Pb"></span>
+            <span class="hmi-metal-tile-name">Lead</span>
+          </a></li>
+          <li><a class="hmi-metal-tile" href="/metals/cadmium">
+            <span class="hmi-metal-tile-number" aria-hidden="true">48</span>
+            <span class="hmi-metal-tile-symbol" aria-hidden="true" data-symbol="Cd"></span>
+            <span class="hmi-metal-tile-name">Cadmium</span>
+          </a></li>
+          <li><a class="hmi-metal-tile" href="/metals/arsenic">
+            <span class="hmi-metal-tile-number" aria-hidden="true">33</span>
+            <span class="hmi-metal-tile-symbol" aria-hidden="true" data-symbol="As"></span>
+            <span class="hmi-metal-tile-name">Arsenic</span>
+          </a></li>
+          <li><a class="hmi-metal-tile" href="/metals/mercury">
+            <span class="hmi-metal-tile-number" aria-hidden="true">80</span>
+            <span class="hmi-metal-tile-symbol" aria-hidden="true" data-symbol="Hg"></span>
+            <span class="hmi-metal-tile-name">Mercury</span>
+          </a></li>
+          <li><a class="hmi-metal-tile" href="/metals/aluminum">
+            <span class="hmi-metal-tile-number" aria-hidden="true">13</span>
+            <span class="hmi-metal-tile-symbol" aria-hidden="true" data-symbol="Al"></span>
+            <span class="hmi-metal-tile-name">Aluminum</span>
+          </a></li>
         </ul>
       </article>
       <article class="hmi-browse-box">
