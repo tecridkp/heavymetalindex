@@ -29,6 +29,8 @@ const HOME_CHILD_CLASSES = new Set([
   "hmi-v3-hero",
   "hmi-v3-workflow",
   "hmi-v3-start",
+  "hmi-v3-browse",
+  "hmi-v3-reference",
   "hmi-v3-split",
   "hmi-v3-registries",
   "hmi-home-metals",

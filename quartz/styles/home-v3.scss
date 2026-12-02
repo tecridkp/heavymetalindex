@@ -496,39 +496,41 @@ body[data-slug="index"]:not(.scrolled) .ask-index-button[aria-expanded="false"] 
   visibility: hidden;
 }
 
-.hmi-guide-trace {
+.hmi-evidence-guide path {
   fill: none;
-  stroke: url(#hmi-guide-ink);
-  stroke-width: 2.2;
   stroke-linecap: round;
-  stroke-dasharray: 0.1 7;
+  stroke-linejoin: round;
 }
-
-.hmi-guide-station {
-  fill: var(--hmi-home-burgundy);
-  stroke: #f1ce84;
-  stroke-width: 1.4;
+.hmi-guide-shadow { stroke: #794b28; stroke-width: 3.2px; opacity: .46; }
+.hmi-guide-silk { stroke: #f0bf5a; stroke-width: 2px; }
+.hmi-guide-tip { stroke: #ffe4a0; stroke-width: 2.45px; }
+.hmi-guide-nib { fill: #ffda7d; stroke: #9e7034; stroke-width: 1px; }
+.hmi-guide-seat {
+  box-sizing: border-box;
+  display: inline-block;
+  flex: 0 0 8px;
+  inline-size: 8px;
+  block-size: 8px;
+  border: 1px solid #aa8046;
+  border-radius: 50%;
+  background: #f8edda;
+  pointer-events: none;
 }
-
-.hmi-guide-station.on-paper {
-  fill: var(--hmi-home-paper);
-  stroke: #936e48;
+.hmi-guide-rim { position: absolute; top: -4px; left: 18px; }
+.hmi-v3-workflow-link { gap: 8px; }
+.hmi-v3-workflow-step:not(.hmi-v3-workflow-finding) .hmi-guide-seat { background: #422437; border-color: #dbb878; }
+.hmi-v3-home [data-guide-current] > .hmi-guide-seat,
+.hmi-v3-home .hmi-v3-registry[data-guide-current] .hmi-guide-number {
+  background: #ffda7d;
+  border-color: #996526;
+  box-shadow: 0 0 0 4px #edba582c;
 }
-
-.hmi-guide-nib { fill: #f7d17c; stroke: #754d3b; stroke-width: 1; }
-.hmi-guide-pulse { fill: none; stroke: #efc370; stroke-width: 1; opacity: 0; }
-
-.hmi-v3-home[data-evidence-guide] .hmi-v3-workflow-step + .hmi-v3-workflow-step::before {
-  display: none;
-}
-
-.hmi-v3-workflow-step[data-guide-current] {
-  border-color: #e0b775;
-  box-shadow: 0 0 0 1px #e8bd712e, 0 18px 44px -20px #25101ec9;
-}
-
+.hmi-v3-home .hmi-v3-workflow-link[data-guide-current] { text-decoration-color: #d7a140; text-decoration-thickness: 2px; }
+.hmi-v3-home[data-evidence-guide] .hmi-v3-workflow-step + .hmi-v3-workflow-step::before { display: none; }
+.hmi-v3-workflow-step[data-guide-current] { border-color: #d1a96c; }
 @media (prefers-reduced-motion: no-preference) {
-  .hmi-v3-workflow-step { transition: border-color 220ms ease, box-shadow 220ms ease; }
+  .hmi-guide-seat { transition: box-shadow 200ms ease-out, background-color 200ms; }
+  .hmi-v3-workflow-step, .hmi-browse-box { transition: border-color 200ms ease-out; }
 }
 
 @media (max-width: 1024px) {
@@ -743,6 +745,162 @@ body[data-slug="index"]:not(.scrolled) .ask-index-button[aria-expanded="false"] 
   font-size: 13.5px;
   line-height: 1.65;
   color: #736b6e;
+}
+
+/* The directory reads like an index plate: one elemental strip, then four shelves. */
+.hmi-v3-browse { background: #f7f2eb; color: #412735; }
+.hmi-browse-inner, .hmi-reference-inner, .hmi-v3-registries-inner {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 1440px;
+  margin-inline: auto;
+  padding-inline: clamp(24px, 5vw, 76px);
+}
+.hmi-browse-inner { padding-block: clamp(52px, 6vw, 90px) clamp(62px, 7vw, 104px); }
+.hmi-v3-home .hmi-browse-inner > h2 {
+  margin: 0 0 clamp(30px, 3vw, 46px);
+  border: 0;
+  padding: 0;
+  font: 400 clamp(34px, 3.6vw, 54px)/1.13 Lora, serif;
+  letter-spacing: -.035em;
+  color: #571a2c;
+}
+.hmi-browse-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 30px 18px; }
+.hmi-browse-box {
+  position: relative;
+  min-width: 0;
+  margin: 0;
+  box-sizing: border-box;
+  padding: clamp(16px, 1.8vw, 26px);
+  background: #fffdf9;
+  border: 1px solid #d6c9bf;
+  border-radius: 4px;
+  color: #542037;
+}
+.hmi-browse-box[data-guide-current] { border-color: #b38339; }
+.hmi-v3-home .hmi-browse-box h3 {
+  margin: 0;
+  padding: 0;
+  font: 400 clamp(21px, 1.85vw, 29px)/1.18 Lora, serif;
+  letter-spacing: -.026em;
+}
+.hmi-browse-box h3 a { color: #571a2c; }
+.hmi-browse-box ul {
+  margin: 16px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.hmi-browse-box li { margin: 0; padding: 0; }
+.hmi-browse-box li a {
+  display: inline-block;
+  padding-block: 4px;
+  color: #5c4850;
+  font: 400 .9rem/1.45 Inter, sans-serif;
+  text-decoration: underline;
+  text-decoration-color: #cbb8bc;
+  text-underline-offset: 3px;
+}
+.hmi-browse-metals { grid-column: 1 / -1; padding-bottom: clamp(20px, 2.1vw, 32px); }
+.hmi-browse-metals-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+.hmi-v3-home .hmi-browse-all {
+  color: #67384c;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  font: 400 .86rem/1.4 Inter, sans-serif;
+}
+.hmi-browse-box .hmi-browse-elements {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 16px 0;
+  margin-top: 24px;
+}
+.hmi-browse-elements li { padding-left: clamp(12px, 2vw, 28px); border-left: 1px solid #e0d6cb; }
+.hmi-browse-elements li:first-child { padding-left: 0; border-left: 0; }
+.hmi-v3-home .hmi-browse-elements a {
+  display: inline-grid;
+  gap: 7px;
+  min-height: 48px;
+  padding: 0;
+  color: #615057;
+  text-decoration: none;
+}
+.hmi-browse-elements [data-symbol]::before { content: attr(data-symbol); }
+.hmi-browse-elements a span {
+  color: #64233d;
+  font: 400 clamp(28px, 2.6vw, 41px)/1 Lora, serif;
+  letter-spacing: -.04em;
+}
+.hmi-v3-home .hmi-browse-box a:hover { color: #841f47; text-decoration: underline; text-underline-offset: 4px; }
+.hmi-v3-browse a:focus-visible, .hmi-v3-reference a:focus-visible, .hmi-v3-registry:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+
+/* Source note, set as a spread with a pull quote and a reading column. */
+.hmi-v3-reference {
+  background: #411829;
+  color: #fbefe4;
+}
+.hmi-reference-inner {
+  padding-block: clamp(52px, 7.5vw, 112px);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, .92fr);
+  gap: clamp(40px, 7vw, 104px);
+  align-items: start;
+}
+.hmi-reference-lead { display: block; margin: 0; }
+.hmi-v3-home .hmi-reference-lead h2 {
+  border: 0;
+  padding: 0;
+  color: #e7cdb5;
+  font: 400 .82rem/1.5 "IBM Plex Mono", monospace;
+  letter-spacing: .025em;
+}
+.hmi-reference-lead p {
+  margin: 22px 0 0;
+  max-width: 16ch;
+  font: 400 clamp(36px, 4.1vw, 64px)/1.09 Lora, serif;
+  letter-spacing: -.045em;
+  color: #fff6ec;
+  text-wrap: balance;
+}
+.hmi-reference-lead em { color: #f4d28a; }
+.hmi-reference-copy { max-width: 61ch; padding-left: clamp(24px, 3vw, 48px); border-left: 1px solid #84606b; }
+.hmi-reference-copy p { margin: 0 0 1em; color: #f0dfe5; font: 400 1rem/1.68 Inter, sans-serif; }
+.hmi-reference-copy nav { display: flex; flex-wrap: wrap; gap: 8px 24px; margin-top: 20px; }
+.hmi-reference-copy nav a {
+  padding: 4px 0;
+  color: #f7d894;
+  font-size: .88rem;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.hmi-reference-copy nav a:hover { color: #fff3d4; }
+.hmi-v3-registries .hmi-v3-registry { position: relative; border-color: #a68488; }
+.hmi-guide-number { position: absolute; left: 0; top: calc(.55em - 4px); }
+.hmi-v3-registry .hmi-v3-registry-n {
+  position: relative;
+  padding-left: 17px;
+  color: #552336;
+  font: 400 clamp(32px, 3.5vw, 52px)/1.1 Lora, serif;
+  font-variant-numeric: lining-nums tabular-nums;
+  letter-spacing: -.04em;
+}
+.hmi-v3-registries .hmi-v3-registry[data-guide-current] { border-color: #b88430; }
+.hmi-v3-registry[data-guide-current] .hmi-v3-registry-n { color: #80354a; }
+@media (max-width: 1050px) {
+  .hmi-browse-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 760px) {
+  .hmi-reference-inner { grid-template-columns: 1fr; gap: 30px; }
+  .hmi-reference-copy { padding: 22px 0 0; border: 0; border-top: 1px solid #84606b; }
+  .hmi-browse-box .hmi-browse-elements { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .hmi-browse-elements li:nth-child(4) { padding-left: 0; border-left: 0; }
+}
+@media (max-width: 535px) {
+  .hmi-browse-grid { grid-template-columns: minmax(0, 1fr); gap: 22px; }
+  .hmi-browse-box li a { padding-block: 6px; }
+  .hmi-v3-registries .hmi-v3-registries-inner { padding: 60px 24px; column-gap: 22px; }
 }
 
 /* ══ metal registry (v3 177-204) ══════════════════════════════════════ */

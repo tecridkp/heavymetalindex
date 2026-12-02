@@ -231,7 +231,7 @@ function renderFeatureGrid(c) {
   const body = cards
     .map(
       (k) => `  <a class="hmi-v3-registry" href="${k[2]}">
-    <span class="hmi-v3-registry-n">${k[0]}</span>
+    <span class="hmi-v3-registry-n"><span class="hmi-guide-seat hmi-guide-number" aria-hidden="true"></span>${k[0]}</span>
     <span class="hmi-v3-registry-t">${k[1]}</span>
     <span class="hmi-v3-registry-d">${k[3]}</span>
   </a>`,

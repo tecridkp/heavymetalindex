@@ -28,8 +28,8 @@ hero_image_alt: "Unmarked glass laboratory vessels, a closed notebook, sampling 
       </div>
 <!-- BEGIN: hmi-corpus-counter -->
       <p class="hmi-v3-coverage-summary">
-        <span><strong>3,291</strong> peer-reviewed sources</span>
-        <span><strong>193</strong> government sources</span>
+        <span><strong>3,953</strong> peer-reviewed sources</span>
+        <span><strong>262</strong> government sources</span>
         <a href="/coverage">Explore coverage</a>
       </p>
 <!-- END: hmi-corpus-counter -->
@@ -46,12 +46,14 @@ hero_image_alt: "Unmarked glass laboratory vessels, a closed notebook, sampling 
     </div>
     <ol class="hmi-v3-workflow-steps" role="list" aria-label="Example from the Rice ingredient profile">
       <li class="hmi-v3-workflow-step hmi-v3-workflow-question">
+        <span class="hmi-guide-seat hmi-guide-rim" aria-hidden="true"></span>
         <p class="hmi-v3-workflow-label">Research question</p>
         <p class="hmi-v3-workflow-prompt">How does cooking affect inorganic arsenic in rice?</p>
         <button type="button" class="hmi-v3-workflow-link hmi-v3-workflow-trigger" aria-controls="ask-index-panel"
-          data-ask-index-question="How does cooking affect inorganic arsenic in rice?">Try this question</button>
+          data-ask-index-question="How does cooking affect inorganic arsenic in rice?"><span class="hmi-guide-seat" aria-hidden="true"></span>Try this question</button>
       </li>
       <li class="hmi-v3-workflow-step hmi-v3-workflow-finding">
+        <span class="hmi-guide-seat hmi-guide-rim" aria-hidden="true"></span>
         <div class="hmi-v3-workflow-finding-head">
           <div>
             <p class="hmi-v3-workflow-label">Rice ingredient profile</p>
@@ -73,14 +75,15 @@ hero_image_alt: "Unmarked glass laboratory vessels, a closed notebook, sampling 
           </div>
           <p class="hmi-v3-workflow-context">Water-to-rice ratios in one lab experiment with 12 rice samples.</p>
         </div>
-        <a class="hmi-v3-workflow-link" href="/ingredients/rice">Explore the Rice profile</a>
+        <a class="hmi-v3-workflow-link" href="/ingredients/rice"><span class="hmi-guide-seat" aria-hidden="true"></span>Explore the Rice profile</a>
       </li>
       <li class="hmi-v3-workflow-step hmi-v3-workflow-source">
+        <span class="hmi-guide-seat hmi-guide-rim" aria-hidden="true"></span>
         <p class="hmi-v3-workflow-label">Source record</p>
         <h3>Rethinking rice preparation</h3>
         <p class="hmi-v3-workflow-byline">Carey et al. · PLOS ONE · 2015</p>
         <p>See the experimental setup and how the researchers measured arsenic.</p>
-        <a class="hmi-v3-workflow-link" href="/sources/carey2015-rice-arsenic-percolating-cooking">Read the source record</a>
+        <a class="hmi-v3-workflow-link" href="/sources/carey2015-rice-arsenic-percolating-cooking"><span class="hmi-guide-seat" aria-hidden="true"></span>Read the source record</a>
       </li>
     </ol>
   </div>
@@ -123,17 +126,61 @@ hero_image_alt: "Unmarked glass laboratory vessels, a closed notebook, sampling 
   </div>
 </section>
 
-<section class="hmi-v3-split" aria-label="What this reference is">
-  <div class="hmi-v3-split-inner">
-  <div class="hmi-v3-split-head">
-    <h2>What this reference is</h2>
-    <div class="hmi-v3-rule"></div>
+<section class="hmi-v3-browse" aria-labelledby="hmi-browse-title">
+  <div class="hmi-browse-inner">
+    <h2 id="hmi-browse-title">Browse the index</h2>
+    <div class="hmi-browse-grid">
+      <article class="hmi-browse-box hmi-browse-metals">
+        <span class="hmi-guide-seat hmi-guide-rim" aria-hidden="true"></span>
+        <div class="hmi-browse-metals-heading">
+          <h3>Heavy metals</h3>
+          <a class="hmi-browse-all" href="/metals/">All metal profiles</a>
+        </div>
+        <ul class="hmi-browse-elements" aria-label="Metal profiles">
+          <li><a href="/metals/nickel"><span aria-hidden="true" data-symbol="Ni"></span>Nickel</a></li>
+          <li><a href="/metals/lead"><span aria-hidden="true" data-symbol="Pb"></span>Lead</a></li>
+          <li><a href="/metals/cadmium"><span aria-hidden="true" data-symbol="Cd"></span>Cadmium</a></li>
+          <li><a href="/metals/arsenic"><span aria-hidden="true" data-symbol="As"></span>Arsenic</a></li>
+          <li><a href="/metals/mercury"><span aria-hidden="true" data-symbol="Hg"></span>Mercury</a></li>
+          <li><a href="/metals/aluminum"><span aria-hidden="true" data-symbol="Al"></span>Aluminum</a></li>
+        </ul>
+      </article>
+      <article class="hmi-browse-box">
+        <span class="hmi-guide-seat hmi-guide-rim" aria-hidden="true"></span>
+        <h3><a href="/products/">Product categories</a></h3>
+        <ul><li><a href="/products/baby-food">Baby food</a></li><li><a href="/products/protein-powder">Protein powder</a></li></ul>
+      </article>
+      <article class="hmi-browse-box">
+        <span class="hmi-guide-seat hmi-guide-rim" aria-hidden="true"></span>
+        <h3><a href="/ingredients/">Ingredients</a></h3>
+        <ul><li><a href="/ingredients/rice">Rice</a></li><li><a href="/ingredients/spinach">Spinach</a></li><li><a href="/ingredients/cocoa">Cocoa</a></li></ul>
+      </article>
+      <article class="hmi-browse-box">
+        <span class="hmi-guide-seat hmi-guide-rim" aria-hidden="true"></span>
+        <h3><a href="/regulations/">Regulations</a></h3>
+        <ul><li><a href="/regulations/fda-closer-to-zero">FDA Closer to Zero</a></li><li><a href="/regulations/eu-2023-915-cadmium">EU cadmium limits</a></li><li><a href="/regulations/codex-cxs-193-1995-lead">Codex lead limits</a></li></ul>
+      </article>
+      <article class="hmi-browse-box">
+        <span class="hmi-guide-seat hmi-guide-rim" aria-hidden="true"></span>
+        <h3><a href="/synthesis/">Synthesis findings</a></h3>
+        <ul><li><a href="/synthesis/heavy-metals-in-baby-wipes">Heavy metals in baby wipes</a></li><li><a href="/synthesis/us-chocolate-lead-temporal-decline">Lead and cadmium in US chocolate</a></li></ul>
+      </article>
+    </div>
   </div>
-  <div class="hmi-v3-split-body">
-    <p>Heavy metals reach food through routes that have little to do with how a product is made: lead and cadmium deposited in soil from decades of leaded fuel, paint, and industry; arsenic drawn out of groundwater by rice as it floods; mercury concentrated up the marine food chain; nickel and chromium picked up from processing equipment and packaging. Because the routes are environmental, contamination is a property of the commodity and where it was grown before it is a property of any brand.</p>
-    <p>The Heavy Metal Index reports what the peer-reviewed and regulatory literature says about those routes, one page at a time: what a metal does at what dose, how much turns up in a given ingredient and where that varies, which consumer categories inherit the problem from their inputs, and what each agency has actually set as a limit. Every figure links to the source it came from, which carries the study's methods, the extracted values, and the file hash of the document they were read out of.</p>
-    <p>It is a reference, not a ranking. It does not test products, name brands, or tell anyone what to buy. Where the evidence is thin or contradictory it says so, and the <a href="coverage/">coverage page</a> states plainly how much of the identified literature has been reviewed so far.</p>
-  </div>
+</section>
+
+<section class="hmi-v3-reference" aria-labelledby="hmi-reference-title">
+  <div class="hmi-reference-inner">
+    <header class="hmi-reference-lead">
+      <h2 id="hmi-reference-title">What this reference is</h2>
+      <p>Every figure links to <em>the source it came from.</em></p>
+    </header>
+    <div class="hmi-reference-copy">
+      <p>Lead and cadmium can persist in soil. Arsenic can reach rice through groundwater. Mercury travels up the marine food chain. Nickel and chromium can enter food through processing equipment. The route matters when interpreting a measurement.</p>
+      <p>The Heavy Metal Index brings together what researchers measured, how concentrations vary, and which limits agencies have set. Source records trace reported values back to the methods and identify the original document by its file hash. Where studies disagree or evidence is thin, the Index says so.</p>
+      <p>The Index reports published evidence. Product testing and brand rankings fall outside its scope.</p>
+      <nav aria-label="About the evidence"><a href="/methodology">Read the methodology</a><a href="/coverage">Review coverage</a></nav>
+    </div>
   </div>
 </section>
 
@@ -141,27 +188,27 @@ hero_image_alt: "Unmarked glass laboratory vessels, a closed notebook, sampling 
 <section class="hmi-v3-registries" aria-label="Registries">
   <div class="hmi-v3-registries-inner">
   <a class="hmi-v3-registry" href="products/">
-    <span class="hmi-v3-registry-n">491</span>
+    <span class="hmi-v3-registry-n"><span class="hmi-guide-seat hmi-guide-number" aria-hidden="true"></span>491</span>
     <span class="hmi-v3-registry-t">Products</span>
     <span class="hmi-v3-registry-d">Category risk profiles built from the ingredients that drive them.</span>
   </a>
   <a class="hmi-v3-registry" href="ingredients/">
-    <span class="hmi-v3-registry-n">388</span>
+    <span class="hmi-v3-registry-n"><span class="hmi-guide-seat hmi-guide-number" aria-hidden="true"></span>391</span>
     <span class="hmi-v3-registry-t">Ingredients</span>
     <span class="hmi-v3-registry-d">Why a commodity accumulates a metal, and how much the literature reports.</span>
   </a>
   <a class="hmi-v3-registry" href="metals/">
-    <span class="hmi-v3-registry-n">37</span>
+    <span class="hmi-v3-registry-n"><span class="hmi-guide-seat hmi-guide-number" aria-hidden="true"></span>49</span>
     <span class="hmi-v3-registry-t">Metals</span>
     <span class="hmi-v3-registry-d">Endpoints, kinetics, and the reference value each body has or has not set.</span>
   </a>
   <a class="hmi-v3-registry" href="regulations/">
-    <span class="hmi-v3-registry-n">198</span>
+    <span class="hmi-v3-registry-n"><span class="hmi-guide-seat hmi-guide-number" aria-hidden="true"></span>198</span>
     <span class="hmi-v3-registry-t">Regulations</span>
     <span class="hmi-v3-registry-d">Values, matrices, bases, and legal status, per instrument.</span>
   </a>
   <a class="hmi-v3-registry" href="sources/">
-    <span class="hmi-v3-registry-n">3,936</span>
+    <span class="hmi-v3-registry-n"><span class="hmi-guide-seat hmi-guide-number" aria-hidden="true"></span>4,683</span>
     <span class="hmi-v3-registry-t">Sources</span>
     <span class="hmi-v3-registry-d">Methods, extracted values, and the file hash behind every figure.</span>
   </a>
