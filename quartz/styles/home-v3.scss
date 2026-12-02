@@ -16,6 +16,7 @@
 .hmi-v3-home {
   --hmi-home-burgundy: #401326;
   --hmi-home-paper: #fffdfb;
+  --hmi-home-cream: #f2dfc4;
 
   h1, h2, h3, h4, h5 { font-weight: 400; margin: 0; }
   a { color: #1c43ad; text-decoration: none; }
@@ -44,7 +45,7 @@
   max-width: var(--article-max-width);
   min-block-size: clamp(38rem, 72svh, 54rem);
   margin: 0 auto;
-  padding-block: clamp(72px, 8svh, 120px) clamp(112px, 15svh, 208px);
+  padding-block: clamp(72px, 10svh, 144px);
   padding-inline: var(--article-outer-gutter);
 }
 
@@ -62,11 +63,11 @@
   font-size: clamp(48px, 4.1vw, 68px);
   line-height: 1.12;
   letter-spacing: -0.02em;
-  color: #fff;
+  color: var(--hmi-home-cream);
   max-width: 22ch;
   margin: 0 auto;
 
-  span { display: block; color: var(--burg-tint); }
+  span { display: block; }
   // The generated permalink would otherwise occupy a third, empty line.
   & > a[role="anchor"] { display: none; }
 }
@@ -261,7 +262,7 @@
   text-align: center;
 
   h2 {
-    color: #f2dfc4;
+    color: var(--hmi-home-cream);
     font: 400 clamp(26px, 2.9vw, 46px)/1.18 Lora, serif;
   }
 
@@ -562,7 +563,7 @@ body[data-slug="index"] .ask-index {
 @media (max-width: 800px) {
   .hmi-v3-hero-inner {
     min-block-size: auto;
-    padding-block: clamp(62px, 10svh, 104px) clamp(60px, 11svh, 100px);
+    padding-block: clamp(64px, 11svh, 100px);
   }
 
   .hmi-v3-workflow-inner { padding-block-start: 44px; }
