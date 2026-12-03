@@ -32,26 +32,6 @@ const beginMarker = "<!-- BEGIN: hmi-corpus-counter -->"
 const endMarker = "<!-- END: hmi-corpus-counter -->"
 const featureBeginMarker = "<!-- BEGIN: hmi-feature-grid -->"
 const featureEndMarker = "<!-- END: hmi-feature-grid -->"
-const metalBeginMarker = "<!-- BEGIN: hmi-metal-registry -->"
-const metalEndMarker = "<!-- END: hmi-metal-registry -->"
-
-// Editorial columns for the homepage metal registry (v3 HOME A, "Metal
-// registry"). Reference-value status and driver matrices are editorial
-// judgements, not counts, so they live here; the source count beside each row
-// is read from the metal page's own `sources:` frontmatter and is never
-// written by hand. A metal absent from this map simply does not appear in the
-// table — the registry is a curated top slice, not the full 36.
-const METAL_REGISTRY = [
-  ["lead", "Lead", "Pb", "No tolerable intake", "none", "Cereals, root vegetables, spices, infant foods"],
-  ["cadmium", "Cadmium", "Cd", "EFSA TWI", "value", "Cocoa, leafy greens, root vegetables, offal"],
-  ["chromium", "Chromium", "Cr", "Species-specific", "species", "Processing contact, drinking water"],
-  ["nickel", "Nickel", "Ni", "EU maximum levels", "value", "Legumes, nuts, cocoa, equipment contact"],
-  ["arsenic-total", "Arsenic", "As", "Species-specific", "species", "Rice, seaweed, drinking water, apple juice"],
-  ["mercury-total", "Mercury", "Hg", "JECFA PTWI, MeHg", "value", "Predatory fish, shellfish"],
-  ["aluminum", "Aluminum", "Al", "EFSA TWI", "value", "Additives, packaging contact, botanicals"],
-  ["tin", "Tin", "Sn", "Codex ML", "species", "Canned foods, acidic matrices"],
-]
-
 // Source-type normalization map. The on-disk vocabulary has accumulated
 // spelling drift over time; the counter normalizes to a canonical set so
 // the public-facing counts are unambiguous.
@@ -183,15 +163,11 @@ if (fs.existsSync(routingAuditPath)) {
   counts.routing_rows = Math.max(text.split("\n").filter((line) => line.trim().length > 0).length - 1, 0)
 }
 
-const today = new Date().toISOString().slice(0, 10)
-const block = renderBlock(counts, today)
+const block = renderCoverageSummary(counts)
 const featureBlock = renderFeatureGrid(counts)
 
-const metalBlock = renderMetalRegistry()
-
-upsertHomepageBlock(homepagePath, block)
+upsertMarkerBlock(homepagePath, beginMarker, endMarker, block)
 upsertFeatureGridBlock(homepagePath, featureBlock)
-upsertMarkerBlock(homepagePath, metalBeginMarker, metalEndMarker, metalBlock)
 const homepageViolations = homepageLayoutViolations(fs.readFileSync(homepagePath, "utf8"))
 if (homepageViolations.length) {
   for (const v of homepageViolations) {
@@ -204,31 +180,13 @@ console.log(
   `Wrote corpus counter: ${counts.source_pages_total} source pages (${counts.source_peer_reviewed} peer-reviewed, ${counts.source_government} government, ${counts.source_databases_indexed} databases, ${counts.source_evidence_tier_a} A-tier), ${counts.ingredient_pages} ingredients, ${counts.product_pages} products, ${counts.metal_pages} metals, ${counts.regulation_pages} regulations, ${counts.structured_value_records} structured records, ${counts.routing_rows} routing rows, ${counts.jurisdictions_indexed} jurisdictions.`,
 )
 
-function renderBlock(c, refreshDate) {
-  // v3 HOME A lines 116-129: a 6-row ledger inside the hero, not a 10-row dl.
-  const rows = [
-    ["Peer-reviewed studies", c.source_peer_reviewed],
-    ["Government reports and datasets", c.source_government],
-    ["Programmatic databases indexed", c.source_databases_indexed],
-    ["A-tier curated sources", c.source_evidence_tier_a],
-    ["Structured evidence records", c.structured_value_records],
-    ["Jurisdictions covered", c.jurisdictions_indexed],
-  ]
-  const body = rows
-    .map((r) => `      <div class="hmi-v3-ledger-row"><span class="hmi-v3-ledger-k">${r[0]}</span><span class="hmi-v3-ledger-v">${fmt(r[1])}</span></div>`)
-    .join("\n")
+function renderCoverageSummary(c) {
   return `${beginMarker}
-<div class="hmi-v3-ledger" aria-label="Library at a glance">
-  <div class="hmi-v3-ledger-head">
-    <span class="hmi-v3-ledger-title">Library at a glance</span>
-    <span class="hmi-v3-ledger-refresh">UPDATED ${refreshDate}</span>
-  </div>
-  <div class="hmi-v3-ledger-body">
-${body}
-    <p class="hmi-v3-ledger-note">Source and evidence counts reflect the current collection.</p>
-  </div>
-  <a class="hmi-v3-ledger-coverage" href="coverage/">Explore coverage <span aria-hidden="true">&rarr;</span></a>
-</div>
+      <p class="hmi-v3-coverage-summary">
+        <span><strong>${fmt(c.source_peer_reviewed)}</strong> peer-reviewed sources</span>
+        <span><strong>${fmt(c.source_government)}</strong> government sources</span>
+        <a href="/coverage">Explore coverage</a>
+      </p>
 ${endMarker}`
 }
 
@@ -250,7 +208,7 @@ function renderFeatureGrid(c) {
   const body = cards
     .map(
       (k) => `  <a class="hmi-v3-registry" href="${k[2]}">
-    <span class="hmi-v3-registry-n">${k[0]}</span>
+    <span class="hmi-v3-registry-n"><span class="hmi-guide-seat hmi-guide-number" aria-hidden="true"></span>${k[0]}</span>
     <span class="hmi-v3-registry-t">${k[1]}</span>
     <span class="hmi-v3-registry-d">${k[3]}</span>
   </a>`,
@@ -291,36 +249,6 @@ function asArray(value) {
   return [value]
 }
 
-function upsertHomepageBlock(filePath, block) {
-  if (!fs.existsSync(filePath)) {
-    console.error(`Homepage not found at ${filePath}`)
-    process.exit(1)
-  }
-  const text = fs.readFileSync(filePath, "utf8")
-  const pattern = new RegExp(`${escapeRegExp(beginMarker)}[\\s\\S]*?${escapeRegExp(endMarker)}`)
-
-  let next
-  if (pattern.test(text)) {
-    // Function replacer: keep `$&`/`$1`/`$'`/`` $` `` in the generated block
-    // literal rather than letting String.replace treat them as backreferences
-    // (the source-legend idempotency bug class).
-    next = text.replace(pattern, () => block)
-  } else {
-    // Insert after the hero section, before the feature grid. If the hero
-    // section isn't where expected, append at the end of the file.
-    const heroEnd = text.indexOf("</section>", text.indexOf('class="hmi-home-hero"'))
-    if (heroEnd >= 0) {
-      const insertAt = heroEnd + "</section>".length
-      next = `${text.slice(0, insertAt)}\n\n${block}\n${text.slice(insertAt)}`
-    } else {
-      next = `${text.trimEnd()}\n\n${block}\n`
-    }
-  }
-
-  if (next === text) return
-  fs.writeFileSync(filePath, next, "utf8")
-}
-
 function upsertFeatureGridBlock(filePath, block) {
   if (!fs.existsSync(filePath)) return
   const text = fs.readFileSync(filePath, "utf8")
@@ -333,59 +261,6 @@ function upsertFeatureGridBlock(filePath, block) {
 
 function escapeRegExp(value) {
   return value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")
-}
-
-// ── homepage metal registry (v3 HOME A) ──────────────────────────────────
-// Source counts come from each metal page's own `sources:` frontmatter, so the
-// table cannot drift from the pages it links to. Rows whose page is missing are
-// skipped rather than rendered with a blank or a guessed number.
-function renderMetalRegistry() {
-  const rows = []
-  for (const [slug, name, sym, tag, tone, drivers] of METAL_REGISTRY) {
-    const file = path.join(metalsDir, `${slug}.md`)
-    if (!fs.existsSync(file)) continue
-    const fm = matter(fs.readFileSync(file, "utf8")).data
-    const n = Number(fm?.sources)
-    if (!Number.isFinite(n) || n <= 0) continue
-    rows.push({ slug, name, sym, tag, tone, drivers, n })
-  }
-  rows.sort((a, b) => b.n - a.n)
-
-  const body = rows
-    .map(
-      (r) => `      <tr>
-        <td class="hmi-metal-name"><a href="metals/${esc(r.slug)}/">${esc(r.name)}</a> <span>${esc(r.sym)}</span></td>
-        <td class="hmi-metal-n">${r.n.toLocaleString("en-US")}</td>
-        <td><span class="hmi-metal-tag hmi-metal-tag--${esc(r.tone)}">${esc(r.tag)}</span></td>
-        <td class="hmi-metal-drivers">${esc(r.drivers)}</td>
-      </tr>`,
-    )
-    .join("\n")
-
-  return `${metalBeginMarker}
-<section class="hmi-home-metals" aria-label="Metal registry">
-  <div class="hmi-home-metals-head">
-    <h2>Metal registry</h2>
-    <a class="hmi-home-metals-all" href="metals/">All metals &rarr;</a>
-  </div>
-  <table class="hmi-metal-table">
-    <thead>
-      <tr><th>Metal</th><th>Sources</th><th>Reference value status</th><th>Driver matrices</th></tr>
-    </thead>
-    <tbody>
-${body}
-    </tbody>
-  </table>
-</section>
-${metalEndMarker}`
-}
-
-function esc(value) {
-  return String(value)
-    .replace(/&/g, "&amp;")
-    .replace(/</g, "&lt;")
-    .replace(/>/g, "&gt;")
-    .replace(/"/g, "&quot;")
 }
 
 // Generic marker upsert. Like upsertFeatureGridBlock, it refuses to insert when
