@@ -1,0 +1,1315 @@
+{
+  "order": "HMI-HEROES-FULL",
+  "wired": [
+    {
+      "slug": "products/aas-injectable",
+      "previous_hero": "/static/heroes/product-aas-injectable-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/air-product-refill-materials",
+      "previous_hero": "/static/heroes/product-air-product-refill-materials-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/all-purpose-cleaners",
+      "previous_hero": "/static/heroes/product-all-purpose-cleaners-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/anti-static-products",
+      "previous_hero": "/static/heroes/product-anti-static-products-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/antiperspirant",
+      "previous_hero": "/static/heroes/product-antiperspirant-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/automatic-dishwasher-detergents",
+      "previous_hero": "/static/heroes/product-automatic-dishwasher-detergents-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/baby-cereals-dry-non-rice",
+      "previous_hero": "/static/heroes/product-baby-cereals-dry-non-rice-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/baby-cereals-dry-rice-based",
+      "previous_hero": "/static/heroes/product-baby-cereals-dry-rice-based-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/baby-powder-cornstarch",
+      "previous_hero": "/static/heroes/product-baby-powder-cornstarch-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/baby-sunscreen-chemical",
+      "previous_hero": "/static/heroes/product-baby-sunscreen-chemical-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/baby-wipes",
+      "previous_hero": "/static/heroes/product-baby-wipes-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/bar-bath-soap",
+      "previous_hero": "/static/heroes/product-bar-bath-soap-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/bleaching-whitening-additives",
+      "previous_hero": "/static/heroes/product-bleaching-whitening-additives-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/body-hand-leave-on-skin-care",
+      "previous_hero": "/static/heroes/product-body-hand-leave-on-skin-care-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/body-wash-shower-gel",
+      "previous_hero": "/static/heroes/product-body-wash-shower-gel-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/bottled-drinking-water",
+      "previous_hero": "/static/heroes/product-bottled-drinking-water-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/bread-and-baked-goods",
+      "previous_hero": "/static/heroes/product-bread-and-baked-goods-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/breakfast-cereal-non-rice",
+      "previous_hero": "/static/heroes/product-breakfast-cereal-non-rice-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/breakfast-cereal-rice-based",
+      "previous_hero": "/static/heroes/product-breakfast-cereal-rice-based-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/breakfast-cereals",
+      "previous_hero": "/static/heroes/product-breakfast-cereals-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/broccoli-cheese-soup",
+      "previous_hero": "/static/heroes/product-broccoli-cheese-soup-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/cannabis-edibles",
+      "previous_hero": "/static/heroes/product-cannabis-edibles-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/cannabis-products",
+      "previous_hero": "/static/heroes/product-cannabis-products-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/cannabis-topicals",
+      "previous_hero": "/static/heroes/product-cannabis-topicals-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/cannabis-vape-hardware",
+      "previous_hero": "/static/heroes/product-cannabis-vape-hardware-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/canned-foods-general",
+      "previous_hero": "/static/heroes/product-canned-foods-general-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/canned-meats",
+      "previous_hero": "/static/heroes/product-canned-meats-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/canned-seafood",
+      "previous_hero": "/static/heroes/product-canned-seafood-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/carpet-cleaners",
+      "previous_hero": "/static/heroes/product-carpet-cleaners-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/carpet-spot-removers",
+      "previous_hero": "/static/heroes/product-carpet-spot-removers-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/cereal-meals",
+      "previous_hero": "/static/heroes/product-cereal-meals-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/cereal-products",
+      "previous_hero": "/static/heroes/product-cereal-products-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/chicken-broth",
+      "previous_hero": "/static/heroes/product-chicken-broth-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/chicken-noodle-soup",
+      "previous_hero": "/static/heroes/product-chicken-noodle-soup-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/children-personal-care",
+      "previous_hero": "/static/heroes/product-children-personal-care-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/childrens-jewelry",
+      "previous_hero": "/static/heroes/product-childrens-jewelry-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/childrens-lip-balm-plain",
+      "previous_hero": "/static/heroes/product-childrens-lip-balm-plain-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/cocoa-beverage-mixes",
+      "previous_hero": "/static/heroes/product-cocoa-beverage-mixes-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/condiments-general",
+      "previous_hero": "/static/heroes/product-condiments-general-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/conditioner-adult-rinse-out",
+      "previous_hero": "/static/heroes/product-conditioner-adult-rinse-out-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/cookware-ceramic-coated",
+      "previous_hero": "/static/heroes/product-cookware-ceramic-coated-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/cookware-nonstick-coated",
+      "previous_hero": "/static/heroes/product-cookware-nonstick-coated-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/cream-of-mushroom-soup",
+      "previous_hero": "/static/heroes/product-cream-of-mushroom-soup-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/cream-of-potato-soup",
+      "previous_hero": "/static/heroes/product-cream-of-potato-soup-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/dairy-condensed-evaporated",
+      "previous_hero": "/static/heroes/product-dairy-condensed-evaporated-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/dairy-cream",
+      "previous_hero": "/static/heroes/product-dairy-cream-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/dairy-milk-cow",
+      "previous_hero": "/static/heroes/product-dairy-milk-cow-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/dairy-milk-goat-sheep",
+      "previous_hero": "/static/heroes/product-dairy-milk-goat-sheep-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/dairy-milk-powders",
+      "previous_hero": "/static/heroes/product-dairy-milk-powders-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/deep-conditioning-treatments-rinse-off",
+      "previous_hero": "/static/heroes/product-deep-conditioning-treatments-rinse-off-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/degreasers",
+      "previous_hero": "/static/heroes/product-degreasers-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/dentifrices",
+      "previous_hero": "/static/heroes/product-dentifrices-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/denture-orthodontic-care",
+      "previous_hero": "/static/heroes/product-denture-orthodontic-care-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/deodorants",
+      "previous_hero": "/static/heroes/product-deodorants-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/descalers",
+      "previous_hero": "/static/heroes/product-descalers-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/dietary-supplements",
+      "previous_hero": "/static/heroes/product-dietary-supplements-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/dish-soaps-manual",
+      "previous_hero": "/static/heroes/product-dish-soaps-manual-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/disinfectants-sanitizers",
+      "previous_hero": "/static/heroes/product-disinfectants-sanitizers-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/dried-fruit",
+      "previous_hero": "/static/heroes/product-dried-fruit-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/dusting-talc-powders-adult",
+      "previous_hero": "/static/heroes/product-dusting-talc-powders-adult-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/exfoliants-scrubs",
+      "previous_hero": "/static/heroes/product-exfoliants-scrubs-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/eye-makeup",
+      "previous_hero": "/static/heroes/product-eye-makeup-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/fabric-refresher-products",
+      "previous_hero": "/static/heroes/product-fabric-refresher-products-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/face-neck-leave-on-skin-care",
+      "previous_hero": "/static/heroes/product-face-neck-leave-on-skin-care-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/facial-cleansers",
+      "previous_hero": "/static/heroes/product-facial-cleansers-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/feminine-deodorants",
+      "previous_hero": "/static/heroes/product-feminine-deodorants-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/fish-marine-non-predatory",
+      "previous_hero": "/static/heroes/product-fish-marine-non-predatory-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/fish-marine-predatory",
+      "previous_hero": "/static/heroes/product-fish-marine-predatory-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/floor-cleaners-hard-surface",
+      "previous_hero": "/static/heroes/product-floor-cleaners-hard-surface-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/food-prep-processor-bowls",
+      "previous_hero": "/static/heroes/product-food-prep-processor-bowls-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/food-storage-glass-containers",
+      "previous_hero": "/static/heroes/product-food-storage-glass-containers-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/food-storage-lids-gaskets",
+      "previous_hero": "/static/heroes/product-food-storage-lids-gaskets-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/food-storage-plastic-containers",
+      "previous_hero": "/static/heroes/product-food-storage-plastic-containers-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/food-storage-silicone",
+      "previous_hero": "/static/heroes/product-food-storage-silicone-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/fragrance-preparations",
+      "previous_hero": "/static/heroes/product-fragrance-preparations-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/frozen-desserts",
+      "previous_hero": "/static/heroes/product-frozen-desserts-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/fruit-juices-apple-containing",
+      "previous_hero": "/static/heroes/product-fruit-juices-apple-containing-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/fruit-juices-non-apple",
+      "previous_hero": "/static/heroes/product-fruit-juices-non-apple-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/fruit-snacks",
+      "previous_hero": "/static/heroes/product-fruit-snacks-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/gel-diffusers",
+      "previous_hero": "/static/heroes/product-gel-diffusers-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/grain-based-snacks",
+      "previous_hero": "/static/heroes/product-grain-based-snacks-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/gravies",
+      "previous_hero": "/static/heroes/product-gravies-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/hair-removal-products",
+      "previous_hero": "/static/heroes/product-hair-removal-products-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/heated-oil-diffusers",
+      "previous_hero": "/static/heroes/product-heated-oil-diffusers-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/household-specialty-cleaners-other",
+      "previous_hero": "/static/heroes/product-household-specialty-cleaners-other-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/infant-and-child-foods-master",
+      "previous_hero": "/static/heroes/product-infant-and-child-foods-master-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/infant-bottles",
+      "previous_hero": "/static/heroes/product-infant-bottles-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/infant-cereal",
+      "previous_hero": "/static/heroes/product-infant-cereal-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/infant-food-fruits",
+      "previous_hero": "/static/heroes/product-infant-food-fruits-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/infant-food-general",
+      "previous_hero": "/static/heroes/product-infant-food-general-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/infant-food-puree-fruit",
+      "previous_hero": "/static/heroes/product-infant-food-puree-fruit-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/infant-food-puree-mixed-meat",
+      "previous_hero": "/static/heroes/product-infant-food-puree-mixed-meat-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/infant-food-puree-vegetable",
+      "previous_hero": "/static/heroes/product-infant-food-puree-vegetable-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/infant-food-vegetables",
+      "previous_hero": "/static/heroes/product-infant-food-vegetables-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/infant-formula-dairy-free",
+      "previous_hero": "/static/heroes/product-infant-formula-dairy-free-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/infant-formula-dairy",
+      "previous_hero": "/static/heroes/product-infant-formula-dairy-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/infant-formula-powder-non-soy",
+      "previous_hero": "/static/heroes/product-infant-formula-powder-non-soy-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/infant-formula-powder-soy",
+      "previous_hero": "/static/heroes/product-infant-formula-powder-soy-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/infant-formula-rtf-dairy",
+      "previous_hero": "/static/heroes/product-infant-formula-rtf-dairy-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/infant-formula-rtf-liquid-non-soy",
+      "previous_hero": "/static/heroes/product-infant-formula-rtf-liquid-non-soy-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/infant-formula-rtf-liquid-soy-based",
+      "previous_hero": "/static/heroes/product-infant-formula-rtf-liquid-soy-based-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/infant-juice",
+      "previous_hero": "/static/heroes/product-infant-juice-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/infant-porridges-dairy-free",
+      "previous_hero": "/static/heroes/product-infant-porridges-dairy-free-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/infant-porridges-dairy",
+      "previous_hero": "/static/heroes/product-infant-porridges-dairy-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/infant-solid-foods-mixed",
+      "previous_hero": "/static/heroes/product-infant-solid-foods-mixed-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/instant-air-refreshment-sprays",
+      "previous_hero": "/static/heroes/product-instant-air-refreshment-sprays-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/intimate-washes-cleansers",
+      "previous_hero": "/static/heroes/product-intimate-washes-cleansers-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/kitchen-countertop-cleaners",
+      "previous_hero": "/static/heroes/product-kitchen-countertop-cleaners-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/laundry-detergent-boosters-additives",
+      "previous_hero": "/static/heroes/product-laundry-detergent-boosters-additives-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/laundry-prewash-products",
+      "previous_hero": "/static/heroes/product-laundry-prewash-products-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/laundry-starch-sizing-fabric-finish",
+      "previous_hero": "/static/heroes/product-laundry-starch-sizing-fabric-finish-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/leave-on-hair-preparations",
+      "previous_hero": "/static/heroes/product-leave-on-hair-preparations-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/legumes-pulses-other",
+      "previous_hero": "/static/heroes/product-legumes-pulses-other-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/lipstick",
+      "previous_hero": "/static/heroes/product-lipstick-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/makeup-foundation-powders-blush",
+      "previous_hero": "/static/heroes/product-makeup-foundation-powders-blush-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/manicuring-preparations-leave-on",
+      "previous_hero": "/static/heroes/product-manicuring-preparations-leave-on-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/meal-replacement-drinks",
+      "previous_hero": "/static/heroes/product-meal-replacement-drinks-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/menstrual-cups",
+      "previous_hero": "/static/heroes/product-menstrual-cups-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/menstrual-intimate-products-other",
+      "previous_hero": "/static/heroes/product-menstrual-intimate-products-other-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/menstrual-tampons",
+      "previous_hero": "/static/heroes/product-menstrual-tampons-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/mineral-water",
+      "previous_hero": "/static/heroes/product-mineral-water-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/mixed-meals-non-rice",
+      "previous_hero": "/static/heroes/product-mixed-meals-non-rice-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/mixed-meals-prepared-foods",
+      "previous_hero": "/static/heroes/product-mixed-meals-prepared-foods-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/mixed-meals-rice-containing",
+      "previous_hero": "/static/heroes/product-mixed-meals-rice-containing-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/non-soy-protein-source",
+      "previous_hero": "/static/heroes/product-non-soy-protein-source-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/nutritional-beverage-child",
+      "previous_hero": "/static/heroes/product-nutritional-beverage-child-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/odor-removers-hard-surfaces",
+      "previous_hero": "/static/heroes/product-odor-removers-hard-surfaces-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/oral-products-other",
+      "previous_hero": "/static/heroes/product-oral-products-other-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/oven-grill-bbq-cleaners",
+      "previous_hero": "/static/heroes/product-oven-grill-bbq-cleaners-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/pacifiers-and-sucking-teething-aids",
+      "previous_hero": "/static/heroes/product-pacifiers-and-sucking-teething-aids-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/pasta-rice-based",
+      "previous_hero": "/static/heroes/product-pasta-rice-based-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/pasta-wheat-based",
+      "previous_hero": "/static/heroes/product-pasta-wheat-based-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/pet-chews-dental",
+      "previous_hero": "/static/heroes/product-pet-chews-dental-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/pet-food-canned-wet",
+      "previous_hero": "/static/heroes/product-pet-food-canned-wet-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/pet-food-dry-kibble",
+      "previous_hero": "/static/heroes/product-pet-food-dry-kibble-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/pet-food-fish-marine-protein",
+      "previous_hero": "/static/heroes/product-pet-food-fish-marine-protein-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/pet-food-freeze-dried",
+      "previous_hero": "/static/heroes/product-pet-food-freeze-dried-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/pet-food-raw",
+      "previous_hero": "/static/heroes/product-pet-food-raw-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/pet-food-semi-moist",
+      "previous_hero": "/static/heroes/product-pet-food-semi-moist-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/pet-milk-replacers-specialty-liquids",
+      "previous_hero": "/static/heroes/product-pet-milk-replacers-specialty-liquids-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/pet-supplements-calming-behavioral",
+      "previous_hero": "/static/heroes/product-pet-supplements-calming-behavioral-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/pet-supplements-oils",
+      "previous_hero": "/static/heroes/product-pet-supplements-oils-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/pet-supplements-other",
+      "previous_hero": "/static/heroes/product-pet-supplements-other-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/pet-supplements-vitamin-mineral",
+      "previous_hero": "/static/heroes/product-pet-supplements-vitamin-mineral-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/pet-toppers-mixers-broths",
+      "previous_hero": "/static/heroes/product-pet-toppers-mixers-broths-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/pet-treats-snacks",
+      "previous_hero": "/static/heroes/product-pet-treats-snacks-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/plant-based-beverages",
+      "previous_hero": "/static/heroes/product-plant-based-beverages-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/plant-based-meat-alternatives",
+      "previous_hero": "/static/heroes/product-plant-based-meat-alternatives-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/plant-milks-non-soy-non-rice",
+      "previous_hero": "/static/heroes/product-plant-milks-non-soy-non-rice-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/pre-treaters-stain-removers",
+      "previous_hero": "/static/heroes/product-pre-treaters-stain-removers-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/processed-meats",
+      "previous_hero": "/static/heroes/product-processed-meats-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/puddings-and-gelatin-desserts",
+      "previous_hero": "/static/heroes/product-puddings-and-gelatin-desserts-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/ready-to-feed-formula",
+      "previous_hero": "/static/heroes/product-ready-to-feed-formula-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/rice-grain-syrup",
+      "previous_hero": "/static/heroes/product-rice-grain-syrup-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/rice-puffs",
+      "previous_hero": "/static/heroes/product-rice-puffs-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/rice-snacks-crackers",
+      "previous_hero": "/static/heroes/product-rice-snacks-crackers-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/scented-wax-blocks-melts",
+      "previous_hero": "/static/heroes/product-scented-wax-blocks-melts-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/seaweed-kelp-foods",
+      "previous_hero": "/static/heroes/product-seaweed-kelp-foods-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/sensor-puff-releasers",
+      "previous_hero": "/static/heroes/product-sensor-puff-releasers-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/shampoo-adult",
+      "previous_hero": "/static/heroes/product-shampoo-adult-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/shaving-cream-gel-foam",
+      "previous_hero": "/static/heroes/product-shaving-cream-gel-foam-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/snacks-general",
+      "previous_hero": "/static/heroes/product-snacks-general-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/soy-sauce-fermented",
+      "previous_hero": "/static/heroes/product-soy-sauce-fermented-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/sports-energy-drinks",
+      "previous_hero": "/static/heroes/product-sports-energy-drinks-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/sun-suntan-mineral",
+      "previous_hero": "/static/heroes/product-sun-suntan-mineral-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/sun-suntan-products",
+      "previous_hero": "/static/heroes/product-sun-suntan-products-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/sunflower-seed-butter",
+      "previous_hero": "/static/heroes/product-sunflower-seed-butter-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/supplements-algae-seaweed-based",
+      "previous_hero": "/static/heroes/product-supplements-algae-seaweed-based-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/supplements-amino-acids-isolates",
+      "previous_hero": "/static/heroes/product-supplements-amino-acids-isolates-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/supplements-bars-labeled",
+      "previous_hero": "/static/heroes/product-supplements-bars-labeled-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/supplements-greens-superfood",
+      "previous_hero": "/static/heroes/product-supplements-greens-superfood-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/supplements-oil-based",
+      "previous_hero": "/static/heroes/product-supplements-oil-based-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/supplements-oral-liquids-shots",
+      "previous_hero": "/static/heroes/product-supplements-oral-liquids-shots-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/supplements-oral-liquids-tinctures",
+      "previous_hero": "/static/heroes/product-supplements-oral-liquids-tinctures-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/supplements-oral-solids-capsules",
+      "previous_hero": "/static/heroes/product-supplements-oral-solids-capsules-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/supplements-oral-solids-effervescent",
+      "previous_hero": "/static/heroes/product-supplements-oral-solids-effervescent-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/supplements-oral-solids-gummies",
+      "previous_hero": "/static/heroes/product-supplements-oral-solids-gummies-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/supplements-oral-solids-lozenges",
+      "previous_hero": "/static/heroes/product-supplements-oral-solids-lozenges-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/supplements-oral-solids-powders",
+      "previous_hero": "/static/heroes/product-supplements-oral-solids-powders-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/supplements-oral-solids-softgels",
+      "previous_hero": "/static/heroes/product-supplements-oral-solids-softgels-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/supplements-probiotics",
+      "previous_hero": "/static/heroes/product-supplements-probiotics-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/supplements-protein-collagen-powders",
+      "previous_hero": "/static/heroes/product-supplements-protein-collagen-powders-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/supplements-vitamin-mineral",
+      "previous_hero": "/static/heroes/product-supplements-vitamin-mineral-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/syrups-maple-agave-molasses",
+      "previous_hero": "/static/heroes/product-syrups-maple-agave-molasses-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/tableware-ceramicware",
+      "previous_hero": "/static/heroes/product-tableware-ceramicware-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/tableware-decorative-decals-coatings",
+      "previous_hero": "/static/heroes/product-tableware-decorative-decals-coatings-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/tableware-metal-bottles-tumblers",
+      "previous_hero": "/static/heroes/product-tableware-metal-bottles-tumblers-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/tattoo-inks",
+      "previous_hero": "/static/heroes/product-tattoo-inks-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/teething-and-snacks-non-rice",
+      "previous_hero": "/static/heroes/product-teething-and-snacks-non-rice-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/teething-and-snacks-rice-based",
+      "previous_hero": "/static/heroes/product-teething-and-snacks-rice-based-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/teething-toys-teethers",
+      "previous_hero": "/static/heroes/product-teething-toys-teethers-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/tongue-cleaners-scrapers",
+      "previous_hero": "/static/heroes/product-tongue-cleaners-scrapers-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/toothbrushes",
+      "previous_hero": "/static/heroes/product-toothbrushes-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/toy-pacifiers",
+      "previous_hero": "/static/heroes/product-toy-pacifiers-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/toys-balls",
+      "previous_hero": "/static/heroes/product-toys-balls-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/toys-battery-electronic",
+      "previous_hero": "/static/heroes/product-toys-battery-electronic-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/toys-painted",
+      "previous_hero": "/static/heroes/product-toys-painted-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/toys-stroller-carriage",
+      "previous_hero": "/static/heroes/product-toys-stroller-carriage-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/toys-yo-yo-elastic-tether",
+      "previous_hero": "/static/heroes/product-toys-yo-yo-elastic-tether-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/traditional-eye-cosmetics",
+      "previous_hero": "/static/heroes/product-traditional-eye-cosmetics-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/utensils-metal",
+      "previous_hero": "/static/heroes/product-utensils-metal-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/utensils-plastic-silicone-tools",
+      "previous_hero": "/static/heroes/product-utensils-plastic-silicone-tools-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/vacuum-cleaner-fragrance-additives",
+      "previous_hero": "/static/heroes/product-vacuum-cleaner-fragrance-additives-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/vegetable-beef-soup",
+      "previous_hero": "/static/heroes/product-vegetable-beef-soup-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/vitamin-mineral-premix",
+      "previous_hero": "/static/heroes/product-vitamin-mineral-premix-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/whitening-products",
+      "previous_hero": "/static/heroes/product-whitening-products-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/wild-mushrooms",
+      "previous_hero": "/static/heroes/product-wild-mushrooms-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/plant-milks-rice-based",
+      "previous_hero": null,
+      "retired_page": true
+    },
+    {
+      "slug": "ingredients/rice-koji",
+      "previous_hero": "/static/heroes/rice-koji.webp",
+      "retired_page": true
+    },
+    {
+      "slug": "products/fabric-protectants",
+      "previous_hero": "/static/heroes/product-fabric-protectants-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/hand-soap",
+      "previous_hero": "/static/heroes/product-hand-soap-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/infant-food-powder",
+      "previous_hero": "/static/heroes/product-infant-food-powder-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/infant-formula-powder",
+      "previous_hero": "/static/heroes/product-infant-formula-powder-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/fish-sauce",
+      "previous_hero": "/static/heroes/product-fish-sauce-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/toilet-bowl-cleaners",
+      "previous_hero": "/static/heroes/product-toilet-bowl-cleaners-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/face-paint",
+      "previous_hero": "/static/heroes/product-face-paint-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/pet-supplements-probiotics-digestive",
+      "previous_hero": "/static/heroes/product-pet-supplements-probiotics-digestive-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/appliance-cleaners",
+      "previous_hero": "/static/heroes/product-appliance-cleaners-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/baby-lotion-cream",
+      "previous_hero": "/static/heroes/product-baby-lotion-cream-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/baby-oil",
+      "previous_hero": "/static/heroes/product-baby-oil-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/baby-talcum-powder",
+      "previous_hero": "/static/heroes/product-baby-talcum-powder-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/childrens-makeup",
+      "previous_hero": "/static/heroes/product-childrens-makeup-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/childrens-nail-polish",
+      "previous_hero": "/static/heroes/product-childrens-nail-polish-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/feminine-wipes",
+      "previous_hero": "/static/heroes/product-feminine-wipes-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/fish-containing-baby-foods",
+      "previous_hero": "/static/heroes/product-fish-containing-baby-foods-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/flavored-waters",
+      "previous_hero": "/static/heroes/product-flavored-waters-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/floor-finishes-strippers",
+      "previous_hero": "/static/heroes/product-floor-finishes-strippers-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/home-air-emission-products-other",
+      "previous_hero": "/static/heroes/product-home-air-emission-products-other-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/infant-food-puree-poultry",
+      "previous_hero": "/static/heroes/product-infant-food-puree-poultry-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/infant-food-storage-items",
+      "previous_hero": "/static/heroes/product-infant-food-storage-items-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/infant-formula-powder-dairy",
+      "previous_hero": "/static/heroes/product-infant-formula-powder-dairy-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/infant-formula-powder-soy-based",
+      "previous_hero": "/static/heroes/product-infant-formula-powder-soy-based-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/infant-formula-rtf-soy",
+      "previous_hero": "/static/heroes/product-infant-formula-rtf-soy-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/infant-formula-stage1",
+      "previous_hero": "/static/heroes/product-infant-formula-stage1-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/infant-formula",
+      "previous_hero": "/static/heroes/product-infant-formula-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/leave-on-preparations-other",
+      "previous_hero": "/static/heroes/product-leave-on-preparations-other-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/oral-electrolyte-solutions",
+      "previous_hero": "/static/heroes/product-oral-electrolyte-solutions-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/peptides-injectable-hormones",
+      "previous_hero": "/static/heroes/product-peptides-injectable-hormones-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/pet-supplements-functional-blends",
+      "previous_hero": "/static/heroes/product-pet-supplements-functional-blends-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/research-chem-raw-powders",
+      "previous_hero": "/static/heroes/product-research-chem-raw-powders-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/research-chemicals-peptides-sarms",
+      "previous_hero": "/static/heroes/product-research-chemicals-peptides-sarms-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/rinse-aids",
+      "previous_hero": "/static/heroes/product-rinse-aids-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/toys-stuffed-bean-bag",
+      "previous_hero": "/static/heroes/product-toys-stuffed-bean-bag-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/infant-food-puree-fish",
+      "previous_hero": "/static/heroes/product-infant-food-puree-fish-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/drain-maintainers-cleaners",
+      "previous_hero": "/static/heroes/product-drain-maintainers-cleaners-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/fabric-contact-products-other",
+      "previous_hero": "/static/heroes/product-fabric-contact-products-other-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/glucose-solutions",
+      "previous_hero": "/static/heroes/product-glucose-solutions-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/peptides-nasal-sublingual",
+      "previous_hero": "/static/heroes/product-peptides-nasal-sublingual-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/rinse-off-preparations-other",
+      "previous_hero": "/static/heroes/product-rinse-off-preparations-other-editorial.webp",
+      "retired_page": false
+    },
+    {
+      "slug": "products/fabric-contact-combination-products",
+      "previous_hero": "/static/heroes/product-fabric-contact-combination-products-editorial.webp",
+      "retired_page": false
+    }
+  ],
+  "hold": [
+    {
+      "slug": "products/baby-shampoo-body-wash",
+      "file": "baby-wash-pump-bottles-hooded-towel.webp",
+      "hero_image": "/static/heroes/baby-wash-pump-bottles-hooded-towel.webp",
+      "qa_note": "Generic bath items, not clearly baby shampoo/body wash.",
+      "regen_rounds": 2,
+      "cause_note": "vision QA subject_match=false after 2 generations; page keeps its current hero (Codex product-*-editorial image); needs human/Reed look or a category-specific reference, no further spend without cause note (A order 3 Dec 10:05)"
+    },
+    {
+      "slug": "products/baby-sunscreen-mineral",
+      "file": "mineral-sunscreen-white-streak-tin.webp",
+      "hero_image": "/static/heroes/mineral-sunscreen-white-streak-tin.webp",
+      "qa_note": "Generic cosmetic smear; not clearly baby sunscreen.",
+      "regen_rounds": 2,
+      "cause_note": "vision QA subject_match=false after 2 generations; page keeps its current hero (Codex product-*-editorial image); needs human/Reed look or a category-specific reference, no further spend without cause note (A order 3 Dec 10:05)"
+    },
+    {
+      "slug": "products/childrens-lip-balm-mineral-bearing",
+      "file": "tinted-lip-balm-tin-pigment-dish.webp",
+      "hero_image": "/static/heroes/tinted-lip-balm-tin-pigment-dish.webp",
+      "qa_note": "Generic lip balm, powder bowl; not clearly children's mineral-bearing.",
+      "regen_rounds": 2,
+      "cause_note": "vision QA subject_match=false after 2 generations; page keeps its current hero (Codex product-*-editorial image); needs human/Reed look or a category-specific reference, no further spend without cause note (A order 3 Dec 10:05)"
+    },
+    {
+      "slug": "products/infant-formula-concentrated-liquid-non-soy",
+      "file": "unmarked-formula-concentrate-can-bottle-pitcher.webp",
+      "hero_image": "/static/heroes/unmarked-formula-concentrate-can-bottle-pitcher.webp",
+      "qa_note": "Generic feeding props, not infant formula product.",
+      "regen_rounds": 2,
+      "cause_note": "vision QA subject_match=false after 2 generations; page keeps its current hero (Codex product-*-editorial image); needs human/Reed look or a category-specific reference, no further spend without cause note (A order 3 Dec 10:05)"
+    },
+    {
+      "slug": "products/sarms-oral",
+      "file": "amber-dropper-bottle-capsules-measuring-spoon.webp",
+      "hero_image": "/static/heroes/amber-dropper-bottle-capsules-measuring-spoon.webp",
+      "qa_note": "Generic supplement still life, not oral SARMs specifically.",
+      "regen_rounds": 2,
+      "cause_note": "vision QA subject_match=false after 2 generations; page keeps its current hero (Codex product-*-editorial image); needs human/Reed look or a category-specific reference, no further spend without cause note (A order 3 Dec 10:05)"
+    },
+    {
+      "slug": "products/supplements-enzymes",
+      "file": "enzyme-capsules-papaya-pineapple.webp",
+      "hero_image": "/static/heroes/enzyme-capsules-papaya-pineapple.webp",
+      "qa_note": "Fruit supplements, not enzymes; includes mixed produce and bottles.",
+      "regen_rounds": 2,
+      "cause_note": "vision QA subject_match=false after 2 generations; page keeps its current hero (Codex product-*-editorial image); needs human/Reed look or a category-specific reference, no further spend without cause note (A order 3 Dec 10:05)"
+    },
+    {
+      "slug": "products/infant-formula-concentrated-liquid-soy-based",
+      "file": "soy-formula-concentrate-can-soybean-pods-bottle.webp",
+      "hero_image": "/static/heroes/soy-formula-concentrate-can-soybean-pods-bottle.webp",
+      "qa_note": "Soy ingredients, bottle and can; not infant formula product.",
+      "regen_rounds": 2,
+      "cause_note": "vision QA subject_match=false after 2 generations; page keeps its current hero (Codex product-*-editorial image); needs human/Reed look or a category-specific reference, no further spend without cause note (A order 3 Dec 10:05)"
+    }
+  ],
+  "skipped": [],
+  "note": "HOLD = 7 pages whose regenerated hero still failed vision QA subject match. Not wired; page keeps current hero."
+}

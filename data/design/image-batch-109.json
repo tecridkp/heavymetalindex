@@ -1,0 +1,202 @@
+{
+  "order": "PP-IMAGE-GAPS-CODEX-1",
+  "batch": 109,
+  "generationDate": "2026-11-14",
+  "generator": "Codex built-in image_gen tool",
+  "styleDocument": "docs/IMAGE-STYLE.md",
+  "commonPrompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene:",
+  "interpretation": "Conceptual editorial still lifes; not photographs of tested samples or analytical evidence.",
+  "assets": [
+    {
+      "slug": "true-tea-camellia-sinensis",
+      "path": "quartz/static/heroes/product-true-tea-camellia-sinensis-editorial.webp",
+      "url": "/static/heroes/product-true-tea-camellia-sinensis-editorial.webp",
+      "original": "exec-33a4e637-b79c-4896-b68d-e89b2e467b09.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-33a4e637-b79c-4896-b68d-e89b2e467b09.png",
+      "originalSha256": "0f23d09e550caf64b2546ecb97e5dc9995413670ddda3ae2bfc20a95db87fc66",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: Loose black and green tea leaves in two small ceramic dishes beside a plain cup of amber brewed tea, no packaging. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "Loose black and green tea leaves in two small ceramic dishes beside a plain cup of amber brewed tea, no packaging.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "2c46b94fddfc0e78afa1fcb3717c6b30541b580ca1707a56c6e2e94d28f8508e",
+      "bytes": 112908,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/true-tea-camellia-sinensis": {
+          "hero_image": "/static/heroes/product-true-tea-camellia-sinensis-editorial.webp",
+          "hero_image_alt": "Loose black and green tea leaves in two small ceramic dishes beside a plain cup of amber brewed tea",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "utensils-metal",
+      "path": "quartz/static/heroes/product-utensils-metal-editorial.webp",
+      "url": "/static/heroes/product-utensils-metal-editorial.webp",
+      "original": "exec-1ef7ced8-568d-4f3f-9405-4a1baab9e359.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-1ef7ced8-568d-4f3f-9405-4a1baab9e359.png",
+      "originalSha256": "69700d3e25a18e98af0c1b4008f7d1576999f4e7dd2d6d1c3745d47a9ce69923",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: Plain stainless steel spoon, fork, ladle and cooking tongs on a dark ceramic tray. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "Plain stainless steel spoon, fork, ladle and cooking tongs on a dark ceramic tray.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "283d3e4e96791b4ecb847e2df468a471641bd8a6920687ab46b32a1e8f8bae55",
+      "bytes": 89346,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/utensils-metal": {
+          "hero_image": "/static/heroes/product-utensils-metal-editorial.webp",
+          "hero_image_alt": "Plain stainless steel spoon, fork, ladle and cooking tongs on a dark ceramic tray.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "utensils-plastic-silicone-tools",
+      "path": "quartz/static/heroes/product-utensils-plastic-silicone-tools-editorial.webp",
+      "url": "/static/heroes/product-utensils-plastic-silicone-tools-editorial.webp",
+      "original": "exec-04c5f1ac-4ceb-4c16-af60-636433ed049c.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-04c5f1ac-4ceb-4c16-af60-636433ed049c.png",
+      "originalSha256": "2313dedb45bed1dcf0a37ce375c62004f38004b75271f51989b9a8f39e6f1eee",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: Plain silicone spatulas, a plastic ladle and simple kitchen tongs in muted colors. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "Plain silicone spatulas, a plastic ladle and simple kitchen tongs in muted colors.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "15ce834ceea772f176ef74313bbebcf4394f31a5967d00e5da6c64736dfadb51",
+      "bytes": 87532,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/utensils-plastic-silicone-tools": {
+          "hero_image": "/static/heroes/product-utensils-plastic-silicone-tools-editorial.webp",
+          "hero_image_alt": "Plain silicone spatulas, a plastic ladle and simple kitchen tongs in muted colors.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "vegetable-beef-soup",
+      "path": "quartz/static/heroes/product-vegetable-beef-soup-editorial.webp",
+      "url": "/static/heroes/product-vegetable-beef-soup-editorial.webp",
+      "original": "exec-03aa9e65-c48c-4c40-9ed0-952229501c8d.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-03aa9e65-c48c-4c40-9ed0-952229501c8d.png",
+      "originalSha256": "52bda5923135cda617c3a92918c0efabbbabb097ad33632968dea4a044c34d3d",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: A small ceramic bowl of simple vegetable beef soup with small cooked meat, carrot and potato pieces, a plain spoon. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "A small ceramic bowl of simple vegetable beef soup with small cooked meat, carrot and potato pieces, a plain spoon.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "00827876c7998b211d0f7b5fc820c6626367f61e2de60669cc0c38c494d57ef2",
+      "bytes": 99644,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/vegetable-beef-soup": {
+          "hero_image": "/static/heroes/product-vegetable-beef-soup-editorial.webp",
+          "hero_image_alt": "small ceramic bowl of simple vegetable beef soup with small cooked meat, carrot and potato pieces, a plain spoon.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "vegetable-juices-non-root",
+      "path": "quartz/static/heroes/product-vegetable-juices-non-root-editorial.webp",
+      "url": "/static/heroes/product-vegetable-juices-non-root-editorial.webp",
+      "original": "exec-6f8d4f4a-30b0-46a3-9407-527c5e42d9b6.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-6f8d4f4a-30b0-46a3-9407-527c5e42d9b6.png",
+      "originalSha256": "ad7c49ebf97ebec2fcbb8dbd9465cf6a9b04d880375ee8de0aeca2e8d548d5e3",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: A small glass of green vegetable juice beside an unmarked closed juice bottle, cucumber and a few green leaves. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "A small glass of green vegetable juice beside an unmarked closed juice bottle, cucumber and a few green leaves.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "a9e7ad46c1998e2d0cf362c0ff7fac911c5e03b200b1f321f177246c1403f959",
+      "bytes": 66568,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/vegetable-juices-non-root": {
+          "hero_image": "/static/heroes/product-vegetable-juices-non-root-editorial.webp",
+          "hero_image_alt": "small glass of green vegetable juice beside an unmarked closed juice bottle, cucumber and a few green leaves.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "vegetable-juices-root-vegetable-containing",
+      "path": "quartz/static/heroes/product-vegetable-juices-root-vegetable-containing-editorial.webp",
+      "url": "/static/heroes/product-vegetable-juices-root-vegetable-containing-editorial.webp",
+      "original": "exec-baba4a60-7dd1-4932-b362-872af09a747e.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-baba4a60-7dd1-4932-b362-872af09a747e.png",
+      "originalSha256": "555f6df363f887e19f0779e2606907200323bb1ccd815be188fb3a617440fe5d",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: Two plain glasses of muted orange and deep red vegetable juices beside carrots and a beetroot. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "Two plain glasses of muted orange and deep red vegetable juices beside carrots and a beetroot.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "9df62ae4cc8f888bd1901b9f4da6f6c05b06f43448fab69e7d68466a1cdf74fc",
+      "bytes": 94386,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/vegetable-juices-root-vegetable-containing": {
+          "hero_image": "/static/heroes/product-vegetable-juices-root-vegetable-containing-editorial.webp",
+          "hero_image_alt": "Two plain glasses of muted orange and deep red vegetable juices beside carrots and a beetroot.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "wild-mushrooms",
+      "path": "quartz/static/heroes/product-wild-mushrooms-editorial.webp",
+      "url": "/static/heroes/product-wild-mushrooms-editorial.webp",
+      "original": "exec-67c33b19-11ed-44d9-ac6b-1a399f24fc35.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-67c33b19-11ed-44d9-ac6b-1a399f24fc35.png",
+      "originalSha256": "e38aa3a58615c0a439a6a3c908785c888396f0cbbf5ab7f0e4900145bfb808ca",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: A compact assortment of generic edible chanterelle-shaped and bolete-shaped mushrooms on a dark ceramic tray, no foraging instruction or identification labels. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "A compact assortment of generic edible chanterelle-shaped and bolete-shaped mushrooms on a dark ceramic tray, no foraging instruction or identification labels.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "b18f59ab26a64af46ead1b21e80e5d5e5c7bf6ba8fd83dff7a3bab98e3028627",
+      "bytes": 126426,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/wild-mushrooms": {
+          "hero_image": "/static/heroes/product-wild-mushrooms-editorial.webp",
+          "hero_image_alt": "compact assortment of generic edible chanterelle-shaped and bolete-shaped mushrooms on a dark ceramic tray",
+          "override_frontmatter": true
+        }
+      }
+    }
+  ],
+  "pageCount": 7,
+  "uniqueNewAssetCount": 7
+}

@@ -26,3 +26,17 @@ test('grouped tables keep every folded result as a hidden row pointing at an unf
  assert.ok(inspectIngredientPresentation(occurrence(ok.replace('data-folded-into="r1"','data-folded-into="r9"'))).errors.some(e=>/missing or folded/.test(e)));
  assert.ok(inspectIngredientPresentation(occurrence(ok).replace('<span>Cadmium</span>','<span>Cadmium <small><code>Cd</code></small></span>')).errors.some(e=>/chemical symbol/.test(e)));
 });
+
+// Rows externalized to static JSON (shrunk pages): gate must pass the comparator
+// check even when no data-comparison-state rows are present in the HTML.
+test('shrunk page with data-rows-src bypasses the no-comparator check',()=>{
+ // Build a page whose only comparator state is "unavailable" (normally fails),
+ // then add an analyte-explorer root that carries data-rows-src.
+ const shrunk=page({state:'unavailable'}).replace(
+  '<table>',
+  '<div data-analyte-explorer data-rows-src="/static/data/occurrence/test.rows.json"></div><table>'
+ );
+ assert.ok(!inspectIngredientPresentation(shrunk).errors.some(e=>/no usable/.test(e)));
+ // Without data-rows-src the check still fires.
+ assert.ok(inspectIngredientPresentation(page({state:'unavailable'})).errors.some(e=>/no usable/.test(e)));
+});

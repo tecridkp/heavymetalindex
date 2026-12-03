@@ -8,13 +8,13 @@ hero_image: /static/heroes/research-glassware-notebook-sampling-spoon.webp
 hero_image_alt: "Unmarked glass laboratory vessels, a closed notebook, sampling spoon and empty specimen dish illustrating ask the index research context."
 ---
 
-<section class="hmi-ask-page" data-ask-endpoint="/api/ask">
+<section class="hmi-ask-page hmi-ask-surface" data-ask-endpoint="/api/ask">
 <div class="hmi-ask-hero hero-band--illustrated">
 <img class="hero-background" src="/static/heroes/research-glassware-notebook-sampling-spoon.webp" alt="Unmarked glass laboratory vessels, a closed notebook, sampling spoon and empty specimen dish illustrating ask the index research context." width="2164" height="721" fetchpriority="high" decoding="async">
 <div class="hmi-ask-hero-inner">
 <div class="hmi-ask-eyebrow">Ask the Index</div>
 <h1 class="hmi-ask-h1">Ask a question this corpus can actually answer.</h1>
-<p class="hmi-ask-lead">Questions are answered from public Index pages and the source records behind them. Every sentence in an answer carries the record it came from, and the assistant states when the corpus cannot support an answer rather than filling the gap.</p>
+<p class="hmi-ask-lead">Get a structured report with numbered references to public Index pages and source records. Copy or download the report with a link back to Heavy Metal Index.</p>
 <form class="hmi-ask-form" autocomplete="off">
 <div class="hmi-ask-card">
 <label for="hmi-ask-input" class="visually-hidden">Your question</label>
@@ -43,10 +43,10 @@ hero_image_alt: "Unmarked glass laboratory vessels, a closed notebook, sampling 
 <div class="hmi-ask-body">
 <div class="hmi-ask-grid">
 <div class="hmi-ask-main">
-<div class="hmi-ask-conversation" aria-live="polite"></div>
+<div class="hmi-ask-conversation"></div>
 <div class="hmi-ask-anatomy" aria-hidden="false">
 <div class="hmi-ask-anatomy-eyebrow">What an answer looks like</div>
-<p class="hmi-ask-anatomy-lead">Ask a question above. Each answer is assembled in the same four parts, so you always know where a number came from and where it stops.</p>
+<p class="hmi-ask-anatomy-lead">Each report has a title, sections organized around your question, and numbered references you can open to check the evidence.</p>
 <ol class="hmi-ask-anatomy-list">
 <li><span class="hmi-ask-anatomy-k">Answer</span><span class="hmi-ask-anatomy-v">Prose that states what the literature and the regulatory instruments support, written to the same register as the pages it draws from.</span></li>
 <li><span class="hmi-ask-anatomy-k">Values used</span><span class="hmi-ask-anatomy-v">The specific limits and concentrations behind the answer, each tied to its instrument, its basis, and the record it was read from.</span></li>

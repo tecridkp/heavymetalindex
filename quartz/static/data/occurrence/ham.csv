@@ -1,0 +1,165 @@
+analyte,form,row_id,source,level,reason_code,folded_into
+Pb,ham: ham as sold,hmi-occurrence-ham-Pb-0,who-gemsfood-heavy-metal-contaminants,none,bounds_span_categories,
+Pb,ham: ham as sold,hmi-occurrence-ham-Pb-1,who-gemsfood-heavy-metal-contaminants,none,bounds_span_categories,
+Pb,ham: ham as sold,hmi-occurrence-ham-Pb-2,who-gemsfood-heavy-metal-contaminants,none,bounds_span_categories,
+Pb,ham: ham as sold,hmi-occurrence-ham-Pb-3,who-gemsfood-heavy-metal-contaminants,none,bounds_span_categories,
+Pb,ham: ham as sold,hmi-occurrence-ham-Pb-4,who-gemsfood-heavy-metal-contaminants,none,bounds_span_categories,
+Pb,ham: ham as sold,hmi-occurrence-ham-Pb-5,who-gemsfood-heavy-metal-contaminants,direct,,
+Pb,ham: ham as sold,hmi-occurrence-ham-Pb-6,who-gemsfood-heavy-metal-contaminants,none,bounds_span_categories,
+Pb,ham: ham as sold,hmi-occurrence-ham-Pb-7,who-gemsfood-heavy-metal-contaminants,none,bounds_span_categories,
+Pb,ham: ham as sold,hmi-occurrence-ham-Pb-8,who-gemsfood-heavy-metal-contaminants,none,bounds_span_categories,
+Pb,ham: ham as sold,hmi-occurrence-ham-Pb-9,who-gemsfood-heavy-metal-contaminants,direct,,
+Pb,ham: ham as sold,hmi-occurrence-ham-Pb-10,fda2022-tds-elements-fy2018-fy2020,none,bounds_span_categories,
+Pb,ham: ham as sold,hmi-occurrence-ham-Pb-11,barone2021-italy-pork-meat-products-metals,none,bounds_span_categories,
+Pb,ham: ham as sold,hmi-occurrence-ham-Pb-12,barone2021-italy-pork-meat-products-metals,none,no_numeric_value_or_bound,hmi-occurrence-ham-Pb-11
+Pb,ham: ham as sold,hmi-occurrence-ham-Pb-13,barone2021-italy-pork-meat-products-metals,none,no_numeric_value_or_bound,hmi-occurrence-ham-Pb-11
+Pb,ham: ham as sold,hmi-occurrence-ham-Pb-14,marin2018-valencia-foodstuffs-metals,none,bounds_span_categories,
+Pb,ham: ham as sold,hmi-occurrence-ham-Pb-15,marin2018-valencia-foodstuffs-metals,none,no_numeric_value_or_bound,hmi-occurrence-ham-Pb-14
+Pb,ham: ham as sold,hmi-occurrence-ham-Pb-16,marin2018-valencia-foodstuffs-metals,none,no_numeric_value_or_bound,hmi-occurrence-ham-Pb-14
+Pb,ham: ham as sold,hmi-occurrence-ham-Pb-17,cfs2013-hktds-metallic-contaminants,none,basis_incompatible_with_all_references,
+Pb,ham: ham as sold,hmi-occurrence-ham-Pb-18,chowdhury2015-west-bengal-pork-products-metals,none,no_numeric_value_or_bound,
+Pb,ham: cooked ham,hmi-occurrence-ham-Pb-19,barone2021-italy-pork-meat-products-metals,direct,,
+Pb,ham: cooked ham,hmi-occurrence-ham-Pb-20,barone2021-italy-pork-meat-products-metals,none,no_numeric_value_or_bound,hmi-occurrence-ham-Pb-19
+Pb,ham: cooked ham,hmi-occurrence-ham-Pb-21,barone2021-italy-pork-meat-products-metals,none,no_numeric_value_or_bound,hmi-occurrence-ham-Pb-19
+Pb,ham: cooked ham,hmi-occurrence-ham-Pb-22,marin2018-valencia-foodstuffs-metals,direct,,
+Pb,ham: cooked ham,hmi-occurrence-ham-Pb-23,marin2018-valencia-foodstuffs-metals,none,no_numeric_value_or_bound,hmi-occurrence-ham-Pb-22
+Pb,ham: cooked ham,hmi-occurrence-ham-Pb-24,marin2018-valencia-foodstuffs-metals,none,no_numeric_value_or_bound,hmi-occurrence-ham-Pb-22
+Pb,ham: canned ham,hmi-occurrence-ham-Pb-25,fda2022-tds-elements-fy2018-fy2020,none,bounds_span_categories,
+Pb,ham: canned ham,hmi-occurrence-ham-Pb-26,litrenta2025-ready-to-eat-fish-meat-elements,high,,
+Pb,ham: canned ham,hmi-occurrence-ham-Pb-27,spungen2024-fda-tds-infant-lead-cadmium,none,bounds_span_categories,
+Cd,ham: ham as sold,hmi-occurrence-ham-Cd-0,who-gemsfood-heavy-metal-contaminants,none,bounds_span_categories,
+Cd,ham: ham as sold,hmi-occurrence-ham-Cd-1,who-gemsfood-heavy-metal-contaminants,none,bounded,
+Cd,ham: ham as sold,hmi-occurrence-ham-Cd-2,who-gemsfood-heavy-metal-contaminants,none,bounds_span_categories,
+Cd,ham: ham as sold,hmi-occurrence-ham-Cd-3,who-gemsfood-heavy-metal-contaminants,none,bounds_span_categories,
+Cd,ham: ham as sold,hmi-occurrence-ham-Cd-4,who-gemsfood-heavy-metal-contaminants,none,bounds_span_categories,
+Cd,ham: ham as sold,hmi-occurrence-ham-Cd-5,who-gemsfood-heavy-metal-contaminants,direct,,
+Cd,ham: ham as sold,hmi-occurrence-ham-Cd-6,who-gemsfood-heavy-metal-contaminants,none,bounds_span_categories,
+Cd,ham: ham as sold,hmi-occurrence-ham-Cd-7,who-gemsfood-heavy-metal-contaminants,none,bounds_span_categories,
+Cd,ham: ham as sold,hmi-occurrence-ham-Cd-8,who-gemsfood-heavy-metal-contaminants,direct,,
+Cd,ham: ham as sold,hmi-occurrence-ham-Cd-9,fda2022-tds-elements-fy2018-fy2020,moderate,,
+Cd,ham: ham as sold,hmi-occurrence-ham-Cd-10,barone2021-italy-pork-meat-products-metals,high,,
+Cd,ham: ham as sold,hmi-occurrence-ham-Cd-11,barone2021-italy-pork-meat-products-metals,none,no_numeric_value_or_bound,
+Cd,ham: ham as sold,hmi-occurrence-ham-Cd-12,barone2021-italy-pork-meat-products-metals,none,no_numeric_value_or_bound,hmi-occurrence-ham-Cd-10
+Cd,ham: ham as sold,hmi-occurrence-ham-Cd-13,marin2018-valencia-foodstuffs-metals,none,no_numeric_value_or_bound,
+Cd,ham: ham as sold,hmi-occurrence-ham-Cd-14,cfs2013-hktds-metallic-contaminants,none,basis_incompatible_with_all_references,
+Cd,ham: ham as sold,hmi-occurrence-ham-Cd-15,lukacova2015-slovakia-meat-salami-ham-cadmium,none,basis_incompatible_with_all_references,
+Cd,ham: ham as sold,hmi-occurrence-ham-Cd-16,lukacova2015-slovakia-meat-salami-ham-cadmium,none,basis_incompatible_with_all_references,
+Cd,ham: ham as sold,hmi-occurrence-ham-Cd-17,lukacova2015-slovakia-meat-salami-ham-cadmium,none,basis_incompatible_with_all_references,
+Cd,ham: ham as sold,hmi-occurrence-ham-Cd-18,lukacova2015-slovakia-meat-salami-ham-cadmium,none,basis_incompatible_with_all_references,
+Cd,ham: ham as sold,hmi-occurrence-ham-Cd-19,lukacova2015-slovakia-meat-salami-ham-cadmium,none,no_numeric_value_or_bound,hmi-occurrence-ham-Cd-17
+Cd,ham: ham as sold,hmi-occurrence-ham-Cd-20,lukacova2015-slovakia-meat-salami-ham-cadmium,none,no_numeric_value_or_bound,hmi-occurrence-ham-Cd-17
+Cd,ham: ham as sold,hmi-occurrence-ham-Cd-21,lukacova2015-slovakia-meat-salami-ham-cadmium,none,no_numeric_value_or_bound,hmi-occurrence-ham-Cd-17
+Cd,ham: ham as sold,hmi-occurrence-ham-Cd-22,lukacova2015-slovakia-meat-salami-ham-cadmium,none,no_numeric_value_or_bound,hmi-occurrence-ham-Cd-17
+Cd,ham: ham as sold,hmi-occurrence-ham-Cd-23,lukacova2015-slovakia-meat-salami-ham-cadmium,none,basis_incompatible_with_all_references,
+Cd,ham: ham as sold,hmi-occurrence-ham-Cd-24,lukacova2015-slovakia-meat-salami-ham-cadmium,none,basis_incompatible_with_all_references,
+Cd,ham: ham as sold,hmi-occurrence-ham-Cd-25,lukacova2015-slovakia-meat-salami-ham-cadmium,none,basis_incompatible_with_all_references,
+Cd,ham: ham as sold,hmi-occurrence-ham-Cd-26,lukacova2015-slovakia-meat-salami-ham-cadmium,none,basis_incompatible_with_all_references,
+Cd,ham: ham as sold,hmi-occurrence-ham-Cd-27,lukacova2015-slovakia-meat-salami-ham-cadmium,none,no_numeric_value_or_bound,hmi-occurrence-ham-Cd-25
+Cd,ham: ham as sold,hmi-occurrence-ham-Cd-28,lukacova2015-slovakia-meat-salami-ham-cadmium,none,no_numeric_value_or_bound,hmi-occurrence-ham-Cd-25
+Cd,ham: ham as sold,hmi-occurrence-ham-Cd-29,lukacova2015-slovakia-meat-salami-ham-cadmium,none,no_numeric_value_or_bound,hmi-occurrence-ham-Cd-25
+Cd,ham: ham as sold,hmi-occurrence-ham-Cd-30,lukacova2015-slovakia-meat-salami-ham-cadmium,none,no_numeric_value_or_bound,hmi-occurrence-ham-Cd-25
+Cd,ham: cooked ham,hmi-occurrence-ham-Cd-31,barone2021-italy-pork-meat-products-metals,direct,,
+Cd,ham: cooked ham,hmi-occurrence-ham-Cd-32,barone2021-italy-pork-meat-products-metals,none,no_numeric_value_or_bound,
+Cd,ham: cooked ham,hmi-occurrence-ham-Cd-33,barone2021-italy-pork-meat-products-metals,none,no_numeric_value_or_bound,hmi-occurrence-ham-Cd-31
+Cd,ham: cooked ham,hmi-occurrence-ham-Cd-34,marin2018-valencia-foodstuffs-metals,none,no_numeric_value_or_bound,
+Cd,ham: canned ham,hmi-occurrence-ham-Cd-35,fda2022-tds-elements-fy2018-fy2020,none,bounds_span_categories,
+Cd,ham: canned ham,hmi-occurrence-ham-Cd-36,litrenta2025-ready-to-eat-fish-meat-elements,high,,
+Cd,ham: canned ham,hmi-occurrence-ham-Cd-37,spungen2024-fda-tds-infant-lead-cadmium,moderate,,
+tAs,ham: ham as sold,hmi-occurrence-ham-tAs-0,who-gemsfood-heavy-metal-contaminants,moderate,,
+tAs,ham: ham as sold,hmi-occurrence-ham-tAs-1,who-gemsfood-heavy-metal-contaminants,high,,
+tAs,ham: ham as sold,hmi-occurrence-ham-tAs-2,who-gemsfood-heavy-metal-contaminants,high,,
+tAs,ham: ham as sold,hmi-occurrence-ham-tAs-3,who-gemsfood-heavy-metal-contaminants,moderate,,
+tAs,ham: ham as sold,hmi-occurrence-ham-tAs-4,who-gemsfood-heavy-metal-contaminants,high,,
+tAs,ham: ham as sold,hmi-occurrence-ham-tAs-5,fda2022-tds-elements-fy2018-fy2020,moderate,,
+tAs,ham: ham as sold,hmi-occurrence-ham-tAs-6,marin2018-valencia-foodstuffs-metals,high,,
+tAs,ham: ham as sold,hmi-occurrence-ham-tAs-7,marin2018-valencia-foodstuffs-metals,none,no_numeric_value_or_bound,hmi-occurrence-ham-tAs-6
+tAs,ham: ham as sold,hmi-occurrence-ham-tAs-8,marin2018-valencia-foodstuffs-metals,none,no_numeric_value_or_bound,hmi-occurrence-ham-tAs-6
+tAs,ham: ham as sold,hmi-occurrence-ham-tAs-9,chowdhury2015-west-bengal-pork-products-metals,none,no_numeric_value_or_bound,
+tAs,ham: cooked ham,hmi-occurrence-ham-tAs-10,marin2018-valencia-foodstuffs-metals,direct,,
+tAs,ham: cooked ham,hmi-occurrence-ham-tAs-11,marin2018-valencia-foodstuffs-metals,none,no_numeric_value_or_bound,hmi-occurrence-ham-tAs-10
+tAs,ham: cooked ham,hmi-occurrence-ham-tAs-12,marin2018-valencia-foodstuffs-metals,none,no_numeric_value_or_bound,hmi-occurrence-ham-tAs-10
+tAs,ham: canned ham,hmi-occurrence-ham-tAs-13,fda2022-tds-elements-fy2018-fy2020,none,bounds_span_categories,
+tAs,ham: canned ham,hmi-occurrence-ham-tAs-14,litrenta2025-ready-to-eat-fish-meat-elements,high,,
+iAs,ham: ham as sold,hmi-occurrence-ham-iAs-0,who-gemsfood-heavy-metal-contaminants,none,reference_below_display_minimum_after_full_ledger,
+iAs,ham: ham as sold,hmi-occurrence-ham-iAs-1,marin2018-valencia-foodstuffs-metals,none,value_fails_source_integrity_check,
+iAs,ham: ham as sold,hmi-occurrence-ham-iAs-2,marin2018-valencia-foodstuffs-metals,none,value_fails_source_integrity_check,
+iAs,ham: ham as sold,hmi-occurrence-ham-iAs-3,marin2018-valencia-foodstuffs-metals,none,value_fails_source_integrity_check,
+iAs,ham: ham as sold,hmi-occurrence-ham-iAs-4,cfs2012-hktds-inorganic-arsenic,none,basis_incompatible_with_all_references,
+iAs,ham: cooked ham,hmi-occurrence-ham-iAs-5,marin2018-valencia-foodstuffs-metals,none,species_or_material_without_compatible_reference_after_full_ledger,
+iAs,ham: cooked ham,hmi-occurrence-ham-iAs-6,marin2018-valencia-foodstuffs-metals,none,no_numeric_value_or_bound,hmi-occurrence-ham-iAs-5
+iAs,ham: cooked ham,hmi-occurrence-ham-iAs-7,marin2018-valencia-foodstuffs-metals,none,no_numeric_value_or_bound,hmi-occurrence-ham-iAs-5
+tHg,ham: ham as sold,hmi-occurrence-ham-tHg-0,who-gemsfood-heavy-metal-contaminants,none,bounded,
+tHg,ham: ham as sold,hmi-occurrence-ham-tHg-1,who-gemsfood-heavy-metal-contaminants,none,bounds_span_categories,
+tHg,ham: ham as sold,hmi-occurrence-ham-tHg-2,who-gemsfood-heavy-metal-contaminants,none,bounded,
+tHg,ham: ham as sold,hmi-occurrence-ham-tHg-3,fda2022-tds-elements-fy2018-fy2020,none,bounds_span_categories,
+tHg,ham: ham as sold,hmi-occurrence-ham-tHg-4,barone2021-italy-pork-meat-products-metals,none,bounds_span_categories,
+tHg,ham: ham as sold,hmi-occurrence-ham-tHg-5,barone2021-italy-pork-meat-products-metals,none,no_numeric_value_or_bound,
+tHg,ham: ham as sold,hmi-occurrence-ham-tHg-6,barone2021-italy-pork-meat-products-metals,none,no_numeric_value_or_bound,hmi-occurrence-ham-tHg-4
+tHg,ham: cooked ham,hmi-occurrence-ham-tHg-7,barone2021-italy-pork-meat-products-metals,direct,,
+tHg,ham: cooked ham,hmi-occurrence-ham-tHg-8,barone2021-italy-pork-meat-products-metals,none,no_numeric_value_or_bound,
+tHg,ham: cooked ham,hmi-occurrence-ham-tHg-9,barone2021-italy-pork-meat-products-metals,none,no_numeric_value_or_bound,hmi-occurrence-ham-tHg-7
+tHg,ham: canned ham,hmi-occurrence-ham-tHg-10,fda2022-tds-elements-fy2018-fy2020,none,bounds_span_categories,
+MeHg,ham: ham as sold,hmi-occurrence-ham-MeHg-0,cfs2013-hktds-metallic-contaminants,none,basis_incompatible_with_all_references,
+Ni,ham: ham as sold,hmi-occurrence-ham-Ni-0,fda2022-tds-elements-fy2018-fy2020,none,reference_below_display_minimum_after_full_ledger,
+Ni,ham: ham as sold,hmi-occurrence-ham-Ni-1,cfs2013-hktds-metallic-contaminants,none,basis_incompatible_with_all_references,
+Ni,ham: canned ham,hmi-occurrence-ham-Ni-2,fda2022-tds-elements-fy2018-fy2020,none,bounds_span_categories,
+Ni,ham: canned ham,hmi-occurrence-ham-Ni-3,litrenta2025-ready-to-eat-fish-meat-elements,none,bounds_span_categories,
+Cr,ham: ham as sold,hmi-occurrence-ham-Cr-0,fda2022-tds-elements-fy2018-fy2020,none,reference_below_display_minimum_after_full_ledger,
+Cr,ham: ham as sold,hmi-occurrence-ham-Cr-1,barone2021-italy-pork-meat-products-metals,none,reference_below_display_minimum_after_full_ledger,
+Cr,ham: ham as sold,hmi-occurrence-ham-Cr-2,barone2021-italy-pork-meat-products-metals,none,no_numeric_value_or_bound,hmi-occurrence-ham-Cr-1
+Cr,ham: ham as sold,hmi-occurrence-ham-Cr-3,barone2021-italy-pork-meat-products-metals,none,no_numeric_value_or_bound,hmi-occurrence-ham-Cr-1
+Cr,ham: ham as sold,hmi-occurrence-ham-Cr-4,marin2018-valencia-foodstuffs-metals,none,reference_below_display_minimum_after_full_ledger,
+Cr,ham: ham as sold,hmi-occurrence-ham-Cr-5,marin2018-valencia-foodstuffs-metals,none,no_numeric_value_or_bound,hmi-occurrence-ham-Cr-4
+Cr,ham: ham as sold,hmi-occurrence-ham-Cr-6,marin2018-valencia-foodstuffs-metals,none,no_numeric_value_or_bound,hmi-occurrence-ham-Cr-4
+Cr,ham: ham as sold,hmi-occurrence-ham-Cr-7,saraiva2021-chromium-speciation-milk-meat-cooking-france,none,basis_incompatible_with_all_references,
+Cr,ham: cooked ham,hmi-occurrence-ham-Cr-8,barone2021-italy-pork-meat-products-metals,direct,,
+Cr,ham: cooked ham,hmi-occurrence-ham-Cr-9,barone2021-italy-pork-meat-products-metals,none,no_numeric_value_or_bound,hmi-occurrence-ham-Cr-8
+Cr,ham: cooked ham,hmi-occurrence-ham-Cr-10,barone2021-italy-pork-meat-products-metals,none,no_numeric_value_or_bound,hmi-occurrence-ham-Cr-8
+Cr,ham: cooked ham,hmi-occurrence-ham-Cr-11,marin2018-valencia-foodstuffs-metals,direct,,
+Cr,ham: cooked ham,hmi-occurrence-ham-Cr-12,marin2018-valencia-foodstuffs-metals,none,no_numeric_value_or_bound,hmi-occurrence-ham-Cr-11
+Cr,ham: cooked ham,hmi-occurrence-ham-Cr-13,marin2018-valencia-foodstuffs-metals,none,no_numeric_value_or_bound,hmi-occurrence-ham-Cr-11
+Cr,ham: canned ham,hmi-occurrence-ham-Cr-14,fda2022-tds-elements-fy2018-fy2020,none,bounds_span_categories,
+Cr,ham: canned ham,hmi-occurrence-ham-Cr-15,litrenta2025-ready-to-eat-fish-meat-elements,none,bounds_span_categories,
+Al,ham: ham as sold,hmi-occurrence-ham-Al-0,cfs2013-hktds-metallic-contaminants,none,basis_incompatible_with_all_references,
+Al,ham: canned ham,hmi-occurrence-ham-Al-1,litrenta2025-ready-to-eat-fish-meat-elements,none,species_or_material_without_compatible_reference_after_full_ledger,
+Sn,ham: ham as sold,hmi-occurrence-ham-Sn-0,who-gemsfood-heavy-metal-contaminants,none,bounded,
+Sn,ham: ham as sold,hmi-occurrence-ham-Sn-1,who-gemsfood-heavy-metal-contaminants,none,reference_below_display_minimum_after_full_ledger,
+Sn,ham: ham as sold,hmi-occurrence-ham-Sn-2,who-gemsfood-heavy-metal-contaminants,none,bounded,
+Sn,ham: ham as sold,hmi-occurrence-ham-Sn-3,marin2018-valencia-foodstuffs-metals,none,reference_below_display_minimum_after_full_ledger,
+Sn,ham: ham as sold,hmi-occurrence-ham-Sn-4,marin2018-valencia-foodstuffs-metals,none,no_numeric_value_or_bound,hmi-occurrence-ham-Sn-3
+Sn,ham: ham as sold,hmi-occurrence-ham-Sn-5,marin2018-valencia-foodstuffs-metals,none,no_numeric_value_or_bound,hmi-occurrence-ham-Sn-3
+Sn,ham: ham as sold,hmi-occurrence-ham-Sn-6,cfs2013-hktds-metallic-contaminants,none,basis_incompatible_with_all_references,
+Sn,ham: ham as sold,hmi-occurrence-ham-Sn-7,chowdhury2015-west-bengal-pork-products-metals,none,no_numeric_value_or_bound,
+Sn,ham: cooked ham,hmi-occurrence-ham-Sn-8,marin2018-valencia-foodstuffs-metals,direct,,
+Sn,ham: cooked ham,hmi-occurrence-ham-Sn-9,marin2018-valencia-foodstuffs-metals,none,no_numeric_value_or_bound,hmi-occurrence-ham-Sn-8
+Sn,ham: cooked ham,hmi-occurrence-ham-Sn-10,marin2018-valencia-foodstuffs-metals,none,no_numeric_value_or_bound,hmi-occurrence-ham-Sn-8
+Sn,ham: canned ham,hmi-occurrence-ham-Sn-11,litrenta2025-ready-to-eat-fish-meat-elements,none,species_or_material_without_compatible_reference_after_full_ledger,
+Sb,ham: ham as sold,hmi-occurrence-ham-Sb-0,cfs2013-hktds-metallic-contaminants,none,basis_incompatible_with_all_references,
+U,ham: ham as sold,hmi-occurrence-ham-U-0,fda2022-tds-elements-fy2018-fy2020,none,reference_below_display_minimum_after_full_ledger,
+U,ham: canned ham,hmi-occurrence-ham-U-1,fda2022-tds-elements-fy2018-fy2020,moderate,,
+Cu,ham: ham as sold,hmi-occurrence-ham-Cu-0,barone2021-italy-pork-meat-products-metals,none,species_or_material_without_compatible_reference_after_full_ledger,
+Cu,ham: ham as sold,hmi-occurrence-ham-Cu-1,barone2021-italy-pork-meat-products-metals,none,no_numeric_value_or_bound,hmi-occurrence-ham-Cu-0
+Cu,ham: ham as sold,hmi-occurrence-ham-Cu-2,barone2021-italy-pork-meat-products-metals,none,no_numeric_value_or_bound,hmi-occurrence-ham-Cu-0
+Cu,ham: ham as sold,hmi-occurrence-ham-Cu-3,marin2018-valencia-foodstuffs-metals,none,species_or_material_without_compatible_reference_after_full_ledger,
+Cu,ham: ham as sold,hmi-occurrence-ham-Cu-4,marin2018-valencia-foodstuffs-metals,none,no_numeric_value_or_bound,hmi-occurrence-ham-Cu-3
+Cu,ham: ham as sold,hmi-occurrence-ham-Cu-5,marin2018-valencia-foodstuffs-metals,none,no_numeric_value_or_bound,hmi-occurrence-ham-Cu-3
+Cu,ham: ham as sold,hmi-occurrence-ham-Cu-6,chowdhury2015-west-bengal-pork-products-metals,none,basis_incompatible_with_all_references,
+Cu,ham: cooked ham,hmi-occurrence-ham-Cu-7,barone2021-italy-pork-meat-products-metals,direct,,
+Cu,ham: cooked ham,hmi-occurrence-ham-Cu-8,barone2021-italy-pork-meat-products-metals,none,no_numeric_value_or_bound,hmi-occurrence-ham-Cu-7
+Cu,ham: cooked ham,hmi-occurrence-ham-Cu-9,barone2021-italy-pork-meat-products-metals,none,no_numeric_value_or_bound,hmi-occurrence-ham-Cu-7
+Cu,ham: cooked ham,hmi-occurrence-ham-Cu-10,marin2018-valencia-foodstuffs-metals,direct,,
+Cu,ham: cooked ham,hmi-occurrence-ham-Cu-11,marin2018-valencia-foodstuffs-metals,none,no_numeric_value_or_bound,hmi-occurrence-ham-Cu-10
+Cu,ham: cooked ham,hmi-occurrence-ham-Cu-12,marin2018-valencia-foodstuffs-metals,none,no_numeric_value_or_bound,hmi-occurrence-ham-Cu-10
+Cu,ham: canned ham,hmi-occurrence-ham-Cu-13,litrenta2025-ready-to-eat-fish-meat-elements,none,species_or_material_without_compatible_reference_after_full_ledger,
+Fe,ham: canned ham,hmi-occurrence-ham-Fe-0,litrenta2025-ready-to-eat-fish-meat-elements,none,species_or_material_without_compatible_reference_after_full_ledger,
+Mn,ham: canned ham,hmi-occurrence-ham-Mn-0,litrenta2025-ready-to-eat-fish-meat-elements,none,species_or_material_without_compatible_reference_after_full_ledger,
+Zn,ham: ham as sold,hmi-occurrence-ham-Zn-0,barone2021-italy-pork-meat-products-metals,none,species_or_material_without_compatible_reference_after_full_ledger,
+Zn,ham: ham as sold,hmi-occurrence-ham-Zn-1,barone2021-italy-pork-meat-products-metals,none,no_numeric_value_or_bound,hmi-occurrence-ham-Zn-0
+Zn,ham: ham as sold,hmi-occurrence-ham-Zn-2,barone2021-italy-pork-meat-products-metals,none,no_numeric_value_or_bound,hmi-occurrence-ham-Zn-0
+Zn,ham: ham as sold,hmi-occurrence-ham-Zn-3,chowdhury2015-west-bengal-pork-products-metals,none,basis_incompatible_with_all_references,
+Zn,ham: cooked ham,hmi-occurrence-ham-Zn-4,barone2021-italy-pork-meat-products-metals,direct,,
+Zn,ham: cooked ham,hmi-occurrence-ham-Zn-5,barone2021-italy-pork-meat-products-metals,none,no_numeric_value_or_bound,hmi-occurrence-ham-Zn-4
+Zn,ham: cooked ham,hmi-occurrence-ham-Zn-6,barone2021-italy-pork-meat-products-metals,none,no_numeric_value_or_bound,hmi-occurrence-ham-Zn-4
+Zn,ham: canned ham,hmi-occurrence-ham-Zn-7,litrenta2025-ready-to-eat-fish-meat-elements,none,species_or_material_without_compatible_reference_after_full_ledger,
+V,ham: ham as sold,hmi-occurrence-ham-V-0,cfs2013-hktds-metallic-contaminants,none,basis_incompatible_with_all_references,
+CrIII,ham: ham as sold,hmi-occurrence-ham-CrIII-0,saraiva2021-chromium-speciation-milk-meat-cooking-france,none,basis_incompatible_with_all_references,

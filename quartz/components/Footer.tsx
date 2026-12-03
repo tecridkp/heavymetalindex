@@ -1,6 +1,13 @@
 import { QuartzComponent, QuartzComponentConstructor, QuartzComponentProps } from "./types"
 import style from "./styles/footer.scss"
 
+const instituteLogo = {
+  src: "/static/ics-logo-transparent.png",
+  width: 2170,
+  height: 725,
+  loading: "lazy",
+} as const
+
 // Columns and labels from "Heavy Metal Index v3.dc.html" footerCols (line 2389).
 // Surfaces with no published page are omitted. The change log is internal
 // and is not linked. "Structured exports" is the licensing page.
@@ -55,8 +62,9 @@ const footerSections = [
 ]
 
 export default (() => {
-  const Footer: QuartzComponent = ({ displayClass }: QuartzComponentProps) => {
+  const Footer: QuartzComponent = ({ displayClass, fileData }: QuartzComponentProps) => {
     const year = new Date().getFullYear()
+    const isHome = fileData.slug === "index"
     return (
       <footer id="site-footer" class={`site-footer ${displayClass ?? ""}`}>
         <div class="site-footer-inner">
@@ -68,10 +76,6 @@ export default (() => {
               Public evidence index for heavy metals in foods, ingredients, regulations, and
               source literature.
             </p>
-            {/* Was a `data-ask-index-trigger` button, which askIndex.inline.ts
-                forwards to `.ask-index-button` — a control the AskIndex
-                component would render, except AskIndex is not in any layout. It
-                had been a no-op. /ask is the working surface. */}
             <a class="site-footer-ask" href="/ask">
               Ask the Index
             </a>
@@ -124,19 +128,29 @@ export default (() => {
             ))}
           </nav>
         </div>
-        <div class="site-footer-bottom">
-          {/*
-            Operator attribution, moved here from the TopNav masthead sub-line
-            (2026-07-27). This is the one-way operator statement per CLAUDE.md
-            Part 1/Part 2: attribution for who runs the Index, NOT an HMT&C
-            endorsement, and it names no certified brand. The footer is where a
-            reader looks for provenance; the masthead is for navigation.
-          */}
-          <p class="site-footer-operator">
-            Operated by the Institute of Contaminant Standards.
+        <div class={isHome ? "site-footer-bottom site-footer-bottom-home" : "site-footer-bottom"}>
+          {isHome ? (
+            <div class="site-footer-credit">
+              <p>Operated by</p>
+              <a class="site-footer-institute" href="https://contaminantstandards.com/">
+                <img class="site-footer-institute-mark" {...instituteLogo} alt="" />
+                <img
+                  class="site-footer-institute-wordmark"
+                  {...instituteLogo}
+                  alt="Institute of Contaminant Standards"
+                />
+              </a>
+              <p>© {year} Paleo Certified, Inc.</p>
+            </div>
+          ) : (
+            <>
+              <p class="site-footer-operator">Operated by the Institute of Contaminant Standards.</p>
+              <p>© {year} Institute of Contaminant Standards (ICS). Heavy Metal Index is a public reference project.</p>
+            </>
+          )}
+          <p class={isHome ? "site-footer-reference" : undefined}>
+            Reference only. Not medical, legal, regulatory, or product-certification advice.
           </p>
-          <p>© {year} Institute of Contaminant Standards (ICS). Heavy Metal Index is a public reference project.</p>
-          <p>Reference only. Not medical, legal, regulatory, or product-certification advice.</p>
         </div>
       </footer>
     )
