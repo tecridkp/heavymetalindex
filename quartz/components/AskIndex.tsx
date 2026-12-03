@@ -12,10 +12,7 @@ const AskIndex: QuartzComponent = () => (
     </button>
     <section id="ask-index-panel" class="ask-index-panel hmi-ask-surface" aria-labelledby="ask-index-title" hidden>
       <div class="ask-index-header">
-        <div>
-          <h2 id="ask-index-title">Ask the Index</h2>
-          <a href="/ask">Open full page</a>
-        </div>
+        <h2 id="ask-index-title">Ask the Index</h2>
         <button type="button" class="ask-index-close" aria-label="Close Ask the Index">
           <span aria-hidden="true">×</span>
         </button>
@@ -27,10 +24,11 @@ const AskIndex: QuartzComponent = () => (
           <button type="button" data-hmi-ask-example="What does the literature say about cadmium in cocoa?">
             What does the literature say about cadmium in cocoa?
           </button>
+          <a class="ask-index-full-page" href="/ask">Open full page</a>
         </div>
       </div>
       <form class="hmi-ask-form ask-index-form" autocomplete="off">
-        <textarea name="q" rows={2} maxlength={800} required
+        <textarea name="q" rows={2} maxlength={800} required enterkeyhint="send"
           placeholder="Ask a question…" aria-label="Your question about heavy metals" />
         <button class="hmi-ask-submit" type="submit">Ask</button>
       </form>

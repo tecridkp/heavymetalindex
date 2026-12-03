@@ -12,20 +12,25 @@ hero_image_alt: "Unmarked glass laboratory vessels, a closed notebook, sampling 
 <section class="hmi-v3-hero" aria-label="Heavy Metal Index">
   <div class="hmi-v3-hero-inner">
     <div class="hmi-v3-hero-copy">
+      <p class="hmi-v3-hero-kicker">Open research reference</p>
       <h1>The reference library <span>for heavy metals.</span></h1>
       <p class="hmi-v3-hero-dek">Research on heavy metals in food, consumer products, and human health. Explore what is known, where studies disagree, and the evidence behind the findings.</p>
       <div class="search hmi-v3-hero-search" role="search">
         <button class="search-button hmi-v3-hero-search-button" type="button">
-          <span class="hmi-v3-hero-search-label">Search metals, foods, product categories, regulations, or sources</span>
+          <span class="hmi-v3-hero-search-label">Find a metal or food</span>
           <span class="hmi-v3-hero-search-go">Search</span>
         </button>
         <div class="search-container">
           <div class="search-space">
-            <input autocomplete="off" class="search-bar" name="search" type="text" aria-label="Search metals, foods, product categories, regulations, or sources" placeholder="Search metals, foods, product categories, regulations, or sources" />
+            <input autocomplete="off" class="search-bar" name="search" type="search" enterkeyhint="search" aria-label="Search metals, foods, product categories, regulations, or sources" placeholder="Find a metal or food" />
             <div class="search-layout"></div>
           </div>
         </div>
       </div>
+      <nav class="hmi-v3-hero-shortcuts" aria-label="Explore the Index">
+        <a href="#hmi-browse-title">Browse topics <span aria-hidden="true">↓</span></a>
+        <a href="/ask">Ask the Index <span aria-hidden="true">→</span></a>
+      </nav>
 <!-- BEGIN: hmi-corpus-counter -->
       <p class="hmi-v3-coverage-summary">
         <span><strong>3,953</strong> peer-reviewed sources</span>
@@ -49,7 +54,7 @@ hero_image_alt: "Unmarked glass laboratory vessels, a closed notebook, sampling 
         <span class="hmi-guide-seat hmi-guide-rim" aria-hidden="true"></span>
         <p class="hmi-v3-workflow-label">Research question</p>
         <p class="hmi-v3-workflow-prompt">How does cooking affect inorganic arsenic in rice?</p>
-        <button type="button" class="hmi-v3-workflow-link hmi-v3-workflow-trigger" aria-controls="ask-index-panel"
+        <button type="button" class="hmi-home-cta hmi-v3-workflow-trigger" aria-controls="ask-index-panel" aria-expanded="false"
           data-ask-index-question="How does cooking affect inorganic arsenic in rice?"><span class="hmi-guide-seat" aria-hidden="true"></span>Try this question</button>
       </li>
       <li class="hmi-v3-workflow-step hmi-v3-workflow-finding">
@@ -93,11 +98,11 @@ hero_image_alt: "Unmarked glass laboratory vessels, a closed notebook, sampling 
   <div class="hmi-browse-inner">
     <h2 id="hmi-browse-title">Browse the index</h2>
     <div class="hmi-browse-grid">
-      <article class="hmi-browse-box hmi-browse-metals">
+      <article class="hmi-browse-metals" aria-labelledby="hmi-browse-metals-title">
         <span class="hmi-guide-seat hmi-guide-rim" aria-hidden="true"></span>
         <div class="hmi-browse-metals-heading">
-          <h3>Heavy metals</h3>
-          <a class="hmi-browse-all" href="/metals/">All metal profiles</a>
+          <h3 id="hmi-browse-metals-title">Heavy metals</h3>
+          <a class="hmi-home-cta" href="/metals/">All metal profiles</a>
         </div>
         <ul class="hmi-browse-elements" role="list" aria-label="Metal profiles">
           <li><a class="hmi-metal-tile" href="/metals/nickel">
@@ -129,6 +134,16 @@ hero_image_alt: "Unmarked glass laboratory vessels, a closed notebook, sampling 
             <span class="hmi-metal-tile-number" aria-hidden="true">13</span>
             <span class="hmi-metal-tile-symbol" aria-hidden="true" data-symbol="Al"></span>
             <span class="hmi-metal-tile-name">Aluminum</span>
+          </a></li>
+          <li><a class="hmi-metal-tile" href="/metals/tin">
+            <span class="hmi-metal-tile-number" aria-hidden="true">50</span>
+            <span class="hmi-metal-tile-symbol" aria-hidden="true" data-symbol="Sn"></span>
+            <span class="hmi-metal-tile-name">Tin</span>
+          </a></li>
+          <li><a class="hmi-metal-tile" href="/metals/chromium">
+            <span class="hmi-metal-tile-number" aria-hidden="true">24</span>
+            <span class="hmi-metal-tile-symbol" aria-hidden="true" data-symbol="Cr"></span>
+            <span class="hmi-metal-tile-name">Chromium</span>
           </a></li>
         </ul>
       </article>
