@@ -179,15 +179,13 @@ Left alone in step 3 because it is a component decision, not a token value, and 
 
 ---
 
-## F-13 — The Index Pro handoff points at an apex that is not serving
+## F-13 — The Index Pro handoff now points at indexpro.heavymetalindex.com
 
-**Status:** blocked · **Severity:** medium · **Found:** 2026-07-31 (step 4)
+**Status:** resolved · **Severity:** medium · **Found:** 2026-07-31 (step 4) · **Resolved:** 2026-12-05
 
-`quartz/components/TopNav.tsx` renders the Index Pro button at `https://pro.contaminantstandards.com`, which returns **404** (checked 2026-07-31). The parent `contaminantstandards.com` returns **503**.
+`quartz/components/TopNav.tsx` previously rendered the Index Pro button at `https://pro.contaminantstandards.com`, which returned **404** (checked 2026-07-31). The parent `contaminantstandards.com` returned **503**.
 
-Built as specified because the button is the visible deliverable of step 4 and the design cannot be judged without it, but it is gated: `INDEX_PRO_URL` at the top of `TopNav.tsx` is a single constant, and setting it to `null` removes the button and its markup in one edit.
-
-**This must not reach production while the apex 404s.** Either the Pro app lands (shipping plan step 10, separate repo) or the constant is nulled before publish. Publishing is manual, so nothing ships by accident.
+The live Index Pro app is at `https://indexpro.heavymetalindex.com`. `INDEX_PRO_URL` in `TopNav.tsx` now points there, and both top-nav Index Pro links (desktop `.hmi-topnav-pro` and the mobile utilities link) use that URL. `rel="noopener"` is unchanged.
 
 ---
 

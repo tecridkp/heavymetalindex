@@ -33,11 +33,9 @@ import evidenceGuide from "./scripts/homeEvidenceGuide.inline"
 // All hrefs resolve relative to the current page so the bar is correct at any
 // directory depth. Active state is computed server-side from the current slug.
 
-// The reference plane's single outbound handoff to the member application.
-// Set to null to remove it in one edit: the apex is not serving yet (404 as of
-// 2026-07-31, see docs/findings.md F-13), so this must not reach production
-// until the Pro app lands or this is nulled.
-const INDEX_PRO_URL: string | null = "https://pro.contaminantstandards.com"
+// The reference plane's single outbound handoff to the member application
+// at indexpro.heavymetalindex.com. Set to null to remove the button in one edit.
+const INDEX_PRO_URL: string | null = "https://indexpro.heavymetalindex.com"
 
 export interface TopNavOptions {}
 
