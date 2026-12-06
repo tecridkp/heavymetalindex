@@ -236,9 +236,11 @@ function setupAskSurface(root: HTMLElement, signal: AbortSignal) {
     }, { signal })
   }
   input.addEventListener("keydown", (event) => {
-    if (event.key === "Enter" && (event.metaKey || event.ctrlKey)) {
+    // Enter sends the question; Shift+Enter keeps a newline. Ignore Enter
+    // while an IME is composing so it still confirms the candidate text.
+    if (event.key === "Enter" && !event.shiftKey && !event.isComposing) {
       event.preventDefault()
-      form.requestSubmit()
+      if (!inFlight && input.value.trim()) form.requestSubmit()
     }
   }, { signal })
 
