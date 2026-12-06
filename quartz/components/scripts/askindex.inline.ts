@@ -2,6 +2,7 @@ import {
   type AskCitation, askIndexUrl, attributionHtml, attributionText, buildReport,
   escapeHTML, renderReport, reportText,
 } from "./ask-report"
+import { bridgeHtml, followUps, isBrandIntent } from "./ask-bridge"
 
 type AskReply = { answer: string; citations: AskCitation[]; mode?: string; limits?: string }
 type StreamChunk = {
@@ -195,6 +196,38 @@ function setupAskSurface(root: HTMLElement, signal: AbortSignal) {
   const conversation = root.querySelector<HTMLElement>(".hmi-ask-conversation")!
   const feed = root.querySelector<HTMLElement>(".ask-index-feed")
   let inFlight = false
+  const asked: string[] = []
+
+  // After each answer: the IndexPro bridge (a card only for brand questions) and 2 or 3 follow-up chips.
+  function addBridge(body: HTMLElement, question: string, result: AskReply, report: ReturnType<typeof buildReport>) {
+    const brand = isBrandIntent(question)
+    const after = document.createElement("div")
+    after.className = "hmi-ask-after"
+    after.innerHTML = bridgeHtml(question, brand, escapeHTML)
+    const chips = result.mode === "no_evidence_loaded" ? [] : followUps({
+      question, asked, brand,
+      citations: (result.citations || []).filter((c) => report.references.some((r) => r.title === c.title)),
+    })
+    if (chips.length) {
+      const row = document.createElement("div")
+      row.className = "hmi-ask-chips"
+      row.setAttribute("role", "group")
+      row.setAttribute("aria-label", "Follow-up questions")
+      for (const text of chips) {
+        const chip = document.createElement("button")
+        chip.type = "button"
+        chip.textContent = text
+        chip.addEventListener("click", () => {
+          if (inFlight) return
+          input.value = text
+          form.requestSubmit()
+        }, { signal })
+        row.append(chip)
+      }
+      after.append(row)
+    }
+    body.after(after)
+  }
 
   for (const example of root.querySelectorAll<HTMLButtonElement>("[data-hmi-ask-example]")) {
     example.addEventListener("click", () => {
@@ -240,6 +273,7 @@ function setupAskSurface(root: HTMLElement, signal: AbortSignal) {
       const report = buildReport(result.answer, result.citations || [], fallbackTitle)
       const prefix = `hmi-ask-reference-${++reportSequence}`
       body.innerHTML = renderReport(report, { referencePrefix: prefix, limits: result.limits })
+      addBridge(body, question, result, report)
       if (result.mode === "model" && report.references.length && !report.hasUnknownCitation) {
         addReportActions(body, report, prefix, signal)
       }
@@ -287,6 +321,8 @@ function setupAskSurface(root: HTMLElement, signal: AbortSignal) {
     const question = input.value.trim()
     if (!question || inFlight) return
     input.value = ""
+    asked.push(question)
+    conversation.querySelectorAll(".hmi-ask-chips").forEach((row) => row.remove())
     appendMessage(conversation, "user", question)
     const body = appendMessage(conversation, "assistant")
     void answerQuestion(question, body)

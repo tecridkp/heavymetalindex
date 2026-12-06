@@ -693,3 +693,79 @@
     gap: 6px;
   }
 }
+
+/* Bridge to IndexPro: a card only for brand questions, a quiet link for everyone else. */
+.hmi-ask-after {
+  margin-top: 1rem;
+}
+
+.hmi-ask-bridge p {
+  margin: 0;
+}
+
+.hmi-ask-bridge-card {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1rem;
+  padding: 0.9rem 1rem;
+  border: 1px solid #ecd9e0;
+  border-left: 4px solid #ffc329;
+  border-radius: 0.4rem;
+  background: #f9f0f3;
+  color: #3a2630;
+  font: 500 0.9375rem/1.45 var(--bodyFont, system-ui);
+}
+
+.hmi-ask-bridge-card p {
+  flex: 1 1 16rem;
+}
+
+.hmi-ask-bridge-button {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.5rem;
+  padding: 0.45rem 0.9rem;
+  border-radius: 0.4rem;
+  background: #8b2a4a;
+  color: #fff !important;
+  font: 650 0.875rem/1.3 var(--bodyFont, system-ui);
+  text-decoration: none !important;
+}
+
+.hmi-ask-bridge-button:hover {
+  background: #701d39;
+}
+
+.hmi-ask-bridge-quiet {
+  font: 400 0.8125rem/1.4 var(--bodyFont, system-ui);
+}
+
+.hmi-ask-bridge-quiet a {
+  color: #74223d;
+}
+
+.hmi-ask-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+}
+
+.hmi-ask-chips button {
+  min-height: 2.25rem;
+  padding: 0.35rem 0.75rem;
+  border: 1px solid #ad8d99;
+  border-radius: 999px;
+  background: #fff;
+  color: #74223d;
+  cursor: pointer;
+  font: 550 0.8125rem/1.3 var(--bodyFont, system-ui);
+  text-align: left;
+}
+
+.hmi-ask-chips button:hover,
+.hmi-ask-chips button:focus-visible {
+  background: #f9f0f3;
+  border-color: #8b2a4a;
+}

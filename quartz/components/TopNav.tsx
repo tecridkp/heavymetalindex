@@ -44,6 +44,9 @@ export default ((_userOpts?: Partial<TopNavOptions>) => {
     const { fileData, cfg, displayClass } = props
     const slug = (fileData.slug ?? "index") as FullSlug
     const baseDir = pathToRoot(slug)
+    // Index Pro sign in, returning to this page. The script refreshes it with the live query and hash.
+    const pageUrl = `https://${cfg?.baseUrl || "heavymetalindex.com"}/${slug === "index" ? "" : slug}`
+    const proHref = INDEX_PRO_URL ? `${INDEX_PRO_URL}/login?returnTo=${encodeURIComponent(pageUrl)}` : ""
     const wordmark = cfg?.pageTitle ?? i18n(cfg.locale).propertyDefaults.title
 
     return (
@@ -97,7 +100,7 @@ export default ((_userOpts?: Partial<TopNavOptions>) => {
               {utilityLinks.map((link) => (
                 <a href={resolveRelative(slug, link.slug as SimpleSlug)}>{link.label}</a>
               ))}
-              {INDEX_PRO_URL && <a href={INDEX_PRO_URL} rel="noopener">Index Pro</a>}
+              {INDEX_PRO_URL && <a href={proHref} data-hmi-pro rel="noopener">Index Pro</a>}
             </div>
           </nav>
 
@@ -142,7 +145,7 @@ export default ((_userOpts?: Partial<TopNavOptions>) => {
               hazard is gone and it can sit with the controls it belongs to.
             */}
             {INDEX_PRO_URL && (
-              <a class="hmi-topnav-pro" href={INDEX_PRO_URL} rel="noopener">
+              <a class="hmi-topnav-pro" href={proHref} data-hmi-pro rel="noopener">
                 Index Pro
               </a>
             )}
