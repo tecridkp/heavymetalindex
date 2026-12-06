@@ -97,7 +97,6 @@ export default ((_userOpts?: Partial<TopNavOptions>) => {
               {utilityLinks.map((link) => (
                 <a href={resolveRelative(slug, link.slug as SimpleSlug)}>{link.label}</a>
               ))}
-              <a href={resolveRelative(slug, "login" as SimpleSlug)}>Log in</a>
               {INDEX_PRO_URL && <a href={INDEX_PRO_URL} rel="noopener">Index Pro</a>}
             </div>
           </nav>
@@ -130,13 +129,10 @@ export default ((_userOpts?: Partial<TopNavOptions>) => {
                 {link.label}
               </a>
             ))}
-            {/* Account / log in. Placeholder for the future auth app (member
-                accounts live in the separate application, not the static wiki).
-                v3 line 61: "Log in" is a text link at the same weight as Ask,
-                not an avatar icon. */}
-            <a class="hmi-topnav-login" href={resolveRelative(slug, "login" as SimpleSlug)}>
-              Log in
-            </a>
+            {/* The HMI "Log in" link was removed 2026-12-06: /login is a disabled
+                preview ("Member accounts are not live yet"), and the only working
+                sign-in is Index Pro (indexpro.heavymetalindex.com). The /login
+                page itself is untouched. */}
             {/*
               Index Pro is the last item in the actions group and the only one
               that survives below 1150px: search collapses to a 36px square and
