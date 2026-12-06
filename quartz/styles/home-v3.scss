@@ -1107,3 +1107,35 @@ body:has(.hmi-v3-home) .hmi-related { display: none; }
 .hmi-v3-home *:not(strong):not(b) {
   font-weight: 400;
 }
+
+/* Marigold call-to-action button on the homepage ("Try this question").
+   It carries the .hmi-home-cta class, which had no rules, so it rendered
+   as a bare text link. */
+.hmi-v3-home .hmi-home-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  min-height: 44px;
+  margin-top: 12px;
+  padding: 0 26px;
+  background: var(--marigold);
+  border: 1px solid var(--marigold);
+  border-radius: 3px;
+  color: #5b0d2a;
+  font-family: Inter, sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  line-height: 1.2;
+  text-decoration: none;
+  cursor: pointer;
+
+  &:hover {
+    background: var(--marigold-hover);
+    border-color: var(--marigold-hover);
+    color: #5b0d2a;
+    text-decoration: none;
+  }
+  &:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+}

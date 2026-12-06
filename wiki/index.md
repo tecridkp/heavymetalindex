@@ -12,7 +12,6 @@ hero_image_alt: "Unmarked glass laboratory vessels, a closed notebook, sampling 
 <section class="hmi-v3-hero" aria-label="Heavy Metal Index">
   <div class="hmi-v3-hero-inner">
     <div class="hmi-v3-hero-copy">
-      <p class="hmi-v3-hero-kicker">Open research reference</p>
       <h1>The reference library <span>for heavy metals.</span></h1>
       <p class="hmi-v3-hero-dek">Research on heavy metals in food, consumer products, and human health. Explore what is known, where studies disagree, and the evidence behind the findings.</p>
       <div class="search hmi-v3-hero-search" role="search">
@@ -27,10 +26,6 @@ hero_image_alt: "Unmarked glass laboratory vessels, a closed notebook, sampling 
           </div>
         </div>
       </div>
-      <nav class="hmi-v3-hero-shortcuts" aria-label="Explore the Index">
-        <a href="#hmi-browse-title">Browse topics <span aria-hidden="true">↓</span></a>
-        <a href="/ask">Ask the Index <span aria-hidden="true">→</span></a>
-      </nav>
 <!-- BEGIN: hmi-corpus-counter -->
       <p class="hmi-v3-coverage-summary">
         <span><strong>3,953</strong> peer-reviewed sources</span>
@@ -98,11 +93,11 @@ hero_image_alt: "Unmarked glass laboratory vessels, a closed notebook, sampling 
   <div class="hmi-browse-inner">
     <h2 id="hmi-browse-title">Browse the index</h2>
     <div class="hmi-browse-grid">
-      <article class="hmi-browse-metals" aria-labelledby="hmi-browse-metals-title">
+      <article class="hmi-browse-box hmi-browse-metals" aria-labelledby="hmi-browse-metals-title">
         <span class="hmi-guide-seat hmi-guide-rim" aria-hidden="true"></span>
         <div class="hmi-browse-metals-heading">
           <h3 id="hmi-browse-metals-title">Heavy metals</h3>
-          <a class="hmi-home-cta" href="/metals/">All metal profiles</a>
+          <a class="hmi-browse-all" href="/metals/">All metal profiles</a>
         </div>
         <ul class="hmi-browse-elements" role="list" aria-label="Metal profiles">
           <li><a class="hmi-metal-tile" href="/metals/nickel">
