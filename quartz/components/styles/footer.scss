@@ -158,6 +158,31 @@ footer.site-footer {
   opacity: 0.92;
 }
 
+.site-footer-social {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.site-footer-social a {
+  align-items: center;
+  color: rgba(255, 255, 255, 0.76);
+  display: inline-flex;
+  height: 2rem;
+  justify-content: center;
+  text-decoration: none;
+  width: 2rem;
+}
+
+.site-footer-social a:hover {
+  color: #fff;
+  text-decoration: none;
+}
+
+.site-footer-social svg {
+  display: block;
+}
+
 @media all and (max-width: 1100px) {
   .site-footer-inner {
     grid-template-columns: 1fr;
@@ -308,6 +333,22 @@ footer.site-footer {
   }
 
   & a { color: rgba(255, 255, 255, 0.66); }
+}
+
+.site-footer .site-footer-social {
+  align-self: center;
+  gap: 10px;
+
+  & a {
+    color: rgba(255, 255, 255, 0.66);
+    height: 28px;
+    width: 28px;
+
+    &:hover {
+      color: #fff;
+      text-decoration: none;
+    }
+  }
 }
 
 // NOTE: a `@media (max-width: 1149px)` block used to sit here, collapsing the
