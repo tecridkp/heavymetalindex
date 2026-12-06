@@ -1,22 +1,29 @@
 #!/usr/bin/env node
 // Builds the public-facing corpus-scope counter rendered on the homepage.
 //
-// Counts every page in wiki/sources/, wiki/ingredients/, wiki/products/,
-// wiki/metals/, and wiki/regulations/, plus the structured evidence layer
-// at data/evidence/values.jsonl, plus the routing audit row count. Emits a
-// marker-bounded HTML block at wiki/index.md so regulators, brand legal
-// teams, retailers, and journalists landing on the homepage see the scale
-// of the indexed corpus before they navigate anywhere.
+// The hero counts unique works, not wiki pages. A work is identified by a
+// normalized DOI, then a PMID, then a normalized title plus year. The
+// "peer-reviewed sources" figure excludes preprints, theses, conference
+// abstracts, posters, and retracted items. The "government sources" figure
+// includes agency reports, regulations, and guidance, and it does not treat
+// ISO or voluntary NGO standards as government documents.
 //
-// The counter is rebuilt on every prebuild run so the homepage stays
-// current as the bulk ingest fills out the corpus. Counts are derived
-// strictly from on-disk frontmatter and the structured-evidence layer;
-// no hand-maintained tallies.
+// Ingredient, product, metal, and regulation cards remain page counts of
+// those registries. Structured evidence rows and the routing audit stay as
+// record counts. The counter is rebuilt on every prebuild run from on-disk
+// frontmatter. No hand-maintained tallies.
 
 import fs from "node:fs"
 import path from "node:path"
 import matter from "gray-matter"
 import { homepageLayoutViolations } from "./audit-homepage-layout.mjs"
+import {
+  recordFromFrontmatter,
+  countCorpusSources,
+  isThesisSource,
+  isPreprintSource,
+  isRetracted,
+} from "./lib/count-corpus-sources.mjs"
 
 const repoRoot = process.cwd()
 const sourcesDir = path.join(repoRoot, "wiki/sources")
@@ -37,22 +44,40 @@ const featureEndMarker = "<!-- END: hmi-feature-grid -->"
 // the public-facing counts are unambiguous.
 const sourceTypeMap = new Map([
   ["peer-reviewed", "peer_reviewed"],
+  ["peer-reviewed-review", "peer_reviewed"],
+  ["peer-reviewed review", "peer_reviewed"],
   ["study", "peer_reviewed"],
   ["systematic-review", "peer_reviewed"],
   ["review-chapter", "peer_reviewed"],
+  ["review-article", "peer_reviewed"],
+  ["review", "peer_reviewed"],
   ["meta-analysis", "peer_reviewed"],
+  ["narrative-review", "peer_reviewed"],
+  ["journal-article", "peer_reviewed"],
+  ["primary-research", "peer_reviewed"],
   ["textbook-chapter", "textbook"],
   ["gov-report", "government"],
   ["government_report", "government"],
   ["government-report", "government"],
+  ["government report", "government"],
   ["government_dataset", "government"],
   ["gov-data", "government"],
   ["gov-guidance", "government"],
   ["government_documentation", "government"],
   ["regulation", "government"],
+  ["government-regulation", "government"],
+  ["government-regulatory", "government"],
+  ["gov-regulation", "government"],
+  ["government-guidance", "government"],
+  ["government guidance", "government"],
+  ["government-standard", "government"],
+  ["government-database", "government"],
+  ["government-policy", "government"],
+  ["agency_database", "government"],
   ["ngo-report", "ngo_industry"],
   ["industry-report", "ngo_industry"],
   ["news-commentary", "news"],
+  ["news-article", "news"],
   ["news", "news"],
 ])
 
@@ -80,6 +105,7 @@ const counts = {
 
 const jurisdictionSet = new Set()
 const databaseSet = new Set()
+const sourceRecords = []
 
 // Patterns that mark a source page as a recurring dataset (database extract)
 // rather than a one-off study or report. These add a separate "databases
@@ -108,9 +134,17 @@ for (const file of fs.readdirSync(sourcesDir).sort()) {
   counts.source_pages_total += 1
   const raw = fs.readFileSync(path.join(sourcesDir, file), "utf8")
   const fm = matter(raw).data
-  const cite = String(fm.cite_key || path.basename(file, ".md"))
-  const rawType = String(fm.source_type || "").trim().toLowerCase()
-  const normalized = sourceTypeMap.get(rawType) || (rawType ? "other" : "other")
+  const record = recordFromFrontmatter(file, fm)
+  sourceRecords.push(record)
+  const cite = record.citeKey
+  const rawType = record.sourceType
+  // Page-level breakdown only. The public hero uses unique-work counts
+  // computed after this loop, and it applies a stricter government test
+  // so ISO and NGO standards are not counted as government sources.
+  let normalized = sourceTypeMap.get(rawType) || (rawType ? "other" : "other")
+  if (normalized === "peer_reviewed" && (isPreprintSource(record) || isThesisSource(record) || isRetracted(record))) {
+    normalized = "other"
+  }
   switch (normalized) {
     case "peer_reviewed":
       counts.source_peer_reviewed += 1
@@ -148,6 +182,14 @@ for (const file of fs.readdirSync(sourcesDir).sort()) {
 counts.source_databases_indexed = databaseSet.size
 counts.jurisdictions_indexed = jurisdictionSet.size
 
+const uniqueCounts = countCorpusSources(sourceRecords)
+counts.source_peer_reviewed = uniqueCounts.source_peer_reviewed
+counts.source_government = uniqueCounts.source_government
+counts.source_peer_reviewed_pages = uniqueCounts.source_peer_reviewed_pages
+counts.source_government_pages = uniqueCounts.source_government_pages
+counts.source_peer_reviewed_duplicates = uniqueCounts.source_peer_reviewed_duplicates
+counts.source_government_duplicates = uniqueCounts.source_government_duplicates
+
 counts.ingredient_pages = countMarkdownPages(ingredientsDir, ["index.md"])
 counts.product_pages = countMarkdownPages(productsDir, ["index.md"])
 counts.metal_pages = countMarkdownPages(metalsDir, ["index.md"])
@@ -177,7 +219,7 @@ if (homepageViolations.length) {
   process.exit(1)
 }
 console.log(
-  `Wrote corpus counter: ${counts.source_pages_total} source pages (${counts.source_peer_reviewed} peer-reviewed, ${counts.source_government} government, ${counts.source_databases_indexed} databases, ${counts.source_evidence_tier_a} A-tier), ${counts.ingredient_pages} ingredients, ${counts.product_pages} products, ${counts.metal_pages} metals, ${counts.regulation_pages} regulations, ${counts.structured_value_records} structured records, ${counts.routing_rows} routing rows, ${counts.jurisdictions_indexed} jurisdictions.`,
+  `Wrote corpus counter: ${counts.source_pages_total} source pages (${counts.source_peer_reviewed} unique peer-reviewed from ${counts.source_peer_reviewed_pages} pages, ${counts.source_government} unique government from ${counts.source_government_pages} pages, ${counts.source_databases_indexed} databases, ${counts.source_evidence_tier_a} A-tier), ${counts.ingredient_pages} ingredients, ${counts.product_pages} products, ${counts.metal_pages} metals, ${counts.regulation_pages} regulations, ${counts.structured_value_records} structured records, ${counts.routing_rows} routing rows, ${counts.jurisdictions_indexed} jurisdictions.`,
 )
 
 function renderCoverageSummary(c) {
