@@ -28,8 +28,8 @@ hero_image_alt: "Unmarked glass laboratory vessels, a closed notebook, sampling 
       </div>
 <!-- BEGIN: hmi-corpus-counter -->
       <p class="hmi-v3-coverage-summary">
-        <span><strong>3,953</strong> peer-reviewed sources</span>
-        <span><strong>262</strong> government sources</span>
+        <span><strong>3,973</strong> peer-reviewed sources</span>
+        <span><strong>469</strong> government sources</span>
         <a href="/coverage">Explore coverage</a>
       </p>
 <!-- END: hmi-corpus-counter -->
