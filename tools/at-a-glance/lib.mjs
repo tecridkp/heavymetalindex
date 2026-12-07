@@ -252,16 +252,29 @@ const fmt = (n) => {
 }
 export const formatNumber = fmt
 
-/** Position of one reference row against one limit. */
+/**
+ * Where a statistic sits relative to a limit, by interval comparison.
+ * A plain value is the interval [v, v]; "≤X" is [0, X]; "a-b (bounded)" is
+ * [a, b]. "below" needs the whole interval under the limit, "above" needs the
+ * whole interval at or over it. Anything else is "undetermined": an upper
+ * bound over the limit does not say which side the true value is on.
+ */
+export function relation(stat, L) {
+  const lo = stat.censored ? 0 : stat.lo
+  const hi = stat.hi
+  if (hi < L) return "below"
+  if (lo >= L) return "above"
+  return "undetermined"
+}
+
+/** Position of one reference row against one limit (median first). */
 export function position(row, limit) {
   const L = limit.value
-  const med = row.median.hi
-  const q3 = row.q3.hi
-  const q1 = row.q1.hi
-  if (q1 >= L && !row.q1.censored) return "most-above"
-  if (med >= L && !row.median.censored && row.median.lo >= L) return "median-above"
-  if (q3 >= L && !row.q3.censored && row.q3.lo >= L) return "upper-reaches"
-  if (q3 < L * 0.5) return "well-below"
+  const rel = relation(row.median, L)
+  if (rel === "undetermined") return "undetermined"
+  if (rel === "above") return relation(row.q1, L) === "above" ? "most-above" : "median-above"
+  if (relation(row.q3, L) === "above") return "upper-reaches"
+  if (row.q3.hi < L * 0.5) return "well-below"
   return "below"
 }
 
@@ -272,9 +285,13 @@ export function rowLimits(row, limits) {
 }
 
 export function medianText(row) {
-  return row.median.censored
-    ? `median ${row.median.text} ${row.unit}`
-    : `median ${row.median.text} ${row.unit}`
+  const one = row.families === 1 ? ", from one study" : ""
+  return `median ${row.median.text} ${row.unit}${one}`
+}
+
+/** The required plain sentence when the data cannot place the median. */
+export function undeterminedSentence(limit, unit) {
+  return `The available data don't establish whether the median is below ${fmt(limit.value)} ${unit}.`
 }
 
 const limitName = (l, unit) => `the ${l.jurisdiction} limit ${l.label ? `for ${l.label} ` : ""}(${fmt(l.value)} ${unit})`
@@ -304,6 +321,12 @@ export function analyteClause(group, limits, opts = {}) {
   const subject = `${opts.sameMaterial ? name : name}${where} (${medianText(row)})`
   const strict = ls[0]
   const p1 = position(row, strict)
+  if (p1 === "undetermined") {
+    let text = `${subject} is compared with ${limitName(strict, row.unit)}. ${undeterminedSentence(strict, row.unit)}`
+    const next = ls.slice(1).find((l) => BELOWISH.has(position(row, l)))
+    if (next) text += ` It is ${PHRASE[position(row, next)](limitName(next, row.unit))}.`
+    return { text, hasLimit: true, material: row.material }
+  }
   let text = `${subject} is ${PHRASE[p1](limitName(strict, row.unit))}`
   if (!BELOWISH.has(p1)) {
     const next = ls.slice(1).find((l) => BELOWISH.has(position(row, l)))

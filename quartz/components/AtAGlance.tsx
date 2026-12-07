@@ -46,11 +46,24 @@ const fmt = (n: number) => {
   if (n >= 10) return String(Math.round(n * 10) / 10)
   return String(Math.round(n * 100) / 100)
 }
-const mid = (s: Stat) => (s.censored ? s.hi : (s.lo + s.hi) / 2)
-// Bounded statistics ("22 to 28.5", from non-detects kept as intervals) read
-// as "about 25" in the chart; the exact interval stays in the table.
-const show = (s: Stat) => (s.bounded ? `about ${fmt((s.lo + s.hi) / 2)}` : s.text)
-const showShort = (s: Stat) => (s.bounded ? fmt((s.lo + s.hi) / 2) : s.text)
+// Censored ("≤47") and bounded ("22 to 28.5") statistics are intervals, not
+// points. They are labelled and drawn as intervals so the chart never implies
+// which side of a limit an unresolved median sits on.
+const isInterval = (s: Stat) => Boolean(s.censored || s.bounded)
+const lowOf = (s: Stat) => (s.censored ? 0 : s.lo)
+const show = (s: Stat) => s.text
+const showShort = (s: Stat) => s.text
+const RELATION: Record<string, string> = {
+  "well-below": "median below this limit",
+  below: "median below this limit",
+  "upper-reaches": "median below this limit; top quarter reaches it",
+  "median-above": "median at or above this limit",
+  "most-above": "most results at or above this limit",
+}
+function relationText(l: Limit, unit: string) {
+  if (l.position === "undetermined") return `the available data don't establish whether the median is below ${fmt(l.value)} ${unit}`
+  return RELATION[l.position] ?? ""
+}
 // A limit more than this many times the upper quartile would flatten the bar
 // into a sliver; it is listed under the bar instead of drawn.
 const OFF_SCALE = 20
@@ -73,12 +86,15 @@ function RowChart({ row, name, max }: { row: Row; name: string; max: number }) {
   const pct = (v: number) => `${Math.max(0, Math.min(100, (v / max) * 100)).toFixed(2)}%`
   const q1 = row.q1.censored ? 0 : row.q1.lo
   const q3 = row.q3.hi
-  const median = mid(row.median)
+  const medInterval = isInterval(row.median)
+  const median = row.median.hi
   const sorted = [...drawn].sort((a, b) => a.value - b.value)
   const placed = sorted.map((l, i) => ({ l, low: i > 0 && (l.value - sorted[i - 1].value) / max < 0.22 && i % 2 === 1 }))
   const aria =
     `${name} in ${row.label}, ${row.basisLabel}: median ${row.median.text} ${row.unit}, middle half of results ${row.q1.text} to ${row.q3.text} ${row.unit}` +
-    (row.limits.length ? `. Limits: ${row.limits.map((l) => limitText(l, row.unit)).join("; ")}.` : ". No limit marker for this food and basis.")
+    (row.limits.length
+      ? `. Limits: ${row.limits.map((l) => `${limitText(l, row.unit)} (${relationText(l, row.unit)})`).join("; ")}.`
+      : ". No limit marker for this food and basis.")
   const label = row.basis === "dry" ? `${row.label} (dry weight)` : row.label
   return (
     <div class="hmi-glance-row">
@@ -95,7 +111,15 @@ function RowChart({ row, name, max }: { row: Row; name: string; max: number }) {
           aria-hidden="true"
           style={`left:${pct(q1)};width:calc(${pct(q3)} - ${pct(q1)})`}
         ></span>
-        <span class={`hmi-glance-dot${row.median.censored ? " is-censored" : ""}`} aria-hidden="true" style={`left:${pct(median)}`}></span>
+        {medInterval ? (
+          <span
+            class="hmi-glance-dot-range"
+            aria-hidden="true"
+            style={`left:${pct(lowOf(row.median))};width:calc(${pct(median)} - ${pct(lowOf(row.median))})`}
+          ></span>
+        ) : (
+          <span class="hmi-glance-dot" aria-hidden="true" style={`left:${pct(median)}`}></span>
+        )}
         {placed.map(({ l, low }) => (
           <span class={`hmi-glance-limit${low ? " is-low" : ""}`} aria-hidden="true" style={`left:${pct(l.value)}`}>
             <span class="hmi-glance-limit-label">
@@ -106,6 +130,7 @@ function RowChart({ row, name, max }: { row: Row; name: string; max: number }) {
       </div>
       <div class="hmi-glance-figure">
         <span class="hmi-glance-median">
+          {medInterval && "median "}
           <strong>{show(row.median)}</strong> {row.unit}
         </span>
         <span class="hmi-glance-range">
@@ -166,6 +191,11 @@ export function GlanceBlock({ page, slug, occurrenceAnchor }: { page: Page; slug
         <span>
           <i class="hmi-glance-key-limit"></i>Regulatory limit
         </span>
+        {page.analytes.some((a) => a.rows.some((r) => isInterval(r.median))) && (
+          <span>
+            <i class="hmi-glance-key-range"></i>Median range, where results fall below detection
+          </span>
+        )}
       </div>
       <details class="hmi-glance-table">
         <summary>Show as a table, with sources</summary>
@@ -194,7 +224,11 @@ export function GlanceBlock({ page, slug, occurrenceAnchor }: { page: Page; slug
                     <td>{r.q1.text}</td>
                     <td>{r.median.text}</td>
                     <td>{r.q3.text}</td>
-                    <td>{r.limits.length ? r.limits.map((l) => limitText(l, r.unit)).join("; ") : "None drawn"}</td>
+                    <td>
+                      {r.limits.length
+                        ? r.limits.map((l) => `${limitText(l, r.unit)} (${relationText(l, r.unit)})`).join("; ")
+                        : "None drawn"}
+                    </td>
                     <td>
                       {r.sources.slice(0, 4).map((s, i) => (
                         <>
