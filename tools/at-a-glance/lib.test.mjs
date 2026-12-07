@@ -1,6 +1,6 @@
 import test from "node:test"
 import assert from "node:assert/strict"
-import { analyteClause, basisOf, parseStat, position, relation, rowLimits, selectRows } from "./lib.mjs"
+import { analyteClause, basisOf, medianText, parseStat, position, relation, rowLimits, selectRows, singleFamilyKind, singleFamilyQualifier } from "./lib.mjs"
 
 const stat = (t) => parseStat(t)
 const row = (over = {}) => ({
@@ -107,7 +107,32 @@ test("bounded and censored medians wholly on one side are placed", () => {
   assert.equal(position(row({ median: stat("80"), q3: stat("≤140") }), lim(100, "x")), "below")
 })
 
-test("single-study rows say so", () => {
-  const c = analyteClause({ rows: [row({ families: 1 })] }, [lim(150, "white rice")])
-  assert.match(c.text, /from one study/)
+test("single-family wording follows the source type, not just the family count", () => {
+  // A published study is "one study".
+  const study = analyteClause({ rows: [row({ families: 1, sourceTypes: ["peer-reviewed"] })] }, [lim(150, "white rice")])
+  assert.match(study.text, /from one study/)
+  // A monitoring programme (WHO GEMS/Food, FDA Total Diet Study) is one family but not a study.
+  for (const type of ["dataset", "gov-data", "government_dataset"]) {
+    const c = analyteClause({ rows: [row({ families: 1, sourceTypes: [type] })] }, [lim(150, "white rice")])
+    assert.match(c.text, /from one sampling programme/, type)
+    assert.doesNotMatch(c.text, /from one study/, type)
+  }
+  // Anything else, including a missing or unknown source type, is the neutral "source group".
+  assert.match(analyteClause({ rows: [row({ families: 1, sourceTypes: ["gov-report"] })] }, [lim(150, "x")]).text, /from one source group/)
+  assert.match(analyteClause({ rows: [row({ families: 1 })] }, [lim(150, "x")]).text, /from one source group/)
+  assert.match(analyteClause({ rows: [row({ families: 1, sourceTypes: [null] })] }, [lim(150, "x")]).text, /from one source group/)
+})
+
+test("one family backed by several sources is never called one study", () => {
+  assert.equal(singleFamilyKind(["peer-reviewed", "peer-reviewed"]), "group")
+  assert.equal(singleFamilyKind(["peer-reviewed", "dataset"]), "group")
+  assert.equal(singleFamilyKind(["dataset", "gov-data"]), "programme")
+  assert.equal(singleFamilyKind([]), "group")
+})
+
+test("rows resting on several families carry no one-family qualifier", () => {
+  const r = row({ families: 3, sourceTypes: ["dataset"] })
+  assert.equal(singleFamilyQualifier(r), "")
+  assert.doesNotMatch(medianText(r), /from one/)
+  assert.match(medianText(row({ families: 1, sourceTypes: ["dataset"] })), /^median 110 µg\/kg, from one sampling programme$/)
 })

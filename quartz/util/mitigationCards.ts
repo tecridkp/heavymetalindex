@@ -9,9 +9,20 @@
 //      holding the column definitions and the magnitude bands once;
 //   2. removes the repeated band paragraph from the per-effect popovers and the
 //      per-row evidence drawers (each keeps its own numbers and comparators);
-//   3. gives every control a one-line headline: what it does, by how much (only
-//      the band HMI already derived from extracted numbers), and the main
-//      trade-off when an increase was measured.
+//   3. gives every control a one-line headline: what following the advice does,
+//      by how much (only the band HMI already derived from extracted numbers),
+//      and the main trade-off when an increase was measured.
+//
+// Headline rules (see mitigationOrientation.ts for the per-effect tags):
+//   - the headline describes following the recommendation, not the direction
+//     the table recorded for the compared arm. Where the recorded arm was the
+//     contaminated or non-recommended one, the direction is inverted and the
+//     size band is recomputed from the extracted start and end values;
+//   - the headline and its trade-off come from ONE treatment/comparator pair;
+//   - advice that was not itself tested ("check", "do not rely on", "ask for")
+//     gets no effect claim: the line names the measured contrast instead.
+
+import { MITIGATION_ORIENTATION } from "./mitigationOrientation"
 
 const BAND_PARAGRAPH = /HMI editorial magnitude bands:[\s\S]*?a qualitative label has no implied percentage\./
 const BAND_GLOBAL = new RegExp(BAND_PARAGRAPH.source, "g")
@@ -23,8 +34,6 @@ const BAND_WORDS: Record<string, string> = {
   "moderate-high": "by 25% or more",
   "low-moderate": "by under 50%",
 }
-
-type Effect = { analyte: string; direction: string; band: string }
 
 const decode = (s: string) =>
   s.replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">")
@@ -40,15 +49,82 @@ function list(items: string[]) {
   return `${items.slice(0, -1).join(", ")} and ${items[items.length - 1]}`
 }
 
-function rowEffects(row: string): Effect[] {
+type Kind = "T" | "F" | "N" | "S" | "-"
+type Effect = {
+  analyte: string
+  direction: string
+  band: string
+  label: string
+  start?: number
+  end?: number
+  kind: Kind
+  group: number
+}
+
+function parseCode(code: string | undefined): { kind: Kind; group: number } {
+  const m = /^([TFNS])(\d+)$/.exec(code ?? "")
+  return m ? { kind: m[1] as Kind, group: Number(m[2]) } : { kind: "-", group: 0 }
+}
+
+function rowId(row: string) {
+  return (row.match(/<tr\b[^>]*\bid="mitigation-ingredient-([^"]+)"/) ?? [])[1] ?? ""
+}
+
+/** Effect labels in table order, from the evidence drawer's selected results. */
+function drawerLabels(row: string): string[] {
+  const sel = row.match(/<div class="hmi-selected-result">([\s\S]*?)<\/div><p>/)
+  if (!sel) return []
+  return [...sel[1].matchAll(/<p>([\s\S]*?)<\/p>/g)].map((m) => {
+    const value = m[1].match(/hmi-comparison-value">([^<]*)</)
+    if (value) return decode(value[1]).trim()
+    const strongs = [...m[1].matchAll(/<strong>([^<]*)<\/strong>/g)].map((x) => decode(x[1]).trim())
+    return strongs[1] ?? ""
+  })
+}
+
+/** Converted start and end values per linked outcome, keyed by effect label. */
+function outcomeValues(row: string): { label: string; start: number; end: number }[] {
+  const at = row.indexOf("Source measurements and linked outcomes")
+  if (at < 0) return []
+  const table = row.slice(at).match(/<tbody>([\s\S]*?)<\/tbody>/)
+  if (!table) return []
+  const out: { label: string; start: number; end: number }[] = []
+  for (const tr of table[1].matchAll(/<tr>([\s\S]*?)<\/tr>/g)) {
+    const cells = [...tr[1].matchAll(/<td>([\s\S]*?)<\/td>/g)].map((c) => decode(c[1]).trim())
+    const v = cells[3]?.match(/^([\d.,]+)\s*\u2192\s*([\d.,]+)/)
+    if (v) out.push({ label: cells[2], start: Number(v[1].replace(/,/g, "")), end: Number(v[2].replace(/,/g, "")) })
+  }
+  return out
+}
+
+export function rowEffects(row: string, codes: string[] | undefined = MITIGATION_ORIENTATION[rowId(row)]): Effect[] {
   const out: Effect[] = []
   const re = /<button\b[^>]*class="hmi-level-button[^"]*"[^>]*aria-label="([^"]+)"/g
+  const labels = drawerLabels(row)
+  const values = outcomeValues(row)
+  const used = new Set<number>()
   let m: RegExpExecArray | null
+  let i = 0
   while ((m = re.exec(row))) {
     const parts = decode(m[1]).split(":").map((p) => p.trim())
     if (parts.length < 3) continue
     const [band, analyte, direction] = parts
-    out.push({ analyte, direction, band: band.toLowerCase() })
+    const label = labels[i] ?? ""
+    let { kind, group } = parseCode(codes?.[i])
+    // Source-labelled "minimal effect" needs no orientation: it claims no change.
+    if (kind === "-" && /minimal|no change|unchanged/i.test(direction)) {
+      kind = "S"
+      group = 1
+    }
+    const effect: Effect = { analyte, direction, band: band.toLowerCase(), label, kind, group }
+    const at = values.findIndex((v, k) => !used.has(k) && v.label === label)
+    if (at >= 0) {
+      used.add(at)
+      effect.start = values[at].start
+      effect.end = values[at].end
+    }
+    out.push(effect)
+    i++
   }
   return out
 }
@@ -93,27 +169,107 @@ function clause(verb: string, effects: Effect[]) {
   return `${verb} ${pieces.join("; ")}`
 }
 
-export function controlHeadline(row: string): string {
-  const effects = rowEffects(row)
+const LOWER = /^decreased$/i
+const RAISE = /^increased$/i
+
+type Resolved = Effect & { result: "lower" | "raise" | "flat" }
+
+/** What following the advice does to this analyte, versus its comparator. */
+function resolve(e: Effect): Resolved | null {
+  if (e.kind === "S") return { ...e, result: "flat" }
+  if (e.kind !== "T" && e.kind !== "F") return null
+  const recorded = LOWER.test(e.direction) ? "lower" : RAISE.test(e.direction) ? "raise" : null
+  if (!recorded) return null
+  if (e.kind === "T") return { ...e, result: recorded }
+  // The recorded arm was the non-recommended one. Invert the direction and
+  // recompute the size against the new baseline (the larger of the two values).
+  const result = recorded === "lower" ? "raise" : "lower"
+  let band = "not quantified"
+  if (e.start !== undefined && e.end !== undefined && e.start > 0 && e.end > 0) {
+    const pct = (Math.abs(e.end - e.start) / Math.max(e.start, e.end)) * 100
+    band = pct >= 50 ? "high" : pct >= 25 ? "moderate" : "low"
+  }
+  return { ...e, result, band }
+}
+
+const asEffect = (r: Resolved): Effect => r
+
+function plainDashes(text: string) {
+  return text.replace(/(\d)\s*[\u2013\u2014]\s*(\d)/g, "$1-$2").replace(/\s*[\u2013\u2014]\s*/g, ", ")
+}
+
+const COMMON_FIRST_WORDS = /^(Higher|Lower|Smaller|Small|Slightly|No|Imported|Outer|Inner|Unwashed)\b/
+
+/** A source label as a clause: common opening words lower-cased, names and symbols kept. */
+function labelText(label: string) {
+  const t = plainDashes(label.trim())
+  return COMMON_FIRST_WORDS.test(t) ? t.charAt(0).toLowerCase() + t.slice(1) : t
+}
+
+const OTHERS = "Other comparisons are listed in the evidence drawer."
+const OTHERS_ADVERSE = "Some other comparisons show no benefit or a rise (see the evidence drawer)."
+
+export function controlHeadline(row: string, codes?: string[]): string {
+  const effects = rowEffects(row, codes ?? MITIGATION_ORIENTATION[rowId(row)])
   if (!effects.length) return ""
   const name = (e: Effect) => lowerAnalyte(e.analyte)
-  const lowered = new Set(effects.filter((e) => /^decreased$/i.test(e.direction)).map(name))
-  const raised = new Set(effects.filter((e) => /^increased$/i.test(e.direction)).map(name))
+  const context = effects.filter((e) => e.kind === "-" && /^context$/i.test(e.direction))
+  const directional = effects.filter((e) => e.kind !== "-")
+
+  // Nothing measured: guidance only.
+  if (!directional.length) {
+    return context.length ? `Guidance only for ${list([...new Set(context.map(name))])}, no measured change.` : ""
+  }
+
+  // Advice not tested: name the one measured contrast, claim no effect.
+  const tested = directional.filter((e) => e.kind === "T" || e.kind === "F")
+  if (!tested.length && directional.every((e) => e.kind === "N")) {
+    const g = Math.min(...directional.map((e) => e.group))
+    const labels = [...new Set(directional.filter((e) => e.group === g).map((e) => labelText(e.label)).filter(Boolean))]
+    const more = directional.some((e) => e.group !== g)
+    const head = labels.length
+      ? `Not tested as a control. Measured: ${labels.slice(0, 3).join("; ")}.`
+      : "Not tested as a control."
+    return more ? `${head} ${OTHERS}` : head
+  }
+
+  // One treatment/comparator pair: the lowest-numbered pair that has a measured direction.
+  const g = Math.min(...(tested.length ? tested : directional).map((e) => e.group))
+  const inPair = directional.map(resolve).filter((r): r is Resolved => !!r && r.group === g)
+  const elsewhere = directional.map(resolve).filter((r): r is Resolved => !!r && r.group !== g)
+  const lowered = new Set(inPair.filter((r) => r.result === "lower").map((r) => name(r)))
+  const raised = new Set(inPair.filter((r) => r.result === "raise").map((r) => name(r)))
   const mixed = [...lowered].filter((a) => raised.has(a))
-  const lowers = effects.filter((e) => /^decreased$/i.test(e.direction) && !mixed.includes(name(e)))
-  const raises = effects.filter((e) => /^increased$/i.test(e.direction) && !mixed.includes(name(e)))
-  const flat = effects.filter((e) => /minimal|no change|unchanged/i.test(e.direction))
-  const context = effects.filter((e) => /^context$/i.test(e.direction))
+  const lowers = inPair.filter((r) => r.result === "lower" && !mixed.includes(name(r))).map(asEffect)
+  const raises = inPair.filter((r) => r.result === "raise" && !mixed.includes(name(r))).map(asEffect)
+  const flat = [...new Set(inPair.filter((r) => r.result === "flat").map((r) => name(r)))].filter(
+    (a) => !lowered.has(a) && !raised.has(a),
+  )
+  const flatToo = [...new Set(inPair.filter((r) => r.result === "flat").map((r) => name(r)))].filter(
+    (a) => lowered.has(a) || raised.has(a),
+  )
   const parts: string[] = []
   if (lowers.length) parts.push(clause("Lowers", lowers))
   if (mixed.length) parts.push(`Mixed results for ${list(mixed)}: lower in some comparisons, higher in others`)
-  if (!lowers.length && !mixed.length) {
-    if (flat.length) parts.push(`Little or no measured change in ${list([...new Set(flat.map(name))])}`)
-    else if (context.length && !raises.length) parts.push(`Guidance only for ${list([...new Set(context.map(name))])}, no measured change`)
+  if (raises.length) parts.push(lowers.length || mixed.length ? `Trade-off: ${clause("raises", raises)}` : clause("Raises", raises))
+  if (flat.length) {
+    parts.push(lowers.length || mixed.length || raises.length ? `No clear change in ${list(flat)}` : `Little or no measured change in ${list(flat)}`)
   }
-  if (raises.length) parts.push(lowers.length || flat.length || mixed.length ? `Trade-off: ${clause("raises", raises)}` : clause("Raises", raises))
-  return parts.join(". ") + "."
+  if (!parts.length) return ""
+  if (flatToo.length) parts.push(`Some comparisons for ${list(flatToo)} showed no clear change`)
+  let line = parts.join(". ") + "."
+  if (elsewhere.length) {
+    line += " " + (elsewhere.some((r) => r.result !== "lower") ? OTHERS_ADVERSE : OTHERS)
+  }
+  return line
 }
+
+/**
+ * One mitigation row, from its opening tag to the next row (or the end of the
+ * markup). The evidence drawer inside a row holds nested tables, so a plain
+ * "up to the first </tr>" would cut the row short.
+ */
+export const MITIGATION_ROW = /<tr\b[^>]*data-mitigation-row[\s\S]*?(?=<tr\b[^>]*data-mitigation-row|$)/g
 
 const METHODS_ID = "how-to-read-these-cards"
 
@@ -175,7 +331,7 @@ export function foldMitigationExplorer(html: string): string {
   })
 
   // 3. One headline per control row.
-  out = out.replace(/<tr\b[^>]*data-mitigation-row[\s\S]*?<\/tr>/g, (row) => {
+  out = out.replace(MITIGATION_ROW, (row) => {
     if (row.includes("hmi-control-headline")) return row
     const line = controlHeadline(row)
     if (!line) return row

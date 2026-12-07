@@ -75,12 +75,25 @@ function sourceMeta(slug) {
   return meta
 }
 
+const sourceTypeCache = new Map()
+/** The source_type recorded on a source page ("peer-reviewed", "dataset", ...), or null. */
+function sourceType(slug) {
+  if (sourceTypeCache.has(slug)) return sourceTypeCache.get(slug)
+  const file = path.join(ROOT, "wiki/sources", `${slug}.md`)
+  const type = fs.existsSync(file) ? fmValue(readFrontmatter(file), "source_type") : null
+  sourceTypeCache.set(slug, type)
+  return type
+}
+
 const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1)
 
 export function buildPage(slug, fm, limits, limitMap) {
   const name = fmValue(fm, "title") ?? slug
   const refs = parseBaselines(path.join(OCC, `${slug}.baselines.json`))
   const groups = selectRows(refs)
+  // The verdict words a one-family row by what the family is (study, sampling
+  // programme or another source group), so attach each row's source types.
+  for (const g of groups) for (const r of g.rows) r.sourceTypes = r.sourceSlugs.map(sourceType)
   if (!groups.length) {
     return {
       name,
