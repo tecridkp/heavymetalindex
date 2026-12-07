@@ -1116,8 +1116,34 @@ footer.site-footer {
   .hmi-nav-col ul > li > a { box-sizing: border-box; min-height: 44px; padding: 10px 0; font-size: 16px; line-height: 1.5; }
   .hmi-nav-childlabel { min-width: 0; overflow-wrap: break-word; }
   .hmi-nav-count { font-size: 12px; color: #736b6e; }
-  .hmi-mobile-utilities { display: grid; flex: 0 0 auto; border-top: 1px solid #e8e1db; margin-top: 12px; padding-top: 12px; }
+  .hmi-mobile-utilities { display: grid; flex: 0 0 auto; border-top: 1px solid #e8e1db; margin-top: 12px; padding-top: 12px; gap: 0; }
   .hmi-mobile-utilities a { display: flex; align-items: center; min-height: 44px; font-size: 16px; color: #7b153b; background: none; }
+  /* Reuse the desktop Index Pro marigold button. The rule above sets every
+     drawer utility link to maroon text on a transparent background, so the
+     button values have to be restated here at higher specificity. */
+  .hmi-mobile-utilities a.hmi-topnav-pro {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+    width: 100%;
+    min-height: 48px;
+    margin-top: 8px;
+    padding: 12px 16px;
+    font-size: 16px;
+    line-height: 1.2;
+    color: #5b0d2a;
+    background: var(--marigold);
+    border-radius: 3px;
+    text-decoration: none;
+
+    &:hover,
+    &:focus-visible {
+      background: var(--marigold-hover);
+      color: #5b0d2a;
+      text-decoration: none;
+    }
+  }
   .hmi-topnav-burger { flex: 0 0 44px; align-self: center; width: 44px; height: 44px; padding: 0; justify-content: center; }
 }
 @media (max-width: 600px) {
