@@ -153,6 +153,10 @@ function injectHomepage() {
       "A public reference on heavy metals in food, ingredients, consumer-product categories, and regulation, compiled from peer-reviewed and regulatory literature.",
     publisher: PUBLISHER,
     founder: AUTHOR,
+    sameAs: [
+      "https://www.facebook.com/people/Heavy-Metal-Index/61594239351063/",
+      "https://www.linkedin.com/company/heavy-metal-index",
+    ],
   }
   if (/parentOrganization|subOrganization|memberOf/.test(JSON.stringify(organization))) {
     console.error("postbuild-inject-jsonld: homepage Organization declares a parent/sub/member edge; the Index is deliberately outside the cert org tree (cross-site-seo-wiring.md §1).")
@@ -528,7 +532,11 @@ function attrOf(html, attr) {
 }
 function textOf(htmlFragment) {
   if (!htmlFragment) return undefined
-  const stripped = htmlFragment.replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim()
+  // Numbered citation superscripts (sup.cite, rendered at build time on
+  // ingredient pages) carry a hover card; schema text keeps the prose only.
+  const stripped = htmlFragment
+    .replace(/<sup\b[^>]*\bclass="cite"[^>]*>[\s\S]*?<\/sup>/gi, "")
+    .replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim()
   return stripped ? decodeEntities(stripped) : undefined
 }
 function decodeEntities(s) {

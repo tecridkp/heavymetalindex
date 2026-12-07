@@ -18,7 +18,7 @@ title: Heavy Metal Index
 </section>
 
 <!-- BEGIN: hmi-corpus-counter -->
-<section class="hmi-v3-start">
+<section class="hmi-v3-browse">
   <a href="sources/">The source archive</a>
 </section>
 <!-- END: hmi-corpus-counter -->
@@ -31,7 +31,8 @@ test("the published homepage contains only the designed layout", () => {
   assert.deepEqual(violations, [], violations.map((v) => `${v.line}: ${v.message}`).join("\n"))
   assert.equal(homepage.includes("## Geographic variation"), false)
   assert.equal(homepage.includes("## Baby lotion, oil, and powder sources"), false)
-  assert.match(homepage, /<!-- END: hmi-home-recently-updated -->\s*<\/div>\s*$/)
+  assert.match(homepage, /<section class="hmi-v3-featured"[\s>]/)
+  assert.doesNotMatch(homepage, /\b(?:hmi-v3-start|hmi-home-metals|hmi-v3-rev|hmi-home-recently-updated|hmi-metal-registry)\b/)
 })
 
 test("designed copy, comments, and ledger markup are allowed", () => {

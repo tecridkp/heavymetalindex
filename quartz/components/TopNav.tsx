@@ -14,6 +14,8 @@ import searchScript from "./scripts/search.inline"
 import askStyle from "./styles/askindex.scss"
 // @ts-ignore — inline script, resolved by Quartz's esbuild loader
 import askScript from "./scripts/askindex.inline"
+// @ts-ignore — inline script, resolved by Quartz's esbuild loader
+import evidenceGuide from "./scripts/homeEvidenceGuide.inline"
 
 // Global, full-width, white sticky top bar. Rendered ONCE per page as the
 // shared `header` (quartz.layout.ts `sharedPageComponents.header = [TopNav()]`)
@@ -31,11 +33,9 @@ import askScript from "./scripts/askindex.inline"
 // All hrefs resolve relative to the current page so the bar is correct at any
 // directory depth. Active state is computed server-side from the current slug.
 
-// The reference plane's single outbound handoff to the member application.
-// Set to null to remove it in one edit: the apex is not serving yet (404 as of
-// 2026-07-31, see docs/findings.md F-13), so this must not reach production
-// until the Pro app lands or this is nulled.
-const INDEX_PRO_URL: string | null = "https://pro.contaminantstandards.com"
+// The reference plane's single outbound handoff to the member application
+// at indexpro.heavymetalindex.com. Set to null to remove the button in one edit.
+const INDEX_PRO_URL: string | null = "https://indexpro.heavymetalindex.com"
 
 export interface TopNavOptions {}
 
@@ -44,6 +44,9 @@ export default ((_userOpts?: Partial<TopNavOptions>) => {
     const { fileData, cfg, displayClass } = props
     const slug = (fileData.slug ?? "index") as FullSlug
     const baseDir = pathToRoot(slug)
+    // Index Pro sign in, returning to this page. The script refreshes it with the live query and hash.
+    const pageUrl = `https://${cfg?.baseUrl || "heavymetalindex.com"}/${slug === "index" ? "" : slug}`
+    const proHref = INDEX_PRO_URL ? `${INDEX_PRO_URL}/login?returnTo=${encodeURIComponent(pageUrl)}` : ""
     const wordmark = cfg?.pageTitle ?? i18n(cfg.locale).propertyDefaults.title
 
     return (
@@ -97,8 +100,7 @@ export default ((_userOpts?: Partial<TopNavOptions>) => {
               {utilityLinks.map((link) => (
                 <a href={resolveRelative(slug, link.slug as SimpleSlug)}>{link.label}</a>
               ))}
-              <a href={resolveRelative(slug, "login" as SimpleSlug)}>Log in</a>
-              {INDEX_PRO_URL && <a href={INDEX_PRO_URL} rel="noopener">Index Pro</a>}
+              {INDEX_PRO_URL && <a class="hmi-topnav-pro" href={proHref} data-hmi-pro rel="noopener">Index Pro</a>}
             </div>
           </nav>
 
@@ -130,13 +132,10 @@ export default ((_userOpts?: Partial<TopNavOptions>) => {
                 {link.label}
               </a>
             ))}
-            {/* Account / log in. Placeholder for the future auth app (member
-                accounts live in the separate application, not the static wiki).
-                v3 line 61: "Log in" is a text link at the same weight as Ask,
-                not an avatar icon. */}
-            <a class="hmi-topnav-login" href={resolveRelative(slug, "login" as SimpleSlug)}>
-              Log in
-            </a>
+            {/* The HMI "Log in" link was removed 2026-12-06: /login is a disabled
+                preview ("Member accounts are not live yet"), and the only working
+                sign-in is Index Pro (indexpro.heavymetalindex.com). The /login
+                page itself is untouched. */}
             {/*
               Index Pro is the last item in the actions group and the only one
               that survives below 1150px: search collapses to a 36px square and
@@ -146,7 +145,7 @@ export default ((_userOpts?: Partial<TopNavOptions>) => {
               hazard is gone and it can sit with the controls it belongs to.
             */}
             {INDEX_PRO_URL && (
-              <a class="hmi-topnav-pro" href={INDEX_PRO_URL} rel="noopener">
+              <a class="hmi-topnav-pro" href={proHref} data-hmi-pro rel="noopener">
                 Index Pro
               </a>
             )}
@@ -156,13 +155,8 @@ export default ((_userOpts?: Partial<TopNavOptions>) => {
     )
   }
 
-  // TopNav owns the site's two global interactive affordances, so it carries
-  // their bundles. Quartz only emits css/afterDOMLoaded for components that
-  // appear in a quartz.layout.ts slot; the standalone Search and AskIndex
-  // components were dropped from the layout during the proof port, which
-  // silently un-shipped search.inline.ts and askindex.inline.ts and left the
-  // homepage search box and the /ask form with no handler at all.
+  // Register the shared search and Ask assets for the full page and floating panel.
   TopNav.css = [style, searchStyle, askStyle]
-  TopNav.afterDOMLoaded = [script, searchScript, askScript]
+  TopNav.afterDOMLoaded = [script, searchScript, askScript, evidenceGuide]
   return TopNav
 }) satisfies QuartzComponentConstructor<TopNavOptions>

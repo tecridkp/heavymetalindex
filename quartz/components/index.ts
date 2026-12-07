@@ -20,6 +20,8 @@ import CiteThisPage from "./CiteThisPage"
 import Search from "./Search"
 import Footer from "./Footer"
 import ProductEvidenceSummary from "./ProductEvidenceSummary"
+import AtAGlance from "./AtAGlance"
+import NextStep from "./NextStep"
 import BrandPreScreenTool from "./BrandPreScreenTool"
 import SourceCitationPanel from "./SourceCitationPanel"
 import DesktopOnly from "./DesktopOnly"
@@ -59,6 +61,8 @@ export {
   Search,
   Footer,
   ProductEvidenceSummary,
+  AtAGlance,
+  NextStep,
   BrandPreScreenTool,
   SourceCitationPanel,
   DesktopOnly,

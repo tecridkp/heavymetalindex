@@ -1,0 +1,688 @@
+{
+  "order": "PP-IMAGE-GAPS-CODEX-1",
+  "batch": 100,
+  "generationDate": "2026-11-14",
+  "generator": "Codex built-in image_gen tool",
+  "styleDocument": "docs/IMAGE-STYLE.md",
+  "commonPrompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene:",
+  "interpretation": "Conceptual editorial still lifes; not photographs of tested samples or analytical evidence.",
+  "assets": [
+    {
+      "slug": "intimate-washes-cleansers",
+      "path": "quartz/static/heroes/product-intimate-washes-cleansers-editorial.webp",
+      "url": "/static/heroes/product-intimate-washes-cleansers-editorial.webp",
+      "original": "exec-db9b7bf9-32e5-4e4d-a5de-929c2b5420bc.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-db9b7bf9-32e5-4e4d-a5de-929c2b5420bc.png",
+      "originalSha256": "403e82c4792ff2efc3224a50efb842cc4e844171db9bb078464846793e9643de",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: Plain unmarked intimate washes cleansers bottles and a small dish of neutral cleansing gel beside a folded soft washcloth. No people, readable packaging or results. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "Plain unmarked intimate washes cleansers bottles and a small dish of neutral cleansing gel beside a folded soft washcloth. No people, readable packaging or results.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "85e62d8077946ac631831ca38a3b869f7de2d8608dc116b48823edc680cbc7d9",
+      "bytes": 80904,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/intimate-washes-cleansers": {
+          "hero_image": "/static/heroes/product-intimate-washes-cleansers-editorial.webp",
+          "hero_image_alt": "Unmarked wash bottles and a small dish of gel beside a washcloth.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "jams-and-jellies",
+      "path": "quartz/static/heroes/product-jams-and-jellies-editorial.webp",
+      "url": "/static/heroes/product-jams-and-jellies-editorial.webp",
+      "original": "exec-3f4bad1f-b102-4597-98fa-2e8c59f9ecf8.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-3f4bad1f-b102-4597-98fa-2e8c59f9ecf8.png",
+      "originalSha256": "6f8e355973094dea595ec33b6b6a5b7a337827ef0c905fd2c015ad766fe64ffc",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: Two plain open glass jars of dark berry jam and amber fruit jelly, a little jam on a plain spoon. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "Two plain open glass jars of dark berry jam and amber fruit jelly, a little jam on a plain spoon.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "42e3d2323e02960ab8fdfadcd4a098c8f4537e699765a347a2ed7dbaa62e0124",
+      "bytes": 112820,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/jams-and-jellies": {
+          "hero_image": "/static/heroes/product-jams-and-jellies-editorial.webp",
+          "hero_image_alt": "Two plain open glass jars of dark berry jam and amber fruit jelly, a little jam on a plain spoon.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "kitchen-countertop-cleaners",
+      "path": "quartz/static/heroes/product-kitchen-countertop-cleaners-editorial.webp",
+      "url": "/static/heroes/product-kitchen-countertop-cleaners-editorial.webp",
+      "original": "exec-b997fffc-9636-4c7b-b182-339276f91449.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-b997fffc-9636-4c7b-b182-339276f91449.png",
+      "originalSha256": "222e0484f44c4374d02e92e0b577810ace545ad3535d8cb0a6abe569df31a53a",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: Two plain unmarked kitchen countertop cleaners containers, one trigger bottle and one capped bottle, beside a small folded cleaning cloth. No visible labels, use instructions, chemical mixing, pouring or cleaning-result demonstration. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "Two plain unmarked kitchen countertop cleaners containers, one trigger bottle and one capped bottle, beside a small folded cleaning cloth. No visible labels, use instructions, chemical mixing, pouring or cleaning-result demonstration.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "9c52b6a506f4b6ec9208b24c85f2389094ff9f32c58eae65b2e2c7db0818ad70",
+      "bytes": 61498,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/kitchen-countertop-cleaners": {
+          "hero_image": "/static/heroes/product-kitchen-countertop-cleaners-editorial.webp",
+          "hero_image_alt": "Plain closed cleaner bottles beside a folded cloth.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "leave-on-hair-preparations",
+      "path": "quartz/static/heroes/product-leave-on-hair-preparations-editorial.webp",
+      "url": "/static/heroes/product-leave-on-hair-preparations-editorial.webp",
+      "original": "exec-a8fbf74b-0e21-4028-ab7b-568e072b828a.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-a8fbf74b-0e21-4028-ab7b-568e072b828a.png",
+      "originalSha256": "132cf1c3fc1f611bf18c5902d100040446a3c3efcc46a1150fa87e2b8ff9daee",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: A plain pump hair lotion bottle, a small closed styling cream jar and an unmarked hair spray bottle, no people. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "A plain pump hair lotion bottle, a small closed styling cream jar and an unmarked hair spray bottle, no people.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "bbe3e342729a125885ed9929e579bd1abd26dc09f1362b0bd215bed0a7f2451a",
+      "bytes": 59454,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/leave-on-hair-preparations": {
+          "hero_image": "/static/heroes/product-leave-on-hair-preparations-editorial.webp",
+          "hero_image_alt": "plain pump hair lotion bottle, a small closed styling cream jar and an unmarked hair spray bottle",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "leave-on-preparations-other",
+      "path": "quartz/static/heroes/product-leave-on-preparations-other-editorial.webp",
+      "url": "/static/heroes/product-leave-on-preparations-other-editorial.webp",
+      "original": "exec-3e908a67-ca04-4b87-bf8f-8fd231eda9d5.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-3e908a67-ca04-4b87-bf8f-8fd231eda9d5.png",
+      "originalSha256": "bf9d62eb6e576db7f3242ab7160130accf21028a1463cd01c237ed820916b4fa",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: A plain unmarked tube and small open jar of neutral white cosmetic cream beside a folded soft cloth, representing generic leave on preparations other products. No people, readable packaging, claims or results. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "A plain unmarked tube and small open jar of neutral white cosmetic cream beside a folded soft cloth, representing generic leave on preparations other products. No people, readable packaging, claims or results.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "2523dae33fdd4fb9cf77ca8b43264afe00c5f7fa4a89ee5f52fbf4a60386f6ea",
+      "bytes": 76404,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/leave-on-preparations-other": {
+          "hero_image": "/static/heroes/product-leave-on-preparations-other-editorial.webp",
+          "hero_image_alt": "A plain cosmetic tube and open jar beside a folded cloth.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "legumes-pulses-other",
+      "path": "quartz/static/heroes/product-legumes-pulses-other-editorial.webp",
+      "url": "/static/heroes/product-legumes-pulses-other-editorial.webp",
+      "original": "exec-4e48725c-41f3-4311-aee6-cdb220853dc4.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-4e48725c-41f3-4311-aee6-cdb220853dc4.png",
+      "originalSha256": "5fe8a91f0c0b4f9e74da09f6a17081beda6de7742b4773d3cba94000780a2ed6",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: Three small ceramic bowls holding dried lentils, chickpeas and split peas, with a few loose pulses. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "Three small ceramic bowls holding dried lentils, chickpeas and split peas, with a few loose pulses.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "d85aac2bee7e7b3ccdd405344ddeba1a55f9b02fce67d1f2b01b38232ae8c73a",
+      "bytes": 121626,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/legumes-pulses-other": {
+          "hero_image": "/static/heroes/product-legumes-pulses-other-editorial.webp",
+          "hero_image_alt": "Three small ceramic bowls holding dried lentils, chickpeas and split peas, with a few loose pulses.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "lipstick",
+      "path": "quartz/static/heroes/product-lipstick-editorial.webp",
+      "url": "/static/heroes/product-lipstick-editorial.webp",
+      "original": "exec-7bed02b0-2b3e-43b4-af39-bf9727c0fce2.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-7bed02b0-2b3e-43b4-af39-bf9727c0fce2.png",
+      "originalSha256": "cd945c791961ed4feec03a22ab910f5d8d22c4bec355259b1108fce0e3045ca6",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: A plain lipstick with cap removed, a small unmarked gloss tube and a plain lip pencil on a ceramic tray. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "A plain lipstick with cap removed, a small unmarked gloss tube and a plain lip pencil on a ceramic tray.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "3533e6146214619642fbaf108858729e11240f8c14005ab78c538edb51695974",
+      "bytes": 75030,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/lipstick": {
+          "hero_image": "/static/heroes/product-lipstick-editorial.webp",
+          "hero_image_alt": "plain lipstick with cap removed, a small unmarked gloss tube and a plain lip pencil on a ceramic tray.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "makeup-body-paints-bases-fixatives",
+      "path": "quartz/static/heroes/product-makeup-body-paints-bases-fixatives-editorial.webp",
+      "url": "/static/heroes/product-makeup-body-paints-bases-fixatives-editorial.webp",
+      "original": "exec-933f3f88-1b84-4a55-9b61-654183a4bdfd.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-933f3f88-1b84-4a55-9b61-654183a4bdfd.png",
+      "originalSha256": "5b9cf8b94eef9fb864108fad6dc64663e92758cdb81ed5f52adcac468fdc50a1",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: Small plain body-makeup paint pots beside a plain cosmetic brush and an unmarked fixative spray bottle, no body. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "Small plain body-makeup paint pots beside a plain cosmetic brush and an unmarked fixative spray bottle, no body.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "46dad90279f110d1f7c1f54a71d9f5b5f06dc0c900b8bb44db7ad56402a7fe73",
+      "bytes": 105356,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/makeup-body-paints-bases-fixatives": {
+          "hero_image": "/static/heroes/product-makeup-body-paints-bases-fixatives-editorial.webp",
+          "hero_image_alt": "Small plain body-makeup paint pots beside a plain cosmetic brush and an unmarked fixative spray bottle",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "makeup-foundation-powders-blush",
+      "path": "quartz/static/heroes/product-makeup-foundation-powders-blush-editorial.webp",
+      "url": "/static/heroes/product-makeup-foundation-powders-blush-editorial.webp",
+      "original": "exec-dfaed5ae-5f15-4617-9951-47923b945148.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-dfaed5ae-5f15-4617-9951-47923b945148.png",
+      "originalSha256": "a8c86a6ec299e4840e944d1832fdc8f9b79fed9d798275ced7462ca49c4ad371",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: A plain foundation bottle, open powder compact and muted rose blush compact beside a soft cosmetic brush. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "A plain foundation bottle, open powder compact and muted rose blush compact beside a soft cosmetic brush.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "474b2c083c308ea68eba6a3734803a6ae843f5c8e2df6962d6c87a9cf0528cdc",
+      "bytes": 96268,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/makeup-foundation-powders-blush": {
+          "hero_image": "/static/heroes/product-makeup-foundation-powders-blush-editorial.webp",
+          "hero_image_alt": "plain foundation bottle, open powder compact and muted rose blush compact beside a soft cosmetic brush.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "manicuring-preparations-leave-on",
+      "path": "quartz/static/heroes/product-manicuring-preparations-leave-on-editorial.webp",
+      "url": "/static/heroes/product-manicuring-preparations-leave-on-editorial.webp",
+      "original": "exec-703669a2-66fb-41c1-a2c7-dfd30a86d37e.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-703669a2-66fb-41c1-a2c7-dfd30a86d37e.png",
+      "originalSha256": "8b0fa45a9d8b9dca157bd93186072778a8aa3089ea5e74a10c6de6ab605ce3e2",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: Plain nail polish bottles, a small cuticle cream jar and a plain basecoat bottle, no hands or lettering. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "Plain nail polish bottles, a small cuticle cream jar and a plain basecoat bottle, no hands or lettering.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "66f74fc2510df0ba259ce364fd074b1e18a41925ad25b97ee225131af022f6a9",
+      "bytes": 87442,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/manicuring-preparations-leave-on": {
+          "hero_image": "/static/heroes/product-manicuring-preparations-leave-on-editorial.webp",
+          "hero_image_alt": "Plain nail polish bottles, a small cuticle cream jar and a plain basecoat bottle",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "meal-replacement-drinks",
+      "path": "quartz/static/heroes/product-meal-replacement-drinks-editorial.webp",
+      "url": "/static/heroes/product-meal-replacement-drinks-editorial.webp",
+      "original": "exec-56a405bd-379e-438c-8301-a4e4d67f94ee.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-56a405bd-379e-438c-8301-a4e4d67f94ee.png",
+      "originalSha256": "7bccbdf4b32a32e556eb3aaadf3f75209d123f45051012f375fc11a2f7f9fa5a",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: A plain glass of opaque beige beverage, an unmarked closed beverage bottle and a small plain cup. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "A plain glass of opaque beige beverage, an unmarked closed beverage bottle and a small plain cup.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "456b9dee774874a8059e21da30c4f35fa31af2ae3ea9861484be65c47be10c9b",
+      "bytes": 82844,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/meal-replacement-drinks": {
+          "hero_image": "/static/heroes/product-meal-replacement-drinks-editorial.webp",
+          "hero_image_alt": "plain glass of opaque beige beverage, an unmarked closed beverage bottle and a small plain cup.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "menstrual-cups",
+      "path": "quartz/static/heroes/product-menstrual-cups-editorial.webp",
+      "url": "/static/heroes/product-menstrual-cups-editorial.webp",
+      "original": "exec-d001b1ba-7ff8-4f6d-919c-fc410c4de088.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-d001b1ba-7ff8-4f6d-919c-fc410c4de088.png",
+      "originalSha256": "c8dba28b90b3c83a89db00e3833ca10065ab7c81e18ad870e43015698080b405",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: Two plain flexible silicone menstrual cups in muted neutral colors on a dark ceramic tray, unused. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "Two plain flexible silicone menstrual cups in muted neutral colors on a dark ceramic tray, unused.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "309be8939283d076127b33a86bf6429afb63f904d6110bdf4352a18f333754db",
+      "bytes": 84262,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/menstrual-cups": {
+          "hero_image": "/static/heroes/product-menstrual-cups-editorial.webp",
+          "hero_image_alt": "Two plain flexible silicone menstrual cups in muted neutral colors on a dark ceramic tray, unused.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "menstrual-intimate-products-other",
+      "path": "quartz/static/heroes/product-menstrual-intimate-products-other-editorial.webp",
+      "url": "/static/heroes/product-menstrual-intimate-products-other-editorial.webp",
+      "original": "exec-56114a13-12d5-4a3a-8f2d-83db4fff7b4a.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-56114a13-12d5-4a3a-8f2d-83db4fff7b4a.png",
+      "originalSha256": "55106361ad40549e8b62bda0dd760142acc1b8b23a251a9546dfc77282d702cd",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: A plain small package of folded absorbent pads beside a neutral silicone menstrual cup, all unused, no body or demonstration. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "A plain small package of folded absorbent pads beside a neutral silicone menstrual cup, all unused, no body or demonstration.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "82ccc9a347e87dfa798aae9d618fb5a79b190be71fed097f36de03e7788592a3",
+      "bytes": 61840,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/menstrual-intimate-products-other": {
+          "hero_image": "/static/heroes/product-menstrual-intimate-products-other-editorial.webp",
+          "hero_image_alt": "plain small package of folded absorbent pads beside a neutral silicone menstrual cup, all unused",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "menstrual-pads",
+      "path": "quartz/static/heroes/product-menstrual-pads-editorial.webp",
+      "url": "/static/heroes/product-menstrual-pads-editorial.webp",
+      "original": "exec-2de1da28-45ac-462d-a9fe-cf45e984509b.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-2de1da28-45ac-462d-a9fe-cf45e984509b.png",
+      "originalSha256": "e9d5496b020a4230bf4aacc0d062c53bbcaff3f1af45a91955f0137cd9f751a6",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: Plain unused disposable menstrual pads and a neatly folded reusable fabric pad on a dark work surface, no branding. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "Plain unused disposable menstrual pads and a neatly folded reusable fabric pad on a dark work surface, no branding.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "4d3c9c6847649cfc3b4f481179d00d4a8d2ad3f771b741c05497585a9fc0d328",
+      "bytes": 104130,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/menstrual-pads": {
+          "hero_image": "/static/heroes/product-menstrual-pads-editorial.webp",
+          "hero_image_alt": "Plain unused disposable menstrual pads and a neatly folded reusable fabric pad on a dark work surface",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "menstrual-tampons",
+      "path": "quartz/static/heroes/product-menstrual-tampons-editorial.webp",
+      "url": "/static/heroes/product-menstrual-tampons-editorial.webp",
+      "original": "exec-99ebf0d2-7419-4da1-9f82-a6345eceb557.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-99ebf0d2-7419-4da1-9f82-a6345eceb557.png",
+      "originalSha256": "78bf3c82ec4a17d977b328339f3efc944f90c213f9346c7dffe9fbaf9dc5d05a",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: Plain unused cotton tampons beside a simple unmarked applicator and a small plain wrapper with no writing. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "Plain unused cotton tampons beside a simple unmarked applicator and a small plain wrapper with no writing.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "a9f49a970fb12eb2ce20d2bd2ef35c2ee7ffd75cffd98373583008c5e2543506",
+      "bytes": 89882,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/menstrual-tampons": {
+          "hero_image": "/static/heroes/product-menstrual-tampons-editorial.webp",
+          "hero_image_alt": "Plain unused cotton tampons beside a simple unmarked applicator and a small plain wrapper with no writing.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "mixed-meals-prepared-foods",
+      "path": "quartz/static/heroes/product-mixed-meals-prepared-foods-editorial.webp",
+      "url": "/static/heroes/product-mixed-meals-prepared-foods-editorial.webp",
+      "original": "exec-0fe47d0d-d8bb-4c32-b7bc-577e990b345d.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-0fe47d0d-d8bb-4c32-b7bc-577e990b345d.png",
+      "originalSha256": "00220e3ac1f303c526767aeb9a94e4f859d41b766cd99282ce08924230fd2c18",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: A small plate of plain cooked pasta with vegetables and a ceramic bowl of simple rice and vegetables, no branding or restaurant cues. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "A small plate of plain cooked pasta with vegetables and a ceramic bowl of simple rice and vegetables, no branding or restaurant cues.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "3b1b35f5bb22ef50d41daa50fa0179d498571074aa676aaef8e88a81e3d8e1b2",
+      "bytes": 144422,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/mixed-meals-prepared-foods": {
+          "hero_image": "/static/heroes/product-mixed-meals-prepared-foods-editorial.webp",
+          "hero_image_alt": "small plate of plain cooked pasta with vegetables and a ceramic bowl of simple rice and vegetables",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "mustard-mayo-dressings",
+      "path": "quartz/static/heroes/product-mustard-mayo-dressings-editorial.webp",
+      "url": "/static/heroes/product-mustard-mayo-dressings-editorial.webp",
+      "original": "exec-160870f0-b542-4654-803a-6ae4f2c4a71d.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-160870f0-b542-4654-803a-6ae4f2c4a71d.png",
+      "originalSha256": "5434468d6cdf25d03e6764b9fbb5e832e9e4c2d07b8188ce39d7e90e763f55a5",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: Three small ceramic dishes of yellow mustard, white mayonnaise and pale salad dressing beside plain unmarked jars. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "Three small ceramic dishes of yellow mustard, white mayonnaise and pale salad dressing beside plain unmarked jars.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "cb42e3d2dd973b6f4330b56e0edbac92b86ce6fcd968770f6f56e33721e955be",
+      "bytes": 80014,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/mustard-mayo-dressings": {
+          "hero_image": "/static/heroes/product-mustard-mayo-dressings-editorial.webp",
+          "hero_image_alt": "Three small ceramic dishes of yellow mustard, white mayonnaise and pale salad dressing beside plain unmarked jars.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "odor-removers-hard-surfaces",
+      "path": "quartz/static/heroes/product-odor-removers-hard-surfaces-editorial.webp",
+      "url": "/static/heroes/product-odor-removers-hard-surfaces-editorial.webp",
+      "original": "exec-27a48f01-da78-47d8-94af-4f77b3fe4d68.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-27a48f01-da78-47d8-94af-4f77b3fe4d68.png",
+      "originalSha256": "f56334185ff83c743fcd45937aceef87fef6cb97f8402ba45a58e0bebcf2927a",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: A plain closed hard-surface odor-remover trigger bottle beside a small neutral ceramic tile and a folded cloth. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "A plain closed hard-surface odor-remover trigger bottle beside a small neutral ceramic tile and a folded cloth.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "0d7071e201d4b19c1991296c24c5eb822c12d04755b764a05edf413d2fde76b4",
+      "bytes": 62674,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/odor-removers-hard-surfaces": {
+          "hero_image": "/static/heroes/product-odor-removers-hard-surfaces-editorial.webp",
+          "hero_image_alt": "plain closed hard-surface odor-remover trigger bottle beside a small neutral ceramic tile and a folded cloth.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "oral-electrolyte-solutions",
+      "path": "quartz/static/heroes/product-oral-electrolyte-solutions-editorial.webp",
+      "url": "/static/heroes/product-oral-electrolyte-solutions-editorial.webp",
+      "original": "exec-3438daed-3c79-4864-abf7-ee3b69663f86.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-3438daed-3c79-4864-abf7-ee3b69663f86.png",
+      "originalSha256": "493b4468b84d2f54d172b933ae20592aea42c91824538a1da7593a66a5b72cde",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: A clear glass holding pale translucent oral hydration liquid beside a plain closed bottle and a small unmarked cup, no medical equipment. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "A clear glass holding pale translucent oral hydration liquid beside a plain closed bottle and a small unmarked cup, no medical equipment.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "aef819dd4e679de13133cd0bf32cf360df2530f8ed4ea842f043211b5c66d855",
+      "bytes": 75788,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/oral-electrolyte-solutions": {
+          "hero_image": "/static/heroes/product-oral-electrolyte-solutions-editorial.webp",
+          "hero_image_alt": "clear glass holding pale translucent oral hydration liquid beside a plain closed bottle and a small unmarked cup",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "other-grain-products",
+      "path": "quartz/static/heroes/product-other-grain-products-editorial.webp",
+      "url": "/static/heroes/product-other-grain-products-editorial.webp",
+      "original": "exec-14467a33-300a-4970-859c-0044745bb355.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-14467a33-300a-4970-859c-0044745bb355.png",
+      "originalSha256": "26c3b41e38e2e96e7cf137cdcdda666d1d427610f157871d2aee5e5ba52c1c50",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: Small ceramic bowls holding rolled oats, millet grains, quinoa and barley, all on a dark tray. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "Small ceramic bowls holding rolled oats, millet grains, quinoa and barley, all on a dark tray.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "df07e573c866d7499249de9965ae07979d077327eafe84950085d42447b1d0a2",
+      "bytes": 180116,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/other-grain-products": {
+          "hero_image": "/static/heroes/product-other-grain-products-editorial.webp",
+          "hero_image_alt": "Small ceramic bowls holding rolled oats, millet grains, quinoa and barley, all on a dark tray.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "oven-grill-bbq-cleaners",
+      "path": "quartz/static/heroes/product-oven-grill-bbq-cleaners-editorial.webp",
+      "url": "/static/heroes/product-oven-grill-bbq-cleaners-editorial.webp",
+      "original": "exec-a5acfaf2-215c-4e9f-b0d1-22f033cd03e8.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-a5acfaf2-215c-4e9f-b0d1-22f033cd03e8.png",
+      "originalSha256": "8186e2c4242db325b762cd47cf13ef7adf60fd8eec73af5c92a380d32cf23c52",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: A plain capped oven-cleaner spray bottle beside a clean small metal oven rack and a folded cloth, no spraying or mixing. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "A plain capped oven-cleaner spray bottle beside a clean small metal oven rack and a folded cloth, no spraying or mixing.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "6de360d5992c5ee085498ff3c48ff16b1999a9c667c03c49eee675ad0beebcb6",
+      "bytes": 70664,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/oven-grill-bbq-cleaners": {
+          "hero_image": "/static/heroes/product-oven-grill-bbq-cleaners-editorial.webp",
+          "hero_image_alt": "plain capped oven-cleaner spray bottle beside a clean small metal oven rack and a folded cloth",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "peptides-nasal-sublingual",
+      "path": "quartz/static/heroes/product-peptides-nasal-sublingual-editorial.webp",
+      "url": "/static/heroes/product-peptides-nasal-sublingual-editorial.webp",
+      "original": "exec-eea4fcdd-3268-4282-80d5-21015d2ce2bb.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-eea4fcdd-3268-4282-80d5-21015d2ce2bb.png",
+      "originalSha256": "b67f2da573fb9b3ea107216f0dcab3128c06eca9108163ce220e96784a4cdf2d",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: Small plain sealed amber and clear laboratory vials beside a simple empty glass sample dish, research-material context only. No syringes, needles, doses, formulas, treatment claims or use demonstration. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "Small plain sealed amber and clear laboratory vials beside a simple empty glass sample dish, research-material context only. No syringes, needles, doses, formulas, treatment claims or use demonstration.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "5e49822d4449319eacf2a303804190c8680193dc0c38e7b36b56bc3c0369e5a9",
+      "bytes": 75508,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/peptides-nasal-sublingual": {
+          "hero_image": "/static/heroes/product-peptides-nasal-sublingual-editorial.webp",
+          "hero_image_alt": "Plain sealed laboratory vials beside an empty glass dish.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "permanent-hair-dyes-tints",
+      "path": "quartz/static/heroes/product-permanent-hair-dyes-tints-editorial.webp",
+      "url": "/static/heroes/product-permanent-hair-dyes-tints-editorial.webp",
+      "original": "exec-99157b21-568e-4ade-b82a-15a5022f646d.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-99157b21-568e-4ade-b82a-15a5022f646d.png",
+      "originalSha256": "e349c66baa7453606de344e81bfbb04c457f1b4caac1e2cc1997e06974159602",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: Two plain unmarked hair-color tubes beside a small empty dark mixing bowl and a plain tint brush. No chemical mixing, results or hair model. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "Two plain unmarked hair-color tubes beside a small empty dark mixing bowl and a plain tint brush. No chemical mixing, results or hair model.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "c3d3a71fbfc91877292942fb699c002f3eca6e0eba78d277a30eb48bfe7e636c",
+      "bytes": 71700,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/permanent-hair-dyes-tints": {
+          "hero_image": "/static/heroes/product-permanent-hair-dyes-tints-editorial.webp",
+          "hero_image_alt": "Two plain unmarked hair-color tubes beside a small empty dark mixing bowl and a plain tint brush.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "pet-supplements-botanical-herbal",
+      "path": "quartz/static/heroes/product-pet-supplements-botanical-herbal-editorial.webp",
+      "url": "/static/heroes/product-pet-supplements-botanical-herbal-editorial.webp",
+      "original": "exec-b66c8482-6070-4c7f-9ad0-c26460958ec6.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-b66c8482-6070-4c7f-9ad0-c26460958ec6.png",
+      "originalSha256": "0436e5d1992ca5e39a206f9da5cce619a059bb5e8be662f0cb46bc6ab0fef243",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: A still life of a small dish of dried botanical supplement powder beside a plain closed container. No animals, ingredient claims, dosage information or markings. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "A still life of a small dish of dried botanical supplement powder beside a plain closed container. No animals, ingredient claims, dosage information or markings.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "0691b2675f59ae7f231673fe0c40809188c51d8ad3bf2c1966cc7ebf5574613a",
+      "bytes": 91258,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/pet-supplements-botanical-herbal": {
+          "hero_image": "/static/heroes/product-pet-supplements-botanical-herbal-editorial.webp",
+          "hero_image_alt": "A small dish of dried botanical supplement powder beside a plain closed container.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "pet-supplements-calming-behavioral",
+      "path": "quartz/static/heroes/product-pet-supplements-calming-behavioral-editorial.webp",
+      "url": "/static/heroes/product-pet-supplements-calming-behavioral-editorial.webp",
+      "original": "exec-4dd3b10a-0425-418a-b41c-02b8ff7805e1.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-4dd3b10a-0425-418a-b41c-02b8ff7805e1.png",
+      "originalSha256": "ea79d38e8df5498454717ff1793619c22d699ab34a23cd3046dc151f6075b4e6",
+      "originalWidth": 2171,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: A still life of plain small pet supplement chew pieces in a dish beside an unmarked closed container. No animals, ingredient claims, dosage information or markings. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "A still life of plain small pet supplement chew pieces in a dish beside an unmarked closed container. No animals, ingredient claims, dosage information or markings.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "57c757ced320d7da4a7d3d4906288b7968f297f0038535ed8663c36d11689586",
+      "bytes": 76344,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/pet-supplements-calming-behavioral": {
+          "hero_image": "/static/heroes/product-pet-supplements-calming-behavioral-editorial.webp",
+          "hero_image_alt": "Plain small pet supplement chew pieces in a dish beside an unmarked closed container.",
+          "override_frontmatter": true
+        }
+      }
+    }
+  ],
+  "pageCount": 25,
+  "uniqueNewAssetCount": 25
+}

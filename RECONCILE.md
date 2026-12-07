@@ -514,7 +514,7 @@ the two dead hero pills to the Pro apex → firewall remediation → published p
 `api/corrections` → `api/evidence-packet` → Pro app on its own apex → standing verification loop.
 
 Settled identity: **Institute of Contaminant Standards** ("of", never "for"), apex
-**contaminantstandards.com**, Pro at **pro.contaminantstandards.com**, certification plane
+**contaminantstandards.com**, Pro at **indexpro.heavymetalindex.com**, certification plane
 **heavymetalcertified.com**. **heavymetaltested.com is legacy** — dissolved, not redirected.
 Correspondence becomes **karen@contaminantstandards.com**, with `karen@paleofoundation.com` kept live
 as a permanent alias.

@@ -7,7 +7,7 @@ import { KAREN, AuthorPortrait, AuthorProfileHero, OrcidIdIcon } from "./authorI
 import { foodHeading } from "../util/foodSearchTitle"
 import { citedEvidenceSnapshot } from "../util/citedEvidenceSnapshot"
 import { plainMetalText } from "../../tools/lib/metal-names.mjs"
-import { heroImageObject, heroImageRecord } from "../../tools/lib/hero-images.mjs"
+import { heroImageObject, heroImageRecord, pageHeroImage } from "../../tools/lib/hero-images.mjs"
 import { sectionHero } from "../util/sectionHero"
 
 // Three-panel masthead adapted from Microbiome Medicine's ArticleView.tsx
@@ -300,12 +300,17 @@ export default (() => {
       { k: "Government guidance", v: String(evidenceCounts.guidance), href: referenceHref },
       { k: "Other references", v: String(evidenceCounts.other), href: referenceHref },
     ] : snapshotRows(fm, section, citedBy, isIndex)
-    // A real page image overrides the section placeholder; metadata is unchanged.
-    const heroImage = typeof fm.hero_image === "string" &&
-      /^\/static\/heroes\/[a-z0-9-]+\.webp$/.test(fm.hero_image) ? fm.hero_image : layout?.image
+    // Product image assignments live outside prose so parallel article updates
+    // cannot overwrite the category's registered artwork or descriptive alt.
+    const productAssignment = section === "products" && !isIndex ? pageHeroImage(String(slug)) : null
+    const registeredHero = productAssignment?.override_frontmatter ? productAssignment : null
+    const assignedImage = registeredHero?.hero_image ?? fm.hero_image
+    const heroImage = typeof assignedImage === "string" &&
+      /^\/static\/heroes\/[a-z0-9-]+\.webp$/.test(assignedImage) ? assignedImage : layout?.image
     const imageRecord = heroImageRecord(heroImage)
     const imageObject = heroImageObject(heroImage)
-    const imageAlt = typeof fm.hero_image_alt === "string" ? fm.hero_image_alt : imageRecord?.caption ?? ""
+    const assignedAlt = registeredHero?.hero_image_alt ?? fm.hero_image_alt
+    const imageAlt = typeof assignedAlt === "string" ? assignedAlt : imageRecord?.caption ?? ""
 
 
     const homeHref = resolveRelative(slug, "index" as SimpleSlug)

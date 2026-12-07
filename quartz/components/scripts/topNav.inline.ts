@@ -11,7 +11,19 @@
 const OPEN_DELAY = 120
 const CLOSE_DELAY = 220
 
+// Index Pro buttons sign in at IndexPro and return the reader to the page they were on.
+function setupProLinks() {
+  for (const link of document.querySelectorAll<HTMLAnchorElement>("a[data-hmi-pro]")) {
+    try {
+      const url = new URL(link.href)
+      url.searchParams.set("returnTo", location.href.split("#")[0] + location.hash)
+      link.href = url.toString()
+    } catch {}
+  }
+}
+
 function setupTopNav() {
+  setupProLinks()
   const burger = document.querySelector<HTMLButtonElement>(".hmi-topnav-burger")
   const menu = document.getElementById("hmi-topnav-menu")
   if (!burger || !menu) return

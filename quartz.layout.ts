@@ -47,6 +47,9 @@ export const sharedPageComponents: SharedLayout = {
   head: Component.Head(),
   header: [Component.TopNav()],
   afterBody: [
+    // Next step: test a lot, see certified lots, ask IndexPro, limit-change
+    // signup. Self-gates to ingredient and product-category pages.
+    Component.NextStep(),
     // Self-gates to type === "brand-pre-screen-tool" (null everywhere else).
     // Lives here, visible, instead of the hidden beforeBody `.page-header`.
     Component.BrandPreScreenTool(),
@@ -112,6 +115,10 @@ export const defaultContentPageLayout: PageLayout = {
   // a tool no one could see. It moves to the shared afterBody (visible), where it
   // self-gates to the one page whose type is "brand-pre-screen-tool".
   beforeBody: [
+    // At a glance: typical measured levels against verified limits, first on
+    // every ingredient page (self-gates; null elsewhere). Data is built by
+    // tools/at-a-glance/build-at-a-glance.mjs.
+    Component.AtAGlance(),
     Component.ProductEvidenceSummary(),
     Component.RegulationBrief(),
   ],

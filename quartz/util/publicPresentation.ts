@@ -2,6 +2,7 @@ import type { Element, Root, RootContent, Text } from "hast"
 import { toString } from "hast-util-to-string"
 import { visit, SKIP } from "unist-util-visit"
 import { toHtml } from "hast-util-to-html"
+import { applyProductTemplate } from "./productTemplate"
 import { citationReviewIssue, isSourceRecord } from "../../tools/lib/source-publication.mjs"
 
 const element = (tagName: string, children: RootContent[], properties: Element["properties"] = {}): Element =>
@@ -15,8 +16,6 @@ const labels: Record<string, string> = {
   "Broad Product Context: Author-Scope Index": "Supporting evidence and scope",
   "Page Completeness": "Evidence gaps",
   "Row Mapping": "Scope and comparability",
-  "Levers to reduce contamination": "Controls and mitigation",
-  "What Drives Variance Across Brands": "Sources of variation",
 }
 const placeholder = /^(?:Generator-managed section: will be populated|Source evidence inventory pending structured extraction)/i
 const headingText = (node: RootContent) => toString(node).replace(/\s*#\s*$/, "").trim()
@@ -38,10 +37,11 @@ export function presentArticle(tree: Root, fm: Record<string, unknown>, slug: st
       if (node.tagName === "th") node.properties.style = "text-transform:none"
       if (/^h[1-6]$/.test(node.tagName) && node.properties.id) headings.push({ id: String(node.properties.id), text: headingText(node) })
     })
-    return { omitted: [], headings }
+    return { omitted: [], headings, demoted: new Set<string>() }
   }
   const topic = ["product-category", "ingredient", "metal", "regulator"].includes(String(fm.type))
   const omitted: string[] = []
+  const demoted = new Set<string>()
   const notes: RootContent[] = []
   const countBased = /Confidence rating\..*(?:Source-count|1[–-]2 sources)/i.test(toString(tree))
 
@@ -109,29 +109,8 @@ export function presentArticle(tree: Root, fm: Record<string, unknown>, slug: st
         section.nodes[0] = element("span", [], heading.properties.id ? { id: heading.properties.id } : {})
       }
     }
-    // Canonical pilot product pages render in markdown order (author-controlled),
-    // so the SECTION-SPEC order written into the markdown is preserved exactly.
-    // Other product-category pages keep the rank-sort so they render as before.
-    // Preserve anchors and within-section order. References remain tied to
-    // their original works when the reader's route through a page improves.
-    if (fm.type === "product-category" && !fm.canonical_pilot) {
-      const rank = (title: string) => {
-        if (!title || /^overview$/i.test(title)) return 0
-        if (/who this page is for|row mapping|row relationship|literature scope/i.test(title)) return 1
-        if (/literature evidence summary|key findings/i.test(title)) return 10
-        if (/measured values|concentration rows|source evidence inventory|distribution context|broad (?:product|formula) context|current source links|evidence used for/i.test(title)) return 20
-        if (/limits|benchmark context/i.test(title)) return 30
-        if (/ingredient drivers|variance|levers|mitigation/i.test(title)) return 40
-        if (/completeness|gaps|open questions/i.test(title)) return 50
-        if (/^methodology$|evidence governance/i.test(title)) return 80
-        if (/^references$/i.test(title)) return 90
-        if (/^sources$/i.test(title)) return 91
-        if (/update history|page history/i.test(title)) return 99
-        return 45
-      }
-      kept.sort((a, b) => rank(a.title) - rank(b.title) || a.order - b.order)
-    }
-
+    // Product-category pages share one canonical public template (see
+    // productTemplate.ts). Other topic pages keep their markdown order.
     // Canonical pilot pages: suppress generated contradiction-watch and
     // deduplicate Update history (keep only the first occurrence).
     if (fm.canonical_pilot) {
@@ -150,6 +129,9 @@ export function presentArticle(tree: Root, fm: Record<string, unknown>, slug: st
     }
 
     tree.children = kept.flatMap((section) => section.nodes)
+    if (fm.type === "product-category" && slug.startsWith("products/")) {
+      for (const id of applyProductTemplate(tree, slug, String(fm.title ?? "")).demoted) demoted.add(id)
+    }
     if (omitted.length) {
       notes.push(element("aside", [
         ...omitted.map((id) => element("span", [], { id })),
@@ -230,5 +212,5 @@ export function presentArticle(tree: Root, fm: Record<string, unknown>, slug: st
   visit(tree, "element", (node) => {
     if (/^h[1-6]$/.test(node.tagName) && node.properties.id) headings.push({ id: String(node.properties.id), text: headingText(node) })
   })
-  return { omitted, headings }
+  return { omitted, headings, demoted }
 }

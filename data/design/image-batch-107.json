@@ -1,0 +1,688 @@
+{
+  "order": "PP-IMAGE-GAPS-CODEX-1",
+  "batch": 107,
+  "generationDate": "2026-11-14",
+  "generator": "Codex built-in image_gen tool",
+  "styleDocument": "docs/IMAGE-STYLE.md",
+  "commonPrompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene:",
+  "interpretation": "Conceptual editorial still lifes; not photographs of tested samples or analytical evidence.",
+  "assets": [
+    {
+      "slug": "plant-milks-non-soy-non-rice",
+      "path": "quartz/static/heroes/product-plant-milks-non-soy-non-rice-editorial.webp",
+      "url": "/static/heroes/product-plant-milks-non-soy-non-rice-editorial.webp",
+      "original": "exec-4fe21981-6c09-48e0-b40d-2fb5c8660289.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-4fe21981-6c09-48e0-b40d-2fb5c8660289.png",
+      "originalSha256": "3ac5c564b4adfabe28fbe7982f61d343eab1d9b08ec96832dfc1376e5e3f8938",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: Two plain glasses of pale opaque plant beverage beside an unmarked closed bottle. No soybeans, rice, ingredient labels or identifiable composition cues. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "Two plain glasses of pale opaque plant beverage beside an unmarked closed bottle. No soybeans, rice, ingredient labels or identifiable composition cues.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "81d5bb5bb286aaf0cdbea8d948674f335e47df6a3f4e5aa04b993d3471f5f732",
+      "bytes": 49208,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/plant-milks-non-soy-non-rice": {
+          "hero_image": "/static/heroes/product-plant-milks-non-soy-non-rice-editorial.webp",
+          "hero_image_alt": "Two plain glasses of pale opaque plant beverage beside an unmarked closed bottle.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "plant-milks-soy-based",
+      "path": "quartz/static/heroes/product-plant-milks-soy-based-editorial.webp",
+      "url": "/static/heroes/product-plant-milks-soy-based-editorial.webp",
+      "original": "exec-91509c4f-94d9-480b-8ab0-399f3f024f8b.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-91509c4f-94d9-480b-8ab0-399f3f024f8b.png",
+      "originalSha256": "31d0ab6ff341b4411b3b507cade227bc7ef0a6aa004ea8c3d85bf8b17d976745",
+      "originalWidth": 2171,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: A small glass of pale opaque soy-style beverage beside a plain closed unmarked bottle, generic beverage appearance. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "A small glass of pale opaque soy-style beverage beside a plain closed unmarked bottle, generic beverage appearance.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "298f78d3cc22368faac81f24cfce7e13635f49c21dd9358de08a06d5c68cfdb5",
+      "bytes": 60186,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/plant-milks-soy-based": {
+          "hero_image": "/static/heroes/product-plant-milks-soy-based-editorial.webp",
+          "hero_image_alt": "small glass of pale opaque soy-style beverage beside a plain closed unmarked bottle, generic beverage appearance.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "pork-product",
+      "path": "quartz/static/heroes/product-pork-product-editorial.webp",
+      "url": "/static/heroes/product-pork-product-editorial.webp",
+      "original": "exec-0b5ea382-d709-4e9f-bed6-bc7ef74d4507.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-0b5ea382-d709-4e9f-bed6-bc7ef74d4507.png",
+      "originalSha256": "3ba0360a742b793cc44f096c70977cdc7991cd9e0c273a7de9aee4eb6e3242da",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: Plain raw pork chop portions and a small pork cut on a dark ceramic tray, no animals or blood pools. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "Plain raw pork chop portions and a small pork cut on a dark ceramic tray, no animals or blood pools.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "bb13da968905d6bc047b654a1a60ea492bf907cb8019063b9a06c56609d32352",
+      "bytes": 109508,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/pork-product": {
+          "hero_image": "/static/heroes/product-pork-product-editorial.webp",
+          "hero_image_alt": "Plain raw pork chop portions and a small pork cut on a dark ceramic tray",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "potpourri-sachets",
+      "path": "quartz/static/heroes/product-potpourri-sachets-editorial.webp",
+      "url": "/static/heroes/product-potpourri-sachets-editorial.webp",
+      "original": "exec-af2ac66c-1b8c-4624-a759-ca7c6969a6b9.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-af2ac66c-1b8c-4624-a759-ca7c6969a6b9.png",
+      "originalSha256": "56c016c6034b9e4415543fb13bb754be2f92908ff7635951876f625499046d5d",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: Dried petals, plain wood chips and botanical pieces in a shallow dark bowl beside a small plain fabric sachet. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "Dried petals, plain wood chips and botanical pieces in a shallow dark bowl beside a small plain fabric sachet.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "4c389a23ff9f0188b1828e897fa10ff5a60b4c9e4af6f0fe3de01206e3e08320",
+      "bytes": 136084,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/potpourri-sachets": {
+          "hero_image": "/static/heroes/product-potpourri-sachets-editorial.webp",
+          "hero_image_alt": "Dried petals, plain wood chips and botanical pieces in a shallow dark bowl beside a small plain fabric sachet.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "refined-sugar",
+      "path": "quartz/static/heroes/product-refined-sugar-editorial.webp",
+      "url": "/static/heroes/product-refined-sugar-editorial.webp",
+      "original": "exec-5254cf27-1646-482e-aa99-53b424b6fc32.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-5254cf27-1646-482e-aa99-53b424b6fc32.png",
+      "originalSha256": "004ac2a0daa71761efe8841bf14c6732785683953371402f6910b975c2993fc1",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: Small ceramic dishes of white granulated sugar, brown sugar and a few plain sugar cubes. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "Small ceramic dishes of white granulated sugar, brown sugar and a few plain sugar cubes.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "c0f7eb9e666fb711c89d1ec40093cd2916a94f3739dba3095aee8cadf55c5ea4",
+      "bytes": 124496,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/refined-sugar": {
+          "hero_image": "/static/heroes/product-refined-sugar-editorial.webp",
+          "hero_image_alt": "Small ceramic dishes of white granulated sugar, brown sugar and a few plain sugar cubes.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "rice-beverages-rice-milk",
+      "path": "quartz/static/heroes/product-rice-beverages-rice-milk-editorial.webp",
+      "url": "/static/heroes/product-rice-beverages-rice-milk-editorial.webp",
+      "original": "exec-69694182-5af7-4dbb-b410-9fd6ff9435a0.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-69694182-5af7-4dbb-b410-9fd6ff9435a0.png",
+      "originalSha256": "c6a1099fc6625933de4a72bec1cf4da2d7694dbc7f4a1372d419963f0d36216c",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: A small plain glass of pale opaque rice-style beverage beside an unmarked closed bottle, generic beverage appearance. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "A small plain glass of pale opaque rice-style beverage beside an unmarked closed bottle, generic beverage appearance.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "212a40e4f0b2961f2a6e0fd15fec4d4941081c99bad3f7ae52a701e595c21a28",
+      "bytes": 59366,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/rice-beverages-rice-milk": {
+          "hero_image": "/static/heroes/product-rice-beverages-rice-milk-editorial.webp",
+          "hero_image_alt": "small plain glass of pale opaque rice-style beverage beside an unmarked closed bottle, generic beverage appearance.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "rice-grain-syrup",
+      "path": "quartz/static/heroes/product-rice-grain-syrup-editorial.webp",
+      "url": "/static/heroes/product-rice-grain-syrup-editorial.webp",
+      "original": "exec-342e3bd7-980d-43ab-8739-e05ac8408187.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-342e3bd7-980d-43ab-8739-e05ac8408187.png",
+      "originalSha256": "20697b6ca3ebd1cc315305ba9bd4530c5fb2939ee47ed878dea99f5d1a90f8d1",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: A plain open jar of golden grain syrup beside a small ceramic dish and a plain spoon with a little syrup. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "A plain open jar of golden grain syrup beside a small ceramic dish and a plain spoon with a little syrup.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "98e39396525a3188ea664d94d7500f8c60acb393d285166f42f146b69ad48929",
+      "bytes": 77576,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/rice-grain-syrup": {
+          "hero_image": "/static/heroes/product-rice-grain-syrup-editorial.webp",
+          "hero_image_alt": "plain open jar of golden grain syrup beside a small ceramic dish and a plain spoon with a little syrup.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "rice-puffs",
+      "path": "quartz/static/heroes/product-rice-puffs-editorial.webp",
+      "url": "/static/heroes/product-rice-puffs-editorial.webp",
+      "original": "exec-f2a0cb0f-5f56-4a47-8454-d60d230709fb.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-f2a0cb0f-5f56-4a47-8454-d60d230709fb.png",
+      "originalSha256": "4c1ddf7f43016d3c896ff17bb019ef146e22a18875c210afab609aafcb1657c1",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: A small ceramic bowl of plain puffed rice pieces, a few scattered puffed grains beside it. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "A small ceramic bowl of plain puffed rice pieces, a few scattered puffed grains beside it.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "2ab3c9d9ea01e50ef26bcc9ff8f8ad3e812befd7c61d3dd7734ec07859deba59",
+      "bytes": 102672,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/rice-puffs": {
+          "hero_image": "/static/heroes/product-rice-puffs-editorial.webp",
+          "hero_image_alt": "small ceramic bowl of plain puffed rice pieces, a few scattered puffed grains beside it.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "rice-snacks-crackers",
+      "path": "quartz/static/heroes/product-rice-snacks-crackers-editorial.webp",
+      "url": "/static/heroes/product-rice-snacks-crackers-editorial.webp",
+      "original": "exec-5510c1e4-a244-4355-b309-30af1eb83f55.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-5510c1e4-a244-4355-b309-30af1eb83f55.png",
+      "originalSha256": "0f95b72bd59f8f6fdb61e83dffda4bf06b96b687066831e66c2d591a160b2818",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: Plain rice cakes, thin rice crackers and small puffed rice snack pieces on a dark ceramic plate. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "Plain rice cakes, thin rice crackers and small puffed rice snack pieces on a dark ceramic plate.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "b3bf137a4cbd9aef149eea694181a8e6f78f4991e589628199a894f7dee749f6",
+      "bytes": 138216,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/rice-snacks-crackers": {
+          "hero_image": "/static/heroes/product-rice-snacks-crackers-editorial.webp",
+          "hero_image_alt": "Plain rice cakes, thin rice crackers and small puffed rice snack pieces on a dark ceramic plate.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "root-tuber-vegetables",
+      "path": "quartz/static/heroes/product-root-tuber-vegetables-editorial.webp",
+      "url": "/static/heroes/product-root-tuber-vegetables-editorial.webp",
+      "original": "exec-737548b7-4d93-4430-85c0-2909c0202dba.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-737548b7-4d93-4430-85c0-2909c0202dba.png",
+      "originalSha256": "659b8aa9c504f89ae263ca992c3adb68096c3f60716bcf94d058b823ab85bb1b",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: A small arrangement of fresh carrots, potatoes, a sweet potato and beetroot on a dark ceramic tray. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "A small arrangement of fresh carrots, potatoes, a sweet potato and beetroot on a dark ceramic tray.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "57dba8510e029be80a8774ef69802fbab6028dd79aedcc7118009eeff6bf2b26",
+      "bytes": 162614,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/root-tuber-vegetables": {
+          "hero_image": "/static/heroes/product-root-tuber-vegetables-editorial.webp",
+          "hero_image_alt": "small arrangement of fresh carrots, potatoes, a sweet potato and beetroot on a dark ceramic tray.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "scented-candles",
+      "path": "quartz/static/heroes/product-scented-candles-editorial.webp",
+      "url": "/static/heroes/product-scented-candles-editorial.webp",
+      "original": "exec-5bd772e0-1836-49a6-8358-69657aa912d6.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-5bd772e0-1836-49a6-8358-69657aa912d6.png",
+      "originalSha256": "488751a4850094e863ba8155c0149dcb6083e7b0763b3a9ec127ac65b3d1efc0",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: Two plain unlit wax candles in simple unlabeled glass holders, no flames or smoke. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "Two plain unlit wax candles in simple unlabeled glass holders, no flames or smoke.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "da3c37dea96c9c94be121c6fe1a83f6df88b295fb062826b5e4599ff60a6ac57",
+      "bytes": 80160,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/scented-candles": {
+          "hero_image": "/static/heroes/product-scented-candles-editorial.webp",
+          "hero_image_alt": "Two plain unlit wax candles in simple unlabeled glass holders",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "scented-wax-blocks-melts",
+      "path": "quartz/static/heroes/product-scented-wax-blocks-melts-editorial.webp",
+      "url": "/static/heroes/product-scented-wax-blocks-melts-editorial.webp",
+      "original": "exec-50e3d186-bea3-4dd7-9d8a-91904537ba69.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-50e3d186-bea3-4dd7-9d8a-91904537ba69.png",
+      "originalSha256": "5e189d1fb7479faff1274e0b3f18f9adbd0efc34c3163d121bcc37c61b71640d",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: Plain unlit wax cubes and simple wax melt discs in muted cream and burgundy on a dark ceramic tray. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "Plain unlit wax cubes and simple wax melt discs in muted cream and burgundy on a dark ceramic tray.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "2799453b46c689891fc8e8b14a28f34b70e6059fcaf76708f2e1037c17467dc7",
+      "bytes": 85982,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/scented-wax-blocks-melts": {
+          "hero_image": "/static/heroes/product-scented-wax-blocks-melts-editorial.webp",
+          "hero_image_alt": "Plain unlit wax cubes and simple wax melt discs in muted cream and burgundy on a dark ceramic tray.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "seaweed-kelp-foods",
+      "path": "quartz/static/heroes/product-seaweed-kelp-foods-editorial.webp",
+      "url": "/static/heroes/product-seaweed-kelp-foods-editorial.webp",
+      "original": "exec-86dd7e1b-ea7d-424b-9ea2-2498fe5c6229.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-86dd7e1b-ea7d-424b-9ea2-2498fe5c6229.png",
+      "originalSha256": "0a34799f6e56c17ad98f9e9b8c8aab13b0aedde009c7771a499df56693be2561",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: Plain dried nori sheets, loose dried wakame and a strip of dried kombu in small dark ceramic dishes. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "Plain dried nori sheets, loose dried wakame and a strip of dried kombu in small dark ceramic dishes.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "405bdfeae7242e026516a590dc21551bc70d80b2f93adc3679e589d8f13e5df0",
+      "bytes": 120544,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/seaweed-kelp-foods": {
+          "hero_image": "/static/heroes/product-seaweed-kelp-foods-editorial.webp",
+          "hero_image_alt": "Plain dried nori sheets, loose dried wakame and a strip of dried kombu in small dark ceramic dishes.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "shaving-cream-gel-foam",
+      "path": "quartz/static/heroes/product-shaving-cream-gel-foam-editorial.webp",
+      "url": "/static/heroes/product-shaving-cream-gel-foam-editorial.webp",
+      "original": "exec-a611b6e4-1171-42f0-b191-bf3e1459d579.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-a611b6e4-1171-42f0-b191-bf3e1459d579.png",
+      "originalSha256": "1e9191e97be0a470c92416098d598e3ef1a72ba8e2bb066d04ff8119d04a6c20",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: A plain capped shaving foam can beside a small ceramic dish of white shaving cream and an unmarked gel tube, no razor use or face. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "A plain capped shaving foam can beside a small ceramic dish of white shaving cream and an unmarked gel tube, no razor use or face.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "1a7e24d40df208d0c14ca449de74cff5684da8888ece91ec419d00455af8bcbe",
+      "bytes": 57186,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/shaving-cream-gel-foam": {
+          "hero_image": "/static/heroes/product-shaving-cream-gel-foam-editorial.webp",
+          "hero_image_alt": "plain capped shaving foam can beside a small ceramic dish of white shaving cream and an unmarked gel tube",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "soft-drinks-carbonated-beverages",
+      "path": "quartz/static/heroes/product-soft-drinks-carbonated-beverages-editorial.webp",
+      "url": "/static/heroes/product-soft-drinks-carbonated-beverages-editorial.webp",
+      "original": "exec-3c0544cc-bcf8-4b72-838c-56bfab907f24.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-3c0544cc-bcf8-4b72-838c-56bfab907f24.png",
+      "originalSha256": "25df4568928cc38822758d8bac268f1b958e37538bee080eef8bc23d699c4ceb",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: A plain unmarked glass soda bottle beside a glass of amber carbonated soft drink and a closed unmarked can. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "A plain unmarked glass soda bottle beside a glass of amber carbonated soft drink and a closed unmarked can.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "01f607bc45feffc6b1b145db4e43ffe98903b4a6b65069e2c294e36adecec9ed",
+      "bytes": 97660,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/soft-drinks-carbonated-beverages": {
+          "hero_image": "/static/heroes/product-soft-drinks-carbonated-beverages-editorial.webp",
+          "hero_image_alt": "plain unmarked glass soda bottle beside a glass of amber carbonated soft drink and a closed unmarked can.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "soy-sauce-fermented",
+      "path": "quartz/static/heroes/product-soy-sauce-fermented-editorial.webp",
+      "url": "/static/heroes/product-soy-sauce-fermented-editorial.webp",
+      "original": "exec-82068d38-6077-4216-a104-8759d4f8c082.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-82068d38-6077-4216-a104-8759d4f8c082.png",
+      "originalSha256": "bf4fe64fc6f045d4cb966f686b5c8aaad87591965aceaf1a4053cd251b125bc4",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: A small plain glass bottle of dark soy sauce beside a shallow ceramic dipping bowl and a plain capped bottle. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "A small plain glass bottle of dark soy sauce beside a shallow ceramic dipping bowl and a plain capped bottle.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "f2a77bd7f73cba5579393c71cfb97c4d7117b42280a0699b9ccc7d652d8c4492",
+      "bytes": 89594,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/soy-sauce-fermented": {
+          "hero_image": "/static/heroes/product-soy-sauce-fermented-editorial.webp",
+          "hero_image_alt": "small plain glass bottle of dark soy sauce beside a shallow ceramic dipping bowl and a plain capped bottle.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "sparkling-carbonated-water",
+      "path": "quartz/static/heroes/product-sparkling-carbonated-water-editorial.webp",
+      "url": "/static/heroes/product-sparkling-carbonated-water-editorial.webp",
+      "original": "exec-a351e066-e0ff-448b-8ee8-e4aadcd78784.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-a351e066-e0ff-448b-8ee8-e4aadcd78784.png",
+      "originalSha256": "178f9a63670a2256c5b7bb44289d77f7aa304a0507be228708d907903690aa9d",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: A plain clear unmarked water bottle beside a glass of clear sparkling water with subtle natural bubbles. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "A plain clear unmarked water bottle beside a glass of clear sparkling water with subtle natural bubbles.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "23985f5c300e8e414202d86f55454e9a202380fa894681f8d3d68b384a5921cf",
+      "bytes": 85558,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/sparkling-carbonated-water": {
+          "hero_image": "/static/heroes/product-sparkling-carbonated-water-editorial.webp",
+          "hero_image_alt": "plain clear unmarked water bottle beside a glass of clear sparkling water with subtle natural bubbles.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "sports-energy-drinks",
+      "path": "quartz/static/heroes/product-sports-energy-drinks-editorial.webp",
+      "url": "/static/heroes/product-sports-energy-drinks-editorial.webp",
+      "original": "exec-85d01af3-7dad-40e6-8b65-e6f6c994882d.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-85d01af3-7dad-40e6-8b65-e6f6c994882d.png",
+      "originalSha256": "0cb784780e9e341c51d84f64ab0511be9dccbdc29b9c54d9077a1cbe5901d816",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: Two plain unmarked beverage bottles and a glass of pale amber sports beverage, no branding, sports people or performance symbols. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "Two plain unmarked beverage bottles and a glass of pale amber sports beverage, no branding, sports people or performance symbols.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "c556f5d926010adbf0c35098405112b142662ebbf30a325a3986ddbbb41d97da",
+      "bytes": 79664,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/sports-energy-drinks": {
+          "hero_image": "/static/heroes/product-sports-energy-drinks-editorial.webp",
+          "hero_image_alt": "Two plain unmarked beverage bottles and a glass of pale amber sports beverage",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "sunflower-seed-butter",
+      "path": "quartz/static/heroes/product-sunflower-seed-butter-editorial.webp",
+      "url": "/static/heroes/product-sunflower-seed-butter-editorial.webp",
+      "original": "exec-4bef2275-5485-4c57-88cf-f99a9e2772bf.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-4bef2275-5485-4c57-88cf-f99a9e2772bf.png",
+      "originalSha256": "14a65fed9b1af6f404d8878bb6a59d6a9b31f8a71f7eec2da5044767156a30bf",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: An open plain glass jar of pale tan sunflower seed butter beside a small ceramic dish and a plain spoon. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "An open plain glass jar of pale tan sunflower seed butter beside a small ceramic dish and a plain spoon.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "f07c3dc1ab6a13c705fb97be42afb9e8a1ab2e41d0a12172a6806f332ed3c50e",
+      "bytes": 94032,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/sunflower-seed-butter": {
+          "hero_image": "/static/heroes/product-sunflower-seed-butter-editorial.webp",
+          "hero_image_alt": "open plain glass jar of pale tan sunflower seed butter beside a small ceramic dish and a plain spoon.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "supplements-algae-seaweed-based",
+      "path": "quartz/static/heroes/product-supplements-algae-seaweed-based-editorial.webp",
+      "url": "/static/heroes/product-supplements-algae-seaweed-based-editorial.webp",
+      "original": "exec-21a98ca3-d21e-46f4-8a8f-7342f99938cf.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-21a98ca3-d21e-46f4-8a8f-7342f99938cf.png",
+      "originalSha256": "ba58510fa85e4bf9f7bfb82ae0ca8e041b175cc4a19e0861e40a8dde34fb349b",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: An unmarked closed supplement container beside fine dark green algae supplement powder in a small dish with a plain scoop. No ingredient names, labels, dosage cues, molecular diagrams or health claims. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "An unmarked closed supplement container beside fine dark green algae supplement powder in a small dish with a plain scoop. No ingredient names, labels, dosage cues, molecular diagrams or health claims.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "406ee4d93e58e41b8a41b8c677f3e07031d41e5ded0b796dbc7dc8f727fb51ba",
+      "bytes": 101508,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/supplements-algae-seaweed-based": {
+          "hero_image": "/static/heroes/product-supplements-algae-seaweed-based-editorial.webp",
+          "hero_image_alt": "Unmarked supplement container with fine dark green algae supplement powder in a small dish with a plain scoop.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "supplements-bars-labeled",
+      "path": "quartz/static/heroes/product-supplements-bars-labeled-editorial.webp",
+      "url": "/static/heroes/product-supplements-bars-labeled-editorial.webp",
+      "original": "exec-79669691-2664-4f1a-9952-2c40846a49de.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-79669691-2664-4f1a-9952-2c40846a49de.png",
+      "originalSha256": "75f004d2f54706e5f477b066e9acb31c668a6f1bf83af15b9f8e786374882a2e",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: An unmarked closed supplement container beside two plain unwrapped supplement snack bars on a small ceramic plate. No ingredient names, labels, dosage cues, molecular diagrams or health claims. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "An unmarked closed supplement container beside two plain unwrapped supplement snack bars on a small ceramic plate. No ingredient names, labels, dosage cues, molecular diagrams or health claims.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "0bb26fa8874a555f31578841eb491a93a4eb0239221846820c836a79d07abfe9",
+      "bytes": 92738,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/supplements-bars-labeled": {
+          "hero_image": "/static/heroes/product-supplements-bars-labeled-editorial.webp",
+          "hero_image_alt": "Unmarked supplement container with two plain unwrapped supplement snack bars on a small ceramic plate.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "supplements-botanicals-herbs",
+      "path": "quartz/static/heroes/product-supplements-botanicals-herbs-editorial.webp",
+      "url": "/static/heroes/product-supplements-botanicals-herbs-editorial.webp",
+      "original": "exec-20d2144e-0811-4b05-9ede-f9abf4d153eb.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-20d2144e-0811-4b05-9ede-f9abf4d153eb.png",
+      "originalSha256": "f93d3d00b590b00c69ca7e8896e957a89420c811e95fb74e6bb3ff1049285c4b",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: An unmarked closed supplement container beside dried botanical pieces and muted brown botanical powder in two small dishes. No ingredient names, labels, dosage cues, molecular diagrams or health claims. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "An unmarked closed supplement container beside dried botanical pieces and muted brown botanical powder in two small dishes. No ingredient names, labels, dosage cues, molecular diagrams or health claims.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "ab096f51bf23fb07d4641745820518b64df3a1ebffcdd0d13de019f4381e78d2",
+      "bytes": 100350,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/supplements-botanicals-herbs": {
+          "hero_image": "/static/heroes/product-supplements-botanicals-herbs-editorial.webp",
+          "hero_image_alt": "Unmarked supplement container with dried botanical pieces and muted brown botanical powder in two small dishes.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "supplements-clay-mineral-earth",
+      "path": "quartz/static/heroes/product-supplements-clay-mineral-earth-editorial.webp",
+      "url": "/static/heroes/product-supplements-clay-mineral-earth-editorial.webp",
+      "original": "exec-8d4f18b0-f7e9-48ad-b7ea-c3cedfc1c97f.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-8d4f18b0-f7e9-48ad-b7ea-c3cedfc1c97f.png",
+      "originalSha256": "dad739c43f42ce752ad1e29420dc018edd0f1686074013e43af23d907772c280",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: An unmarked closed supplement container beside fine gray and brown mineral supplement powders in two shallow dishes. No ingredient names, labels, dosage cues, molecular diagrams or health claims. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "An unmarked closed supplement container beside fine gray and brown mineral supplement powders in two shallow dishes. No ingredient names, labels, dosage cues, molecular diagrams or health claims.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "e66bcf3f4ed043b891b17c69d324f7fb847ff295099f33954aebafe15f70e867",
+      "bytes": 98100,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/supplements-clay-mineral-earth": {
+          "hero_image": "/static/heroes/product-supplements-clay-mineral-earth-editorial.webp",
+          "hero_image_alt": "Unmarked supplement container with fine gray and brown mineral supplement powders in two shallow dishes.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "supplements-oil-based",
+      "path": "quartz/static/heroes/product-supplements-oil-based-editorial.webp",
+      "url": "/static/heroes/product-supplements-oil-based-editorial.webp",
+      "original": "exec-ec581df7-fb0e-460f-b322-7b334102c980.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-ec581df7-fb0e-460f-b322-7b334102c980.png",
+      "originalSha256": "24f9a50f19e71b064cdb4259e31e6b10102fddc4bd427b98406a644db82835ed",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: An unmarked closed supplement container beside plain golden softgel capsules in a small dish. No ingredient names, labels, dosage cues, molecular diagrams or health claims. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "An unmarked closed supplement container beside plain golden softgel capsules in a small dish. No ingredient names, labels, dosage cues, molecular diagrams or health claims.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "6cb6d9866774b1f3e18cc590663ab24172e99865e75b4605a9c0c2f01960df70",
+      "bytes": 71966,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/supplements-oil-based": {
+          "hero_image": "/static/heroes/product-supplements-oil-based-editorial.webp",
+          "hero_image_alt": "Unmarked supplement container with plain golden softgel capsules in a small dish.",
+          "override_frontmatter": true
+        }
+      }
+    },
+    {
+      "slug": "supplements-oral-liquids-droppers",
+      "path": "quartz/static/heroes/product-supplements-oral-liquids-droppers-editorial.webp",
+      "url": "/static/heroes/product-supplements-oral-liquids-droppers-editorial.webp",
+      "original": "exec-2d35f70e-c20e-4223-b295-bd09b5d85db0.png",
+      "originalArchive": "/Users/kmfp/.codex/generated_images/01a1d960-82b0-7620-902c-774f22809114/exec-2d35f70e-c20e-4223-b295-bd09b5d85db0.png",
+      "originalSha256": "1bb4f540385f9fdbaa24c9a675848b3a3972ff71d58d861c7b27a2bcce1f04ed",
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "prompt": "Use case: photorealistic-natural. Decorative Heavy Metal Index website hero, editorial photographic still life. Panoramic 3:1, objects in center-right, dark soft-focus left half for white title copy. Charcoal work surface, restrained natural side light, muted earth colors with burgundy undertones, premium scientific publication style. No people, text, labels, brands, diagrams, warning signs or watermark. Conceptual context only, no visible contamination or analytical results. Scene: An unmarked closed supplement container beside two plain amber dropper bottles and a clean unmarked glass dropper. No ingredient names, labels, dosage cues, molecular diagrams or health claims. Panoramic master at least 2164 by 721 pixels.",
+      "scene": "An unmarked closed supplement container beside two plain amber dropper bottles and a clean unmarked glass dropper. No ingredient names, labels, dosage cues, molecular diagrams or health claims.",
+      "width": 2164,
+      "height": 721,
+      "format": "webp",
+      "quality": 85,
+      "sha256": "3aec6772cd4d0b8ee8ca6f8417f0d6567ad69f36af3e2a6f612b7556d1710308",
+      "bytes": 75188,
+      "creditText": "Heavy Metal Index",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "pages": {
+        "products/supplements-oral-liquids-droppers": {
+          "hero_image": "/static/heroes/product-supplements-oral-liquids-droppers-editorial.webp",
+          "hero_image_alt": "Unmarked supplement container with two plain amber dropper bottles and a clean unmarked glass dropper.",
+          "override_frontmatter": true
+        }
+      }
+    }
+  ],
+  "pageCount": 25,
+  "uniqueNewAssetCount": 25
+}

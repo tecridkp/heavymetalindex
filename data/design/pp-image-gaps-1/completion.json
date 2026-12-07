@@ -1,0 +1,153 @@
+{
+  "order": "PP-IMAGE-GAPS-CODEX-1",
+  "completedAt": "2026-11-14T14:20:36.500041+02:00",
+  "worktree": "/Users/kmfp/ops/wt/hmi-pp-images",
+  "branch": "hmi/pp-images-1",
+  "base": "0fb8d5b5b",
+  "lastImageBatchCommit": "320ab8d9232b52c0757ff256641ff4dfed101b36",
+  "counts": {
+    "done": 357,
+    "uniqueNewAssets": 357,
+    "skipped": 135,
+    "failed": 0,
+    "remaining": 0
+  },
+  "skipReasons": {
+    "retired-pr-767": 62,
+    "retired-or-draft": 17,
+    "already-own-image": 33,
+    "held": 18,
+    "not-product-category": 5
+  },
+  "batches": [
+    {
+      "batch": 1,
+      "sha": "3c94319611cd33e308174bb00d55b44f443c9076",
+      "count": 25
+    },
+    {
+      "batch": 2,
+      "sha": "9bd72a2de788fb4758055ba2491bc7cbd19ff0d2",
+      "count": 25
+    },
+    {
+      "batch": 3,
+      "sha": "b2fe0db409d734bebe3e18f0dfe06b423ec3b66f",
+      "count": 25
+    },
+    {
+      "batch": 4,
+      "sha": "896320e4177abfa6f202cc12ae8a64d5ad6bcc96",
+      "count": 25
+    },
+    {
+      "batch": 5,
+      "sha": "87ae2de82bb762751ab727ba91007375d5507d5b",
+      "count": 25
+    },
+    {
+      "batch": 6,
+      "sha": "632d3c5d882ccb6410db3731180dc08455be1bd2",
+      "count": 25
+    },
+    {
+      "batch": 7,
+      "sha": "204eebe899c9c76efd89191fdf49478459cc9d68",
+      "count": 25
+    },
+    {
+      "batch": 8,
+      "sha": "120da33af370dc71ad43e00d906cfc4058ab9483",
+      "count": 25
+    },
+    {
+      "batch": 9,
+      "sha": "1e952b937bb24746047196977561b5d8ae58b9f7",
+      "count": 25
+    },
+    {
+      "batch": 10,
+      "sha": "4d92d5c84bb1e7200f560de6b0c91444b7745112",
+      "count": 25
+    },
+    {
+      "batch": 11,
+      "sha": "f3d98f552369757d3a77fd0c38fd7baf90005718",
+      "count": 25
+    },
+    {
+      "batch": 12,
+      "sha": "ad41edee3c7ac06cdee3ab7f1f0b4e3d313fe502",
+      "count": 25
+    },
+    {
+      "batch": 13,
+      "sha": "445c9e9b84e17bd5442ef490132bd9ab90d0fb2f",
+      "count": 25
+    },
+    {
+      "batch": 14,
+      "sha": "8a59d673689cb480c0ecaedb682c6bb763642f01",
+      "count": 25
+    },
+    {
+      "batch": 15,
+      "sha": "320ab8d9232b52c0757ff256641ff4dfed101b36",
+      "count": 7
+    }
+  ],
+  "checks": {
+    "assetVerification": "PASS: all 357; verification.json",
+    "actualHeroBandRendering": "PASS: all 357 registry image/alt assignments; render-verification.json",
+    "typescript": "PASS: npm run check",
+    "visualReview": "PASS: all accepted masters reviewed; four rejected masters retained in rejected-generations.json",
+    "responsiveSamples": "PASS: actual HeroBand fixture at desktop 1440 and phone 390; ui-access.json",
+    "wikiDiff": "empty",
+    "originalHeroAssetDiff": "empty",
+    "unchangedRegistryAssignments": 1942,
+    "gitDiffCheck": "PASS"
+  },
+  "integration": "Product-only registry overrides, explicitly flagged override_frontmatter, take precedence over stale frontmatter without editing prose; all other surfaces retain existing behavior.",
+  "limitations": [
+    "Hero-only responsive fixtures are not a full-site content build or scientific acceptance.",
+    "Legacy lint:hero-images reads frontmatter only; actual HeroBand SSR and explicit registry/asset checks were used for this registry-only order.",
+    "Optional PRODUCT-INVENTORY.csv absent; local product-category files and complete registry establish scope, with subject-token heuristic for mismatch priority after infant/child."
+  ],
+  "preserved": [
+    "All 62 retired and 18 held exclusions",
+    "All existing hero bytes",
+    "All wiki files including prose and frontmatter",
+    "Ingredient files and locked Rice surfaces"
+  ],
+  "operations": {
+    "generator": "Codex built-in image_gen only",
+    "credentialsRead": false,
+    "paidApiCalled": false,
+    "spendingChanged": false,
+    "pushed": false,
+    "pullRequestOpened": false,
+    "merged": false,
+    "deployed": false
+  },
+  "hashes": {
+    "quartz/components/HeroBand.tsx": "816d825bc42915ceaa191dfdbf6aea4a8c1120273b316f3c5f5eac80cac166c4",
+    "tools/lib/hero-images.d.mts": "f663b4a7a877e478b1bb7e524bb08aebd60338ace33e40354b1a9b09aa43289e",
+    "data/design/page-hero-images.json": "8c444e61cc50f8a403fd595d964645560e4a978f18365210d3eee43d8634cf35",
+    "data/design/image-batch-95.json": "636ca0c85a1dc750750659449dd882ee6cc5b92db8e12bd69fd3d630d41f5956",
+    "data/design/image-batch-96.json": "73015211690f58cda0e8faa6bd3e0f5be53040a3f2b195bcf23887ee3ed3db7d",
+    "data/design/image-batch-97.json": "88af1a6ae4ae06d8dad78235e065d48a3bd2a995a6de71f6946a0ad720071799",
+    "data/design/image-batch-98.json": "ff028b18a04eec257ddfc9f6912992bf9b8d3d733d3086f8357afef66d82daf0",
+    "data/design/image-batch-99.json": "140f26652c03d627f2f2377cebf966f85e9fcde5984a7dc2c8cbbb2d687228ee",
+    "data/design/image-batch-100.json": "31b1ac00f40e08de9954d78f40a80522937e67aeb55d537a3d07cf71cfbad486",
+    "data/design/image-batch-101.json": "79792f815361845a34ebf1bc7da36fb28888c760a693966057cedcdc039d7853",
+    "data/design/image-batch-102.json": "3e1a9ca0fa392fa70e58ff6c2a1bcec08adc9d6c278729789b153631a3813954",
+    "data/design/image-batch-103.json": "6936436140d1ed1327d51184881040d5de3e17e319ecd58c8b062c236b6489b9",
+    "data/design/image-batch-104.json": "9aa2372828b5c559ad3432156954d8209598dc467347ebcf4d13a279185fa711",
+    "data/design/image-batch-105.json": "b2324e77f9a0dbf81aeb00ca4ad54bc9f3ff5f23327a71369e44a21bb14a2b0e",
+    "data/design/image-batch-106.json": "364a0fe448e88ffc037323f1d0e4b912774867cbdf8ec3f320a7a9d3f58915a2",
+    "data/design/image-batch-107.json": "3da205c4cfed5d6552b55d5ae4fe3b3922d9c578109906f2fcb18467ee1eb5c1",
+    "data/design/image-batch-108.json": "0b735ca11c5fda511890380abf33cb0493a3b16734bdc9a26c469dde9132ea04",
+    "data/design/image-batch-109.json": "b132de9c73cfc086af86a42b3d6ed8189a61aa432199668e8005fcfb5cbde444"
+  },
+  "status": "COMPLETE"
+}

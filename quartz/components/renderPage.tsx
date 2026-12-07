@@ -4,6 +4,7 @@ import { QuartzComponent, QuartzComponentProps } from "./types"
 import BodyConstructor from "./Body"
 import HeroBandConstructor from "./HeroBand"
 import AuthCardConstructor from "./AuthCard"
+import AskIndexConstructor from "./AskIndex"
 import { JSResource, JSResourceToScriptElement, StaticResources } from "../util/resources"
 import { FullSlug, RelativeURL, joinSegments, normalizeHastElement } from "../util/path"
 import { INDEX_CSS_NAME, STATIC_ASSET_HASH } from "../util/staticHash"
@@ -263,6 +264,7 @@ export function renderPage(
   const Body = BodyConstructor()
   const HeroBand = HeroBandConstructor()
   const AuthCard = AuthCardConstructor()
+  const AskIndex = AskIndexConstructor()
   // The homepage carries its own full-bleed hero, so it opts out of the proof's
   // 3-column grid (no snav/rail) and renders full-width.
   const isHome = (slug as string) === "index"
@@ -353,6 +355,7 @@ export function renderPage(
         </div>
         )}
         <Footer {...componentData} />
+        {!isAsk && !isAuth && !isError && <AskIndex {...componentData} />}
       </body>
       {pageResources.js
         .filter((resource) => resource.loadTime === "afterDOMReady")

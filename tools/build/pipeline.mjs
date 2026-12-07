@@ -26,7 +26,6 @@ export const steps = [
   { phase: "prebuild", audit: true, run: ["node", "tools/audit-doi-collisions.mjs", "--warn-only"] },
   { phase: "prebuild", audit: false, run: ["node", "tools/build-corpus-counter.mjs"] },
   { phase: "prebuild", audit: false, run: ["node", "tools/publication/build-state-of-food-report.mjs"] },
-  { phase: "prebuild", audit: false, run: ["node", "tools/build-recently-updated.mjs"] },
   { phase: "prebuild", audit: false, run: ["node", "tools/build-publications-page.mjs"] },
   { phase: "prebuild", audit: true, run: ["node", "tools/audit-homepage-layout.mjs"] },
   { phase: "prebuild", audit: true, run: ["node", "tools/audit-public-batch-prose.mjs"] },
@@ -81,6 +80,7 @@ export const steps = [
   { phase: "prebuild", audit: false, run: ["node", "tools/build-metal-evidence-pages.mjs"] },
   { phase: "prebuild", audit: false, run: ["node", "--import", "tsx", "tools/build-alias-redirects.ts"] },
   { phase: "prebuild", audit: false, run: ["node", "tools/sources/build-source-index.mjs"] },
+  { phase: "prebuild", audit: false, run: ["node", "tools/at-a-glance/build-at-a-glance.mjs"] },
 
   { phase: "postbuild", audit: false, run: ["node", "tools/release/postbuild-rice-assets.mjs"] },
   { phase: "postbuild", audit: true, needsPublic: true, run: ["node", "tools/audit-html-titles.mjs"] },

@@ -1,0 +1,227 @@
+analyte,form,row_id,source,level,reason_code,folded_into
+Pb,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Pb-0,who-gemsfood-heavy-metal-contaminants,none,bounds_span_categories,
+Pb,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Pb-1,who-gemsfood-heavy-metal-contaminants,none,bounds_span_categories,
+Pb,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Pb-2,who-gemsfood-heavy-metal-contaminants,none,bounds_span_categories,
+Pb,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Pb-3,who-gemsfood-heavy-metal-contaminants,none,bounds_span_categories,
+Pb,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Pb-4,who-gemsfood-heavy-metal-contaminants,none,bounds_span_categories,
+Pb,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Pb-5,who-gemsfood-heavy-metal-contaminants,none,bounds_span_categories,
+Pb,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Pb-6,who-gemsfood-heavy-metal-contaminants,none,bounds_span_categories,
+Pb,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Pb-7,who-gemsfood-heavy-metal-contaminants,none,reference_below_display_minimum_after_full_ledger,
+Pb,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Pb-8,authors2016-a-comparative-study-of-the-content-of-heavy,none,basis_incompatible_with_all_references,
+Pb,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Pb-9,lee2019-food-processing-heavy-metals-migration,none,no_numeric_value_or_bound,
+Pb,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Pb-10,lee2019-food-processing-heavy-metals-migration,none,no_numeric_value_or_bound,
+Pb,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Pb-11,lee2019-food-processing-heavy-metals-migration,none,no_numeric_value_or_bound,
+Pb,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Pb-12,brum2025-flaxseeds-ptes-organic-conventional,direct,,
+Pb,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Pb-13,brum2025-flaxseeds-ptes-organic-conventional,none,no_numeric_value_or_bound,hmi-occurrence-flaxseeds-Pb-12
+Pb,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Pb-14,brum2025-flaxseeds-ptes-organic-conventional,none,no_numeric_value_or_bound,hmi-occurrence-flaxseeds-Pb-12
+Pb,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Pb-15,brum2025-flaxseeds-ptes-organic-conventional,direct,,
+Pb,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Pb-16,brum2025-flaxseeds-ptes-organic-conventional,none,no_numeric_value_or_bound,hmi-occurrence-flaxseeds-Pb-15
+Pb,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Pb-17,brum2025-flaxseeds-ptes-organic-conventional,none,no_numeric_value_or_bound,hmi-occurrence-flaxseeds-Pb-15
+Pb,"flaxseeds: Flaxseeds, oil",hmi-occurrence-flaxseeds-Pb-18,lin2024-edible-oils-taiwan-12-metals,none,species_or_material_without_compatible_reference_after_full_ledger,
+Pb,"flaxseeds: Flaxseeds, oil",hmi-occurrence-flaxseeds-Pb-19,authors2016-a-comparative-study-of-the-content-of-heavy,none,bounded,
+Pb,"flaxseeds: Flaxseeds, oil",hmi-occurrence-flaxseeds-Pb-20,authors2016-a-comparative-study-of-the-content-of-heavy,none,bounded,
+Pb,"flaxseeds: Flaxseeds, oil",hmi-occurrence-flaxseeds-Pb-21,authors2016-a-comparative-study-of-the-content-of-heavy,none,bounded,
+Pb,"flaxseeds: Flaxseeds, oil",hmi-occurrence-flaxseeds-Pb-22,authors2016-a-comparative-study-of-the-content-of-heavy,none,bounded,
+Pb,"flaxseeds: Flaxseeds, oil",hmi-occurrence-flaxseeds-Pb-23,authors2016-a-comparative-study-of-the-content-of-heavy,none,bounded,
+Pb,"flaxseeds: Flaxseeds, oil",hmi-occurrence-flaxseeds-Pb-24,lee2019-food-processing-heavy-metals-migration,none,no_numeric_value_or_bound,
+Pb,"flaxseeds: Flaxseeds, oil",hmi-occurrence-flaxseeds-Pb-25,lee2019-food-processing-heavy-metals-migration,none,no_numeric_value_or_bound,
+Pb,"flaxseeds: Flaxseeds, oil",hmi-occurrence-flaxseeds-Pb-26,lee2019-food-processing-heavy-metals-migration,none,no_numeric_value_or_bound,
+Cd,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Cd-0,who-gemsfood-heavy-metal-contaminants,low,,
+Cd,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Cd-1,who-gemsfood-heavy-metal-contaminants,high,,
+Cd,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Cd-2,who-gemsfood-heavy-metal-contaminants,high,,
+Cd,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Cd-3,who-gemsfood-heavy-metal-contaminants,moderate,,
+Cd,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Cd-4,who-gemsfood-heavy-metal-contaminants,high,,
+Cd,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Cd-5,fechner2022-bfr-meal-hg-cd-pb-ni-germany,moderate,,
+Cd,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Cd-6,who-gemsfood-heavy-metal-contaminants,moderate,,
+Cd,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Cd-7,mattila2018-finland-plant-protein-products-nutrients,high,,
+Cd,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Cd-8,authors2016-a-comparative-study-of-the-content-of-heavy,none,basis_incompatible_with_all_references,
+Cd,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Cd-9,lee2019-food-processing-heavy-metals-migration,none,no_numeric_value_or_bound,
+Cd,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Cd-10,lee2019-food-processing-heavy-metals-migration,none,no_numeric_value_or_bound,
+Cd,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Cd-11,lee2019-food-processing-heavy-metals-migration,none,no_numeric_value_or_bound,
+Cd,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Cd-12,brum2025-flaxseeds-ptes-organic-conventional,direct,,
+Cd,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Cd-13,brum2025-flaxseeds-ptes-organic-conventional,none,no_numeric_value_or_bound,hmi-occurrence-flaxseeds-Cd-12
+Cd,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Cd-14,brum2025-flaxseeds-ptes-organic-conventional,none,no_numeric_value_or_bound,hmi-occurrence-flaxseeds-Cd-12
+Cd,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Cd-15,brum2025-flaxseeds-ptes-organic-conventional,direct,,
+Cd,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Cd-16,brum2025-flaxseeds-ptes-organic-conventional,none,no_numeric_value_or_bound,hmi-occurrence-flaxseeds-Cd-15
+Cd,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Cd-17,brum2025-flaxseeds-ptes-organic-conventional,none,no_numeric_value_or_bound,hmi-occurrence-flaxseeds-Cd-15
+Cd,"flaxseeds: Flaxseeds, oil",hmi-occurrence-flaxseeds-Cd-18,lin2024-edible-oils-taiwan-12-metals,none,species_or_material_without_compatible_reference_after_full_ledger,
+Cd,"flaxseeds: Flaxseeds, oil",hmi-occurrence-flaxseeds-Cd-19,authors2016-a-comparative-study-of-the-content-of-heavy,direct,,
+Cd,"flaxseeds: Flaxseeds, oil",hmi-occurrence-flaxseeds-Cd-20,authors2016-a-comparative-study-of-the-content-of-heavy,direct,,
+Cd,"flaxseeds: Flaxseeds, oil",hmi-occurrence-flaxseeds-Cd-21,authors2016-a-comparative-study-of-the-content-of-heavy,direct,,
+Cd,"flaxseeds: Flaxseeds, oil",hmi-occurrence-flaxseeds-Cd-22,authors2016-a-comparative-study-of-the-content-of-heavy,direct,,
+Cd,"flaxseeds: Flaxseeds, oil",hmi-occurrence-flaxseeds-Cd-23,authors2016-a-comparative-study-of-the-content-of-heavy,none,value_fails_source_integrity_check,
+Cd,"flaxseeds: Flaxseeds, oil",hmi-occurrence-flaxseeds-Cd-24,lee2019-food-processing-heavy-metals-migration,none,no_numeric_value_or_bound,
+Cd,"flaxseeds: Flaxseeds, oil",hmi-occurrence-flaxseeds-Cd-25,lee2019-food-processing-heavy-metals-migration,none,no_numeric_value_or_bound,
+Cd,"flaxseeds: Flaxseeds, oil",hmi-occurrence-flaxseeds-Cd-26,lee2019-food-processing-heavy-metals-migration,none,no_numeric_value_or_bound,
+tAs,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-tAs-0,who-gemsfood-heavy-metal-contaminants,none,bounds_span_categories,
+tAs,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-tAs-1,who-gemsfood-heavy-metal-contaminants,none,bounds_span_categories,
+tAs,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-tAs-2,who-gemsfood-heavy-metal-contaminants,direct,,
+tAs,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-tAs-3,who-gemsfood-heavy-metal-contaminants,none,bounds_span_categories,
+tAs,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-tAs-4,who-gemsfood-heavy-metal-contaminants,none,bounds_span_categories,
+tAs,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-tAs-5,who-gemsfood-heavy-metal-contaminants,none,bounds_span_categories,
+tAs,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-tAs-6,lee2019-food-processing-heavy-metals-migration,none,no_numeric_value_or_bound,
+tAs,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-tAs-7,lee2019-food-processing-heavy-metals-migration,none,no_numeric_value_or_bound,
+tAs,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-tAs-8,lee2019-food-processing-heavy-metals-migration,none,no_numeric_value_or_bound,
+tAs,"flaxseeds: Flaxseeds, oil",hmi-occurrence-flaxseeds-tAs-9,lin2024-edible-oils-taiwan-12-metals,none,species_or_material_without_compatible_reference_after_full_ledger,
+tAs,"flaxseeds: Flaxseeds, oil",hmi-occurrence-flaxseeds-tAs-10,lee2019-food-processing-heavy-metals-migration,none,no_numeric_value_or_bound,
+tAs,"flaxseeds: Flaxseeds, oil",hmi-occurrence-flaxseeds-tAs-11,lee2019-food-processing-heavy-metals-migration,none,no_numeric_value_or_bound,
+tAs,"flaxseeds: Flaxseeds, oil",hmi-occurrence-flaxseeds-tAs-12,lee2019-food-processing-heavy-metals-migration,none,no_numeric_value_or_bound,
+iAs,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-iAs-0,who-gemsfood-heavy-metal-contaminants,none,reference_below_display_minimum_after_full_ledger,
+iAs,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-iAs-1,who-gemsfood-heavy-metal-contaminants,none,reference_below_display_minimum_after_full_ledger,
+iAs,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-iAs-2,efsa2014-dietary-exposure-iAs,none,basis_incompatible_with_all_references,
+tHg,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-tHg-0,who-gemsfood-heavy-metal-contaminants,none,bounds_span_categories,
+tHg,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-tHg-1,who-gemsfood-heavy-metal-contaminants,none,bounds_span_categories,
+Ni,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Ni-0,efsa2015-nickel-food-water,none,species_or_material_without_compatible_reference_after_full_ledger,
+Ni,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Ni-1,efsa2015-nickel-food-water,none,species_or_material_without_compatible_reference_after_full_ledger,
+Ni,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Ni-2,fechner2022-bfr-meal-hg-cd-pb-ni-germany,none,species_or_material_without_compatible_reference_after_full_ledger,
+Ni,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Ni-3,brum2025-flaxseeds-ptes-organic-conventional,direct,,
+Ni,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Ni-4,brum2025-flaxseeds-ptes-organic-conventional,none,no_numeric_value_or_bound,hmi-occurrence-flaxseeds-Ni-3
+Ni,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Ni-5,brum2025-flaxseeds-ptes-organic-conventional,none,no_numeric_value_or_bound,hmi-occurrence-flaxseeds-Ni-3
+Ni,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Ni-6,brum2025-flaxseeds-ptes-organic-conventional,direct,,
+Ni,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Ni-7,brum2025-flaxseeds-ptes-organic-conventional,none,no_numeric_value_or_bound,hmi-occurrence-flaxseeds-Ni-6
+Ni,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Ni-8,brum2025-flaxseeds-ptes-organic-conventional,none,no_numeric_value_or_bound,hmi-occurrence-flaxseeds-Ni-6
+Ni,"flaxseeds: Flaxseeds, oil",hmi-occurrence-flaxseeds-Ni-9,lin2024-edible-oils-taiwan-12-metals,none,species_or_material_without_compatible_reference_after_full_ledger,
+Cr,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Cr-0,brum2025-flaxseeds-ptes-organic-conventional,direct,,
+Cr,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Cr-1,brum2025-flaxseeds-ptes-organic-conventional,none,no_numeric_value_or_bound,hmi-occurrence-flaxseeds-Cr-0
+Cr,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Cr-2,brum2025-flaxseeds-ptes-organic-conventional,none,no_numeric_value_or_bound,hmi-occurrence-flaxseeds-Cr-0
+Cr,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Cr-3,brum2025-flaxseeds-ptes-organic-conventional,direct,,
+Cr,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Cr-4,brum2025-flaxseeds-ptes-organic-conventional,none,no_numeric_value_or_bound,hmi-occurrence-flaxseeds-Cr-3
+Cr,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Cr-5,brum2025-flaxseeds-ptes-organic-conventional,none,no_numeric_value_or_bound,hmi-occurrence-flaxseeds-Cr-3
+Cr,"flaxseeds: Flaxseeds, oil",hmi-occurrence-flaxseeds-Cr-6,lin2024-edible-oils-taiwan-12-metals,none,species_or_material_without_compatible_reference_after_full_ledger,
+Al,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Al-0,lee2019-food-processing-heavy-metals-migration,none,no_numeric_value_or_bound,
+Al,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Al-1,lee2019-food-processing-heavy-metals-migration,none,no_numeric_value_or_bound,
+Al,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Al-2,lee2019-food-processing-heavy-metals-migration,none,no_numeric_value_or_bound,
+Al,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Al-3,brum2025-flaxseeds-ptes-organic-conventional,direct,,
+Al,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Al-4,brum2025-flaxseeds-ptes-organic-conventional,none,no_numeric_value_or_bound,hmi-occurrence-flaxseeds-Al-3
+Al,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Al-5,brum2025-flaxseeds-ptes-organic-conventional,none,no_numeric_value_or_bound,hmi-occurrence-flaxseeds-Al-3
+Al,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Al-6,brum2025-flaxseeds-ptes-organic-conventional,direct,,
+Al,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Al-7,brum2025-flaxseeds-ptes-organic-conventional,none,no_numeric_value_or_bound,hmi-occurrence-flaxseeds-Al-6
+Al,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Al-8,brum2025-flaxseeds-ptes-organic-conventional,none,no_numeric_value_or_bound,hmi-occurrence-flaxseeds-Al-6
+Al,"flaxseeds: Flaxseeds, oil",hmi-occurrence-flaxseeds-Al-9,lee2019-food-processing-heavy-metals-migration,none,no_numeric_value_or_bound,
+Al,"flaxseeds: Flaxseeds, oil",hmi-occurrence-flaxseeds-Al-10,lee2019-food-processing-heavy-metals-migration,none,no_numeric_value_or_bound,
+Al,"flaxseeds: Flaxseeds, oil",hmi-occurrence-flaxseeds-Al-11,lee2019-food-processing-heavy-metals-migration,none,no_numeric_value_or_bound,
+Co,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Co-0,brum2025-flaxseeds-ptes-organic-conventional,direct,,
+Co,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Co-1,brum2025-flaxseeds-ptes-organic-conventional,none,no_numeric_value_or_bound,hmi-occurrence-flaxseeds-Co-0
+Co,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Co-2,brum2025-flaxseeds-ptes-organic-conventional,none,no_numeric_value_or_bound,hmi-occurrence-flaxseeds-Co-0
+Co,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Co-3,brum2025-flaxseeds-ptes-organic-conventional,direct,,
+Co,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Co-4,brum2025-flaxseeds-ptes-organic-conventional,none,no_numeric_value_or_bound,hmi-occurrence-flaxseeds-Co-3
+Co,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Co-5,brum2025-flaxseeds-ptes-organic-conventional,none,no_numeric_value_or_bound,hmi-occurrence-flaxseeds-Co-3
+Co,"flaxseeds: Flaxseeds, oil",hmi-occurrence-flaxseeds-Co-6,lin2024-edible-oils-taiwan-12-metals,none,species_or_material_without_compatible_reference_after_full_ledger,
+Cu,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Cu-0,mattila2018-finland-plant-protein-products-nutrients,none,basis_incompatible_with_all_references,
+Cu,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Cu-1,authors2016-a-comparative-study-of-the-content-of-heavy,none,basis_incompatible_with_all_references,
+Cu,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Cu-2,brum2025-flaxseeds-ptes-organic-conventional,direct,,
+Cu,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Cu-3,brum2025-flaxseeds-ptes-organic-conventional,none,no_numeric_value_or_bound,hmi-occurrence-flaxseeds-Cu-2
+Cu,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Cu-4,brum2025-flaxseeds-ptes-organic-conventional,none,no_numeric_value_or_bound,hmi-occurrence-flaxseeds-Cu-2
+Cu,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Cu-5,brum2025-flaxseeds-ptes-organic-conventional,direct,,
+Cu,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Cu-6,brum2025-flaxseeds-ptes-organic-conventional,none,no_numeric_value_or_bound,hmi-occurrence-flaxseeds-Cu-5
+Cu,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Cu-7,brum2025-flaxseeds-ptes-organic-conventional,none,no_numeric_value_or_bound,hmi-occurrence-flaxseeds-Cu-5
+Cu,"flaxseeds: Flaxseeds, oil",hmi-occurrence-flaxseeds-Cu-8,lin2024-edible-oils-taiwan-12-metals,none,species_or_material_without_compatible_reference_after_full_ledger,
+Cu,"flaxseeds: Flaxseeds, oil",hmi-occurrence-flaxseeds-Cu-9,authors2016-a-comparative-study-of-the-content-of-heavy,direct,,
+Cu,"flaxseeds: Flaxseeds, oil",hmi-occurrence-flaxseeds-Cu-10,authors2016-a-comparative-study-of-the-content-of-heavy,direct,,
+Cu,"flaxseeds: Flaxseeds, oil",hmi-occurrence-flaxseeds-Cu-11,authors2016-a-comparative-study-of-the-content-of-heavy,direct,,
+Cu,"flaxseeds: Flaxseeds, oil",hmi-occurrence-flaxseeds-Cu-12,authors2016-a-comparative-study-of-the-content-of-heavy,direct,,
+Cu,"flaxseeds: Flaxseeds, oil",hmi-occurrence-flaxseeds-Cu-13,authors2016-a-comparative-study-of-the-content-of-heavy,none,value_fails_source_integrity_check,
+Fe,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Fe-0,mattila2018-finland-plant-protein-products-nutrients,none,basis_incompatible_with_all_references,
+Fe,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Fe-1,authors2016-a-comparative-study-of-the-content-of-heavy,none,basis_incompatible_with_all_references,
+Fe,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Fe-2,brum2025-flaxseeds-ptes-organic-conventional,direct,,
+Fe,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Fe-3,brum2025-flaxseeds-ptes-organic-conventional,none,no_numeric_value_or_bound,hmi-occurrence-flaxseeds-Fe-2
+Fe,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Fe-4,brum2025-flaxseeds-ptes-organic-conventional,none,no_numeric_value_or_bound,hmi-occurrence-flaxseeds-Fe-2
+Fe,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Fe-5,brum2025-flaxseeds-ptes-organic-conventional,direct,,
+Fe,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Fe-6,brum2025-flaxseeds-ptes-organic-conventional,none,no_numeric_value_or_bound,hmi-occurrence-flaxseeds-Fe-5
+Fe,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Fe-7,brum2025-flaxseeds-ptes-organic-conventional,none,no_numeric_value_or_bound,hmi-occurrence-flaxseeds-Fe-5
+Fe,"flaxseeds: Flaxseeds, oil",hmi-occurrence-flaxseeds-Fe-8,lin2024-edible-oils-taiwan-12-metals,none,species_or_material_without_compatible_reference_after_full_ledger,
+Fe,"flaxseeds: Flaxseeds, oil",hmi-occurrence-flaxseeds-Fe-9,authors2016-a-comparative-study-of-the-content-of-heavy,direct,,
+Fe,"flaxseeds: Flaxseeds, oil",hmi-occurrence-flaxseeds-Fe-10,authors2016-a-comparative-study-of-the-content-of-heavy,direct,,
+Fe,"flaxseeds: Flaxseeds, oil",hmi-occurrence-flaxseeds-Fe-11,authors2016-a-comparative-study-of-the-content-of-heavy,direct,,
+Fe,"flaxseeds: Flaxseeds, oil",hmi-occurrence-flaxseeds-Fe-12,authors2016-a-comparative-study-of-the-content-of-heavy,direct,,
+Fe,"flaxseeds: Flaxseeds, oil",hmi-occurrence-flaxseeds-Fe-13,authors2016-a-comparative-study-of-the-content-of-heavy,none,value_fails_source_integrity_check,
+Mn,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Mn-0,mattila2018-finland-plant-protein-products-nutrients,none,basis_incompatible_with_all_references,
+Mn,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Mn-1,authors2016-a-comparative-study-of-the-content-of-heavy,none,basis_incompatible_with_all_references,
+Mn,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Mn-2,brum2025-flaxseeds-ptes-organic-conventional,direct,,
+Mn,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Mn-3,brum2025-flaxseeds-ptes-organic-conventional,none,no_numeric_value_or_bound,hmi-occurrence-flaxseeds-Mn-2
+Mn,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Mn-4,brum2025-flaxseeds-ptes-organic-conventional,none,no_numeric_value_or_bound,hmi-occurrence-flaxseeds-Mn-2
+Mn,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Mn-5,brum2025-flaxseeds-ptes-organic-conventional,direct,,
+Mn,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Mn-6,brum2025-flaxseeds-ptes-organic-conventional,none,no_numeric_value_or_bound,hmi-occurrence-flaxseeds-Mn-5
+Mn,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Mn-7,brum2025-flaxseeds-ptes-organic-conventional,none,no_numeric_value_or_bound,hmi-occurrence-flaxseeds-Mn-5
+Mn,"flaxseeds: Flaxseeds, oil",hmi-occurrence-flaxseeds-Mn-8,lin2024-edible-oils-taiwan-12-metals,none,species_or_material_without_compatible_reference_after_full_ledger,
+Mn,"flaxseeds: Flaxseeds, oil",hmi-occurrence-flaxseeds-Mn-9,authors2016-a-comparative-study-of-the-content-of-heavy,direct,,
+Mn,"flaxseeds: Flaxseeds, oil",hmi-occurrence-flaxseeds-Mn-10,authors2016-a-comparative-study-of-the-content-of-heavy,direct,,
+Mn,"flaxseeds: Flaxseeds, oil",hmi-occurrence-flaxseeds-Mn-11,authors2016-a-comparative-study-of-the-content-of-heavy,direct,,
+Mn,"flaxseeds: Flaxseeds, oil",hmi-occurrence-flaxseeds-Mn-12,authors2016-a-comparative-study-of-the-content-of-heavy,direct,,
+Mn,"flaxseeds: Flaxseeds, oil",hmi-occurrence-flaxseeds-Mn-13,authors2016-a-comparative-study-of-the-content-of-heavy,none,value_fails_source_integrity_check,
+Zn,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Zn-0,mattila2018-finland-plant-protein-products-nutrients,none,basis_incompatible_with_all_references,
+Zn,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Zn-1,authors2016-a-comparative-study-of-the-content-of-heavy,none,basis_incompatible_with_all_references,
+Zn,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Zn-2,brum2025-flaxseeds-ptes-organic-conventional,direct,,
+Zn,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Zn-3,brum2025-flaxseeds-ptes-organic-conventional,none,no_numeric_value_or_bound,hmi-occurrence-flaxseeds-Zn-2
+Zn,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Zn-4,brum2025-flaxseeds-ptes-organic-conventional,none,no_numeric_value_or_bound,hmi-occurrence-flaxseeds-Zn-2
+Zn,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Zn-5,brum2025-flaxseeds-ptes-organic-conventional,direct,,
+Zn,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Zn-6,brum2025-flaxseeds-ptes-organic-conventional,none,no_numeric_value_or_bound,hmi-occurrence-flaxseeds-Zn-5
+Zn,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Zn-7,brum2025-flaxseeds-ptes-organic-conventional,none,no_numeric_value_or_bound,hmi-occurrence-flaxseeds-Zn-5
+Zn,"flaxseeds: Flaxseeds, oil",hmi-occurrence-flaxseeds-Zn-8,lin2024-edible-oils-taiwan-12-metals,none,species_or_material_without_compatible_reference_after_full_ledger,
+Zn,"flaxseeds: Flaxseeds, oil",hmi-occurrence-flaxseeds-Zn-9,authors2016-a-comparative-study-of-the-content-of-heavy,direct,,
+Zn,"flaxseeds: Flaxseeds, oil",hmi-occurrence-flaxseeds-Zn-10,authors2016-a-comparative-study-of-the-content-of-heavy,direct,,
+Zn,"flaxseeds: Flaxseeds, oil",hmi-occurrence-flaxseeds-Zn-11,authors2016-a-comparative-study-of-the-content-of-heavy,direct,,
+Zn,"flaxseeds: Flaxseeds, oil",hmi-occurrence-flaxseeds-Zn-12,authors2016-a-comparative-study-of-the-content-of-heavy,direct,,
+Zn,"flaxseeds: Flaxseeds, oil",hmi-occurrence-flaxseeds-Zn-13,authors2016-a-comparative-study-of-the-content-of-heavy,none,value_fails_source_integrity_check,
+V,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-V-0,brum2025-flaxseeds-ptes-organic-conventional,direct,,
+V,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-V-1,brum2025-flaxseeds-ptes-organic-conventional,none,no_numeric_value_or_bound,hmi-occurrence-flaxseeds-V-0
+V,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-V-2,brum2025-flaxseeds-ptes-organic-conventional,none,no_numeric_value_or_bound,hmi-occurrence-flaxseeds-V-0
+V,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-V-3,brum2025-flaxseeds-ptes-organic-conventional,direct,,
+V,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-V-4,brum2025-flaxseeds-ptes-organic-conventional,none,no_numeric_value_or_bound,hmi-occurrence-flaxseeds-V-3
+V,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-V-5,brum2025-flaxseeds-ptes-organic-conventional,none,no_numeric_value_or_bound,hmi-occurrence-flaxseeds-V-3
+V,"flaxseeds: Flaxseeds, oil",hmi-occurrence-flaxseeds-V-6,lin2024-edible-oils-taiwan-12-metals,none,species_or_material_without_compatible_reference_after_full_ledger,
+B,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-B-0,brum2025-flaxseeds-ptes-organic-conventional,direct,,
+B,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-B-1,brum2025-flaxseeds-ptes-organic-conventional,none,no_numeric_value_or_bound,hmi-occurrence-flaxseeds-B-0
+B,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-B-2,brum2025-flaxseeds-ptes-organic-conventional,none,no_numeric_value_or_bound,hmi-occurrence-flaxseeds-B-0
+B,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-B-3,brum2025-flaxseeds-ptes-organic-conventional,direct,,
+B,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-B-4,brum2025-flaxseeds-ptes-organic-conventional,none,no_numeric_value_or_bound,hmi-occurrence-flaxseeds-B-3
+B,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-B-5,brum2025-flaxseeds-ptes-organic-conventional,none,no_numeric_value_or_bound,hmi-occurrence-flaxseeds-B-3
+Ba,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Ba-0,brum2025-flaxseeds-ptes-organic-conventional,direct,,
+Ba,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Ba-1,brum2025-flaxseeds-ptes-organic-conventional,none,no_numeric_value_or_bound,hmi-occurrence-flaxseeds-Ba-0
+Ba,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Ba-2,brum2025-flaxseeds-ptes-organic-conventional,none,no_numeric_value_or_bound,hmi-occurrence-flaxseeds-Ba-0
+Ba,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Ba-3,brum2025-flaxseeds-ptes-organic-conventional,direct,,
+Ba,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Ba-4,brum2025-flaxseeds-ptes-organic-conventional,none,no_numeric_value_or_bound,hmi-occurrence-flaxseeds-Ba-3
+Ba,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Ba-5,brum2025-flaxseeds-ptes-organic-conventional,none,no_numeric_value_or_bound,hmi-occurrence-flaxseeds-Ba-3
+Ba,"flaxseeds: Flaxseeds, oil",hmi-occurrence-flaxseeds-Ba-6,lin2024-edible-oils-taiwan-12-metals,none,species_or_material_without_compatible_reference_after_full_ledger,
+Ca,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Ca-0,brum2025-flaxseeds-ptes-organic-conventional,direct,,
+Ca,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Ca-1,brum2025-flaxseeds-ptes-organic-conventional,none,no_numeric_value_or_bound,hmi-occurrence-flaxseeds-Ca-0
+Ca,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Ca-2,brum2025-flaxseeds-ptes-organic-conventional,none,no_numeric_value_or_bound,hmi-occurrence-flaxseeds-Ca-0
+Ca,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Ca-3,brum2025-flaxseeds-ptes-organic-conventional,direct,,
+Ca,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Ca-4,brum2025-flaxseeds-ptes-organic-conventional,none,no_numeric_value_or_bound,hmi-occurrence-flaxseeds-Ca-3
+Ca,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Ca-5,brum2025-flaxseeds-ptes-organic-conventional,none,no_numeric_value_or_bound,hmi-occurrence-flaxseeds-Ca-3
+K,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-K-0,brum2025-flaxseeds-ptes-organic-conventional,direct,,
+K,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-K-1,brum2025-flaxseeds-ptes-organic-conventional,none,no_numeric_value_or_bound,hmi-occurrence-flaxseeds-K-0
+K,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-K-2,brum2025-flaxseeds-ptes-organic-conventional,none,no_numeric_value_or_bound,hmi-occurrence-flaxseeds-K-0
+K,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-K-3,brum2025-flaxseeds-ptes-organic-conventional,direct,,
+K,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-K-4,brum2025-flaxseeds-ptes-organic-conventional,none,no_numeric_value_or_bound,hmi-occurrence-flaxseeds-K-3
+K,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-K-5,brum2025-flaxseeds-ptes-organic-conventional,none,no_numeric_value_or_bound,hmi-occurrence-flaxseeds-K-3
+Li,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Li-0,brum2025-flaxseeds-ptes-organic-conventional,direct,,
+Li,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Li-1,brum2025-flaxseeds-ptes-organic-conventional,none,no_numeric_value_or_bound,hmi-occurrence-flaxseeds-Li-0
+Li,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Li-2,brum2025-flaxseeds-ptes-organic-conventional,none,no_numeric_value_or_bound,hmi-occurrence-flaxseeds-Li-0
+Li,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Li-3,brum2025-flaxseeds-ptes-organic-conventional,direct,,
+Li,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Li-4,brum2025-flaxseeds-ptes-organic-conventional,none,no_numeric_value_or_bound,hmi-occurrence-flaxseeds-Li-3
+Li,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Li-5,brum2025-flaxseeds-ptes-organic-conventional,none,no_numeric_value_or_bound,hmi-occurrence-flaxseeds-Li-3
+Mg,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Mg-0,brum2025-flaxseeds-ptes-organic-conventional,direct,,
+Mg,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Mg-1,brum2025-flaxseeds-ptes-organic-conventional,none,no_numeric_value_or_bound,hmi-occurrence-flaxseeds-Mg-0
+Mg,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Mg-2,brum2025-flaxseeds-ptes-organic-conventional,none,no_numeric_value_or_bound,hmi-occurrence-flaxseeds-Mg-0
+Mg,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Mg-3,brum2025-flaxseeds-ptes-organic-conventional,direct,,
+Mg,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Mg-4,brum2025-flaxseeds-ptes-organic-conventional,none,no_numeric_value_or_bound,hmi-occurrence-flaxseeds-Mg-3
+Mg,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Mg-5,brum2025-flaxseeds-ptes-organic-conventional,none,no_numeric_value_or_bound,hmi-occurrence-flaxseeds-Mg-3
+Mo,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Mo-0,brum2025-flaxseeds-ptes-organic-conventional,direct,,
+Mo,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Mo-1,brum2025-flaxseeds-ptes-organic-conventional,none,no_numeric_value_or_bound,hmi-occurrence-flaxseeds-Mo-0
+Mo,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Mo-2,brum2025-flaxseeds-ptes-organic-conventional,none,no_numeric_value_or_bound,hmi-occurrence-flaxseeds-Mo-0
+Mo,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Mo-3,brum2025-flaxseeds-ptes-organic-conventional,direct,,
+Mo,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Mo-4,brum2025-flaxseeds-ptes-organic-conventional,none,no_numeric_value_or_bound,hmi-occurrence-flaxseeds-Mo-3
+Mo,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Mo-5,brum2025-flaxseeds-ptes-organic-conventional,none,no_numeric_value_or_bound,hmi-occurrence-flaxseeds-Mo-3
+Na,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Na-0,brum2025-flaxseeds-ptes-organic-conventional,direct,,
+Na,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Na-1,brum2025-flaxseeds-ptes-organic-conventional,none,no_numeric_value_or_bound,hmi-occurrence-flaxseeds-Na-0
+Na,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Na-2,brum2025-flaxseeds-ptes-organic-conventional,none,no_numeric_value_or_bound,hmi-occurrence-flaxseeds-Na-0
+Na,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Na-3,brum2025-flaxseeds-ptes-organic-conventional,direct,,
+Na,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Na-4,brum2025-flaxseeds-ptes-organic-conventional,none,no_numeric_value_or_bound,hmi-occurrence-flaxseeds-Na-3
+Na,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Na-5,brum2025-flaxseeds-ptes-organic-conventional,none,no_numeric_value_or_bound,hmi-occurrence-flaxseeds-Na-3
+Sr,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Sr-0,brum2025-flaxseeds-ptes-organic-conventional,direct,,
+Sr,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Sr-1,brum2025-flaxseeds-ptes-organic-conventional,none,no_numeric_value_or_bound,hmi-occurrence-flaxseeds-Sr-0
+Sr,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Sr-2,brum2025-flaxseeds-ptes-organic-conventional,none,no_numeric_value_or_bound,hmi-occurrence-flaxseeds-Sr-0
+Sr,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Sr-3,brum2025-flaxseeds-ptes-organic-conventional,direct,,
+Sr,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Sr-4,brum2025-flaxseeds-ptes-organic-conventional,none,no_numeric_value_or_bound,hmi-occurrence-flaxseeds-Sr-3
+Sr,"flaxseeds: Flaxseeds, as sold",hmi-occurrence-flaxseeds-Sr-5,brum2025-flaxseeds-ptes-organic-conventional,none,no_numeric_value_or_bound,hmi-occurrence-flaxseeds-Sr-3

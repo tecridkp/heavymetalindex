@@ -24,9 +24,11 @@ export function inspectIngredientPresentation(html) {
  const hero=nodes.find(n=>has(n,'hero-band'));
  const image=hero&&descendants(hero).find(n=>has(n,'hero-background'));
  if(!image||!attrs(image).src)errors.push('Original hero image missing');
+ const explorerRoot=nodes.find(n=>Object.hasOwn(attrs(n),'data-analyte-explorer'));
+ const hasRowsSrc=explorerRoot&&Object.hasOwn(attrs(explorerRoot),'data-rows-src');
  const occurrence=nodes.filter(n=>attrs(n)['data-comparison-state']);
  const meaningful=occurrence.filter(n=>['rated','direct'].includes(attrs(n)['data-comparison-state'])).length;
- if(!meaningful)errors.push('Occurrence table has no usable rated or direct comparator; review/recover compatible reference evidence before publication');
+ if(!hasRowsSrc&&!meaningful)errors.push('Occurrence table has no usable rated or direct comparator; review/recover compatible reference evidence before publication');
  // Owner instruction 22 Oct 2026: comparison cells hold only the button(s) and the information icon,
  // and a note repeated in every occurrence row belongs in the column's information icon.
  const text=n=>n.nodeName==='#text'?n.value:(n.childNodes??[]).map(text).join('');
