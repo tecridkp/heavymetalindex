@@ -44,13 +44,13 @@ hero_image_alt: "Two unmarked cosmetic cream jars, a squeeze tube and a dish of 
  </div>
  <div>
  <dt>HMT&amp;C staff (internal)</dt>
- <dd>HMT&amp;C certification thresholds for products in this row are developed under the certification program at <a href="https://heavymetalcertified.com">heavymetalcertified.com</a>, not on this public page. The Index and HMT&amp;C operate on the same evidence base but apply different publication rules; see the <a href="/methodology">methodology</a> for the separation.</dd>
+ <dd>HMT&amp;C certification thresholds for products in this row are developed under the certification program, not on this public page. The Index and HMT&amp;C operate on the same evidence base but apply different publication rules; see the <a href="/methodology">methodology</a> for the separation.</dd>
  </div>
 </dl>
 
 ## Methodology
 
-This page reports measured concentrations from peer-reviewed research on cannabis plant products (dried inflorescences and medicinal oils) relevant to topical formulations. The single catalogued source is a small agronomic field study (n=3 cultivars, one composite sample per cultivar per matrix) rather than a retail market survey, so the values are treated as irrigation-context and plant-uptake evidence rather than population-representative occurrence data. HMT&C certification thresholds for this row are developed under the certification program at heavymetalcertified.com, not on this page.
+This page reports measured concentrations from peer-reviewed research on cannabis plant products (dried inflorescences and medicinal oils) relevant to topical formulations. The single catalogued source is a small agronomic field study (n=3 cultivars, one composite sample per cultivar per matrix) rather than a retail market survey, so the values are treated as irrigation-context and plant-uptake evidence rather than population-representative occurrence data. HMT&C certification thresholds for this row are developed under the certification program, not on this page.
 
 The analytical method in the catalogued source is inductively coupled plasma-atomic emission spectroscopy with a solid-sample limit of quantification of 0.20 mg/kg (200 µg/kg). This limit of quantification is substantially above California action limits for lead (edible: 0.5 mg/kg; inhalable: 0.012 mg/kg) and cadmium (inhalable: 0.02 mg/kg), which limits the utility of below-limit results for regulatory compliance assessment. Total arsenic is reported; inorganic arsenic speciation is not available from the catalogued source. Total chromium is reported; hexavalent chromium speciation is not available.
 
@@ -111,7 +111,7 @@ Practical interventions to reduce heavy-metal load in cannabis-derived topical i
 
 ## How standards math uses this page
 
-HMT&C certification thresholds for this row are developed under the certification program at heavymetalcertified.com, not on this page. The row-standard for this row is a government-limit lookup on the row's native basis (topical cannabis product, as-applied), per Method v2.0. No occurrence percentiles are computed from the data cited on this page; the government limit is the binding instrument. This public page reports literature evidence only. The Step Zero lock for Category 25 (`docs/governance/category-25-step0-lock.md`) remains in effect; no candidate values are published on this page.
+HMT&C certification thresholds for this row are developed under the certification program, not on this page. The row-standard for this row is a government-limit lookup on the row's native basis (topical cannabis product, as-applied), per Method v2.0. No occurrence percentiles are computed from the data cited on this page; the government limit is the binding instrument. This public page reports literature evidence only. The Step Zero lock for Category 25 (`docs/governance/category-25-step0-lock.md`) remains in effect; no candidate values are published on this page.
 
 ## What remains uncertain
 

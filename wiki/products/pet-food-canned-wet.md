@@ -42,7 +42,7 @@ This page is a scaffolded entry for HMTc Taxonomy v2.0 Category 17 (Pet Foods), 
 
 ## Literature scope
 
-Two sources are listed for this row: Du et al. 2025 and the 2024 preprint of that same cohort. Wet-food means from Haydous et al. 2025 and tinned-dogfood lead from Pain et al. 2023 are taken from those source pages in the direct answer; they are not rows in this page's source legend. HMTc certification thresholds for products in this row are developed under the certification program at [heavymetalcertified.com](https://heavymetalcertified.com), not on this public page.
+Two sources are listed for this row: Du et al. 2025 and the 2024 preprint of that same cohort. Wet-food means from Haydous et al. 2025 and tinned-dogfood lead from Pain et al. 2023 are taken from those source pages in the direct answer; they are not rows in this page's source legend. HMTc certification thresholds for products in this row are developed under the certification program, not on this public page.
 
 <!-- BEGIN: hmi-cited-measurements -->
 
@@ -83,13 +83,13 @@ No cited study sequenced companion-animal gut microbiota after this diet. Hexava
  </div>
  <div>
  <dt>HMT&amp;C staff (internal)</dt>
- <dd>HMT&amp;C certification thresholds for products in this row are developed under the certification program at <a href="https://heavymetalcertified.com">heavymetalcertified.com</a>, not on this public page. The Index and HMT&amp;C operate on the same evidence base but apply different publication rules; see the <a href="/methodology">methodology</a> for the separation.</dd>
+ <dd>HMT&amp;C certification thresholds for products in this row are developed under the certification program, not on this public page. The Index and HMT&amp;C operate on the same evidence base but apply different publication rules; see the <a href="/methodology">methodology</a> for the separation.</dd>
  </div>
 </dl>
 
 ## Methodology
 
-This page reports what the cited sources say about heavy-metal concentrations in complete & balanced canned/wet. Speciation is non-substitutable (iAs vs tAs, MeHg vs tHg, Cr-VI vs total Cr). Basis is preserved (finished-product as sold unless the source specifies otherwise; see each row for the basis label). Non-detect handling follows each source's reporting convention. Pooling is avoided across LOD/LOQ, period, geography, and analytical-basis differences. HMT&C certification thresholds for products in this row are developed under the certification program at heavymetalcertified.com, not on this page; this public page reports literature evidence only.
+This page reports what the cited sources say about heavy-metal concentrations in complete & balanced canned/wet. Speciation is non-substitutable (iAs vs tAs, MeHg vs tHg, Cr-VI vs total Cr). Basis is preserved (finished-product as sold unless the source specifies otherwise; see each row for the basis label). Non-detect handling follows each source's reporting convention. Pooling is avoided across LOD/LOQ, period, geography, and analytical-basis differences. HMT&C certification thresholds for products in this row are developed under the certification program, not on this page; this public page reports literature evidence only.
 
 The applicable regulatory jurisdictions for this row are: **FDA CVM, AAFCO, EU Directive 2002/32**.
 
@@ -132,7 +132,7 @@ Practical interventions to reduce heavy-metal load in this row, ordered by impac
 
 ## How standards math uses this page
 
-HMT&C certification thresholds for this row are developed under the certification program at heavymetalcertified.com, not on this page. The row-standard for this row is an aggregate computed from the contributing source pool in the row's native finished-product basis; it is not a per-source decoration of any single value cited on this page. This public page reports literature evidence only.
+HMT&C certification thresholds for this row are developed under the certification program, not on this page. The row-standard for this row is an aggregate computed from the contributing source pool in the row's native finished-product basis; it is not a per-source decoration of any single value cited on this page. This public page reports literature evidence only.
 
 ## Historical recalls and enforcement
 

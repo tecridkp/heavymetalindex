@@ -26,7 +26,7 @@ hero_image_alt: "An unmarked bottle and dish of red-orange chili sauce beside wh
 
 ## Who this page is for
 
-Brand quality assurance and regulatory affairs teams evaluating heavy metal contamination in hot sauces and chili sauces need to understand what the peer-reviewed literature reports for the dried chili pepper ingredient and the finished product category. Retailer compliance teams and brand legal counsel assessing category-level contamination risk will find the evidence inventory and regulatory crosswalk useful. The Heavy Metal Tested and Certified program develops certification thresholds separately at heavymetalcertified.com; this page reports literature evidence only.
+Brand quality assurance and regulatory affairs teams evaluating heavy metal contamination in hot sauces and chili sauces need to understand what the peer-reviewed literature reports for the dried chili pepper ingredient and the finished product category. Retailer compliance teams and brand legal counsel assessing category-level contamination risk will find the evidence inventory and regulatory crosswalk useful. The Heavy Metal Tested and Certified program develops certification thresholds separately; this page reports literature evidence only.
 
 ## Methodology
 
@@ -34,7 +34,7 @@ This page reports what the cited peer-reviewed sources say about heavy metal con
 
 Speciation is non-substitutable: total chromium is not hexavalent chromium, and total arsenic is not inorganic arsenic. No source in this deposit speciated arsenic; all arsenic values on this page are total arsenic. Mercury speciation was not performed in any cited source. Basis is preserved as reported: all spice concentration data are on a dry weight basis for the dried ingredient. Finished hot sauce or chili sauce concentrations in the as-sold liquid form will be lower than the dried ingredient values by the dilution factor of the chili fraction in the sauce; that conversion is not performed here because no source in this deposit reports it. Non-detect handling follows each source's convention.
 
-HMT&C certification thresholds for products in this row are developed under the certification program at heavymetalcertified.com and are not on this public page.
+HMT&C certification thresholds for products in this row are developed under the certification program and are not on this public page.
 
 <!-- BEGIN: hmi-cited-measurements -->
 
@@ -116,7 +116,7 @@ The practical control levers for hot sauce and chili sauce products follow the e
 
 ## How standards math uses this page
 
-This page reports what the peer-reviewed and government literature says about heavy metal concentrations in dried chili peppers and related spice matrices relevant to the hot sauce and chili sauce product category; it publishes no certification thresholds of its own. Certification criteria are set separately under the Heavy Metal Tested and Certified program at heavymetalcertified.com, which reads this page as its literature baseline. The two are kept apart by design, so this page remains an independent record of the evidence rather than a justification for any threshold.
+This page reports what the peer-reviewed and government literature says about heavy metal concentrations in dried chili peppers and related spice matrices relevant to the hot sauce and chili sauce product category; it publishes no certification thresholds of its own. Certification criteria are set separately under the Heavy Metal Tested and Certified program, which reads this page as its literature baseline. The two are kept apart by design, so this page remains an independent record of the evidence rather than a justification for any threshold.
 
 ## Historical recalls and enforcement
 

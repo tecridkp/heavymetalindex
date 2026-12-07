@@ -27,7 +27,7 @@ hero_image_alt: "A stack of plain pancakes beside an unmarked bottle and dish of
 
 ## Who this page is for
 
-Brand legal and quality assurance teams evaluating metal contamination risk in maple syrup, agave syrup, or molasses need to know what the peer-reviewed literature reports per analyte, what equipment and production factors drive contamination, and where the evidence base is thin or absent. Retailer compliance teams placing these products need the row-level occurrence view. HMT&C certification thresholds for products in this row are developed under the certification program at heavymetalcertified.com, not on this page.
+Brand legal and quality assurance teams evaluating metal contamination risk in maple syrup, agave syrup, or molasses need to know what the peer-reviewed literature reports per analyte, what equipment and production factors drive contamination, and where the evidence base is thin or absent. Retailer compliance teams placing these products need the row-level occurrence view. HMT&C certification thresholds for products in this row are developed under the certification program, not on this page.
 
 ## Methodology
 
@@ -102,7 +102,7 @@ For maple syrup, a northeastern survey of suburban sites [[sources/richardson202
 
 ## How standards math uses this page
 
-This page reports what the peer-reviewed literature says about heavy-metal concentrations in tree and plant syrups. It publishes no certification thresholds. Certification criteria are set separately under the Heavy Metal Tested and Certified program at heavymetalcertified.com, which reads this page as its literature baseline. The two are kept apart by design so this page remains an independent record of the evidence rather than a justification for any threshold.
+This page reports what the peer-reviewed literature says about heavy-metal concentrations in tree and plant syrups. It publishes no certification thresholds. Certification criteria are set separately under the Heavy Metal Tested and Certified program, which reads this page as its literature baseline. The two are kept apart by design so this page remains an independent record of the evidence rather than a justification for any threshold.
 
 The evidence on this page is thin by design: this is a one-survey-based entry for maple syrup only. The contamination profile fields remain at the scaffold level for agave syrup and molasses sub-forms, and at low-confidence for maple syrup, because the single-study evidence base does not support a synthesized population estimate. Future synthesis passes should wait for additional direct evidence from more sites and product forms before moving any cell to populated status.
 

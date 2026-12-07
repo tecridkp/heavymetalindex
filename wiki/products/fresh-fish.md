@@ -48,7 +48,7 @@ Fresh fish includes a distinct sub-category that needs separate certification co
 
 ## Methodology
 
-This page will report literature evidence's product-category-page template. Speciation is non-substitutable (iAs vs tAs, Cr-VI vs total Cr, MeHg vs tHg); basis is preserved and labeled; non-detect handling follows the source's own convention; pooling avoided across LOQ, period, geography, and analytical-basis differences. HMT&C certification thresholds are developed under the certification program at heavymetalcertified.com, not on this page; this public page reports literature evidence only.
+This page will report literature evidence's product-category-page template. Speciation is non-substitutable (iAs vs tAs, Cr-VI vs total Cr, MeHg vs tHg); basis is preserved and labeled; non-detect handling follows the source's own convention; pooling avoided across LOQ, period, geography, and analytical-basis differences. HMT&C certification thresholds are developed under the certification program, not on this page; this public page reports literature evidence only.
 
 ## Literature Evidence Summary
 
@@ -147,7 +147,7 @@ Fresh fish shares the species-selection-is-dominant pattern with [[products/seaf
 
 ## How standards math uses this page
 
-This page reports what the peer-reviewed and government literature says about heavy-metal concentrations in this product category; it publishes no certification thresholds of its own. Certification criteria are set separately under the Heavy Metal Tested & Certified program at heavymetalcertified.com, which reads this page as its literature baseline. The two are kept apart by design, so this page remains an independent record of the evidence rather than a justification for any threshold.
+This page reports what the peer-reviewed and government literature says about heavy-metal concentrations in this product category; it publishes no certification thresholds of its own. Certification criteria are set separately under the Heavy Metal Tested & Certified program, which reads this page as its literature baseline. The two are kept apart by design, so this page remains an independent record of the evidence rather than a justification for any threshold.
 
 ## Historical recalls and enforcement
 

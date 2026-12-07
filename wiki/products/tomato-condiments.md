@@ -42,13 +42,13 @@ hero_image_alt: "Separate dishes of ketchup, mayonnaise and herb-flecked vinaigr
  </div>
  <div>
  <dt>HMT&amp;C staff (internal)</dt>
- <dd>HMT&amp;C certification thresholds for products in this row are developed under the certification program at <a href="https://heavymetalcertified.com">heavymetalcertified.com</a>, not on this public page. The Index and HMT&amp;C operate on the same evidence base but apply different publication rules; see the <a href="/methodology">methodology</a> for the separation.</dd>
+ <dd>HMT&amp;C certification thresholds for products in this row are developed under the certification program, not on this public page. The Index and HMT&amp;C operate on the same evidence base but apply different publication rules; see the <a href="/methodology">methodology</a> for the separation.</dd>
  </div>
 </dl>
 
 ## Methodology
 
-This page reports what the cited sources say about heavy-metal concentrations in tomato condiments and the canned tomato matrices from which they are derived. Speciation is non-substitutable: inorganic arsenic is not total arsenic, methylmercury is not total mercury, hexavalent chromium is not total chromium. Basis is preserved as reported; all values from the cited study are wet weight, as consumed from the can [[sources/shavali-gilani2025-canned-tomato-olive-pickle-iran|1]]. Non-detect handling follows each source's reporting convention; non-detects are not rewritten as zeros. Pooling is avoided across detection-limit, period, geography, and analytical-basis differences. HMT&C certification thresholds for products in this row are developed under the certification program at heavymetalcertified.com, not on this page; this public page reports literature evidence only.
+This page reports what the cited sources say about heavy-metal concentrations in tomato condiments and the canned tomato matrices from which they are derived. Speciation is non-substitutable: inorganic arsenic is not total arsenic, methylmercury is not total mercury, hexavalent chromium is not total chromium. Basis is preserved as reported; all values from the cited study are wet weight, as consumed from the can [[sources/shavali-gilani2025-canned-tomato-olive-pickle-iran|1]]. Non-detect handling follows each source's reporting convention; non-detects are not rewritten as zeros. Pooling is avoided across detection-limit, period, geography, and analytical-basis differences. HMT&C certification thresholds for products in this row are developed under the certification program, not on this page; this public page reports literature evidence only.
 
 The applicable regulatory jurisdictions for this row are: **FDA, EU, Codex**.
 
@@ -129,7 +129,7 @@ Practical interventions to reduce heavy-metal load in this row, ordered by impac
 
 ## How standards math uses this page
 
-HMT&C certification thresholds for this row are developed under the certification program at heavymetalcertified.com, not on this page. The row-standard for this row is an aggregate computed from the contributing source pool in the row's native finished-product basis; it is not a per-source decoration of any single value cited on this page. This public page reports literature evidence only.
+HMT&C certification thresholds for this row are developed under the certification program, not on this page. The row-standard for this row is an aggregate computed from the contributing source pool in the row's native finished-product basis; it is not a per-source decoration of any single value cited on this page. This public page reports literature evidence only.
 
 ## Historical recalls and enforcement
 

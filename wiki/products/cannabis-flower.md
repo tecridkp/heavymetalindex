@@ -42,13 +42,13 @@ hero_image_alt: "Dried cannabis flower buds beside a closed unmarked amber jar i
  </div>
  <div>
  <dt>HMT&amp;C staff (internal)</dt>
- <dd>HMT&amp;C certification thresholds for products in this row are developed under the certification program at <a href="https://heavymetalcertified.com">heavymetalcertified.com</a>, not on this public page. The Index and HMT&amp;C operate on the same evidence base but apply different publication rules; see the <a href="/methodology">methodology</a> for the separation.</dd>
+ <dd>HMT&amp;C certification thresholds for products in this row are developed under the certification program, not on this public page. The Index and HMT&amp;C operate on the same evidence base but apply different publication rules; see the <a href="/methodology">methodology</a> for the separation.</dd>
  </div>
 </dl>
 
 ## Methodology
 
-This page reports measured concentrations from peer-reviewed surveys of dried cannabis flower, hemp inflorescences, and hemp smokable fillers. Speciation is non-substitutable: total arsenic is not inorganic arsenic. Basis is dry weight for all sources cited here unless stated otherwise. Non-detect handling follows each source's reporting convention. Geographic and product-type variation is preserved rather than pooled across different market conditions and analytical methods. HMT&C certification thresholds for this row are developed under the certification program at heavymetalcertified.com, not on this page; this page reports literature evidence only.
+This page reports measured concentrations from peer-reviewed surveys of dried cannabis flower, hemp inflorescences, and hemp smokable fillers. Speciation is non-substitutable: total arsenic is not inorganic arsenic. Basis is dry weight for all sources cited here unless stated otherwise. Non-detect handling follows each source's reporting convention. Geographic and product-type variation is preserved rather than pooled across different market conditions and analytical methods. HMT&C certification thresholds for this row are developed under the certification program, not on this page; this page reports literature evidence only.
 
 The applicable regulatory framework for this row is the U.S. state-by-state cannabis testing system: California, Colorado, Oregon, Washington, and other state programs have published action limits for lead, cadmium, arsenic, and mercury. No uniform federal contaminant limit for cannabis flower exists in the United States. The USP 232 concentration limits and European Pharmacopoeia permitted daily exposures are used in the cited studies as reference benchmarks rather than binding regulatory instruments.
 
@@ -149,7 +149,7 @@ Practical interventions to reduce heavy-metal load in dried cannabis flower, ord
 
 ## How standards math uses this page
 
-HMT&C certification thresholds for this row are developed under the certification program at heavymetalcertified.com, not on this page. The row-standard for this row is a government-limit lookup on the row's native basis (dried flower, dry weight), per the Method v2.0 described in the program methodology. No occurrence percentiles are computed from the data cited on this page; the government limit is the binding instrument. This public page reports literature evidence only. The Step Zero lock for Category 25 (`docs/governance/category-25-step0-lock.md`) remains in effect; no candidate values are published on this page.
+HMT&C certification thresholds for this row are developed under the certification program, not on this page. The row-standard for this row is a government-limit lookup on the row's native basis (dried flower, dry weight), per the Method v2.0 described in the program methodology. No occurrence percentiles are computed from the data cited on this page; the government limit is the binding instrument. This public page reports literature evidence only. The Step Zero lock for Category 25 (`docs/governance/category-25-step0-lock.md`) remains in effect; no candidate values are published on this page.
 
 ## Historical recalls and enforcement
 

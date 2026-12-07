@@ -27,13 +27,13 @@ hero_image_alt: "An unwrapped fruit ice pop, small jelly-candy cubes and separat
 
 ## Who this page is for
 
-Brand quality assurance and regulatory affairs teams evaluating heavy metal exposure for candy and confectionery products need to understand what the peer-reviewed literature reports for lead, cadmium, nickel, and chromium in hard candy, toffee, and chocolate. Retailer compliance teams and brand legal counsel assessing category-level contamination risk will find the evidence inventory and regulatory crosswalk useful. The Heavy Metal Tested and Certified program develops certification thresholds separately at heavymetalcertified.com; this page reports literature evidence only.
+Brand quality assurance and regulatory affairs teams evaluating heavy metal exposure for candy and confectionery products need to understand what the peer-reviewed literature reports for lead, cadmium, nickel, and chromium in hard candy, toffee, and chocolate. Retailer compliance teams and brand legal counsel assessing category-level contamination risk will find the evidence inventory and regulatory crosswalk useful. The Heavy Metal Tested and Certified program develops certification thresholds separately; this page reports literature evidence only.
 
 ## Methodology
 
 This page reports what the cited peer-reviewed source says about heavy metal concentrations in candy and confectionery products. The single source in this deposit is a Bangladeshi market survey measuring lead, cadmium, nickel, and total chromium by atomic absorption spectrometry in 27 candy brands (hard candy and toffee) and 9 chocolate brands purchased in Dhaka City, Bangladesh [[sources/prattay2024-dhaka-candies-chocolates-wrappers-metals|1]]. The source did not measure inorganic arsenic, total arsenic, total mercury, methylmercury, aluminum, or tin; those analytes are listed as data gaps. Speciation is non-substitutable: total chromium is not hexavalent chromium. The basis is approximately as-sold for these low-moisture products: candy and chocolate were ground and oven-dried at 70 degrees Celsius for one hour before acid digestion. No certified reference material was used; analytical quality was supported by calibration-standard recoveries of 101.03 percent for lead, 101.88 percent for chromium, 102.34 percent for nickel, and 101.76 percent for cadmium. No detection limits were reported; BDL (below detection limit) values are not assigned a numeric concentration on this page.
 
-HMT&C certification thresholds for products in this row are developed under the certification program at heavymetalcertified.com and are not on this public page.
+HMT&C certification thresholds for products in this row are developed under the certification program and are not on this public page.
 
 <!-- BEGIN: hmi-cited-measurements -->
 
@@ -129,7 +129,7 @@ Finished-product testing at lot level, with instrument-verified detection and qu
 
 ## How standards math uses this page
 
-This page reports what the peer-reviewed literature says about heavy metal concentrations in candy and confectionery products; it publishes no certification thresholds of its own. Certification criteria are set separately under the Heavy Metal Tested and Certified program at heavymetalcertified.com, which reads this page as its literature baseline. The two are kept apart by design, so this page remains an independent record of the evidence rather than a justification for any threshold.
+This page reports what the peer-reviewed literature says about heavy metal concentrations in candy and confectionery products; it publishes no certification thresholds of its own. Certification criteria are set separately under the Heavy Metal Tested and Certified program, which reads this page as its literature baseline. The two are kept apart by design, so this page remains an independent record of the evidence rather than a justification for any threshold.
 
 ## Historical recalls and enforcement
 
