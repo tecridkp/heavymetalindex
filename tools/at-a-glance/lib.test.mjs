@@ -1,6 +1,6 @@
 import test from "node:test"
 import assert from "node:assert/strict"
-import { analyteClause, basisOf, parseStat, position, rowLimits, selectRows } from "./lib.mjs"
+import { analyteClause, basisOf, parseStat, position, relation, rowLimits, selectRows } from "./lib.mjs"
 
 const stat = (t) => parseStat(t)
 const row = (over = {}) => ({
@@ -70,4 +70,44 @@ test("selectRows needs four reference units and prefers inorganic arsenic", () =
   const g = selectRows(refs)
   assert.equal(g.length, 1)
   assert.equal(g[0].analyte, "iAs")
+})
+
+// Interval rule: "below" only when the whole interval is under the limit,
+// "above" only when the whole interval is at or over it, otherwise undetermined.
+test("relation compares intervals, not points", () => {
+  assert.equal(relation(stat("10"), 20), "below")
+  assert.equal(relation(stat("20"), 20), "above")
+  assert.equal(relation(stat("≤5"), 20), "below")
+  assert.equal(relation(stat("≤47"), 20), "undetermined")
+  assert.equal(relation(stat("≤20"), 20), "undetermined")
+  assert.equal(relation(stat("12-18 (bounded)"), 20), "below")
+  assert.equal(relation(stat("22-28.5 (bounded)"), 20), "above")
+  assert.equal(relation(stat("15-25 (bounded)"), 20), "undetermined")
+})
+
+test("censored median above the limit is never called below (soy formula lead)", () => {
+  const r = row({ analyte: "Pb", material: "soy based infant formula", median: stat("≤47"), q1: stat("≤10"), q3: stat("60"), families: 3 })
+  const L = lim(20, "formula sold as powder", { analyte: "Pb" })
+  assert.equal(position(r, L), "undetermined")
+  const c = analyteClause({ rows: [r] }, [L])
+  assert.match(c.text, /The available data don't establish whether the median is below 20 µg\/kg\./)
+  assert.doesNotMatch(c.text, /under|below the EU/)
+})
+
+test("bounded median straddling the limit is undetermined; next limit can still be named", () => {
+  const r = row({ median: stat("90-120 (bounded)"), q3: stat("150") })
+  const c = analyteClause({ rows: [r] }, [lim(100, "infant food"), lim(150, "white rice"), lim(250, "parboiled rice")])
+  assert.match(c.text, /don't establish whether the median is below 100 µg\/kg\. It is under the EU limit for white rice/)
+})
+
+test("bounded and censored medians wholly on one side are placed", () => {
+  assert.equal(position(row({ median: stat("≤40"), q1: stat("≤10"), q3: stat("≤45") }), lim(100, "x")), "well-below")
+  assert.equal(position(row({ median: stat("120-130 (bounded)"), q1: stat("≤50") }), lim(100, "x")), "median-above")
+  assert.equal(position(row({ median: stat("120-130 (bounded)"), q1: stat("105-110 (bounded)") }), lim(100, "x")), "most-above")
+  assert.equal(position(row({ median: stat("80"), q3: stat("≤140") }), lim(100, "x")), "below")
+})
+
+test("single-study rows say so", () => {
+  const c = analyteClause({ rows: [row({ families: 1 })] }, [lim(150, "white rice")])
+  assert.match(c.text, /from one study/)
 })

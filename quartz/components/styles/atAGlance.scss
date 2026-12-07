@@ -134,6 +134,18 @@
     background: #fff;
   }
 }
+// A censored or bounded median is an interval: a hollow outlined band over
+// every value it could take, never a dot.
+.hmi-glance-dot-range {
+  position: absolute;
+  top: 14px;
+  height: 16px;
+  min-width: 6px;
+  border-radius: 2px;
+  background: repeating-linear-gradient(135deg, rgba(123, 21, 59, 0.18) 0 4px, transparent 4px 8px);
+  border: 2px solid #7b153b;
+  box-sizing: border-box;
+}
 .hmi-glance-limit {
   position: absolute;
   top: 10px;
@@ -196,6 +208,14 @@
   width: 0;
   height: 12px;
   border-left: 2px solid #9b6700;
+}
+.hmi-glance-key-range {
+  width: 18px;
+  height: 10px;
+  border-radius: 2px;
+  border: 2px solid #7b153b;
+  box-sizing: border-box;
+  background: repeating-linear-gradient(135deg, rgba(123, 21, 59, 0.18) 0 3px, transparent 3px 6px);
 }
 .hmi-glance-table {
   margin: 8px 0 0;
