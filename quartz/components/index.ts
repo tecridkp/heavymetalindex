@@ -83,3 +83,4 @@ export {
 }
 
 export { default as RelatedIngredients } from "./RelatedIngredients"
+export { RegulationBrief } from "./RegulationBrief"

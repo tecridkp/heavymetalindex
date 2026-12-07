@@ -120,6 +120,7 @@ export const defaultContentPageLayout: PageLayout = {
     // tools/at-a-glance/build-at-a-glance.mjs.
     Component.AtAGlance(),
     Component.ProductEvidenceSummary(),
+    Component.RegulationBrief(),
   ],
   // Curated left rail (Examine-style): a slim search, the per-page section nav,
   // and a compact cross-reference count group. The global file-tree Explorer was

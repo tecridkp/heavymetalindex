@@ -8,6 +8,8 @@ metal: iAs
 matrix: infant-rice-cereal
 limit_value: 100
 limit_unit: ppb
+indexed_value_label: FDA action level
+indexed_scope_label: Infant rice cereal
 status: finalized
 effective_date: 2020-08-06
 sunset_date: null

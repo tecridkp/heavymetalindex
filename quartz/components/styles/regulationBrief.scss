@@ -1,0 +1,142 @@
+.regulation-brief {
+  --reg-rule: var(--line, #e8e1db);
+  --reg-muted: var(--muted, #736b6e);
+  --reg-accent: var(--burg, #7b153b);
+
+  min-width: 0;
+  color: var(--dark);
+  font-family: var(--bodyFont);
+
+  h2, h3, ol, ul {
+    margin: 0;
+  }
+
+  ol, ul {
+    padding: 0;
+    list-style: none;
+  }
+
+  a {
+    color: var(--reg-accent);
+    text-decoration: underline;
+    text-decoration-color: var(--reg-rule);
+    text-underline-offset: .2em;
+    overflow-wrap: anywhere;
+  }
+
+  a:hover {
+    text-decoration-color: currentColor;
+  }
+
+  a:focus-visible {
+    outline: 2px solid var(--reg-accent);
+    outline-offset: 3px;
+  }
+
+}
+
+.regulation-brief .regulation-brief-head {
+  margin-bottom: 12px;
+}
+
+.regulation-brief .hmi-quick-read-label {
+  line-height: 1.4;
+  font-weight: 500;
+}
+
+.regulation-brief-head,
+.regulation-value,
+.regulation-shortcuts {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .55rem 1.2rem;
+}
+
+.regulation-brief-head,
+.regulation-value {
+  justify-content: space-between;
+}
+
+.regulation-source,
+.regulation-value a,
+.regulation-shortcuts a {
+  font-size: .82rem;
+  font-weight: 650;
+}
+
+.regulation-value {
+  margin-top: 1rem;
+  padding: .75rem .9rem;
+  background: var(--burg-tint2, #fbf5f7);
+  border-inline-start: 3px solid var(--reg-accent);
+
+  .hmi-quick-read-label, strong {
+    display: block;
+  }
+
+  strong {
+    color: var(--reg-accent);
+    font-family: var(--headerFont);
+    font-size: clamp(1.25rem, 3vw, 1.75rem);
+    line-height: 1.25;
+  }
+
+  small {
+    font-size: .7em;
+  }
+}
+
+.regulation-brief .regulation-successor {
+  margin-top: 1rem;
+  font-size: .9rem;
+  font-weight: 600;
+
+  a { margin-inline-start: .35rem; }
+}
+
+.regulation-actions {
+  margin-top: 1.2rem;
+
+  h3 {
+    margin-bottom: .4rem;
+    font-size: 1.1rem;
+    line-height: 1.35;
+  }
+
+  li {
+    border-top: 1px solid var(--reg-rule);
+  }
+
+  ol { border-bottom: 1px solid var(--reg-rule); }
+
+  li a {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto auto;
+    align-items: center;
+    gap: .6rem;
+    padding: .62rem 0;
+    line-height: 1.4;
+    font-size: .88rem;
+    font-weight: 600;
+  }
+
+  li span small {
+    display: block;
+    margin-top: .15rem;
+    color: var(--reg-muted);
+    font-size: .76rem;
+    font-weight: 500;
+  }
+
+  li strong {
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+
+    small { font-size: .8em; }
+  }
+}
+
+.regulation-shortcuts {
+  margin-top: .95rem;
+}
