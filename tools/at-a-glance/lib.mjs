@@ -284,9 +284,37 @@ export function rowLimits(row, limits) {
     .sort((a, b) => a.value - b.value)
 }
 
+// A "sampling family" is whatever the pooled reference treats as one
+// independent source of results. It is a single study only when the underlying
+// source is a published study. A monitoring programme (WHO GEMS/Food, the FDA
+// Total Diet Study) is also one family but is not a study, so the wording must
+// follow the source type recorded on the source page.
+const STUDY_SOURCE_TYPES = new Set(["peer-reviewed", "peer_reviewed", "preprint", "thesis"])
+const PROGRAMME_SOURCE_TYPES = new Set(["dataset", "gov-data", "government_dataset", "government-dataset"])
+
+/** "study", "programme" or "group" for a set of source_type values. */
+export function singleFamilyKind(sourceTypes) {
+  const types = (sourceTypes ?? []).map((t) => String(t ?? "").trim().toLowerCase())
+  if (!types.length) return "group"
+  if (types.length === 1 && STUDY_SOURCE_TYPES.has(types[0])) return "study"
+  if (types.every((t) => PROGRAMME_SOURCE_TYPES.has(t))) return "programme"
+  return "group"
+}
+
+const ONE_FAMILY_WORDS = {
+  study: "from one study",
+  programme: "from one sampling programme",
+  group: "from one source group",
+}
+
+/** The qualifier for a row resting on one family, or "" when it rests on several. */
+export function singleFamilyQualifier(row) {
+  if (row.families !== 1) return ""
+  return `, ${ONE_FAMILY_WORDS[singleFamilyKind(row.sourceTypes)]}`
+}
+
 export function medianText(row) {
-  const one = row.families === 1 ? ", from one study" : ""
-  return `median ${row.median.text} ${row.unit}${one}`
+  return `median ${row.median.text} ${row.unit}${singleFamilyQualifier(row)}`
 }
 
 /** The required plain sentence when the data cannot place the median. */

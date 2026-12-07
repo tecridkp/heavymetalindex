@@ -9,7 +9,7 @@
   "algae": {
    "name": "Algae",
    "status": "chart",
-   "verdict": "Typical measured levels: inorganic arsenic median 100 to 110 µg/kg, from one study; cadmium median 380 µg/kg, from one study; lead median 300 µg/kg, from one study. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: inorganic arsenic median 100 to 110 µg/kg, from one sampling programme; cadmium median 380 µg/kg, from one study; lead median 300 µg/kg, from one study. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -478,7 +478,7 @@
   "apple-cider-vinegar": {
    "name": "Apple Cider Vinegar",
    "status": "chart",
-   "verdict": "Typical measured levels: cadmium median ≤1 µg/kg, from one study; lead median 13.1 to 21 µg/kg, from one study; total mercury median ≤1 µg/kg, from one study. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: cadmium median ≤1 µg/kg, from one sampling programme; lead median 13.1 to 21 µg/kg, from one sampling programme; total mercury median ≤1 µg/kg, from one sampling programme. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -608,7 +608,7 @@
   "apple-juice": {
    "name": "Apple juice",
    "status": "chart",
-   "verdict": "Inorganic arsenic in apple juice (median 3.1 to 3.5 µg/kg) is well under the EU limit for fruit juices (20 µg/kg). Lead (median 1.4 to 2.4 µg/kg) is well under the EU limit for fruit juices not made only from berries (30 µg/kg). Nickel (median ≤20 µg/kg, from one study) is well under the EU limit for fruit juices (250 µg/kg).",
+   "verdict": "Inorganic arsenic in apple juice (median 3.1 to 3.5 µg/kg) is well under the EU limit for fruit juices (20 µg/kg). Lead (median 1.4 to 2.4 µg/kg) is well under the EU limit for fruit juices not made only from berries (30 µg/kg). Nickel (median ≤20 µg/kg, from one sampling programme) is well under the EU limit for fruit juices (250 µg/kg).",
    "anyLimit": true,
    "analytes": [
     {
@@ -886,7 +886,7 @@
   "apple-pie": {
    "name": "Apple pie",
    "status": "chart",
-   "verdict": "Typical measured levels: cadmium median 5.5 µg/kg, from one study; lead median ≤4 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: cadmium median 5.5 µg/kg, from one sampling programme; lead median ≤4 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -1218,7 +1218,7 @@
   "asparagus": {
    "name": "Asparagus",
    "status": "chart",
-   "verdict": "Typical measured levels: total arsenic median ≤11 µg/kg; cadmium median 3 to 5 µg/kg, from one study; lead median ≤7 µg/kg, from one study. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: total arsenic median ≤11 µg/kg; cadmium median 3 to 5 µg/kg, from one sampling programme; lead median ≤7 µg/kg, from one sampling programme. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -1475,7 +1475,7 @@
   "baby-cereals-dry": {
    "name": "Baby Cereals Dry",
    "status": "chart",
-   "verdict": "Cadmium in baby cereals dry (median 5 to 10 µg/kg, from one study) is well under the EU limit for processed cereal-based infant food (40 µg/kg). Lead (median ≤10 µg/kg, from one study) is under the FDA limit for dry infant cereal (20 µg/kg).",
+   "verdict": "Cadmium in baby cereals dry (median 5 to 10 µg/kg, from one sampling programme) is well under the EU limit for processed cereal-based infant food (40 µg/kg). Lead (median ≤10 µg/kg, from one sampling programme) is under the FDA limit for dry infant cereal (20 µg/kg).",
    "anyLimit": true,
    "analytes": [
     {
@@ -1709,7 +1709,7 @@
   "bagel": {
    "name": "Bagel",
    "status": "chart",
-   "verdict": "Typical measured levels: total arsenic median 6.6 µg/kg, from one study; cadmium median 21.5 µg/kg; lead median ≤4.1 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: total arsenic median 6.6 µg/kg, from one sampling programme; cadmium median 21.5 µg/kg; lead median ≤4.1 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -1921,7 +1921,7 @@
   "baked-beans": {
    "name": "Baked beans",
    "status": "chart",
-   "verdict": "Typical measured levels: cadmium median 3.63 to 3.72 µg/kg, from one study; lead median 3.46 to 4 µg/kg, from one study. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: cadmium median 3.63 to 3.72 µg/kg, from one sampling programme; lead median 3.46 to 4 µg/kg, from one sampling programme. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -2011,7 +2011,7 @@
   "baked-potato-with-peel": {
    "name": "Baked potato with peel",
    "status": "chart",
-   "verdict": "Typical measured levels: total arsenic median 3.8 µg/kg, from one study; cadmium median 41 µg/kg, from one study; lead median ≤4 µg/kg, from one study. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: total arsenic median 3.8 µg/kg, from one sampling programme; cadmium median 41 µg/kg, from one sampling programme; lead median ≤4 µg/kg, from one sampling programme. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -2220,7 +2220,7 @@
   "baking-powder": {
    "name": "Baking powder",
    "status": "chart",
-   "verdict": "Typical measured levels: cadmium median 18.8 to 29.5 µg/kg, from one study; lead median 10.1 to 30.6 µg/kg, from one study; total mercury median ≤10 µg/kg, from one study. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: cadmium median 18.8 to 29.5 µg/kg, from one sampling programme; lead median 10.1 to 30.6 µg/kg, from one sampling programme; total mercury median ≤10 µg/kg, from one sampling programme. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -2361,7 +2361,7 @@
   "barbecue-sauce": {
    "name": "Barbecue sauce",
    "status": "chart",
-   "verdict": "Typical measured levels: total arsenic median 5.8 µg/kg, from one study; cadmium median 13 µg/kg, from one study; lead median 20.1 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: total arsenic median 5.8 µg/kg, from one sampling programme; cadmium median 13 µg/kg, from one sampling programme; lead median 20.1 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -2852,7 +2852,7 @@
   "beer": {
    "name": "Beer",
    "status": "chart",
-   "verdict": "Typical measured levels: inorganic arsenic median ≤3 µg/kg, from one study; cadmium median ≤1 µg/kg; lead median ≤1 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: inorganic arsenic median ≤3 µg/kg, from one sampling programme; cadmium median ≤1 µg/kg; lead median ≤1 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -3048,7 +3048,7 @@
   "beet": {
    "name": "Beet",
    "status": "chart",
-   "verdict": "Cadmium in beet (median 16 µg/kg, from one study) is well under the EU limit for root and tuber vegetables (100 µg/kg). Lead (median 2.9 to 7 µg/kg, from one study) is well under the EU limit for root and tuber vegetables (100 µg/kg).",
+   "verdict": "Cadmium in beet (median 16 µg/kg, from one sampling programme) is well under the EU limit for root and tuber vegetables (100 µg/kg). Lead (median 2.9 to 7 µg/kg, from one sampling programme) is well under the EU limit for root and tuber vegetables (100 µg/kg).",
    "anyLimit": true,
    "analytes": [
     {
@@ -3625,7 +3625,7 @@
   "blueberries": {
    "name": "Blueberries",
    "status": "chart",
-   "verdict": "Typical measured levels: inorganic arsenic median ≤10.7 µg/kg, from one study; cadmium median ≤1 µg/kg; lead median 3.2 to 4 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: inorganic arsenic median ≤10.7 µg/kg, from one sampling programme; cadmium median ≤1 µg/kg; lead median 3.2 to 4 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -3898,7 +3898,7 @@
   "blueberry-muffin": {
    "name": "Blueberry muffin",
    "status": "chart",
-   "verdict": "Typical measured levels: total arsenic median ≤3 µg/kg, from one study; cadmium median 8.5 µg/kg, from one study; lead median ≤4 µg/kg, from one study. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: total arsenic median ≤3 µg/kg, from one sampling programme; cadmium median 8.5 µg/kg, from one sampling programme; lead median ≤4 µg/kg, from one sampling programme. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -4296,7 +4296,7 @@
   "bran-cereal-with-raisins": {
    "name": "Bran cereal with raisins",
    "status": "chart",
-   "verdict": "Typical measured levels: cadmium median 33.5 µg/kg, from one study; lead median ≤10 µg/kg, from one study. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: cadmium median 33.5 µg/kg, from one sampling programme; lead median ≤10 µg/kg, from one sampling programme. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -4624,7 +4624,7 @@
   "bread": {
    "name": "Bread",
    "status": "chart",
-   "verdict": "Typical measured levels: inorganic arsenic median 117 µg/kg, from one study; cadmium median 19.3 µg/kg; lead median 68.5 to 75 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: inorganic arsenic median 117 µg/kg, from one sampling programme; cadmium median 19.3 µg/kg; lead median 68.5 to 75 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -4799,7 +4799,7 @@
   "breadcrumbs": {
    "name": "Breadcrumbs",
    "status": "chart",
-   "verdict": "Typical measured levels: total arsenic median ≤17.2 µg/kg, from one study; cadmium median 18 µg/kg, from one study; lead median ≤20 µg/kg, from one study. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: total arsenic median ≤17.2 µg/kg, from one sampling programme; cadmium median 18 µg/kg, from one sampling programme; lead median ≤20 µg/kg, from one sampling programme. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -4973,7 +4973,7 @@
   "broccoli": {
    "name": "Broccoli",
    "status": "chart",
-   "verdict": "Nickel in broccoli (median 58 µg/kg, from one study) is well under the EU limit for brassica vegetables (500 µg/kg).",
+   "verdict": "Nickel in broccoli (median 58 µg/kg, from one sampling programme) is well under the EU limit for brassica vegetables (500 µg/kg).",
    "anyLimit": true,
    "analytes": [
     {
@@ -5299,7 +5299,7 @@
   "brussels-sprouts": {
    "name": "Brussels sprouts",
    "status": "chart",
-   "verdict": "Nickel in brussels sprouts (median 52 µg/kg, from one study) is well under the EU limit for brassica vegetables (500 µg/kg).",
+   "verdict": "Nickel in brussels sprouts (median 52 µg/kg, from one sampling programme) is well under the EU limit for brassica vegetables (500 µg/kg).",
    "anyLimit": true,
    "analytes": [
     {
@@ -5526,7 +5526,7 @@
   "butter-crackers": {
    "name": "Butter crackers",
    "status": "chart",
-   "verdict": "Typical measured levels: cadmium median 25 µg/kg, from one study; lead median ≤10 µg/kg, from one study. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: cadmium median 25 µg/kg, from one sampling programme; lead median ≤10 µg/kg, from one sampling programme. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -6199,7 +6199,7 @@
   "camellia-sinensis": {
    "name": "Camellia sinensis",
    "status": "chart",
-   "verdict": "Typical measured levels: cadmium median 71.5 µg/kg; lead median 725 µg/kg, from one study. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: cadmium median 71.5 µg/kg; lead median 725 µg/kg, from one sampling programme. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -6331,7 +6331,7 @@
   "canned-corn": {
    "name": "Canned corn",
    "status": "chart",
-   "verdict": "Typical measured levels: total arsenic median ≤12.9 µg/kg, from one study; cadmium median ≤27.3 µg/kg; lead median ≤4 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: total arsenic median ≤12.9 µg/kg, from one sampling programme; cadmium median ≤27.3 µg/kg; lead median ≤4 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -6562,7 +6562,7 @@
   "canned-fruit-cocktail": {
    "name": "Canned fruit cocktail",
    "status": "chart",
-   "verdict": "Typical measured levels: cadmium median ≤1 µg/kg; lead median 9.25 to 11.3 µg/kg, from one study. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: cadmium median ≤1 µg/kg; lead median 9.25 to 11.3 µg/kg, from one sampling programme. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -6757,7 +6757,7 @@
   "canned-mushrooms": {
    "name": "Canned mushrooms",
    "status": "chart",
-   "verdict": "Typical measured levels: total arsenic median 4.13 to 7.22 µg/kg, from one study; lead median 1.27 to 3.65 µg/kg, from one study. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: total arsenic median 4.13 to 7.22 µg/kg, from one sampling programme; lead median 1.27 to 3.65 µg/kg, from one sampling programme. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -6847,7 +6847,7 @@
   "canned-tomatoes": {
    "name": "Canned tomatoes",
    "status": "chart",
-   "verdict": "Typical measured levels: lead median 4.9 to 5.19 µg/kg, from one study. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: lead median 4.9 to 5.19 µg/kg, from one sampling programme. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -7169,7 +7169,7 @@
   "cantaloupe": {
    "name": "Cantaloupe",
    "status": "chart",
-   "verdict": "Typical measured levels: total arsenic median 7 µg/kg, from one study; cadmium median 7.1 µg/kg, from one study; lead median ≤4 µg/kg, from one study. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: total arsenic median 7 µg/kg, from one sampling programme; cadmium median 7.1 µg/kg, from one sampling programme; lead median ≤4 µg/kg, from one sampling programme. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -7374,7 +7374,7 @@
   "carrot": {
    "name": "Carrot",
    "status": "chart",
-   "verdict": "Cadmium in carrot (median 18 µg/kg) is well under the EU limit for root and tuber vegetables (100 µg/kg). Lead (median 10.8 to 12 µg/kg) is under the EU limit for root and tuber vegetables (100 µg/kg) at the median, though the top quarter of results reach it. Nickel (median ≤40 µg/kg, from one study) is well under the EU limit for root, tuber and bulb vegetables (900 µg/kg).",
+   "verdict": "Cadmium in carrot (median 18 µg/kg) is well under the EU limit for root and tuber vegetables (100 µg/kg). Lead (median 10.8 to 12 µg/kg) is under the EU limit for root and tuber vegetables (100 µg/kg) at the median, though the top quarter of results reach it. Nickel (median ≤40 µg/kg, from one sampling programme) is well under the EU limit for root, tuber and bulb vegetables (900 µg/kg).",
    "anyLimit": true,
    "analytes": [
     {
@@ -7869,7 +7869,7 @@
   "cassava": {
    "name": "Cassava",
    "status": "chart",
-   "verdict": "Typical measured levels: total arsenic median ≤60 µg/kg, from one study; cadmium median 1.8 to 3 µg/kg, from one study; lead median 19 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: total arsenic median ≤60 µg/kg, from one sampling programme; cadmium median 1.8 to 3 µg/kg, from one sampling programme; lead median 19 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -8001,7 +8001,7 @@
   "catfish": {
    "name": "Catfish",
    "status": "chart",
-   "verdict": "Typical measured levels: total arsenic median 24 µg/kg, from one study; cadmium median ≤0.95 µg/kg; lead median ≤4 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: total arsenic median 24 µg/kg, from one sampling programme; cadmium median ≤0.95 µg/kg; lead median ≤4 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -8226,7 +8226,7 @@
   "cauliflower": {
    "name": "Cauliflower",
    "status": "chart",
-   "verdict": "Nickel in cauliflower (median ≤40 µg/kg, from one study) is well under the EU limit for brassica vegetables (500 µg/kg).",
+   "verdict": "Nickel in cauliflower (median ≤40 µg/kg, from one sampling programme) is well under the EU limit for brassica vegetables (500 µg/kg).",
    "anyLimit": true,
    "analytes": [
     {
@@ -8889,7 +8889,7 @@
   "cereal-bars": {
    "name": "Cereal Bars",
    "status": "chart",
-   "verdict": "Typical measured levels: inorganic arsenic median 29 µg/kg, from one study; cadmium median 9 to 11 µg/kg; lead median ≤4 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: inorganic arsenic median 29 µg/kg, from one sampling programme; cadmium median 9 to 11 µg/kg; lead median ≤4 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -9073,7 +9073,7 @@
   "cereal-based-infant-formula": {
    "name": "Cereal Based Infant Formula",
    "status": "chart",
-   "verdict": "Typical measured levels: lead median 10 µg/kg, from one study. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: lead median 10 µg/kg, from one sampling programme. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -9174,7 +9174,7 @@
   "cheese-pizza": {
    "name": "Cheese pizza",
    "status": "chart",
-   "verdict": "Typical measured levels: total arsenic median 3.7 µg/kg, from one study; cadmium median 16.5 µg/kg; lead median ≤4 µg/kg, from one study. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: total arsenic median 3.7 µg/kg, from one sampling programme; cadmium median 16.5 µg/kg; lead median ≤4 µg/kg, from one sampling programme. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -9382,7 +9382,7 @@
   "chicken-nuggets": {
    "name": "Chicken nuggets",
    "status": "chart",
-   "verdict": "Typical measured levels: total arsenic median ≤3 µg/kg, from one study; cadmium median 5.9 µg/kg; lead median ≤4 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: total arsenic median ≤3 µg/kg, from one sampling programme; cadmium median 5.9 µg/kg; lead median ≤4 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -9597,7 +9597,7 @@
   "chicken-potpie": {
    "name": "Chicken potpie",
    "status": "chart",
-   "verdict": "Typical measured levels: cadmium median 7.5 µg/kg, from one study; lead median ≤4 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: cadmium median 7.5 µg/kg, from one sampling programme; lead median ≤4 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -9688,7 +9688,7 @@
   "chicken": {
    "name": "Chicken",
    "status": "chart",
-   "verdict": "Typical measured levels: inorganic arsenic median ≤10 µg/kg, from one study; cadmium median 11.9 µg/kg; lead median ≤4 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: inorganic arsenic median ≤10 µg/kg, from one sampling programme; cadmium median 11.9 µg/kg; lead median ≤4 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -10048,7 +10048,7 @@
   "chickpeas": {
    "name": "Chickpeas",
    "status": "chart",
-   "verdict": "Typical measured levels: total arsenic median ≤41.8 µg/kg, from one study; cadmium median ≤10 µg/kg, from one study; lead median ≤20 µg/kg, from one study. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: total arsenic median ≤41.8 µg/kg, from one sampling programme; cadmium median ≤10 µg/kg, from one sampling programme; lead median ≤20 µg/kg, from one sampling programme. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -10287,7 +10287,7 @@
   "chili-con-carne-with-beans": {
    "name": "Chili con carne with beans",
    "status": "chart",
-   "verdict": "Typical measured levels: cadmium median 5.5 µg/kg, from one study; lead median ≤1500 µg/kg, from one study. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: cadmium median 5.5 µg/kg, from one sampling programme; lead median ≤1500 µg/kg, from one sampling programme. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -10374,7 +10374,7 @@
   "chocolate-cake": {
    "name": "Chocolate cake with chocolate icing",
    "status": "chart",
-   "verdict": "Typical measured levels: total arsenic median 32.3 µg/kg; cadmium median 17 µg/kg; lead median 7.8 µg/kg, from one study. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: total arsenic median 32.3 µg/kg; cadmium median 17 µg/kg; lead median 7.8 µg/kg, from one sampling programme. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -11104,7 +11104,7 @@
   "cinnamon-roll": {
    "name": "Cinnamon roll",
    "status": "chart",
-   "verdict": "Typical measured levels: total arsenic median 4.7 µg/kg, from one study; cadmium median 14 µg/kg, from one study; lead median 35 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: total arsenic median 4.7 µg/kg, from one sampling programme; cadmium median 14 µg/kg, from one sampling programme; lead median 35 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -11619,7 +11619,7 @@
   "clementines-tangerines": {
    "name": "Clementines and tangerines",
    "status": "chart",
-   "verdict": "Typical measured levels: inorganic arsenic median 0.485 to 0.815 µg/kg, from one study; cadmium median ≤2 µg/kg, from one study; lead median 5.2 to 13 µg/kg, from one study. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: inorganic arsenic median 0.485 to 0.815 µg/kg, from one sampling programme; cadmium median ≤2 µg/kg, from one sampling programme; lead median 5.2 to 13 µg/kg, from one sampling programme. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -12285,7 +12285,7 @@
   "coconut-water": {
    "name": "Coconut water",
    "status": "chart",
-   "verdict": "Typical measured levels: total arsenic median ≤2.05 µg/kg; lead median 0.2 µg/kg, from one study. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: total arsenic median ≤2.05 µg/kg; lead median 0.2 µg/kg, from one sampling programme. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -12376,7 +12376,7 @@
   "coconut": {
    "name": "Coconut",
    "status": "chart",
-   "verdict": "Typical measured levels: total arsenic median ≤21 µg/kg, from one study; cadmium median 6 to 10 µg/kg, from one study; lead median 2.6 to 15 µg/kg, from one study. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: total arsenic median ≤21 µg/kg, from one sampling programme; cadmium median 6 to 10 µg/kg, from one sampling programme; lead median 2.6 to 15 µg/kg, from one sampling programme. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -12553,7 +12553,7 @@
   "coffee": {
    "name": "Coffee",
    "status": "chart",
-   "verdict": "Typical measured levels: inorganic arsenic median ≤20 µg/kg, from one study; cadmium median ≤1 µg/kg; lead median ≤1 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: inorganic arsenic median ≤20 µg/kg, from one sampling programme; cadmium median ≤1 µg/kg; lead median ≤1 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -12834,7 +12834,7 @@
   "collard-greens": {
    "name": "Collard greens",
    "status": "chart",
-   "verdict": "Typical measured levels: total arsenic median ≤3 µg/kg, from one study; cadmium median 22 µg/kg, from one study; lead median ≤4 µg/kg, from one study. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: total arsenic median ≤3 µg/kg, from one sampling programme; cadmium median 22 µg/kg, from one sampling programme; lead median ≤4 µg/kg, from one sampling programme. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -13042,7 +13042,7 @@
   "coriander": {
    "name": "Coriander",
    "status": "chart",
-   "verdict": "Typical measured levels: total arsenic median ≤42 µg/kg, from one study; cadmium median 42 to 47.2 µg/kg, from one study; lead median 4470 to 4470 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: total arsenic median ≤42 µg/kg, from one sampling programme; cadmium median 42 to 47.2 µg/kg, from one sampling programme; lead median 4470 to 4470 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -13741,7 +13741,7 @@
   "corn-tortilla": {
    "name": "Corn tortilla",
    "status": "chart",
-   "verdict": "Typical measured levels: total arsenic median ≤3 µg/kg, from one study; cadmium median 2.15 to 2.45 µg/kg; lead median ≤4 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: total arsenic median ≤3 µg/kg, from one sampling programme; cadmium median 2.15 to 2.45 µg/kg; lead median ≤4 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -13961,7 +13961,7 @@
   "corn": {
    "name": "Corn",
    "status": "chart",
-   "verdict": "Typical measured levels: inorganic arsenic median ≤10 µg/kg, from one study; cadmium median 2.5 to 2.6 µg/kg; lead median ≤4 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: inorganic arsenic median ≤10 µg/kg, from one sampling programme; cadmium median 2.5 to 2.6 µg/kg; lead median ≤4 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -14185,7 +14185,7 @@
   "cornbread": {
    "name": "Cornbread",
    "status": "chart",
-   "verdict": "Typical measured levels: cadmium median 10 µg/kg, from one study; lead median ≤10 µg/kg, from one study. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: cadmium median 10 µg/kg, from one sampling programme; lead median ≤10 µg/kg, from one sampling programme. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -14685,7 +14685,7 @@
   "cucumber": {
    "name": "Cucumber",
    "status": "chart",
-   "verdict": "Nickel in cucumber (median ≤40 µg/kg, from one study) is well under the EU limit for fruiting vegetables (400 µg/kg).",
+   "verdict": "Nickel in cucumber (median ≤40 µg/kg, from one sampling programme) is well under the EU limit for fruiting vegetables (400 µg/kg).",
    "anyLimit": true,
    "analytes": [
     {
@@ -15000,7 +15000,7 @@
   "cumin": {
    "name": "Cumin",
    "status": "chart",
-   "verdict": "Lead in cumin (median 120 to 125 µg/kg, from one study) is well under the EU limit for seed spices (900 µg/kg).",
+   "verdict": "Lead in cumin (median 120 to 125 µg/kg, from one sampling programme) is well under the EU limit for seed spices (900 µg/kg).",
    "anyLimit": true,
    "analytes": [
     {
@@ -15247,7 +15247,7 @@
   "custard": {
    "name": "Custard",
    "status": "chart",
-   "verdict": "Typical measured levels: cadmium median 0.825 to 3.81 µg/kg, from one study; lead median ≤20 µg/kg, from one study; total mercury median ≤1.5 µg/kg, from one study. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: cadmium median 0.825 to 3.81 µg/kg, from one sampling programme; lead median ≤20 µg/kg, from one sampling programme; total mercury median ≤1.5 µg/kg, from one sampling programme. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -15473,7 +15473,7 @@
   "doughnut": {
    "name": "Doughnut",
    "status": "chart",
-   "verdict": "Typical measured levels: cadmium median 14 µg/kg, from one study. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: cadmium median 14 µg/kg, from one sampling programme. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -15519,7 +15519,7 @@
   "dried-herbs": {
    "name": "Dried Herbs",
    "status": "chart",
-   "verdict": "Typical measured levels: inorganic arsenic median 60 to 72 µg/kg, from one study; cadmium median 35 to 60 µg/kg, from one study; lead median 2600 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: inorganic arsenic median 60 to 72 µg/kg, from one sampling programme; cadmium median 35 to 60 µg/kg, from one sampling programme; lead median 2600 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -16213,7 +16213,7 @@
   "eggplant": {
    "name": "Eggplant",
    "status": "chart",
-   "verdict": "Nickel in eggplant (median ≤40 µg/kg, from one study) is well under the EU limit for fruiting vegetables (400 µg/kg).",
+   "verdict": "Nickel in eggplant (median ≤40 µg/kg, from one sampling programme) is well under the EU limit for fruiting vegetables (400 µg/kg).",
    "anyLimit": true,
    "analytes": [
     {
@@ -16580,7 +16580,7 @@
   "eggs": {
    "name": "Eggs",
    "status": "chart",
-   "verdict": "Typical measured levels: inorganic arsenic median 8.5 to 20 µg/kg, from one study; cadmium median 0.6 to 2.5 µg/kg; lead median 183 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: inorganic arsenic median 8.5 to 20 µg/kg, from one sampling programme; cadmium median 0.6 to 2.5 µg/kg; lead median 183 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -16842,7 +16842,7 @@
   "english-muffin": {
    "name": "English muffin",
    "status": "chart",
-   "verdict": "Typical measured levels: total arsenic median 4.4 µg/kg, from one study; cadmium median 25 µg/kg; lead median ≤4 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: total arsenic median 4.4 µg/kg, from one sampling programme; cadmium median 25 µg/kg; lead median ≤4 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -17054,7 +17054,7 @@
   "fish-fingers": {
    "name": "Fish fingers",
    "status": "chart",
-   "verdict": "Typical measured levels: total arsenic median 946 µg/kg, from one study; cadmium median 7.5 to 8.5 µg/kg, from one study; lead median ≤10 µg/kg, from one study. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: total arsenic median 946 µg/kg, from one sampling programme; cadmium median 7.5 to 8.5 µg/kg, from one sampling programme; lead median ≤10 µg/kg, from one sampling programme. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -17935,7 +17935,7 @@
   "flaxseeds": {
    "name": "Flaxseeds",
    "status": "chart",
-   "verdict": "Cadmium in flaxseeds (median 192 µg/kg, from one study) is under the EU limit for linseeds (500 µg/kg).",
+   "verdict": "Cadmium in flaxseeds (median 192 µg/kg, from one sampling programme) is under the EU limit for linseeds (500 µg/kg).",
    "anyLimit": true,
    "analytes": [
     {
@@ -18153,7 +18153,7 @@
   "flour-tortilla": {
    "name": "Flour tortilla",
    "status": "chart",
-   "verdict": "Typical measured levels: total arsenic median 4.3 µg/kg, from one study; cadmium median 26 µg/kg, from one study; lead median ≤4 µg/kg, from one study. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: total arsenic median 4.3 µg/kg, from one sampling programme; cadmium median 26 µg/kg, from one sampling programme; lead median ≤4 µg/kg, from one sampling programme. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -18362,7 +18362,7 @@
   "frankfurter": {
    "name": "Frankfurter",
    "status": "chart",
-   "verdict": "Typical measured levels: total arsenic median ≤3 µg/kg, from one study; cadmium median 9 µg/kg; lead median 3 to 4 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: total arsenic median ≤3 µg/kg, from one sampling programme; cadmium median 9 µg/kg; lead median 3 to 4 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -19193,7 +19193,7 @@
   "freshwater-fish": {
    "name": "Freshwater Fish",
    "status": "chart",
-   "verdict": "Typical measured levels: inorganic arsenic median ≤19.6 µg/kg, from one study; cadmium median ≤4 µg/kg; lead median ≤6 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: inorganic arsenic median ≤19.6 µg/kg, from one sampling programme; cadmium median ≤4 µg/kg; lead median ≤6 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -19415,7 +19415,7 @@
   "frozen-peas": {
    "name": "Frozen peas",
    "status": "chart",
-   "verdict": "Typical measured levels: cadmium median 1.25 to 2 µg/kg, from one study; lead median ≤4 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: cadmium median 1.25 to 2 µg/kg, from one sampling programme; lead median ≤4 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -19769,7 +19769,7 @@
   "garlic": {
    "name": "Garlic",
    "status": "chart",
-   "verdict": "Nickel in garlic (median 120 µg/kg, from one study) is well under the EU limit for root, tuber and bulb vegetables (900 µg/kg).",
+   "verdict": "Nickel in garlic (median 120 µg/kg, from one sampling programme) is well under the EU limit for root, tuber and bulb vegetables (900 µg/kg).",
    "anyLimit": true,
    "analytes": [
     {
@@ -20082,7 +20082,7 @@
   "graham-crackers": {
    "name": "Graham crackers",
    "status": "chart",
-   "verdict": "Typical measured levels: cadmium median 26.5 µg/kg, from one study; lead median 6 to 11.5 µg/kg, from one study. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: cadmium median 26.5 µg/kg, from one sampling programme; lead median 6 to 11.5 µg/kg, from one sampling programme. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -20763,7 +20763,7 @@
   "grapes": {
    "name": "Grapes",
    "status": "chart",
-   "verdict": "Typical measured levels: inorganic arsenic median ≤20 µg/kg, from one study; cadmium median ≤1 µg/kg; lead median ≤4 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: inorganic arsenic median ≤20 µg/kg, from one sampling programme; cadmium median ≤1 µg/kg; lead median ≤4 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -21042,7 +21042,7 @@
   "green-beans": {
    "name": "Green beans",
    "status": "chart",
-   "verdict": "Nickel in green beans (median 100 µg/kg, from one study) is well under the EU limit for legume vegetables (1,000 µg/kg).",
+   "verdict": "Nickel in green beans (median 100 µg/kg, from one sampling programme) is well under the EU limit for legume vegetables (1,000 µg/kg).",
    "anyLimit": true,
    "analytes": [
     {
@@ -21286,7 +21286,7 @@
   "green-bell-pepper": {
    "name": "Green bell pepper",
    "status": "chart",
-   "verdict": "Nickel in green bell pepper (median ≤40 µg/kg, from one study) is well under the EU limit for fruiting vegetables (400 µg/kg).",
+   "verdict": "Nickel in green bell pepper (median ≤40 µg/kg, from one sampling programme) is well under the EU limit for fruiting vegetables (400 µg/kg).",
    "anyLimit": true,
    "analytes": [
     {
@@ -21514,7 +21514,7 @@
   "ground-beef": {
    "name": "Ground beef",
    "status": "chart",
-   "verdict": "Typical measured levels: total arsenic median 4.2 µg/kg, from one study; cadmium median ≤1 µg/kg; lead median ≤4 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: total arsenic median 4.2 µg/kg, from one sampling programme; cadmium median ≤1 µg/kg; lead median ≤4 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -21732,7 +21732,7 @@
   "guava": {
    "name": "Guava",
    "status": "chart",
-   "verdict": "Typical measured levels: lead median 0.775 to 2.6 µg/kg, from one study. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: lead median 0.775 to 2.6 µg/kg, from one sampling programme. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -22158,7 +22158,7 @@
   "hazelnuts": {
    "name": "Hazelnuts",
    "status": "chart",
-   "verdict": "Cadmium in hazelnuts (median 8.7 to 11.5 µg/kg, from one study) is well under the EU limit for tree nuts (200 µg/kg).",
+   "verdict": "Cadmium in hazelnuts (median 8.7 to 11.5 µg/kg, from one sampling programme) is well under the EU limit for tree nuts (200 µg/kg).",
    "anyLimit": true,
    "analytes": [
     {
@@ -22341,7 +22341,7 @@
   "hemp": {
    "name": "Hemp",
    "status": "chart",
-   "verdict": "Typical measured levels: total arsenic median ≤17 µg/kg, from one study. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: total arsenic median ≤17 µg/kg, from one sampling programme. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -22390,7 +22390,7 @@
   "herbal-botanicals": {
    "name": "Herbal botanicals",
    "status": "chart",
-   "verdict": "Typical measured levels: inorganic arsenic median 25 to 40 µg/kg, from one study; cadmium median 32 µg/kg, from one study; lead median 101 to 139 µg/kg, from one study. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: inorganic arsenic median 25 to 40 µg/kg, from one sampling programme; cadmium median 32 µg/kg, from one sampling programme; lead median 101 to 139 µg/kg, from one sampling programme. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -22690,7 +22690,7 @@
   "herbs-and-spices": {
    "name": "Herbs And Spices",
    "status": "chart",
-   "verdict": "Typical measured levels: inorganic arsenic median 81.2 µg/kg, from one study; cadmium median 17.4 to 19 µg/kg; lead median 340 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: inorganic arsenic median 81.2 µg/kg, from one sampling programme; cadmium median 17.4 to 19 µg/kg; lead median 340 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -24183,7 +24183,7 @@
   "infant-mixed-grain-cereal": {
    "name": "Infant Mixed Grain Cereal",
    "status": "chart",
-   "verdict": "Cadmium in infant mixed grain cereal (median 28.5 µg/kg, from one study) is under the EU limit for processed cereal-based infant food (40 µg/kg). Lead (median 5.8 µg/kg, from one study) is well under the FDA limit for dry infant cereal (20 µg/kg). Nickel (median 800 µg/kg, from one study) is well under the EU limit for processed cereal-based infant food (3,000 µg/kg).",
+   "verdict": "Cadmium in infant mixed grain cereal (median 28.5 µg/kg, from one sampling programme) is under the EU limit for processed cereal-based infant food (40 µg/kg). Lead (median 5.8 µg/kg, from one sampling programme) is well under the FDA limit for dry infant cereal (20 µg/kg). Nickel (median 800 µg/kg, from one sampling programme) is well under the EU limit for processed cereal-based infant food (3,000 µg/kg).",
    "anyLimit": true,
    "analytes": [
     {
@@ -24427,7 +24427,7 @@
   "infant-oat-cereal": {
    "name": "Infant Oat Cereal",
    "status": "chart",
-   "verdict": "Cadmium in infant oat cereal (median 11.5 µg/kg, from one study) is well under the EU limit for processed cereal-based infant food (40 µg/kg). Lead (median ≤4 µg/kg, from one study) is well under the FDA limit for dry infant cereal (20 µg/kg). Nickel (median 1850 µg/kg, from one study) is under the EU limit for processed cereal-based infant food (3,000 µg/kg).",
+   "verdict": "Cadmium in infant oat cereal (median 11.5 µg/kg, from one sampling programme) is well under the EU limit for processed cereal-based infant food (40 µg/kg). Lead (median ≤4 µg/kg, from one sampling programme) is well under the FDA limit for dry infant cereal (20 µg/kg). Nickel (median 1850 µg/kg, from one sampling programme) is under the EU limit for processed cereal-based infant food (3,000 µg/kg).",
    "anyLimit": true,
    "analytes": [
     {
@@ -24674,7 +24674,7 @@
   "infant-rice-cereal": {
    "name": "Infant Rice Cereal",
    "status": "chart",
-   "verdict": "Inorganic arsenic in infant rice cereal (median 22.8 µg/kg, from one study) is under the FDA limit for infant rice cereal (100 µg/kg). Cadmium (median 5.9 µg/kg) is well under the EU limit for processed cereal-based infant food (40 µg/kg). Lead (median 3.8 to 4 µg/kg) is well under the FDA limit for dry infant cereal (20 µg/kg).",
+   "verdict": "Inorganic arsenic in infant rice cereal (median 22.8 µg/kg, from one sampling programme) is under the FDA limit for infant rice cereal (100 µg/kg). Cadmium (median 5.9 µg/kg) is well under the EU limit for processed cereal-based infant food (40 µg/kg). Lead (median 3.8 to 4 µg/kg) is well under the FDA limit for dry infant cereal (20 µg/kg).",
    "anyLimit": true,
    "analytes": [
     {
@@ -25060,7 +25060,7 @@
   "kale": {
    "name": "Kale",
    "status": "chart",
-   "verdict": "Typical measured levels: inorganic arsenic median 1.5 to 6.5 µg/kg, from one study; cadmium median 11.6 to 12.2 µg/kg; lead median 15 to 20 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: inorganic arsenic median 1.5 to 6.5 µg/kg, from one sampling programme; cadmium median 11.6 to 12.2 µg/kg; lead median 15 to 20 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -25462,7 +25462,7 @@
   "kidney-beans": {
    "name": "Kidney beans",
    "status": "chart",
-   "verdict": "Typical measured levels: total arsenic median ≤27 µg/kg, from one study; cadmium median ≤1 µg/kg; lead median ≤4 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: total arsenic median ≤27 µg/kg, from one sampling programme; cadmium median ≤1 µg/kg; lead median ≤4 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -25636,7 +25636,7 @@
   "lamb-chop": {
    "name": "Lamb chop",
    "status": "chart",
-   "verdict": "Typical measured levels: total arsenic median ≤3 µg/kg, from one study; cadmium median ≤5 µg/kg, from one study; lead median ≤10 µg/kg, from one study. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: total arsenic median ≤3 µg/kg, from one sampling programme; cadmium median ≤5 µg/kg, from one sampling programme; lead median ≤10 µg/kg, from one sampling programme. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -25849,7 +25849,7 @@
   "leafy-greens": {
    "name": "Leafy greens",
    "status": "chart",
-   "verdict": "Typical measured levels: inorganic arsenic median ≤17.1 µg/kg, from one study; cadmium median 25 µg/kg; lead median 4 to 10 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: inorganic arsenic median ≤17.1 µg/kg, from one sampling programme; cadmium median 25 µg/kg; lead median 4 to 10 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -26308,7 +26308,7 @@
   "leeks": {
    "name": "Leeks",
    "status": "chart",
-   "verdict": "Typical measured levels: inorganic arsenic median 1.3 to 25 µg/kg, from one study; cadmium median 11.3 to 11.5 µg/kg; lead median 1.48 to 20 µg/kg, from one study. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: inorganic arsenic median 1.3 to 25 µg/kg, from one sampling programme; cadmium median 11.3 to 11.5 µg/kg; lead median 1.48 to 20 µg/kg, from one sampling programme. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -26482,7 +26482,7 @@
   "legumes": {
    "name": "Legumes",
    "status": "chart",
-   "verdict": "Typical measured levels: inorganic arsenic median ≤15 µg/kg, from one study; cadmium median 3 to 3.32 µg/kg; lead median ≤4 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: inorganic arsenic median ≤15 µg/kg, from one sampling programme; cadmium median 3 to 3.32 µg/kg; lead median ≤4 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -26951,7 +26951,7 @@
   "mango-juice": {
    "name": "Mango Juice",
    "status": "chart",
-   "verdict": "Inorganic arsenic in mango juice (median 0.33 to 0.66 µg/kg, from one study) is well under the EU limit for fruit juices (20 µg/kg). Lead (median 0.1 to 2 µg/kg) is well under the EU limit for fruit juices not made only from berries (30 µg/kg).",
+   "verdict": "Inorganic arsenic in mango juice (median 0.33 to 0.66 µg/kg, from one sampling programme) is well under the EU limit for fruit juices (20 µg/kg). Lead (median 0.1 to 2 µg/kg) is well under the EU limit for fruit juices not made only from berries (30 µg/kg).",
    "anyLimit": true,
    "analytes": [
     {
@@ -27608,7 +27608,7 @@
   "meat-and-poultry-purees": {
    "name": "Meat And Poultry Purees",
    "status": "chart",
-   "verdict": "Typical measured levels: total arsenic median ≤3 µg/kg, from one study; cadmium median ≤1 µg/kg, from one study; lead median ≤7 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: total arsenic median ≤3 µg/kg, from one sampling programme; cadmium median ≤1 µg/kg, from one sampling programme; lead median ≤7 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -27827,7 +27827,7 @@
   "meat": {
    "name": "Meat and poultry",
    "status": "chart",
-   "verdict": "Typical measured levels: inorganic arsenic median ≤10 µg/kg, from one study; cadmium median 23 µg/kg; lead median 100 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: inorganic arsenic median ≤10 µg/kg, from one sampling programme; cadmium median 23 µg/kg; lead median 100 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -28071,7 +28071,7 @@
   "melon": {
    "name": "Melon",
    "status": "chart",
-   "verdict": "Typical measured levels: inorganic arsenic median 6 µg/kg, from one study; cadmium median 1 µg/kg; lead median ≤5 µg/kg, from one study. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: inorganic arsenic median 6 µg/kg, from one sampling programme; cadmium median 1 µg/kg; lead median ≤5 µg/kg, from one sampling programme. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -28248,7 +28248,7 @@
   "milk-and-dairy": {
    "name": "Milk and Dairy",
    "status": "chart",
-   "verdict": "Typical measured levels: inorganic arsenic median ≤10 µg/kg, from one study; cadmium median ≤3 µg/kg; lead median ≤4 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: inorganic arsenic median ≤10 µg/kg, from one sampling programme; cadmium median ≤3 µg/kg; lead median ≤4 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -28640,7 +28640,7 @@
   "milkshake": {
    "name": "Milkshake",
    "status": "chart",
-   "verdict": "Typical measured levels: total arsenic median ≤3 µg/kg, from one study; cadmium median ≤1 µg/kg; lead median ≤4 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: total arsenic median ≤3 µg/kg, from one sampling programme; cadmium median ≤1 µg/kg; lead median ≤4 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -28868,7 +28868,7 @@
   "mixed-meals": {
    "name": "Mixed Meals",
    "status": "chart",
-   "verdict": "Typical measured levels: inorganic arsenic median 13.3 to 31.1 µg/kg, from one study; cadmium median 5.5 to 7.9 µg/kg; lead median ≤6.13 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: inorganic arsenic median 13.3 to 31.1 µg/kg, from one sampling programme; cadmium median 5.5 to 7.9 µg/kg; lead median ≤6.13 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -29095,7 +29095,7 @@
   "monterey-jack-cheese": {
    "name": "Monterey jack cheese",
    "status": "chart",
-   "verdict": "Typical measured levels: total arsenic median ≤3 µg/kg, from one study; cadmium median ≤1 µg/kg; lead median ≤4 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: total arsenic median ≤3 µg/kg, from one sampling programme; cadmium median ≤1 µg/kg; lead median ≤4 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -30387,7 +30387,7 @@
   "nectarine": {
    "name": "Nectarine",
    "status": "chart",
-   "verdict": "Typical measured levels: total arsenic median ≤20 µg/kg, from one study; cadmium median ≤5 µg/kg, from one study; lead median ≤2 µg/kg, from one study. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: total arsenic median ≤20 µg/kg, from one sampling programme; cadmium median ≤5 µg/kg, from one sampling programme; lead median ≤2 µg/kg, from one sampling programme. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -30523,7 +30523,7 @@
   "non-rice-grains": {
    "name": "Non Rice Grains",
    "status": "chart",
-   "verdict": "Typical measured levels: inorganic arsenic median ≤10 µg/kg, from one study; cadmium median 22.6 µg/kg; lead median 15 to 18.6 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: inorganic arsenic median ≤10 µg/kg, from one sampling programme; cadmium median 22.6 µg/kg; lead median 15 to 18.6 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -30830,7 +30830,7 @@
   "non-root-vegetable-purees": {
    "name": "Non-root vegetable purees",
    "status": "chart",
-   "verdict": "Typical measured levels: total arsenic median ≤3 µg/kg, from one study; cadmium median 0.5 to 1 µg/kg, from one study; lead median 1.7 to 3.7 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: total arsenic median ≤3 µg/kg, from one sampling programme; cadmium median 0.5 to 1 µg/kg, from one sampling programme; lead median 1.7 to 3.7 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -31043,7 +31043,7 @@
   "noodles": {
    "name": "Noodles",
    "status": "chart",
-   "verdict": "Typical measured levels: cadmium median 15.5 to 16.7 µg/kg; lead median 0.6 to 6.6 µg/kg; total mercury median ≤5 µg/kg, from one study. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: cadmium median 15.5 to 16.7 µg/kg; lead median 0.6 to 6.6 µg/kg; total mercury median ≤5 µg/kg, from one sampling programme. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -31262,7 +31262,7 @@
   "oat-ring-cereal": {
    "name": "Oat ring cereal",
    "status": "chart",
-   "verdict": "Typical measured levels: total arsenic median 24 µg/kg, from one study; cadmium median 14.5 µg/kg; lead median 4.7 to 6.5 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: total arsenic median 24 µg/kg, from one sampling programme; cadmium median 14.5 µg/kg; lead median 4.7 to 6.5 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -31881,7 +31881,7 @@
   "oilseeds": {
    "name": "Oilseeds",
    "status": "chart",
-   "verdict": "Typical measured levels: inorganic arsenic median 3.28 to 20 µg/kg, from one study; cadmium median 57 to 58.5 µg/kg, from one study; lead median ≤47.7 µg/kg, from one study. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: inorganic arsenic median 3.28 to 20 µg/kg, from one sampling programme; cadmium median 57 to 58.5 µg/kg, from one sampling programme; lead median ≤47.7 µg/kg, from one sampling programme. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -32052,7 +32052,7 @@
   "okra": {
    "name": "Okra",
    "status": "chart",
-   "verdict": "Typical measured levels: total arsenic median ≤4.2 µg/kg, from one study; cadmium median 13 to 13.5 µg/kg, from one study; lead median ≤7 µg/kg, from one study. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: total arsenic median ≤4.2 µg/kg, from one sampling programme; cadmium median 13 to 13.5 µg/kg, from one sampling programme; lead median ≤7 µg/kg, from one sampling programme. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -32830,7 +32830,7 @@
   "orange-juice": {
    "name": "Orange juice",
    "status": "chart",
-   "verdict": "Inorganic arsenic in orange juice (median 0.117 to 0.637 µg/kg, from one study) is well under the EU limit for fruit juices (20 µg/kg). Lead (median ≤1 µg/kg) is well under the EU limit for fruit juices not made only from berries (30 µg/kg).",
+   "verdict": "Inorganic arsenic in orange juice (median 0.117 to 0.637 µg/kg, from one sampling programme) is well under the EU limit for fruit juices (20 µg/kg). Lead (median ≤1 µg/kg) is well under the EU limit for fruit juices not made only from berries (30 µg/kg).",
    "anyLimit": true,
    "analytes": [
     {
@@ -33048,7 +33048,7 @@
   "oranges": {
    "name": "Oranges",
    "status": "chart",
-   "verdict": "Typical measured levels: inorganic arsenic median ≤11.5 µg/kg, from one study; cadmium median 400 µg/kg; lead median 147 to 200 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: inorganic arsenic median ≤11.5 µg/kg, from one sampling programme; cadmium median 400 µg/kg; lead median 147 to 200 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -33608,7 +33608,7 @@
   "pancakes": {
    "name": "Pancakes",
    "status": "chart",
-   "verdict": "Typical measured levels: cadmium median 12.3 µg/kg, from one study; lead median ≤4 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: cadmium median 12.3 µg/kg, from one sampling programme; lead median ≤4 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -33699,7 +33699,7 @@
   "parsley": {
    "name": "Parsley",
    "status": "chart",
-   "verdict": "Typical measured levels: total arsenic median 7.46 to 30.8 µg/kg, from one study; cadmium median 13 µg/kg; lead median 27.5 to 35 µg/kg, from one study. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: total arsenic median 7.46 to 30.8 µg/kg, from one sampling programme; cadmium median 13 µg/kg; lead median 27.5 to 35 µg/kg, from one sampling programme. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -33953,7 +33953,7 @@
   "parsnips": {
    "name": "Parsnips",
    "status": "chart",
-   "verdict": "Typical measured levels: total arsenic median 1.89 to 7.02 µg/kg, from one study; cadmium median 7.1 µg/kg; lead median 11.3 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: total arsenic median 1.89 to 7.02 µg/kg, from one sampling programme; cadmium median 7.1 µg/kg; lead median 11.3 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -34166,7 +34166,7 @@
   "pasta": {
    "name": "Pasta",
    "status": "chart",
-   "verdict": "Typical measured levels: inorganic arsenic median 1.5 to 21.9 µg/kg, from one study; cadmium median 21 to 22.5 µg/kg; lead median ≤4 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: inorganic arsenic median 1.5 to 21.9 µg/kg, from one sampling programme; cadmium median 21 to 22.5 µg/kg; lead median ≤4 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -34552,7 +34552,7 @@
   "peach": {
    "name": "Peach",
    "status": "chart",
-   "verdict": "Typical measured levels: inorganic arsenic median ≤0.66 µg/kg, from one study; cadmium median 2.1 µg/kg; lead median 2.4 to 4.3 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: inorganic arsenic median ≤0.66 µg/kg, from one sampling programme; cadmium median 2.1 µg/kg; lead median 2.4 to 4.3 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -34972,7 +34972,7 @@
   "peanut-oil": {
    "name": "Peanut Oil",
    "status": "chart",
-   "verdict": "Lead in peanut oil (median ≤20 µg/kg, from one study) is well under the EU limit for fats and oils (100 µg/kg).",
+   "verdict": "Lead in peanut oil (median ≤20 µg/kg, from one sampling programme) is well under the EU limit for fats and oils (100 µg/kg).",
    "anyLimit": true,
    "analytes": [
     {
@@ -35312,7 +35312,7 @@
   "pear-juice": {
    "name": "Pear juice",
    "status": "chart",
-   "verdict": "Inorganic arsenic in pear juice (median 3.29 µg/kg, from one study) is well under the EU limit for fruit juices (20 µg/kg). Lead (median 1.2 to 3 µg/kg) is well under the EU limit for fruit juices not made only from berries (30 µg/kg). Nickel (median 31 µg/kg, from one study) is well under the EU limit for fruit juices (250 µg/kg).",
+   "verdict": "Inorganic arsenic in pear juice (median 3.29 µg/kg, from one sampling programme) is well under the EU limit for fruit juices (20 µg/kg). Lead (median 1.2 to 3 µg/kg) is well under the EU limit for fruit juices not made only from berries (30 µg/kg). Nickel (median 31 µg/kg, from one sampling programme) is well under the EU limit for fruit juices (250 µg/kg).",
    "anyLimit": true,
    "analytes": [
     {
@@ -35564,7 +35564,7 @@
   "pear": {
    "name": "Pear",
    "status": "chart",
-   "verdict": "Typical measured levels: inorganic arsenic median ≤4.21 µg/kg, from one study; cadmium median 1.2 to 1.5 µg/kg; lead median ≤4 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: inorganic arsenic median ≤4.21 µg/kg, from one sampling programme; cadmium median 1.2 to 1.5 µg/kg; lead median ≤4 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -35817,7 +35817,7 @@
   "peppers": {
    "name": "Peppers",
    "status": "chart",
-   "verdict": "Typical measured levels: inorganic arsenic median ≤20 µg/kg, from one study; cadmium median 4.6 µg/kg; lead median ≤30 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: inorganic arsenic median ≤20 µg/kg, from one sampling programme; cadmium median 4.6 µg/kg; lead median ≤30 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -36090,7 +36090,7 @@
   "pineapple-juice": {
    "name": "Pineapple juice",
    "status": "chart",
-   "verdict": "Inorganic arsenic in pineapple juice (median 0.87 µg/kg, from one study) is well under the EU limit for fruit juices (20 µg/kg). Lead (median 3.2 to 3.9 µg/kg) is well under the EU limit for fruit juices not made only from berries (30 µg/kg).",
+   "verdict": "Inorganic arsenic in pineapple juice (median 0.87 µg/kg, from one sampling programme) is well under the EU limit for fruit juices (20 µg/kg). Lead (median 3.2 to 3.9 µg/kg) is well under the EU limit for fruit juices not made only from berries (30 µg/kg).",
    "anyLimit": true,
    "analytes": [
     {
@@ -36351,7 +36351,7 @@
   "pineapple": {
    "name": "Pineapple",
    "status": "chart",
-   "verdict": "Typical measured levels: inorganic arsenic median 0.74 to 1.28 µg/kg, from one study; cadmium median 18500 to 19000 µg/kg; lead median 21000 to 22300 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: inorganic arsenic median 0.74 to 1.28 µg/kg, from one sampling programme; cadmium median 18500 to 19000 µg/kg; lead median 21000 to 22300 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -36805,7 +36805,7 @@
   "plums": {
    "name": "Plums",
    "status": "chart",
-   "verdict": "Typical measured levels: inorganic arsenic median ≤6.59 µg/kg, from one study; cadmium median 0.1 to 1.27 µg/kg; lead median 8 to 15 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: inorganic arsenic median ≤6.59 µg/kg, from one sampling programme; cadmium median 0.1 to 1.27 µg/kg; lead median 8 to 15 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -37211,7 +37211,7 @@
   "pork-bacon": {
    "name": "Pork bacon",
    "status": "chart",
-   "verdict": "Typical measured levels: total arsenic median ≤3 µg/kg, from one study; cadmium median ≤3 µg/kg, from one study; lead median ≤17.1 µg/kg, from one study. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: total arsenic median ≤3 µg/kg, from one sampling programme; cadmium median ≤3 µg/kg, from one sampling programme; lead median ≤17.1 µg/kg, from one sampling programme. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -37649,7 +37649,7 @@
   "potatoes": {
    "name": "Potatoes",
    "status": "chart",
-   "verdict": "Typical measured levels: inorganic arsenic median ≤8 µg/kg, from one study; cadmium median 16.9 to 17.6 µg/kg; lead median 130 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: inorganic arsenic median ≤8 µg/kg, from one sampling programme; cadmium median 16.9 to 17.6 µg/kg; lead median 130 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -38820,7 +38820,7 @@
   "pumpkin-pie": {
    "name": "Pumpkin pie",
    "status": "chart",
-   "verdict": "Typical measured levels: cadmium median 5 µg/kg, from one study; lead median ≤10 µg/kg, from one study. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: cadmium median 5 µg/kg, from one sampling programme; lead median ≤10 µg/kg, from one sampling programme. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -39199,7 +39199,7 @@
   "raisins": {
    "name": "Raisins",
    "status": "chart",
-   "verdict": "Typical measured levels: total arsenic median ≤10 µg/kg, from one study; cadmium median ≤1 µg/kg; lead median 9.7 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: total arsenic median ≤10 µg/kg, from one sampling programme; cadmium median ≤1 µg/kg; lead median 9.7 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -39474,7 +39474,7 @@
   "ranch-dressing": {
    "name": "Ranch dressing",
    "status": "chart",
-   "verdict": "Typical measured levels: total arsenic median 4.85 µg/kg, from one study; cadmium median 2.1 µg/kg, from one study; lead median 4.65 to 6.65 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: total arsenic median 4.85 µg/kg, from one sampling programme; cadmium median 2.1 µg/kg, from one sampling programme; lead median 4.65 to 6.65 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -39689,7 +39689,7 @@
   "rapeseed-oil": {
    "name": "Rapeseed Oil",
    "status": "chart",
-   "verdict": "Lead in rapeseed oil (median ≤16 µg/kg, from one study) is well under the EU limit for fats and oils (100 µg/kg).",
+   "verdict": "Lead in rapeseed oil (median ≤16 µg/kg, from one sampling programme) is well under the EU limit for fats and oils (100 µg/kg).",
    "anyLimit": true,
    "analytes": [
     {
@@ -39874,7 +39874,7 @@
   "raspberries": {
    "name": "Raspberries",
    "status": "chart",
-   "verdict": "Typical measured levels: total arsenic median ≤10 µg/kg, from one study; cadmium median 5.64 to 7.8 µg/kg; lead median 175 to 198 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: total arsenic median ≤10 µg/kg, from one sampling programme; cadmium median 5.64 to 7.8 µg/kg; lead median 175 to 198 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -40096,7 +40096,7 @@
   "red-wine": {
    "name": "Red wine",
    "status": "chart",
-   "verdict": "Typical measured levels: inorganic arsenic median ≤15 µg/kg, from one study; cadmium median ≤1 µg/kg; lead median 4.4 to 7.25 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: inorganic arsenic median ≤15 µg/kg, from one sampling programme; cadmium median ≤1 µg/kg; lead median 4.4 to 7.25 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -40284,7 +40284,7 @@
   "refried-beans": {
    "name": "Refried beans",
    "status": "chart",
-   "verdict": "Typical measured levels: cadmium median 3 µg/kg, from one study; lead median ≤4 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: cadmium median 3 µg/kg, from one sampling programme; lead median ≤4 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -40739,7 +40739,7 @@
   "rice-flour": {
    "name": "Rice Flour",
    "status": "chart",
-   "verdict": "Inorganic arsenic in rice flour (median 80 µg/kg, from one study) is well under the EU limit for rice flour (250 µg/kg).",
+   "verdict": "Inorganic arsenic in rice flour (median 80 µg/kg, from one sampling programme) is well under the EU limit for rice flour (250 µg/kg).",
    "anyLimit": true,
    "analytes": [
     {
@@ -40924,7 +40924,7 @@
   "rice-noodles": {
    "name": "Rice noodles",
    "status": "chart",
-   "verdict": "Typical measured levels: inorganic arsenic median 50.6 to 52.8 µg/kg, from one study; cadmium median 16.5 µg/kg, from one study; lead median ≤4 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: inorganic arsenic median 50.6 to 52.8 µg/kg, from one sampling programme; cadmium median 16.5 µg/kg, from one sampling programme; lead median ≤4 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -41097,7 +41097,7 @@
   "rice-protein": {
    "name": "Rice protein",
    "status": "chart",
-   "verdict": "Typical measured levels: inorganic arsenic median 45.5 µg/kg, from one study. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: inorganic arsenic median 45.5 µg/kg, from one source group. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -41753,7 +41753,7 @@
   "root-vegetable-purees": {
    "name": "Root Vegetable Purees",
    "status": "chart",
-   "verdict": "Typical measured levels: total arsenic median ≤3 µg/kg, from one study; cadmium median 9.05 µg/kg, from one study; lead median 10.5 µg/kg, from one study. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: total arsenic median ≤3 µg/kg, from one sampling programme; cadmium median 9.05 µg/kg, from one sampling programme; lead median 10.5 µg/kg, from one sampling programme. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -41963,7 +41963,7 @@
   "sage": {
    "name": "Sage",
    "status": "chart",
-   "verdict": "Typical measured levels: total arsenic median ≤160 µg/kg, from one study; cadmium median 11 to 15.6 µg/kg, from one study; lead median 103 to 200 µg/kg, from one study. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: total arsenic median ≤160 µg/kg, from one sampling programme; cadmium median 11 to 15.6 µg/kg, from one sampling programme; lead median 103 to 200 µg/kg, from one sampling programme. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -44206,7 +44206,7 @@
   "sesame": {
    "name": "Sesame seeds",
    "status": "chart",
-   "verdict": "Typical measured levels: total arsenic median ≤18.2 µg/kg; cadmium median 27.7 µg/kg; lead median 3.5 to 20 µg/kg, from one study. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: total arsenic median ≤18.2 µg/kg; cadmium median 27.7 µg/kg; lead median 3.5 to 20 µg/kg, from one sampling programme. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -44438,7 +44438,7 @@
   "shellfish": {
    "name": "Shellfish",
    "status": "chart",
-   "verdict": "Typical measured levels: inorganic arsenic median 19.5 to 38 µg/kg, from one study; cadmium median 26.5 to 30 µg/kg; lead median ≤20 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: inorganic arsenic median 19.5 to 38 µg/kg, from one sampling programme; cadmium median 26.5 to 30 µg/kg; lead median ≤20 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -45363,7 +45363,7 @@
   "soy": {
    "name": "Soy",
    "status": "chart",
-   "verdict": "Typical measured levels: inorganic arsenic median ≤5.5 µg/kg, from one study; cadmium median 12 µg/kg; lead median ≤50 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: inorganic arsenic median ≤5.5 µg/kg, from one sampling programme; cadmium median 12 µg/kg; lead median ≤50 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -45799,7 +45799,7 @@
   "spices": {
    "name": "Spices",
    "status": "chart",
-   "verdict": "Typical measured levels: inorganic arsenic median ≤27 µg/kg, from one study; cadmium median 33.9 to 36 µg/kg; lead median 44 to 182 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: inorganic arsenic median ≤27 µg/kg, from one sampling programme; cadmium median 33.9 to 36 µg/kg; lead median 44 to 182 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -46536,7 +46536,7 @@
   "squash": {
    "name": "Squash",
    "status": "chart",
-   "verdict": "Typical measured levels: inorganic arsenic median 24.2 to 29 µg/kg, from one study; cadmium median 2 µg/kg; lead median 1 to 2 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: inorganic arsenic median 24.2 to 29 µg/kg, from one sampling programme; cadmium median 2 µg/kg; lead median 1 to 2 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -46676,7 +46676,7 @@
   "strawberries": {
    "name": "Strawberries",
    "status": "chart",
-   "verdict": "Typical measured levels: inorganic arsenic median 4.56 to 9.16 µg/kg, from one study; cadmium median 10 µg/kg; lead median 135 to 155 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: inorganic arsenic median 4.56 to 9.16 µg/kg, from one sampling programme; cadmium median 10 µg/kg; lead median 135 to 155 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -46961,7 +46961,7 @@
   "sunflower-oil": {
    "name": "Sunflower Oil",
    "status": "chart",
-   "verdict": "Lead in sunflower oil (median ≤20 µg/kg, from one study) is well under the EU limit for fats and oils (100 µg/kg).",
+   "verdict": "Lead in sunflower oil (median ≤20 µg/kg, from one sampling programme) is well under the EU limit for fats and oils (100 µg/kg).",
    "anyLimit": true,
    "analytes": [
     {
@@ -47148,7 +47148,7 @@
   "sunflower-seeds": {
    "name": "Sunflower Seeds",
    "status": "chart",
-   "verdict": "Cadmium in sunflower seeds (median 196 µg/kg, from one study) is under the EU limit for sunflower seeds (500 µg/kg).",
+   "verdict": "Cadmium in sunflower seeds (median 196 µg/kg, from one sampling programme) is under the EU limit for sunflower seeds (500 µg/kg).",
    "anyLimit": true,
    "analytes": [
     {
@@ -47331,7 +47331,7 @@
   "sweet-potato": {
    "name": "Sweet potato",
    "status": "chart",
-   "verdict": "Cadmium in sweet potato (median 3.5 to 4 µg/kg) is well under the EU limit for root and tuber vegetables (100 µg/kg). Lead (median 6.4 to 8 µg/kg) is well under the EU limit for root and tuber vegetables (100 µg/kg). Nickel (median 67 µg/kg, from one study) is well under the EU limit for root, tuber and bulb vegetables (900 µg/kg).",
+   "verdict": "Cadmium in sweet potato (median 3.5 to 4 µg/kg) is well under the EU limit for root and tuber vegetables (100 µg/kg). Lead (median 6.4 to 8 µg/kg) is well under the EU limit for root and tuber vegetables (100 µg/kg). Nickel (median 67 µg/kg, from one sampling programme) is well under the EU limit for root, tuber and bulb vegetables (900 µg/kg).",
    "anyLimit": true,
    "analytes": [
     {
@@ -47844,7 +47844,7 @@
   "tea": {
    "name": "Tea",
    "status": "chart",
-   "verdict": "Typical measured levels: inorganic arsenic median 13.2 to 22.5 µg/kg, from one study; cadmium median ≤1 µg/kg; lead median ≤1 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: inorganic arsenic median 13.2 to 22.5 µg/kg, from one sampling programme; cadmium median ≤1 µg/kg; lead median ≤1 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -48150,7 +48150,7 @@
   "teething-and-snacks": {
    "name": "Teething And Snacks",
    "status": "chart",
-   "verdict": "Typical measured levels: inorganic arsenic median 27 µg/kg, from one study; cadmium median 17 µg/kg, from one study; lead median 12 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: inorganic arsenic median 27 µg/kg, from one sampling programme; cadmium median 17 µg/kg, from one sampling programme; lead median 12 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -48356,7 +48356,7 @@
   "tilapia": {
    "name": "Tilapia",
    "status": "chart",
-   "verdict": "Typical measured levels: total arsenic median 100 µg/kg, from one study; cadmium median ≤0.95 µg/kg; lead median ≤4 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: total arsenic median 100 µg/kg, from one sampling programme; cadmium median ≤0.95 µg/kg; lead median ≤4 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -48830,7 +48830,7 @@
   "tomato-paste": {
    "name": "Tomato Paste",
    "status": "chart",
-   "verdict": "Typical measured levels: total arsenic median 7.7 µg/kg, from one study; cadmium median 15 to 48.8 µg/kg; lead median ≤74.8 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: total arsenic median 7.7 µg/kg, from one sampling programme; cadmium median 15 to 48.8 µg/kg; lead median ≤74.8 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -49072,7 +49072,7 @@
   "tomato": {
    "name": "Tomato",
    "status": "chart",
-   "verdict": "Nickel in tomato (median ≤40 µg/kg, from one study) is well under the EU limit for fruiting vegetables (400 µg/kg).",
+   "verdict": "Nickel in tomato (median ≤40 µg/kg, from one sampling programme) is well under the EU limit for fruiting vegetables (400 µg/kg).",
    "anyLimit": true,
    "analytes": [
     {
@@ -49581,7 +49581,7 @@
   "turkey": {
    "name": "Turkey",
    "status": "chart",
-   "verdict": "Typical measured levels: total arsenic median ≤3 µg/kg, from one study; cadmium median ≤1 µg/kg; lead median ≤4 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: total arsenic median ≤3 µg/kg, from one sampling programme; cadmium median ≤1 µg/kg; lead median ≤4 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -50061,7 +50061,7 @@
   "vegetable-juice": {
    "name": "Vegetable juice",
    "status": "chart",
-   "verdict": "Typical measured levels: inorganic arsenic median 2.2 to 8 µg/kg, from one study; cadmium median 8.9 to 9 µg/kg; lead median ≤1.9 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: inorganic arsenic median 2.2 to 8 µg/kg, from one sampling programme; cadmium median 8.9 to 9 µg/kg; lead median ≤1.9 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -50532,7 +50532,7 @@
   "vegetable-purees": {
    "name": "Vegetable Purees",
    "status": "chart",
-   "verdict": "Typical measured levels: total arsenic median ≤4 µg/kg; cadmium median 1.4 µg/kg, from one study; lead median ≤7 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: total arsenic median ≤4 µg/kg; cadmium median 1.4 µg/kg, from one sampling programme; lead median ≤7 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -50747,7 +50747,7 @@
   "vegetable-soup": {
    "name": "Vegetable soup",
    "status": "chart",
-   "verdict": "Typical measured levels: total arsenic median 2.15 to 15.1 µg/kg, from one study; cadmium median 4.11 to 5 µg/kg, from one study; lead median ≤4 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: total arsenic median 2.15 to 15.1 µg/kg, from one sampling programme; cadmium median 4.11 to 5 µg/kg, from one sampling programme; lead median ≤4 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -50923,7 +50923,7 @@
   "vegetables-mixed": {
    "name": "Vegetables Mixed",
    "status": "chart",
-   "verdict": "Typical measured levels: cadmium median 9 µg/kg, from one study; lead median ≤4 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: cadmium median 9 µg/kg, from one sampling programme; lead median ≤4 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -51271,7 +51271,7 @@
   "walnuts": {
    "name": "Walnuts",
    "status": "chart",
-   "verdict": "Cadmium in walnuts (median ≤1 µg/kg) is well under the EU limit for tree nuts (200 µg/kg). Nickel (median 3800 µg/kg, from one study) is well under the EU limit for walnuts and other listed nuts (10,000 µg/kg).",
+   "verdict": "Cadmium in walnuts (median ≤1 µg/kg) is well under the EU limit for tree nuts (200 µg/kg). Nickel (median 3800 µg/kg, from one sampling programme) is well under the EU limit for walnuts and other listed nuts (10,000 µg/kg).",
    "anyLimit": true,
    "analytes": [
     {
@@ -51570,7 +51570,7 @@
   "watermelon": {
    "name": "Watermelon",
    "status": "chart",
-   "verdict": "Typical measured levels: total arsenic median ≤3 µg/kg, from one study; cadmium median 20 µg/kg; lead median 160 to 170 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: total arsenic median ≤3 µg/kg, from one sampling programme; cadmium median 20 µg/kg; lead median 160 to 170 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -51786,7 +51786,7 @@
   "wheat-flour": {
    "name": "Wheat flour",
    "status": "chart",
-   "verdict": "Typical measured levels: inorganic arsenic median ≤13.6 µg/kg, from one study; cadmium median 34.5 µg/kg; lead median 4.9 to 4.95 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: inorganic arsenic median ≤13.6 µg/kg, from one sampling programme; cadmium median 34.5 µg/kg; lead median 4.9 to 4.95 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -52429,7 +52429,7 @@
   "whey": {
    "name": "Whey",
    "status": "chart",
-   "verdict": "Typical measured levels: total arsenic median ≤40 µg/kg, from one study; cadmium median ≤5 µg/kg, from one study; lead median ≤3 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: total arsenic median ≤40 µg/kg, from one sampling programme; cadmium median ≤5 µg/kg, from one sampling programme; lead median ≤3 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -52605,7 +52605,7 @@
   "white-bread": {
    "name": "White bread",
    "status": "chart",
-   "verdict": "Typical measured levels: inorganic arsenic median ≤3.5 µg/kg, from one study; cadmium median 21 to 22 µg/kg; lead median ≤5.3 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: inorganic arsenic median ≤3.5 µg/kg, from one sampling programme; cadmium median 21 to 22 µg/kg; lead median ≤5.3 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -52829,7 +52829,7 @@
   "white-cake": {
    "name": "White cake",
    "status": "chart",
-   "verdict": "Typical measured levels: total arsenic median ≤3 µg/kg, from one study; cadmium median 4.7 µg/kg; lead median ≤4 µg/kg, from one study. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: total arsenic median ≤3 µg/kg, from one sampling programme; cadmium median 4.7 µg/kg; lead median ≤4 µg/kg, from one sampling programme. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -53535,7 +53535,7 @@
   "whole-wheat-bread": {
    "name": "Whole wheat bread",
    "status": "chart",
-   "verdict": "Typical measured levels: total arsenic median 9.6 µg/kg, from one study; cadmium median 28 µg/kg, from one study; lead median 4.3 µg/kg, from one study. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: total arsenic median 9.6 µg/kg, from one sampling programme; cadmium median 28 µg/kg, from one sampling programme; lead median 4.3 µg/kg, from one sampling programme. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -53737,7 +53737,7 @@
   "wholemeal-bread": {
    "name": "Wholemeal bread",
    "status": "chart",
-   "verdict": "Typical measured levels: total arsenic median 6.75 to 8 µg/kg, from one study; cadmium median 20 µg/kg, from one study; lead median ≤10 µg/kg, from one study. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: total arsenic median 6.75 to 8 µg/kg, from one sampling programme; cadmium median 20 µg/kg, from one sampling programme; lead median ≤10 µg/kg, from one sampling programme. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -53906,7 +53906,7 @@
   "wine-vinegar": {
    "name": "Wine Vinegar",
    "status": "chart",
-   "verdict": "Typical measured levels: total arsenic median 7.4 to 12.4 µg/kg, from one study; cadmium median ≤2.1 µg/kg, from one study; lead median 19 to 24 µg/kg, from one study. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: total arsenic median 7.4 to 12.4 µg/kg, from one sampling programme; cadmium median ≤2.1 µg/kg, from one sampling programme; lead median 19 to 24 µg/kg, from one sampling programme. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -54036,7 +54036,7 @@
   "wine": {
    "name": "Wine",
    "status": "chart",
-   "verdict": "Typical measured levels: inorganic arsenic median 0.515 to 6.45 µg/kg, from one study; cadmium median ≤0.9 µg/kg, from one study; lead median 8 to 15.3 µg/kg, from one study. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: inorganic arsenic median 0.515 to 6.45 µg/kg, from one sampling programme; cadmium median ≤0.9 µg/kg, from one sampling programme; lead median 8 to 15.3 µg/kg, from one sampling programme. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -54212,7 +54212,7 @@
   "winter-squash": {
    "name": "Winter squash",
    "status": "chart",
-   "verdict": "Typical measured levels: inorganic arsenic median 2.08 to 3.58 µg/kg, from one study; cadmium median 3 µg/kg; lead median 1 to 4 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: inorganic arsenic median 2.08 to 3.58 µg/kg, from one sampling programme; cadmium median 3 µg/kg; lead median 1 to 4 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -54479,7 +54479,7 @@
   "yam": {
    "name": "Yam",
    "status": "chart",
-   "verdict": "Typical measured levels: total arsenic median ≤20 µg/kg, from one study; cadmium median 1 to 2.5 µg/kg, from one study; lead median 10 to 20 µg/kg, from one study. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: total arsenic median ≤20 µg/kg, from one sampling programme; cadmium median 1 to 2.5 µg/kg, from one sampling programme; lead median 10 to 20 µg/kg, from one sampling programme. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -54608,7 +54608,7 @@
   "yogurt": {
    "name": "Yogurt",
    "status": "chart",
-   "verdict": "Typical measured levels: inorganic arsenic median ≤10 µg/kg, from one study; cadmium median ≤1 µg/kg; lead median ≤4 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
+   "verdict": "Typical measured levels: inorganic arsenic median ≤10 µg/kg, from one sampling programme; cadmium median ≤1 µg/kg; lead median ≤4 µg/kg. No matching EU or FDA limit for this food has been verified into our register yet, so no limit marker is drawn.",
    "anyLimit": false,
    "analytes": [
     {
@@ -54869,7 +54869,7 @@
   "zucchini": {
    "name": "Zucchini",
    "status": "chart",
-   "verdict": "Nickel in zucchini (median ≤40 µg/kg, from one study) is well under the EU limit for fruiting vegetables (400 µg/kg).",
+   "verdict": "Nickel in zucchini (median ≤40 µg/kg, from one sampling programme) is well under the EU limit for fruiting vegetables (400 µg/kg).",
    "anyLimit": true,
    "analytes": [
     {
