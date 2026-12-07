@@ -9,35 +9,37 @@ matrix: processed-babyfood-fruits-vegetables-mixtures-yogurts-meats
 limit_value: 10
 limit_unit: ppb
 indexed_value_label: FDA action level
-indexed_scope_label: Fruits, non-root vegetables, mixtures, yogurts, custards and puddings, and single-ingredient meats
+indexed_scope_label: Fruits, vegetables other than single-ingredient carrot or sweet potato foods, mixtures, yogurts, custards and puddings, and single-ingredient meats
 indexed_summary: >-
   In January 2025, the U.S. Food and Drug Administration issued a nonbinding
   action level of 10 ppb (10 µg/kg) for lead in certain packaged foods marketed
   for babies and children under two. It covers fruit, vegetables other than
-  single-ingredient root vegetables, mixtures, yogurt, custards and puddings,
-  and single-ingredient meats. Single-ingredient root vegetables and dry infant
-  cereals each have a separate 20 ppb action level.
+  single-ingredient carrot or sweet potato foods, mixtures (including mixtures
+  such as carrot and white potato), yogurt, custards and puddings, and
+  single-ingredient meats. Single-ingredient foods made from carrots or sweet
+  potatoes (water or preservatives allowed) and dry infant cereals each have a
+  separate 20 ppb action level.
 status: finalized
 status_label: Final guidance
 effective_date: null
 sunset_date: null
 source_url: https://www.fda.gov/regulatory-information/search-fda-guidance-documents/guidance-industry-action-levels-lead-processed-food-intended-babies-and-young-children
 source_refs: ["[[sources/fda-ctz-Pb-babyfood-2025]]"]
-title: "FDA Closer to Zero — 10 ppb Lead Action Level for Processed Baby Food (Fruits, Non-Root Vegetables, Mixtures, Yogurts, Custards/Puddings, Single-Ingredient Meats)"
-hero_title: "FDA Closer to Zero \u2014 10 ppb Lead Action Level for Processed Baby Food"
+title: "FDA Closer to Zero: 10 ppb Lead Action Level for Processed Baby Food (Fruits, Other Vegetables, Mixtures, Yogurts, Custards/Puddings, Single-Ingredient Meats)"
+hero_title: "FDA Closer to Zero: 10 ppb Lead Action Level for Processed Baby Food"
 dek: "US FDA guidance sets a lead action level for selected processed foods intended for babies and young children, including fruits, vegetables, mixtures, yogurts and meats."
 wiki_doi: null
-updated: 2026-11-16
+updated: 2026-12-07
 audience: [regulator, educator]
 hero_image: /static/heroes/infant-food-purees-unmarked-bowls.webp
 hero_image_alt: "Five unmarked ceramic bowls of smooth pureed foods illustrating fda ctz Pb babyfood 10ppb research context."
 ---
 
-# FDA Closer to Zero — 10 ppb Lead Action Level for Processed Baby Food (Fruits, Non-Root Vegetables, Mixtures, Yogurts, Custards/Puddings, Single-Ingredient Meats)
+# FDA Closer to Zero: 10 ppb Lead Action Level for Processed Baby Food (Fruits, Other Vegetables, Mixtures, Yogurts, Custards/Puddings, Single-Ingredient Meats)
 
 ## Overview
 
-Under the Closer to Zero program, the US Food and Drug Administration has established a 10 ppb action level for lead in a consolidated category of processed foods intended for babies and young children less than two years of age ([[sources/fda-ctz-Pb-babyfood-2025|FDA CTZ Pb 2025]]). The category covers fruits (single-ingredient or combination), vegetables excluding single-ingredient root vegetables (single-ingredient or combination), mixtures including grain-based and meat-based mixtures, yogurts, custards and puddings, and single-ingredient meats. Root vegetables and dry infant cereals are addressed by separate action levels under the same program, because the occurrence data supported neither a tighter uniform level across all matrices nor equivalent achievability at 10 ppb for those two categories ([[sources/fda-ctz-Pb-babyfood-2025|FDA CTZ Pb 2025]]).
+Under the Closer to Zero program, the US Food and Drug Administration has established a 10 ppb action level for lead in a consolidated category of processed foods intended for babies and young children less than two years of age ([[sources/fda-ctz-Pb-babyfood-2025|FDA CTZ Pb 2025]]). The category covers fruits (single-ingredient or combination), vegetables other than single-ingredient carrot or sweet potato foods (single-ingredient or combination), mixtures including grain-based and meat-based mixtures (and mixtures such as carrot and white potato), yogurts, custards and puddings, and single-ingredient meats. Single-ingredient foods made from carrots or sweet potatoes (water or preservatives allowed) and dry infant cereals are addressed by separate 20 ppb action levels under the same program, because the occurrence data supported neither a tighter uniform level across all matrices nor equivalent achievability at 10 ppb for those two categories ([[sources/fda-ctz-Pb-babyfood-2025|FDA CTZ Pb 2025]]).
 
 ## Scope
 
@@ -61,7 +63,7 @@ Suppose a laboratory reports **12 µg/kg of lead (12 ppb)** in a packaged purée
 
 | Product | FDA lead action level | How 12 µg/kg compares |
 | --- | --- | --- |
-| Carrot-only purée | 20 ppb, single-ingredient root vegetable | Below the action level |
+| Carrot-only purée | 20 ppb, single-ingredient carrot or sweet potato food | Below the action level |
 | Carrot and apple purée | 10 ppb, mixture | Above the action level |
 
 The comparison tells you where the tested sample falls relative to the applicable action level. FDA also weighs factors such as confidence in the measurement when considering enforcement. A child's total lead exposure depends on how much they eat and on other sources of lead ([[sources/fda-ctz-Pb-babyfood-2025|FDA final lead guidance]]).
@@ -117,11 +119,11 @@ For the Category 1 lead comparison layer, see [[products/lead-benchmark-context]
 
 ### Which products fall under the 10 ppb lead action level?
 
-The guidance covers packaged foods marketed for children younger than two, including fruit preparations, vegetables other than single-ingredient root vegetables, mixed foods, yogurt, custards, puddings and single-ingredient meats ([[sources/fda-ctz-Pb-babyfood-2025|FDA final lead guidance]]).
+The guidance covers packaged foods marketed for children younger than two, including fruit preparations, vegetables other than single-ingredient carrot or sweet potato foods, mixed foods (including mixtures such as carrot and white potato), yogurt, custards, puddings and single-ingredient meats ([[sources/fda-ctz-Pb-babyfood-2025|FDA final lead guidance]]).
 
 ### Which action level applies to a puree made only from carrots?
 
-FDA's 20 ppb category covers single-ingredient root-vegetable baby food, so it applies to a covered carrot-only puree. A covered puree that combines carrots with another food, such as apples, falls into the 10 ppb mixtures category ([[sources/fda-ctz-Pb-babyfood-2025|FDA final lead guidance]]).
+FDA's 20 ppb category covers single-ingredient foods made from carrots or sweet potatoes (water or preservatives allowed), so it applies to a covered carrot-only puree. A covered puree that combines carrots with another food, such as apples, falls into the 10 ppb mixtures category ([[sources/fda-ctz-Pb-babyfood-2025|FDA final lead guidance]]).
 
 ### Does the 10 ppb level cover infant formula?
 

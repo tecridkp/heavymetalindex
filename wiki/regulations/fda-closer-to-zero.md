@@ -11,9 +11,11 @@ indexed_summary: >-
   Closer to Zero is the U.S. Food and Drug Administration's program to reduce
   children's dietary exposure to lead, cadmium, inorganic arsenic, and mercury.
   FDA issues guidance by contaminant and food category. The January 2025 final
-  lead guidance sets nonbinding action levels of 10 ppb for specified packaged
-  foods marketed for children under two and 20 ppb each for single-ingredient
-  root-vegetable foods and dry infant cereals.
+  lead guidance sets nonbinding action levels of 10 ppb for fruits, vegetables
+  other than single-ingredient carrot or sweet potato foods, mixtures, yogurts,
+  custards or puddings, and single-ingredient meats, and 20 ppb each for
+  single-ingredient foods made from carrots or sweet potatoes (water or
+  preservatives allowed) and dry infant cereals.
 effective_date: 2021-04-01
 source_url: https://www.fda.gov/food/environmental-contaminants-food/closer-zero-reducing-childhood-exposure-heavy-metals-foods
 indexed_actions:
@@ -22,22 +24,22 @@ indexed_actions:
   - regulations/fda-ctz-Pb-cereal-20ppb
   - regulations/fda-iAs-rice-cereal-100ppb
 sunset_date: null
-title: "FDA Closer to Zero — Program Overview"
+title: "FDA Closer to Zero: Program Overview"
 dek: "A US FDA program reducing childhood dietary exposure to lead, cadmium, inorganic arsenic and mercury through action levels for foods consumed by babies and young children."
 wiki_doi: null
-updated: 2026-11-16
+updated: 2026-12-07
 audience: [regulator, educator]
 hero_image: /static/heroes/infant-food-purees-unmarked-bowls.webp
 hero_image_alt: "Five unmarked ceramic bowls of smooth pureed foods illustrating fda closer to zero research context."
 ---
 
-# FDA Closer to Zero — Program Overview
+# FDA Closer to Zero: Program Overview
 
 ## Overview
 
 Closer to Zero is the US Food and Drug Administration's program to reduce childhood dietary exposure to lead, cadmium, inorganic arsenic, and mercury by setting action levels for foods commonly consumed by babies and young children under two years of age ([[sources/fda-ctz-Pb-babyfood-2025|FDA CTZ Pb 2025]]). The program launched in April 2021 and is iterative by design: FDA collects occurrence data through its Toxic Elements Program and Total Diet Study, publishes draft action levels for industry comment, finalizes guidance, then uses the finalized levels in enforcement decisions under 21 CFR 109.6(d) and section 402(a)(1) of the Federal Food, Drug, and Cosmetic Act ([[sources/fda-ctz-Pb-babyfood-2025|FDA CTZ Pb 2025]]).
 
-When developing the January 2025 lead guidance, FDA considered modeled dietary exposure, the dietary lead Interim Reference Level, and how often samples in the relevant food category met the proposed level. FDA calls that share of samples achievability. The Codex Committee on Contaminants in Foods also considers how frequently sampled foods meet proposed levels when evaluating changes to its maximum levels ([[sources/fda-ctz-Pb-babyfood-2025|FDA final lead guidance]]; [[sources/codex-cccf17-2024|Codex CCCF17 2024]]).
+When developing the January 2025 lead guidance, FDA considered modeled dietary exposure, the dietary lead Interim Reference Level, and how often samples in the relevant food category met the proposed level. FDA calls that share of samples achievability ([[sources/fda-ctz-Pb-babyfood-2025|FDA final lead guidance]]). The Codex Committee on Contaminants in Foods also considers how frequently sampled foods meet proposed levels when evaluating changes to its maximum levels ([[sources/codex-cccf17-2024|Codex CCCF17 2024]]).
 
 ## Scope
 
@@ -80,7 +82,7 @@ For product-level evidence, see [[products/fruit-purees|fruit purees]], [[produc
 
 ### Does FDA use one action level for all baby foods?
 
-FDA sets action levels for particular metals and food categories. The January 2025 lead guidance assigns 10 ppb to its covered fruit, vegetable, mixture and other categories, and 20 ppb each to single-ingredient root vegetables and dry infant cereals ([[sources/fda-ctz-Pb-babyfood-2025|FDA final lead guidance]]).
+FDA sets action levels for particular metals and food categories. The January 2025 lead guidance assigns 10 ppb to fruits, vegetables other than single-ingredient carrot or sweet potato foods, mixtures, yogurts, custards or puddings, and single-ingredient meats, and 20 ppb each to single-ingredient foods made from carrots or sweet potatoes (water or preservatives allowed) and dry infant cereals ([[sources/fda-ctz-Pb-babyfood-2025|FDA final lead guidance]]).
 
 ### Can both the lead and inorganic arsenic action levels apply to infant rice cereal?
 
@@ -92,7 +94,7 @@ FDA can consider the action level for a covered food alongside other factors, in
 
 ## Sources
 
-- [[sources/fda-ctz-Pb-babyfood-2025|FDA CTZ Pb 2025]] — FDA, 2025. Action Levels for Lead in Processed Food Intended for Babies and Young Children: Guidance for Industry (evidence tier A, US government work).
+- [[sources/fda-ctz-Pb-babyfood-2025|FDA CTZ Pb 2025]]. FDA, 2025. Action Levels for Lead in Processed Food Intended for Babies and Young Children: Guidance for Industry (evidence tier A, US government work).
 
 <!-- BEGIN: hmi-page-references -->
 ## References
