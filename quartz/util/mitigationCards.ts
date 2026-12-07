@@ -370,7 +370,9 @@ function flipInfo(text: string, e: Effect, resolved: Resolved): string {
   const word = directionWord(resolved.result).toLowerCase()
   const qualitative = / \(qualitative\)/.test(text) ? " (qualitative)" : ""
   const opening = `${band.label} ${word}, following the recommended arm${qualitative}.`
-  const calc = /HMI calculates the relative change from the retained source means: [\s\S]*? × 100 = [^.]+\./
+  // The recorded percent may contain a decimal point (525.7%, 7400.0%).
+  // Do not stop the match at that point, or the leftover digits glue onto the new sentence.
+  const calc = /HMI calculates the relative change from the retained source means: [\s\S]*? × 100 = [+\-]?[\d,]+(?:\.\d+)?%\./
   let rest = text.replace(
     /^(High|Moderate|Low|Low to Moderate|Moderate to High|Not quantified|No change|Uncertain) [^.]*\.\s*/,
     "",

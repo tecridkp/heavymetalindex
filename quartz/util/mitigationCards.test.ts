@@ -217,7 +217,7 @@ function effectChip(e: { band: string; analyte: string; dir: string; abbrev: str
 
 function chipRow(
   id: string,
-  effects: { band: string; analyte: string; dir: string; abbrev: string; label: string; start?: number; end?: number }[],
+  effects: { band: string; analyte: string; dir: string; abbrev: string; label: string; start?: number; end?: number; info?: string }[],
   design = "Measured paired comparison or trial. Test conditions.",
 ) {
   
@@ -254,6 +254,17 @@ function chipNotes(html: string): string[] {
 function effectAria(html: string): string[] {
   return [...html.matchAll(/class="hmi-level-button[^"]*"[^>]*aria-label="([^"]+)"/g)].map((m) => m[1])
 }
+
+function decodeAttr(s: string) {
+  return s.replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">")
+}
+
+function popoverInfo(html: string): string[] {
+  return [...html.matchAll(/<div class="hmi-control-effect"[^>]*>[\s\S]*?class="hmi-info-button" data-info-content="([^"]+)"/g)].map((m) => decodeAttr(m[1]))
+}
+
+/** Leftover digits from a percent whose decimal point ended the old replacement too early. */
+const POPOVER_STRAY = /%\s*lower\.\d|lower\.\d+%|%\s*higher\.\d|higher\.\d+%/
 
 test("signedPercent formats the recorded contrast, including thousands", () => {
   assert.equal(signedPercent(10, 750), "+7,400%")
@@ -350,6 +361,78 @@ test("the real Spinach irrigation and cooking chips no longer say Increased", ()
     assert.match(info, /following the recommended arm/)
     assert.doesNotMatch(info, /High increased/)
   }
+})
+
+test("popover replacement keeps a decimal recorded percent intact, leaving no leftover digits", () => {
+  // 525.7% is the recorded contrast (1050 to 6570). The old regex stopped at the decimal and left ".7%.".
+  const infoIn =
+    "High increased. HMI calculates the relative change from the retained source means: (6570 − 1050) / 1050 × 100 = 525.7%. This is a descriptive contrast of means; no confidence interval or significance test is inferred. Higher arsenic with contaminated irrigation water."
+  const r = chipRow("spinach-control-3-0", [
+    { band: "High", analyte: "Total arsenic", dir: "Increased", abbrev: "tAs", label: "Higher arsenic with contaminated irrigation water", start: 1050, end: 6570, info: infoIn },
+  ])
+  const info = popoverInfo(orientEffectChips(r, ["F1"]))[0]
+  assert.match(info, /\(1050 - 6570\) \/ 6570 × 100 = 84% lower\. This is a descriptive contrast of means/)
+  assert.doesNotMatch(info, POPOVER_STRAY)
+  assert.doesNotMatch(info, /525\.7|lower\.7/)
+})
+
+test("popover replacement keeps a trailing-zero percent intact, leaving no leftover .0%", () => {
+  // 7400.0% is written with a trailing decimal, same as the generator's toFixed(1).
+  const infoIn =
+    "High increased. HMI calculates the relative change from the retained source means: (750 − 10) / 10 × 100 = 7400.0%. This is a descriptive contrast of means; no confidence interval or significance test is inferred. Higher arsenic with contaminated cooking water."
+  const r = chipRow("spinach-control-8-0", [
+    { band: "High", analyte: "Total arsenic", dir: "Increased", abbrev: "tAs", label: "Higher arsenic with contaminated cooking water", start: 10, end: 750, info: infoIn },
+  ])
+  const info = popoverInfo(orientEffectChips(r, ["F1"]))[0]
+  assert.match(info, /\(10 - 750\) \/ 750 × 100 = 98\.7% lower\. This is a descriptive contrast of means/)
+  assert.doesNotMatch(info, POPOVER_STRAY)
+  assert.doesNotMatch(info, /7400|lower\.0/)
+})
+
+test("popover replacement also swallows an integer percent with no decimal point", () => {
+  // 30% up (100 to 130) flips to a 23.1% drop. An integer original must be replaced in full too.
+  const infoIn =
+    "Moderate increased. HMI calculates the relative change from the retained source means: (130 − 100) / 100 × 100 = 30%. This is a descriptive contrast of means; no confidence interval or significance test is inferred. Higher lead with the other arm."
+  const r = chipRow("t-int-pct", [
+    { band: "Moderate", analyte: "Lead", dir: "Increased", abbrev: "Pb", label: "Higher lead with the other arm", start: 100, end: 130, info: infoIn },
+  ])
+  const info = popoverInfo(orientEffectChips(r, ["F1"]))[0]
+  assert.match(info, /\(100 - 130\) \/ 130 × 100 = 23\.1% lower\. This is a descriptive contrast of means/)
+  assert.doesNotMatch(info, POPOVER_STRAY)
+  assert.doesNotMatch(info, / = 30%/)
+})
+
+test("the real Spinach irrigation and cooking popovers are complete sentences with no leftover percent fragments", () => {
+  const t = fs.readFileSync("wiki/ingredients/spinach.md", "utf8")
+  const rows = t.match(MITIGATION_ROW) ?? []
+  const irrigation = rows.find((x) => x.includes('id="mitigation-ingredient-spinach-control-3-0"'))!
+  const cooking = rows.find((x) => x.includes('id="mitigation-ingredient-spinach-control-8-0"'))!
+  const irrigationInfo = popoverInfo(foldMitigationExplorer(wrapExplorer(irrigation)))[0]
+  const cookingInfo = popoverInfo(foldMitigationExplorer(wrapExplorer(cooking)))[0]
+  assert.equal(
+    irrigationInfo,
+    "High decreased, following the recommended arm. HMI calculates the relative change from the retained source means, from the non-recommended arm to the recommended arm: (1050 - 6570) / 6570 × 100 = 84% lower. This is a descriptive contrast of means; no confidence interval or significance test is inferred. Higher arsenic with contaminated irrigation water. Spinach leaf total arsenic. 0 versus 500 µg/L irrigation arsenic. Dry weight. Open for all linked outcomes and uncertainty.",
+  )
+  assert.equal(
+    cookingInfo,
+    "High decreased, following the recommended arm. HMI calculates the relative change from the retained source means, from the non-recommended arm to the recommended arm: (10 - 750) / 750 × 100 = 98.7% lower. This is a descriptive contrast of means; no confidence interval or significance test is inferred. Higher arsenic with contaminated cooking water. Market spinach total arsenic. Clean versus 1,000 µg/L cooking water. Fresh weight. Open for all linked outcomes and uncertainty.",
+  )
+})
+
+test("after fold, no published effect popover contains a leftover percent fragment", () => {
+  const bad: string[] = []
+  for (const f of fs.readdirSync("wiki/ingredients").filter((x) => x.endsWith(".md"))) {
+    const text = fs.readFileSync(`wiki/ingredients/${f}`, "utf8")
+    if (!text.includes("data-mitigation-row")) continue
+    for (const original of text.match(new RegExp(MITIGATION_ROW.source, "g")) ?? []) {
+      const id = (original.match(/<tr\b[^>]*\bid="mitigation-ingredient-([^"]+)"/) ?? [])[1]
+      const out = foldMitigationExplorer(wrapExplorer(original))
+      for (const [i, info] of popoverInfo(out).entries()) {
+        if (POPOVER_STRAY.test(info)) bad.push(`${f}:${id}#${i}: ${info}`)
+      }
+    }
+  }
+  assert.deepEqual(bad, [])
 })
 
 test("the real Spinach sourcing headlines are tagged Observational and the water rows are not", () => {
