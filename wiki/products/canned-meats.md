@@ -43,13 +43,13 @@ hero_image_alt: "An unmarked open tin and a separate dish of pale shredded cooke
  </div>
  <div>
  <dt>HMT&amp;C staff (internal)</dt>
- <dd>HMT&amp;C certification thresholds for products in this row are developed under the certification program at <a href="https://heavymetalcertified.com">heavymetalcertified.com</a>, not on this public page. The Index and HMT&amp;C operate on the same evidence base but apply different publication rules; see the <a href="/methodology">methodology</a> for the separation.</dd>
+ <dd>HMT&amp;C certification thresholds for products in this row are developed under the certification program, not on this public page. The Index and HMT&amp;C operate on the same evidence base but apply different publication rules; see the <a href="/methodology">methodology</a> for the separation.</dd>
  </div>
 </dl>
 
 ## Methodology
 
-This page reports what the cited sources say about heavy-metal concentrations in commercially canned meat and meat products. Speciation is non-substitutable (inorganic arsenic vs total arsenic, methylmercury vs total mercury, hexavalent chromium vs total chromium). Basis is preserved (finished product wet weight as purchased unless the source specifies otherwise; see each evidence row for the basis label). Non-detect handling follows each source's reporting convention. Pooling is avoided across detection limits, time periods, geographies, and analytical-basis differences. Tin concentrations in canned meat represent the combined contribution from the meat matrix and migration from the tinplate or tin-free steel can lining; the two contributions are not separable from the measurement data reported in the cited studies. HMT&C certification thresholds for products in this row are developed under the certification program at heavymetalcertified.com, not on this page; this public page reports literature evidence only.
+This page reports what the cited sources say about heavy-metal concentrations in commercially canned meat and meat products. Speciation is non-substitutable (inorganic arsenic vs total arsenic, methylmercury vs total mercury, hexavalent chromium vs total chromium). Basis is preserved (finished product wet weight as purchased unless the source specifies otherwise; see each evidence row for the basis label). Non-detect handling follows each source's reporting convention. Pooling is avoided across detection limits, time periods, geographies, and analytical-basis differences. Tin concentrations in canned meat represent the combined contribution from the meat matrix and migration from the tinplate or tin-free steel can lining; the two contributions are not separable from the measurement data reported in the cited studies. HMT&C certification thresholds for products in this row are developed under the certification program, not on this page; this public page reports literature evidence only.
 
 The applicable regulatory jurisdictions for this row are: **FDA, USDA (meat/poultry inspection), EU, Codex**.
 
@@ -205,7 +205,7 @@ Practical interventions to reduce heavy-metal load in canned meat, ordered by im
 
 ## How standards math uses this page
 
-HMT&C certification thresholds for this row are developed under the certification program at heavymetalcertified.com, not on this page. The row-standard for this row is a government-limit lookup in the native finished-product wet-weight basis; it is not a per-source decoration of any single value cited on this page. This public page reports literature evidence only.
+HMT&C certification thresholds for this row are developed under the certification program, not on this page. The row-standard for this row is a government-limit lookup in the native finished-product wet-weight basis; it is not a per-source decoration of any single value cited on this page. This public page reports literature evidence only.
 
 ## Historical recalls and enforcement
 
