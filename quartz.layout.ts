@@ -112,6 +112,10 @@ export const defaultContentPageLayout: PageLayout = {
   // a tool no one could see. It moves to the shared afterBody (visible), where it
   // self-gates to the one page whose type is "brand-pre-screen-tool".
   beforeBody: [
+    // At a glance: typical measured levels against verified limits, first on
+    // every ingredient page (self-gates; null elsewhere). Data is built by
+    // tools/at-a-glance/build-at-a-glance.mjs.
+    Component.AtAGlance(),
     Component.ProductEvidenceSummary(),
   ],
   // Curated left rail (Examine-style): a slim search, the per-page section nav,
