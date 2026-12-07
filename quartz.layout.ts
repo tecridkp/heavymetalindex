@@ -47,6 +47,9 @@ export const sharedPageComponents: SharedLayout = {
   head: Component.Head(),
   header: [Component.TopNav()],
   afterBody: [
+    // Next step: test a lot, see certified lots, ask IndexPro, limit-change
+    // signup. Self-gates to ingredient and product-category pages.
+    Component.NextStep(),
     // Self-gates to type === "brand-pre-screen-tool" (null everywhere else).
     // Lives here, visible, instead of the hidden beforeBody `.page-header`.
     Component.BrandPreScreenTool(),

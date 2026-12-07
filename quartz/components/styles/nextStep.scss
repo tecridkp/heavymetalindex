@@ -1,0 +1,68 @@
+// Next step block (NextStep.tsx). Mobile first: one column of large tap
+// targets; two columns when the article column is wide enough.
+.hmi-next-step {
+  container-type: inline-size;
+  margin: 2.5rem 0 1.5rem;
+  padding: 18px 16px 8px;
+  border: 1px solid #dfd2d7;
+  border-top: 3px solid #7b153b;
+  border-radius: 2px;
+  background: #fffdfb;
+}
+.hmi-next-step-label {
+  margin: 0 0 12px;
+  font-family: var(--bodyFont);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #7b153b;
+}
+.hmi-next-step-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+  li {
+    margin: 0;
+    padding: 0;
+  }
+}
+@container (min-width: 560px) {
+  .hmi-next-step-list {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+.hmi-next-step-action {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-height: 44px;
+  padding: 12px 14px;
+  border: 1px solid #dfd2d7;
+  border-radius: 2px;
+  background: #fff;
+  text-decoration: none;
+  color: #32242a;
+  strong {
+    color: #7b153b;
+    font-size: 15px;
+  }
+  span {
+    font-size: 13px;
+    line-height: 1.45;
+    color: #66565e;
+  }
+  &:hover,
+  &:focus-visible {
+    border-color: #7b153b;
+  }
+}
+.hmi-next-step-secondary {
+  display: inline-block;
+  margin: 6px 0 0 14px;
+  font-size: 13px;
+  color: #7b153b;
+}
