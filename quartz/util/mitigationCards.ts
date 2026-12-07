@@ -209,6 +209,19 @@ function labelText(label: string) {
 const OTHERS = "Other comparisons are listed in the evidence drawer."
 const OTHERS_ADVERSE = "Some other comparisons show no benefit or a rise (see the evidence drawer)."
 
+
+/** True when the row's design sentence starts with Observational. */
+export function isObservational(row: string): boolean {
+  const m = row.match(/Design, applicability and operating conditions<\/p><p>([\s\S]*?)<\/p>/)
+  if (!m) return false
+  return /^observational\b/i.test(decode(m[1]).trim())
+}
+
+function withDesignTag(row: string, line: string) {
+  if (!line || !isObservational(row)) return line
+  return /\bObservational\.$/.test(line) ? line : `${line} Observational.`
+}
+
 export function controlHeadline(row: string, codes?: string[]): string {
   const effects = rowEffects(row, codes ?? MITIGATION_ORIENTATION[rowId(row)])
   if (!effects.length) return ""
@@ -218,7 +231,10 @@ export function controlHeadline(row: string, codes?: string[]): string {
 
   // Nothing measured: guidance only.
   if (!directional.length) {
-    return context.length ? `Guidance only for ${list([...new Set(context.map(name))])}, no measured change.` : ""
+    return withDesignTag(
+      row,
+      context.length ? `Guidance only for ${list([...new Set(context.map(name))])}, no measured change.` : "",
+    )
   }
 
   // Advice not tested: name the one measured contrast, claim no effect.
@@ -230,7 +246,7 @@ export function controlHeadline(row: string, codes?: string[]): string {
     const head = labels.length
       ? `Not tested as a control. Measured: ${labels.slice(0, 3).join("; ")}.`
       : "Not tested as a control."
-    return more ? `${head} ${OTHERS}` : head
+    return withDesignTag(row, more ? `${head} ${OTHERS}` : head)
   }
 
   // One treatment/comparator pair: the lowest-numbered pair that has a measured direction.
@@ -261,8 +277,171 @@ export function controlHeadline(row: string, codes?: string[]): string {
   if (elsewhere.length) {
     line += " " + (elsewhere.some((r) => r.result !== "lower") ? OTHERS_ADVERSE : OTHERS)
   }
-  return line
+  return withDesignTag(row, line)
 }
+
+function formatPercentPoints(abs: number): string {
+  if (abs >= 1000) return Math.round(abs).toLocaleString("en-US")
+  const rounded = Math.round(abs * 10) / 10
+  return Number.isInteger(rounded) ? String(rounded) : rounded.toFixed(1)
+}
+
+/** Signed percent of end versus start, e.g. +7,400% or -7%. */
+export function signedPercent(start: number | undefined, end: number | undefined): string {
+  if (start === undefined || end === undefined || !(start > 0) || !Number.isFinite(end)) return ""
+  const signed = (100 * (end - start)) / start
+  if (!Number.isFinite(signed) || signed === 0) return ""
+  const sign = signed > 0 ? "+" : "-"
+  return `${sign}${formatPercentPoints(Math.abs(signed))}%`
+}
+
+function flippedPercentWords(start: number, end: number): string {
+  // From the non-recommended arm (end) to the recommended arm (start).
+  if (!(start > 0) || !(end > 0)) return ""
+  const signed = (100 * (start - end)) / end
+  if (!Number.isFinite(signed) || signed === 0) return ""
+  const word = signed < 0 ? "lower" : "higher"
+  return `${formatPercentPoints(Math.abs(signed))}% ${word}`
+}
+
+function directionWord(result: "lower" | "raise" | "flat"): string {
+  return result === "lower" ? "Decreased" : result === "raise" ? "Increased" : "No clear change"
+}
+
+function chipBand(band: string): { css: string; label: string; bars: number } {
+  if (band === "low") return { css: "low", label: "Low", bars: 1 }
+  if (band === "moderate") return { css: "moderate", label: "Moderate", bars: 2 }
+  if (band === "high") return { css: "high", label: "High", bars: 3 }
+  if (band === "low-moderate") return { css: "unknown", label: "Low to Moderate", bars: 0 }
+  if (band === "moderate-high") return { css: "unknown", label: "Moderate to High", bars: 0 }
+  return { css: "unknown", label: "Not quantified", bars: 0 }
+}
+
+function levelIconSvg(bars: number): string {
+  return [0, 1, 2]
+    .map((i) => {
+      const opacity = i < bars ? 1 : 0.2
+      return `<rect x="${1 + i * 7}" y="${14 - i * 5}" width="4" height="${5 + i * 5}" opacity="${opacity}"/>`
+    })
+    .join("")
+}
+
+function attrEsc(s: string) {
+  return esc(s).replace(/"/g, "&quot;")
+}
+
+function setNote(div: string, text: string) {
+  return div.replace(/<span class="hmi-row-note">[\s\S]*?<\/span>/, `<span class="hmi-row-note">${esc(text)}</span>`)
+}
+
+function setAria(div: string, label: string) {
+  return div.replace(
+    /(<button\b[^>]*class="hmi-level-button[^"]*"[^>]*aria-label=")[^"]*(")/,
+    `$1${attrEsc(label)}$2`,
+  )
+}
+
+function setBandButton(div: string, css: string, label: string, bars: number) {
+  let out = div.replace(
+    /(<button\b[^>]*class="hmi-level-button )hmi-level-[^"\s]+/,
+    `$1hmi-level-${css}`,
+  )
+  out = out.replace(
+    /(<button\b[^>]*class="hmi-level-button[\s\S]*?<svg class="hmi-level-icon"[^>]*>)[\s\S]*?(<\/svg><span>)[^<]*/,
+    `$1${levelIconSvg(bars)}$2${esc(label)}`,
+  )
+  return out
+}
+
+function setInfo(div: string, update: (text: string) => string) {
+  return div.replace(/(data-info-content=")([^"]*)"/, (_m, open: string, text: string) => {
+    const next = update(decode(text))
+    return `${open}${attrEsc(next)}"`
+  })
+}
+
+function analyteAbbrev(note: string, fallback: string) {
+  const left = note.split(" · ")[0]?.trim()
+  return left || fallback
+}
+
+function flipInfo(text: string, e: Effect, resolved: Resolved): string {
+  const band = chipBand(resolved.band)
+  const word = directionWord(resolved.result).toLowerCase()
+  const qualitative = / \(qualitative\)/.test(text) ? " (qualitative)" : ""
+  const opening = `${band.label} ${word}, following the recommended arm${qualitative}.`
+  const calc = /HMI calculates the relative change from the retained source means: [\s\S]*? × 100 = [^.]+\./
+  let rest = text.replace(
+    /^(High|Moderate|Low|Low to Moderate|Moderate to High|Not quantified|No change|Uncertain) [^.]*\.\s*/,
+    "",
+  )
+  const flipped =
+    e.start !== undefined && e.end !== undefined ? flippedPercentWords(e.start, e.end) : ""
+  if (flipped && e.start !== undefined && e.end !== undefined) {
+    const sentence = `HMI calculates the relative change from the retained source means, from the non-recommended arm to the recommended arm: (${e.start} - ${e.end}) / ${e.end} × 100 = ${flipped}.`
+    rest = calc.test(rest) ? rest.replace(calc, sentence) : `${sentence} ${rest}`
+  } else if (calc.test(rest)) {
+    rest = rest.replace(
+      calc,
+      (m) => `The recorded contrast of the non-recommended arm was: ${m.slice("HMI calculates the relative change from the retained source means: ".length)}`,
+    )
+  }
+  return `${opening} ${rest}`.replace(/\s{2,}/g, " ").trim()
+}
+
+/**
+ * Rewrite visible effect chips so they never contradict the headline:
+ *   T  already describes following the advice, left as is
+ *   F  direction and size are inverted to the recommended arm
+ *   N  the advice was not tested, so the chip names the compared arm
+ *   S  shown as no clear change, not as a rise or drop
+ */
+export function orientEffectChips(row: string, codes?: string[]): string {
+  if (!row.includes("hmi-control-effect") || row.includes("data-chip-oriented")) return row
+  const effects = rowEffects(row, codes ?? MITIGATION_ORIENTATION[rowId(row)])
+  let i = 0
+  return row.replace(/<div class="hmi-control-effect">[\s\S]*?<\/div>/g, (div) => {
+    const e = effects[i++]
+    if (!e) return div
+    const noteMatch = div.match(/<span class="hmi-row-note">([^<]*)<\/span>/)
+    const note = decode(noteMatch?.[1] ?? "")
+    const abbrev = analyteAbbrev(note, e.analyte)
+    const qualitative = / \(qualitative\)/.test(note) ? " (qualitative)" : ""
+    let out = div.replace(/<div class="hmi-control-effect">/, `<div class="hmi-control-effect" data-chip-oriented="1">`)
+
+    if (e.kind === "F") {
+      const resolved = resolve(e)
+      if (!resolved || resolved.result === "flat") return out
+      const dir = directionWord(resolved.result)
+      const band = chipBand(resolved.band)
+      out = setNote(out, `${abbrev} · ${dir}${qualitative}`)
+      out = setAria(out, `${band.label}: ${e.analyte}: ${dir}: open effect details`)
+      out = setBandButton(out, band.css, band.label, band.bars)
+      out = setInfo(out, (text) => flipInfo(text, e, resolved))
+      return out
+    }
+
+    if (e.kind === "N") {
+      const label = plainDashes(e.label || "measured comparison")
+      const pct = signedPercent(e.start, e.end)
+      const shown = pct ? `${label}: ${pct}` : label
+      out = setNote(out, `${abbrev} · ${shown}`)
+      const band = chipBand(e.band)
+      out = setAria(out, `${band.label}: ${e.analyte}: ${shown}: open effect details`)
+      return out
+    }
+
+    if (e.kind === "S") {
+      out = setNote(out, `${abbrev} · No clear change${qualitative}`)
+      const band = chipBand(e.band)
+      out = setAria(out, `${band.label}: ${e.analyte}: No clear change: open effect details`)
+      return out
+    }
+
+    return out
+  })
+}
+
 
 /**
  * One mitigation row, from its opening tag to the next row (or the end of the
@@ -330,15 +509,19 @@ export function foldMitigationExplorer(html: string): string {
     return `${open}${pointer}${trimmed}"`
   })
 
-  // 3. One headline per control row.
+  // 3. One headline per control row, then orient the effect chips to match it.
   out = out.replace(MITIGATION_ROW, (row) => {
-    if (row.includes("hmi-control-headline")) return row
-    const line = controlHeadline(row)
-    if (!line) return row
-    return row.replace(
-      /(<td data-label="Control"><strong>[\s\S]*?<\/strong>)/,
-      `$1<span class="hmi-control-headline">${esc(line)}</span>`,
-    )
+    let next = row
+    if (!next.includes("hmi-control-headline")) {
+      const line = controlHeadline(next)
+      if (line) {
+        next = next.replace(
+          /(<td data-label="Control"><strong>[\s\S]*?<\/strong>)/,
+          `$1<span class="hmi-control-headline">${esc(line)}</span>`,
+        )
+      }
+    }
+    return orientEffectChips(next)
   })
   return out
 }

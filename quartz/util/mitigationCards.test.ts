@@ -1,7 +1,7 @@
 import test from "node:test"
 import assert from "node:assert/strict"
 import fs from "node:fs"
-import { controlHeadline, foldMitigationExplorer, MITIGATION_ROW, rowEffects } from "./mitigationCards"
+import { controlHeadline, foldMitigationExplorer, isObservational, MITIGATION_ROW, orientEffectChips, rowEffects, signedPercent } from "./mitigationCards"
 import { MITIGATION_ORIENTATION } from "./mitigationOrientation"
 
 const BAND =
@@ -193,4 +193,210 @@ test("fold adds the oriented headline to a tagged row and keeps the nested drawe
   assert.match(out, /<strong>C<\/strong><span class="hmi-control-headline">Lowers total arsenic by 50% or more\.<\/span>/)
   assert.match(out, /<tbody><tr><td>Total arsenic \(x\)/)
   assert.equal(foldMitigationExplorer(out), out)
+})
+
+
+// ---------------------------------------------------------------- chips and observational tag
+
+const DESIGN = (text: string) =>
+  `<p class="hmi-drawer-section-title" role="heading" aria-level="3">Design, applicability and operating conditions</p><p>${text}</p>`
+
+function effectChip(e: { band: string; analyte: string; dir: string; abbrev: string; label: string; start?: number; end?: number; info?: string }) {
+  const level = e.band.toLowerCase().replace(/ /g, "-")
+  const info =
+    e.info ??
+    `${e.band} ${e.dir.toLowerCase()}. HMI calculates the relative change from the retained source means: (${e.end} \u2212 ${e.start}) / ${e.start} \u00d7 100 = 0.0%. This is a descriptive contrast of means; no confidence interval or significance test is inferred. ${e.label}. Open for all linked outcomes and uncertainty.`
+  return (
+    `<div class="hmi-control-effect"><span class="hmi-row-note">${e.abbrev} \u00b7 ${e.dir}</span>` +
+    `<span class="hmi-comparison-controls"><button type="button" class="hmi-level-button hmi-level-${level}" data-open-effect aria-haspopup="dialog" aria-label="${e.band}: ${e.analyte}: ${e.dir}: open effect details">` +
+    `<svg class="hmi-level-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true" focusable="false"><rect x="1" y="14" width="4" height="5" opacity="1"/><rect x="8" y="9" width="4" height="10" opacity="1"/><rect x="15" y="4" width="4" height="15" opacity="1"/></svg>` +
+    `<span>${e.band}</span></button>` +
+    `<button type="button" class="hmi-info-button" data-info-content="${info.replace(/"/g, "&quot;")}" aria-label="About this effect"></button></span></div>`
+  )
+}
+
+function chipRow(
+  id: string,
+  effects: { band: string; analyte: string; dir: string; abbrev: string; label: string; start?: number; end?: number }[],
+  design = "Measured paired comparison or trial. Test conditions.",
+) {
+  
+  const chips = effects.map(effectChip).join("")
+  const results = effects
+    .map((e) =>
+      `<p><strong>${e.analyte}</strong><span class="hmi-direction-badge"><span><strong class="hmi-direction-label">${e.dir}</strong><span class="hmi-comparison-value">${e.label}</span></span></span></p>`,
+    )
+    .join("")
+  const grid = effects
+    .map((e) => `<tr><td>${e.analyte} (x)</td><td>p</td><td>${e.label}</td><td>${e.start === undefined ? "Numerical baseline not extracted" : `${e.start} \u2192 ${e.end} \u00b5g/kg`}</td><td>o</td></tr>`)
+    .join("")
+  return (
+    `<tr id="mitigation-ingredient-${id}" data-mitigation-row><td data-label="Control"><strong>C</strong></td>` +
+    `<td data-label="Effects">${chips}</td>` +
+    `<td><details><div data-evidence-content><div class="hmi-selected-result">${results}</div><p>comparator</p>` +
+    `<p class="hmi-drawer-section-title" role="heading" aria-level="3">Source measurements and linked outcomes</p>` +
+    `<div class="hmi-drawer-table"><table><thead><tr><th>a</th></tr></thead><tbody>${grid}</tbody></table></div>${DESIGN(design)}</div></details></td></tr>`
+  )
+}
+
+function wrapExplorer(rows: string) {
+  return (
+    `<div class="hmi-analyte-explorer hmi-mitigation-explorer"><details class="hmi-mobile-column-help"><summary>x</summary><div>` +
+    `<span>Effects<button data-info-content="${BAND}"></button></span></div></details>` +
+    `<table class="hmi-analyte-table hmi-mitigation-table"><tbody>${rows}</tbody></table><p>${BAND}</p></div>`
+  )
+}
+
+function chipNotes(html: string): string[] {
+  return [...html.matchAll(/<div class="hmi-control-effect"[^>]*>\s*<span class="hmi-row-note">([^<]*)<\/span>/g)].map((m) => m[1])
+}
+
+function effectAria(html: string): string[] {
+  return [...html.matchAll(/class="hmi-level-button[^"]*"[^>]*aria-label="([^"]+)"/g)].map((m) => m[1])
+}
+
+test("signedPercent formats the recorded contrast, including thousands", () => {
+  assert.equal(signedPercent(10, 750), "+7,400%")
+  assert.equal(signedPercent(110, 750), "+581.8%")
+  assert.equal(signedPercent(430, 400), "-7%")
+  assert.equal(signedPercent(410, 350), "-14.6%")
+})
+
+test("flipped chips describe following the advice, not the contaminated arm", () => {
+  const r = chipRow("spinach-control-8-0", [
+    { band: "High", analyte: "Total arsenic", dir: "Increased", abbrev: "tAs", label: "Higher arsenic with contaminated cooking water", start: 10, end: 750 },
+  ])
+  const out = foldMitigationExplorer(wrapExplorer(r))
+  assert.match(out, /<span class="hmi-control-headline">Lowers total arsenic by 50% or more\.<\/span>/)
+  assert.deepEqual(chipNotes(out), ["tAs · Decreased"])
+  assert.equal(effectAria(out).filter((a) => a.includes("open effect details"))[0], "High: Total arsenic: Decreased: open effect details")
+  const info = (out.match(/class="hmi-info-button" data-info-content="([^"]+)"/) ?? [])[1] ?? ""
+  assert.match(info, /High decreased, following the recommended arm\./)
+  assert.match(info, /from the non-recommended arm to the recommended arm: \(10 - 750\) \/ 750 × 100 = 98\.7% lower\./)
+  assert.doesNotMatch(info, /High increased/)
+  assert.doesNotMatch(out, /tAs · Increased/)
+  assert.doesNotMatch(out, /[\u2013\u2014]/)
+})
+
+test("a flipped chip is resized against the new baseline", () => {
+  // 100 to 130 recorded as Increased / Moderate (30%). Following the advice is a 23% drop (Low).
+  const r = chipRow("t-flip-size", [
+    { band: "Moderate", analyte: "Lead", dir: "Increased", abbrev: "Pb", label: "Higher lead with the other arm", start: 100, end: 130 },
+  ])
+  const out = foldMitigationExplorer(wrapExplorer(r))
+  // fold uses MITIGATION_ORIENTATION for unknown ids, so pass through orientEffectChips with codes
+  const oriented = orientEffectChips(r, ["F1"])
+  assert.deepEqual(chipNotes(oriented), ["Pb · Decreased"])
+  assert.match(oriented, /aria-label="Low: Lead: Decreased: open effect details"/)
+  assert.match(oriented, /hmi-level-low/)
+  assert.match(oriented, /<span>Low<\/span>/)
+})
+
+test("untreated advice chips name the compared arm and the recorded percent", () => {
+  const r = chipRow("spinach-control-4-0", [
+    { band: "High", analyte: "Lead", dir: "Increased", abbrev: "Pb", label: "Higher lead with chicken manure", start: 110, end: 750 },
+    { band: "Low", analyte: "Cadmium", dir: "Decreased", abbrev: "Cd", label: "Slightly lower cadmium with vermicompost", start: 430, end: 400 },
+    { band: "Low", analyte: "Total arsenic", dir: "Decreased", abbrev: "tAs", label: "Lower arsenic with chicken manure", start: 410, end: 350 },
+  ])
+  const out = foldMitigationExplorer(wrapExplorer(r))
+  assert.deepEqual(chipNotes(out), [
+    "Pb · Higher lead with chicken manure: +581.8%",
+    "Cd · Slightly lower cadmium with vermicompost: -7%",
+    "tAs · Lower arsenic with chicken manure: -14.6%",
+  ])
+  assert.doesNotMatch(chipNotes(out).join("\n"), / · (Increased|Decreased)$/)
+})
+
+test("source-flat chips read as no clear change, not as a rise", () => {
+  const r = chipRow("t-flat-chip", [
+    { band: "Low", analyte: "Cadmium", dir: "Decreased", abbrev: "Cd", label: "Lower cadmium with manure", start: 100, end: 90 },
+    { band: "Low", analyte: "Lead", dir: "Increased", abbrev: "Pb", label: "Slightly higher, not significant", start: 100, end: 105 },
+  ])
+  const oriented = orientEffectChips(r, ["T1", "S1"])
+  assert.deepEqual(chipNotes(oriented), ["Cd · Decreased", "Pb · No clear change"])
+  assert.match(oriented, /Lead: No clear change: open effect details/)
+})
+
+test("observational rows get a short Observational tag; intervention rows do not", () => {
+  const obs = chipRow(
+    "spinach-control-1-0",
+    [
+      { band: "High", analyte: "Cadmium", dir: "Decreased", abbrev: "Cd", label: "Lower cadmium away from effluent", start: 100, end: 20 },
+      { band: "High", analyte: "Lead", dir: "Decreased", abbrev: "Pb", label: "Lower lead away from effluent", start: 100, end: 20 },
+      { band: "High", analyte: "Nickel", dir: "Decreased", abbrev: "Ni", label: "Lower nickel away from effluent", start: 100, end: 20 },
+    ],
+    "Observational field or market comparison. Areas with industrial effluent in irrigation water.",
+  )
+  assert.equal(isObservational(obs), true)
+  assert.match(controlHeadline(obs), /Observational\.$/)
+  const trial = chipRow("spinach-control-3-0", [
+    { band: "High", analyte: "Total arsenic", dir: "Increased", abbrev: "tAs", label: "Higher arsenic with contaminated irrigation water", start: 1050, end: 6570 },
+  ])
+  assert.equal(isObservational(trial), false)
+  assert.equal(controlHeadline(trial), "Lowers total arsenic by 50% or more.")
+})
+
+test("the real Spinach irrigation and cooking chips no longer say Increased", () => {
+  const t = fs.readFileSync("wiki/ingredients/spinach.md", "utf8")
+  const rows = t.match(MITIGATION_ROW) ?? []
+  for (const id of ["spinach-control-3-0", "spinach-control-8-0"]) {
+    const r = rows.find((x) => x.includes(`id="mitigation-ingredient-${id}"`))!
+    const out = foldMitigationExplorer(wrapExplorer(r))
+    assert.equal(controlHeadline(r), "Lowers total arsenic by 50% or more.")
+    assert.deepEqual(chipNotes(out), ["tAs · Decreased"])
+    assert.match(out, /Total arsenic: Decreased: open effect details/)
+    assert.doesNotMatch(out, /tAs · Increased/)
+    const info = (out.match(/class="hmi-info-button" data-info-content="([^"]+)"/) ?? [])[1] ?? ""
+    assert.match(info, /following the recommended arm/)
+    assert.doesNotMatch(info, /High increased/)
+  }
+})
+
+test("the real Spinach sourcing headlines are tagged Observational and the water rows are not", () => {
+  const t = fs.readFileSync("wiki/ingredients/spinach.md", "utf8")
+  const rows = t.match(MITIGATION_ROW) ?? []
+  const source = rows.find((x) => x.includes("id=\"mitigation-ingredient-spinach-control-1-0\""))!
+  const water = rows.find((x) => x.includes("id=\"mitigation-ingredient-spinach-control-3-0\""))!
+  assert.match(controlHeadline(source), /Observational\.$/)
+  assert.doesNotMatch(controlHeadline(water), /Observational/)
+})
+
+test("after fold, no published T or F chip contradicts its oriented direction, and no new em or en dashes appear", () => {
+  const bad: string[] = []
+  const dashes: string[] = []
+  for (const f of fs.readdirSync("wiki/ingredients").filter((x) => x.endsWith(".md"))) {
+    const text = fs.readFileSync(`wiki/ingredients/${f}`, "utf8")
+    if (!text.includes("data-mitigation-row")) continue
+    for (const original of text.match(new RegExp(MITIGATION_ROW.source, "g")) ?? []) {
+      const id = (original.match(/<tr\b[^>]*\bid="mitigation-ingredient-([^"]+)"/) ?? [])[1]
+      const effects = rowEffects(original)
+      const r = foldMitigationExplorer(wrapExplorer(original))
+      const notes = chipNotes(r)
+      const headline = (r.match(/hmi-control-headline">([^<]+)/) ?? [])[1] ?? ""
+      if (/[\u2013\u2014]/.test(headline) || notes.some((n) => /[\u2013\u2014]/.test(n))) dashes.push(`${f}:${id}`)
+      effects.forEach((e, i) => {
+        const note = notes[i] ?? ""
+        if (e.kind === "F") {
+          if (/increased/i.test(e.direction) && !/ · Decreased/.test(note)) bad.push(`${f}:${id}:F still ${note}`)
+          if (/decreased/i.test(e.direction) && !/ · Increased/.test(note)) bad.push(`${f}:${id}:F still ${note}`)
+        }
+        if (e.kind === "N" && / · (Increased|Decreased)( \(qualitative\))?$/.test(note)) bad.push(`${f}:${id}:N bare ${note}`)
+        if (e.kind === "S" && !/No clear change/.test(note)) bad.push(`${f}:${id}:S ${note}`)
+      })
+      if (/^Lowers /.test(headline) && !/Trade-off: raises/.test(headline) && !/Raises /.test(headline)) {
+        effects.forEach((e, i) => {
+          if (e.kind === "F" && / · Increased/.test(notes[i] ?? "")) bad.push(`${f}:${id}: headline Lowers, chip ${notes[i]}`)
+        })
+      }
+    }
+  }
+  assert.deepEqual(dashes, [])
+  assert.deepEqual(bad, [])
+})
+
+test("fold remains idempotent after chip orientation", () => {
+  const t = fs.readFileSync("wiki/ingredients/spinach.md", "utf8")
+  const r = (t.match(MITIGATION_ROW) ?? []).find((x) => x.includes("id=\"mitigation-ingredient-spinach-control-8-0\""))!
+  const once = foldMitigationExplorer(wrapExplorer(r))
+  assert.equal(foldMitigationExplorer(once), once)
 })
