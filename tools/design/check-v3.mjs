@@ -156,7 +156,7 @@ const STYLES = [
   { on: CHROME, sel: ".hmi-topnav-search > .search-button", prop: "boxShadow", want: "none", v3: 55 },
   { on: CHROME, sel: ".hmi-topnav-search > .search-button > p", prop: "fontSize", want: "12.5px", v3: 55 },
   { on: CHROME, sel: ".hmi-topnav-glyph", prop: "color", want: "#b7aeb0", v3: 55 },
-  { on: CHROME, sel: ".hmi-topnav-actions > .hmi-topnav-pro", prop: "backgroundColor", want: "#8b2a4a", v3: 63 },
+  { on: CHROME, sel: ".hmi-topnav-pro", prop: "backgroundColor", want: "#8b2a4a", v3: 63 },
 
   // THE TRIGGER ROW'S COMPOSITION, not its values. Every value on `.hmi-nav-top`
   // was already correct while the row rendered 128px too wide with its underline
@@ -696,7 +696,7 @@ const narrow = await page.evaluate(() => {
     search: box(".hmi-topnav-search"),
     ask: box(".hmi-topnav-ask"),
     login: box(".hmi-topnav-login"),
-    pro: box(".hmi-topnav-actions > .hmi-topnav-pro"),
+    pro: box(".hmi-topnav-pro"),
     heroCols: getComputedStyle(document.querySelector(".hero-grid") ?? document.body).gridTemplateColumns.split(" ").length,
     shellCols: getComputedStyle(document.querySelector(".proof-layout") ?? document.body).gridTemplateColumns.split(" ").length,
   }
@@ -707,7 +707,7 @@ const NARROW_WANT = [
   [".hmi-topnav-search width", String(narrow.search.width), "36", "v3 collapses the box to a square, it does not shrink it"],
   [".hmi-topnav-ask display", narrow.ask.display, "none", "wide-only"],
   [".hmi-topnav-login display", narrow.login.display, "none", "wide-only"],
-  [".hmi-topnav-actions > .hmi-topnav-pro display", narrow.pro.display, "block", "Index Pro survives at every width"],
+  [".hmi-topnav-pro display", narrow.pro.display, "block", "Index Pro survives at every width"],
   [".hero-grid columns", String(narrow.heroCols), "1", "v3 collapses below 1150"],
   [".proof-layout columns", String(narrow.shellCols), "1", "same flag as the hero"],
 ]

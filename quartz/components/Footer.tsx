@@ -79,6 +79,7 @@ const footerSections = [
       ["Authors", "/authors"],
       ["Editorial standards", "/editorial-standards"],
       ["Errata and revisions", "/errata"],
+      ["Heavy Metal Tested", "https://heavymetalcertified.com"],
       ["Privacy notice", "/privacy"],
       ["Terms", "/terms"],
     ],

@@ -87,8 +87,6 @@ Ranges by source, region, and variety is occurrence and geography. Processing ef
 13. Sources
 14. Update history
 
-Rendered public order (7 Dec 2026). The list above is the markdown source order that generators and the structure audit use. Every product-category page is published in one canonical reading order by `quartz/util/productTemplate.ts`, without editing the markdown: Direct answer, Overview, At a glance (category measurements, or an honest no-chart note), Applicable limits, Ingredient drivers, Variance drivers, Levers to reduce contamination, Testing and verification, the evidence and methods sections, Recalls and enforcement (one section), What remains uncertain, References, Sources, Update history. Scaffold notes (Scaffold Status, the app-model placeholder, row routing notes, Evidence Handling) stay in the markdown and are not published; generated evidence blocks inside them are kept. Duplicate sections merge and identical repeated paragraphs show once. Anchors are preserved.
-
 Who this page is for names quality assurance, food safety, procurement, and regulatory readers. Source Evidence Inventory and the literature summary are occurrence. Levers to reduce contamination is processing, removal, and remediation, in the same subsection order as ingredient mitigation. How standards math uses this page explains that the public page is literature evidence. It does not publish certification arithmetic.
 
 ### Metal

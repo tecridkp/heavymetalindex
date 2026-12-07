@@ -110,7 +110,7 @@ Processing form (tablets versus powders) was not shown to systematically differ 
 
 ## How standards math uses this page
 
-This page reports what the peer-reviewed literature says about heavy-metal concentrations in greens and superfood supplement products. It publishes no certification thresholds. Certification criteria are set separately under the Heavy Metal Tested and Certified program, which reads this page as its literature baseline. The two are kept apart by design, so this page remains an independent record of the evidence rather than a justification for any threshold.
+This page reports what the peer-reviewed literature says about heavy-metal concentrations in greens and superfood supplement products. It publishes no certification thresholds. Certification criteria are set separately under the Heavy Metal Tested and Certified program at heavymetalcertified.com, which reads this page as its literature baseline. The two are kept apart by design, so this page remains an independent record of the evidence rather than a justification for any threshold.
 
 ## Historical recalls and enforcement
 

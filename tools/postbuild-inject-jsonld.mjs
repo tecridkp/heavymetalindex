@@ -532,11 +532,7 @@ function attrOf(html, attr) {
 }
 function textOf(htmlFragment) {
   if (!htmlFragment) return undefined
-  // Numbered citation superscripts (sup.cite, rendered at build time on
-  // ingredient pages) carry a hover card; schema text keeps the prose only.
-  const stripped = htmlFragment
-    .replace(/<sup\b[^>]*\bclass="cite"[^>]*>[\s\S]*?<\/sup>/gi, "")
-    .replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim()
+  const stripped = htmlFragment.replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim()
   return stripped ? decodeEntities(stripped) : undefined
 }
 function decodeEntities(s) {

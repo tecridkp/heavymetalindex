@@ -27,7 +27,7 @@ hero_image_alt: "An unmarked glass jar and ceramic dish of fine white powder wit
 
 ## Who this page is for
 
-Brand quality assurance and regulatory affairs teams evaluating heavy metal exposure for adult cornstarch-based dusting powders need to understand what the peer-reviewed literature reports for the cosmetic powder category and where the literature gap for cornstarch-specific products lies. Retailer compliance teams and brand legal counsel assessing category-level contamination risk will find the evidence inventory and regulatory crosswalk useful. The Heavy Metal Tested and Certified program develops certification thresholds separately; this page reports literature evidence only.
+Brand quality assurance and regulatory affairs teams evaluating heavy metal exposure for adult cornstarch-based dusting powders need to understand what the peer-reviewed literature reports for the cosmetic powder category and where the literature gap for cornstarch-specific products lies. Retailer compliance teams and brand legal counsel assessing category-level contamination risk will find the evidence inventory and regulatory crosswalk useful. The Heavy Metal Tested and Certified program develops certification thresholds separately at heavymetalcertified.com; this page reports literature evidence only.
 
 ## Methodology
 
@@ -35,7 +35,7 @@ This page reports what the cited peer-reviewed sources say about heavy metal con
 
 Speciation is non-substitutable: total chromium is not hexavalent chromium, and total arsenic is not inorganic arsenic. Arsenic speciation was not performed in any cited source; all arsenic values on this page are total arsenic. Mercury speciation was not performed; one source measured total mercury. Basis is preserved as reported: five of the six sources report on a finished-product as-sold basis; one source [[sources/omenka2016-personal-care-products-ibadan|5]] dried samples before digestion and does not state whether results are on a dry-weight or as-sold basis. Non-detect handling follows each source's convention; most sources report a detection limit only implicitly. Pooling was not performed across studies.
 
-HMT&C certification thresholds for products in this row are developed under the certification program and are not on this public page.
+HMT&C certification thresholds for products in this row are developed under the certification program at heavymetalcertified.com and are not on this public page.
 
 <!-- BEGIN: hmi-cited-measurements -->
 

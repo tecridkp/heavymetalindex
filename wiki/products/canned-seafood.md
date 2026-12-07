@@ -59,7 +59,7 @@ This row carries the **tin flag** for Sn migration from the can, and inherits th
 
 ## Literature scope
 
-Routable destination for source pages declaring `products: [canned-seafood]` and the fan-out target for broad `canned-fish` declarations. Reported measurements from source notes are below. Sections that are still empty have not been synthesized into a population estimate. No certification limit is stated here. HMTc thresholds for this row are developed under the certification program.
+Routable destination for source pages declaring `products: [canned-seafood]` and the fan-out target for broad `canned-fish` declarations. Reported measurements from source notes are below. Sections that are still empty have not been synthesized into a population estimate. No certification limit is stated here. HMTc thresholds for this row are developed under the certification program at [heavymetalcertified.com](https://heavymetalcertified.com).
 
 <!-- BEGIN: hmi-cited-measurements -->
 

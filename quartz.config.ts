@@ -162,13 +162,6 @@ const config: QuartzConfig = {
       // the <meta name="description"> Head emits. See searchSnippet.ts.
       Plugin.SearchSnippet(),
       Plugin.Latex({ renderEngine: "katex" }),
-      // Ingredient pages: render prose source links as numbered superscripts
-      // with hover cards at build time, matching citeSuperscript.inline.ts, so
-      // crawlers and readers without script see compact citations instead of
-      // full paper titles. Runs after Description, SearchSnippet and
-      // CollapsibleQuestions so meta text and FAQ schema keep plain words.
-      // See serverCitations.ts.
-      Plugin.ServerCitations(),
       // Must stay last: moves occurrence-explorer payloads, after every other
       // transform, into JSON beside the page. See explorerSidecars.ts.
       Plugin.ExplorerSidecars(),

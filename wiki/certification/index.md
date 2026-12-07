@@ -10,7 +10,7 @@ hero_image_alt: "Unmarked glass laboratory vessels, a closed notebook, sampling 
 
 ## Overview
 
-The Heavy Metal Index is operated by the Institute of Contaminant Standards (ICS), which also operates the Heavy Metal Tested and Certified program. These properties are maintained as architecturally separate products; this wiki does not mention HMT&amp;C-certified brands, does not endorse specific products, and does not function as justification material for the certification program. Where certification-program references appear in this wiki, they are treated as external commercial instruments, not as content produced by the wiki. The program is described at [[heavy-metal-tested-certified]].
+The Heavy Metal Index is operated by the Institute of Contaminant Standards (ICS), which also operates the Heavy Metal Tested and Certified program at [heavymetalcertified.com](https://heavymetalcertified.com). These properties are maintained as architecturally separate products; this wiki does not mention HMT&amp;C-certified brands, does not endorse specific products, and does not function as justification material for the certification program. Where certification-program references appear in this wiki, they are treated as external commercial instruments, not as content produced by the wiki. The program is described at [[heavy-metal-tested-certified]].
 
 For general coverage of certification and standards in the heavy-metals space, including comparative analyses across certification bodies and standards-setting organizations, pages will be developed as the relevant literature is ingested. Internal staff tools may use Index evidence for standards review, but public Index pages do not publish candidate limits, pass/fail cutoffs, or certification approvals.
 

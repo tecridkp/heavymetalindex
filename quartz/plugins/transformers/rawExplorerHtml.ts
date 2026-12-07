@@ -1,5 +1,4 @@
 import { QuartzTransformerPlugin } from "../types"
-import { foldMitigationExplorer } from "../../util/mitigationCards"
 import { Root } from "hast"
 import { visit } from "unist-util-visit"
 import { unified } from "unified"
@@ -136,9 +135,6 @@ export function restoreExplorerHtml(tree: Root, file?: VFile) {
     // inline explorer. Every other page moves payload and drawers to sidecars
     // so the published HTML stays within the page-weight gate.
     let html = renderExplorerTokens(original, slug)
-    // Ingredient mitigation tables: one methods drawer per page and a
-    // one-line headline per control. See quartz/util/mitigationCards.ts.
-    if (slug.startsWith("ingredients/")) html = foldMitigationExplorer(html)
     let sidecars: ExplorerSidecar[] = []
     if (slug !== "ingredients/rice") {
       const externalized = externalizeExplorerHtml(html, slug)

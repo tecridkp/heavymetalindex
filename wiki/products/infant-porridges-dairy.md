@@ -48,7 +48,7 @@ This page reports what the cited sources say about heavy-metal concentrations in
 
 **Evidence tiers.** A-tier: peer-reviewed primary studies. B-tier: grey literature or studies with weaker analytical documentation. All 16 sources in this deposit are peer-reviewed; tier assignments reflect study design and analytical rigor.
 
-**HMT&C threshold-setting is separate.** Certification thresholds are developed under the program, not on this page. See the [methodology](/methodology) for the wiki/HMT&C separation.
+**HMT&C threshold-setting is separate.** Certification thresholds are developed under the program at heavymetalcertified.com, not on this page. See the [methodology](/methodology) for the wiki/HMT&C separation.
 
 ## Reported measurements
 

@@ -31,34 +31,11 @@ export type TypeModel = {
   slugPrefix?: string
   parents: ParentRule[]
   hide: RegExp[]
-  compactOverflow?: boolean
   labelOverrides?: LabelOverride[]
 }
 
 // Apparatus reached via the icon utility footer — hidden from every rail.
 const HIDE_BASE: RegExp[] = [/^sources$/i, /^page history$/i, /^status$/i, /further detail/i]
-
-// Regulation rails use a fixed vocabulary. The first match links from the main
-// rail, with additional sections available under Details.
-function regulationSection(id: string, label: string, ...patterns: RegExp[]): ParentRule {
-  return { id, label, direct: true, children: [{ id, patterns }] }
-}
-
-const regulationNav = {
-  overview: regulationSection("overview", "Overview", /^(overview|decision read)$/i),
-  scope: regulationSection("scope", "Scope", /^(scope|coverage|covered products|status and scope|edition and applicability)\b/i),
-  rules: regulationSection("rules", "Rules", /^(rules established|action levels|guidance and rules)\b/i),
-  limits: regulationSection("limits", "Limits", /^(exact limits?|selected limits?|numerical limits|action levels?|maximum levels?|safe-harbor levels|twi value|madl value|value|rule)\b/i, /^(?:[a-z -]+(?: \([^)]*\))? )?(?:maximum|migration) levels?\b/i),
-  testing: regulationSection("testing", "Testing", /^(how tested|testing|sampling|analytical methods?)\b/i),
-  enforcement: regulationSection("enforcement", "Enforcement", /^(enforcement|legal status|nonbinding recommendations|statutory meaning)\b/i),
-  achievability: regulationSection("achievability", "Achievability", /\bachievability\b/i),
-  exposure: regulationSection("exposure", "Exposure", /^(exposure|dietary exposure|risk assessment)\b/i),
-  references: regulationSection("reference-values", "Reference Values", /^(reference values?|minimal risk levels|critical endpoints?)\b/i),
-  history: regulationSection("history", "History", /^(history|amendment history|effective date and transition)\b/i),
-  comparisons: regulationSection("comparisons", "Comparisons", /^(comparisons?|how it compares|relationship to)\b/i),
-  program: regulationSection("program", "Parent Program", /^parent program$/i),
-  faq: regulationSection("faq", "FAQs", /^(faqs?|frequently asked questions)$/i),
-}
 
 export const CONTENT_MODEL: { types: TypeModel[] } = {
   types: [
@@ -171,25 +148,6 @@ export const CONTENT_MODEL: { types: TypeModel[] } = {
         },
         { id: "enforcement", label: "Enforcement", children: [{ id: "recalls", patterns: [/recall/i, /enforcement/i] }] },
         { id: "faq", label: "FAQs", direct: true, children: [{ id: "faq", patterns: [/\bheavy metal faqs$/i, /^(frequently asked questions|faqs?)$/i, /\bfaqs$/i] }] },
-      ],
-    },
-    {
-      type: "regulation",
-      slugPrefix: "regulations/",
-      hide: [],
-      compactOverflow: true,
-      parents: [
-        regulationNav.overview, regulationNav.scope, regulationNav.limits, regulationNav.testing, regulationNav.enforcement, regulationNav.achievability, regulationNav.exposure,
-        regulationNav.references, regulationNav.history, regulationNav.comparisons, regulationNav.program, regulationNav.faq,
-      ],
-    },
-    {
-      type: "regulation-program",
-      slugPrefix: "regulations/",
-      hide: [],
-      compactOverflow: true,
-      parents: [
-        regulationNav.overview, regulationNav.scope, regulationNav.rules, regulationNav.history, regulationNav.references, regulationNav.comparisons, regulationNav.faq,
       ],
     },
     // ----------------------------------------------- REGULATOR (flat, no nesting)

@@ -86,13 +86,9 @@ export default (() => {
     const fmAny = (fileData.frontmatter ?? {}) as any
     const sourceCount = fmAny.n_sources ?? fmAny.corpus_count ?? (fileData as any).corpusCount
     const sourceCountLabel = sourceCount != null ? String(sourceCount) : undefined
-    const headingLink = (heading: NavHeading, className: "sec" | "sub", preferredLabel?: string, wordLimit?: number) => {
+    const headingLink = (heading: NavHeading, className: "sec" | "sub", preferredLabel?: string) => {
       const text = heading.text ?? ""
-      const headingLabel = getTocLabel(text, heading.slug ?? "", fmAny.toc_labels, preferredLabel ?? text)
-      const words = headingLabel.split(/\s+/)
-      const label = wordLimit && words.length > wordLimit
-        ? words.slice(0, wordLimit).join(" ").replace(/[,…:—–-]+$/, "") + "…"
-        : headingLabel
+      const label = getTocLabel(text, heading.slug ?? "", fmAny.toc_labels, preferredLabel ?? text)
       return (
         <a
           class={className}
@@ -106,14 +102,12 @@ export default (() => {
       )
     }
 
-    const type = fileData.frontmatter?.type as string | undefined
-    const model = type === "product-category" ? undefined : modelForType(type, slug, fmAny.page_contract_version)
     let entries = toc.filter((e) => !DROP.test((e.text ?? "").trim()))
     const sections: Sec[] = []
     if (entries.length) {
       const minD = Math.min(...entries.map((e) => e.depth))
       const topCount = entries.filter((e) => e.depth === minD).length
-      if (!model?.compactOverflow && topCount === 1 && entries.length > 1) entries = entries.filter((e) => e.depth > minD)
+      if (topCount === 1 && entries.length > 1) entries = entries.filter((e) => e.depth > minD)
       const secD = Math.min(...entries.map((e) => e.depth))
       let cur: Sec | null = null
       for (const e of entries) {
@@ -131,6 +125,7 @@ export default (() => {
     // ingredient / product-category / regulator), matched by role. Unknown types
     // fall through to the generic branch below.
     // Product evidence now follows the article's reading order directly.
+    const model = fileData.frontmatter?.type === "product-category" ? undefined : modelForType(fileData.frontmatter?.type as string | undefined, slug, fmAny.page_contract_version)
     if (model) {
       const title = ((fileData.frontmatter?.title as string) ?? slug.split("/").pop() ?? "").trim()
       const ctx = { pageTitle: title.charAt(0).toLowerCase() + title.slice(1) }
@@ -152,17 +147,14 @@ export default (() => {
           return { parent, matched }
         })
         .filter((g) => g.matched.length > 0)
-      const overflow = new Set(
-        model.compactOverflow ? groups.flatMap(({ matched }) => matched.slice(1)) : [],
-      )
-      const ungrouped = visible.filter((s) => !claimed.has(s) || overflow.has(s))
+      const ungrouped = visible.filter((s) => !claimed.has(s))
 
       return (
         <>
           {groups.map(({ parent, matched }) =>
             parent.direct ? (
               <div class="grp">
-                <a class="sec" href={`#${matched[0].slug}`} data-for={matched[0].slug} title={model.compactOverflow ? matched[0].text : undefined}>
+                <a class="sec" href={`#${matched[0].slug}`} data-for={matched[0].slug}>
                   {parent.label}
                 </a>
               </div>
@@ -183,7 +175,7 @@ export default (() => {
           {ungrouped.length > 0 && (
             <details class="grp snav-further">
               <summary class="sec">Details</summary>
-              {ungrouped.map((s) => headingLink(s, "sub", undefined, model.compactOverflow ? 3 : undefined))}
+              {ungrouped.map((s) => headingLink(s, "sub"))}
             </details>
           )}
           <Apparatus toc={toc} count={sourceCountLabel} />

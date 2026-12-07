@@ -37,7 +37,7 @@ Speciation is non-substitutable. Arsenic values from these sources are total ars
 
 Concentration basis: sources report concentrations in product as prepared for sale or as a measured solution concentration. Where the source uses mg/L of digest solution and not mg/kg of product, that is preserved and noted. Sources in this set that report mg/kg product and those that report solution concentrations are not pooled. The two 26Al microtracer dermal absorption studies use an experimental 6.25 percent equivalent aluminum formulation; those results are absorption fractions, not product concentration values, and they are reported separately.
 
-HMTc certification thresholds for products in this row are developed under the certification program, not on this public page. This page reports literature evidence only.
+HMTc certification thresholds for products in this row are developed under the certification program at heavymetalcertified.com, not on this public page. This page reports literature evidence only.
 
 ## Literature Evidence Summary
 

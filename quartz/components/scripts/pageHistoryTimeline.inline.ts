@@ -40,13 +40,19 @@ function buildPageHistoryTimeline() {
   const h = document.getElementById("update-history") ?? document.getElementById("page-history")
   if (!h) return
 
-  // Quartz wraps ordinary Markdown tables and contract tables differently.
-  let container = h.nextElementSibling
-  while (container && !container.matches("h1, h2, table, .table-container, .hmi-table-scroll")) {
-    container = container.nextElementSibling
+  // find the table after the heading (skip the intro paragraph)
+  let el: Element | null = h.nextElementSibling
+  let container: Element | null = null
+  while (el) {
+    if (el.tagName === "TABLE" || el.classList?.contains("table-container")) {
+      container = el
+      break
+    }
+    if (el.tagName === "H1" || el.tagName === "H2") break
+    el = el.nextElementSibling
   }
-  if (!container || container.matches("h1, h2")) return
-  const table = container.matches("table") ? container : container.querySelector("table")
+  if (!container) return
+  const table = container.tagName === "TABLE" ? container : container.querySelector("table")
   if (!table) return
   const rows = Array.from(table.querySelectorAll("tbody tr"))
   if (!rows.length) return

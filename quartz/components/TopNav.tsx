@@ -100,7 +100,7 @@ export default ((_userOpts?: Partial<TopNavOptions>) => {
               {utilityLinks.map((link) => (
                 <a href={resolveRelative(slug, link.slug as SimpleSlug)}>{link.label}</a>
               ))}
-              {INDEX_PRO_URL && <a class="hmi-topnav-pro" href={proHref} data-hmi-pro rel="noopener">Index Pro</a>}
+              {INDEX_PRO_URL && <a href={proHref} data-hmi-pro rel="noopener">Index Pro</a>}
             </div>
           </nav>
 

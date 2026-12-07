@@ -51,7 +51,7 @@ Brand legal teams evaluating HMT&C certification for baby personal care lines ne
 
 ## Methodology
 
-This page reports what the cited sources say about heavy-metal concentrations in baby talcum powders. Speciation is preserved (tHg, tAs reported separately from MeHg, iAs where the source distinguishes; most cosmetic-occurrence studies report total metal only). Basis is preserved (finished-product as sold; no reconstitution adjustment needed). Non-detect handling follows the source's convention. Pooling avoided across LOD/LOQ, period, geography, and method differences. Row-fit: "baby talcum powder" / "infant powder" matches direct row-fit; "cosmetic talcum powder (adult)" or "general talc-based cosmetic" matches partial row-fit. HMT&C certification thresholds for this row are developed under the certification program, not on this page; this public page reports literature evidence only.
+This page reports what the cited sources say about heavy-metal concentrations in baby talcum powders. Speciation is preserved (tHg, tAs reported separately from MeHg, iAs where the source distinguishes; most cosmetic-occurrence studies report total metal only). Basis is preserved (finished-product as sold; no reconstitution adjustment needed). Non-detect handling follows the source's convention. Pooling avoided across LOD/LOQ, period, geography, and method differences. Row-fit: "baby talcum powder" / "infant powder" matches direct row-fit; "cosmetic talcum powder (adult)" or "general talc-based cosmetic" matches partial row-fit. HMT&C certification thresholds for this row are developed under the certification program at heavymetalcertified.com, not on this page; this public page reports literature evidence only.
 
 ## Literature Evidence Summary
 
@@ -141,7 +141,7 @@ Magnitude evidence pending additional source ingest.
 
 ## How standards math uses this page
 
-This page reports what the peer-reviewed and government literature says about heavy-metal concentrations in this product category; it publishes no certification thresholds of its own. Certification criteria are set separately under the Heavy Metal Tested & Certified program, which reads this page as its literature baseline. The two are kept apart by design, so this page remains an independent record of the evidence rather than a justification for any threshold.
+This page reports what the peer-reviewed and government literature says about heavy-metal concentrations in this product category; it publishes no certification thresholds of its own. Certification criteria are set separately under the Heavy Metal Tested & Certified program at heavymetalcertified.com, which reads this page as its literature baseline. The two are kept apart by design, so this page remains an independent record of the evidence rather than a justification for any threshold.
 
 ## Historical recalls and enforcement
 

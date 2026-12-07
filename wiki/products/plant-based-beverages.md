@@ -119,7 +119,7 @@ Good et al. 2026 do not compute formal hazard quotients or margin-of-exposure va
 
 ## Methodology
 
-This page reports what the cited sources say about heavy-metal concentrations in plant-based beverages. HMT&C certification thresholds for products in this category are developed under the certification program, not on this page.
+This page reports what the cited sources say about heavy-metal concentrations in plant-based beverages. HMT&C certification thresholds for products in this category are developed under the certification program at heavymetalcertified.com, not on this page.
 
 Speciation is treated as non-substitutable. Inorganic arsenic (inorganic arsenic) and total arsenic (total arsenic) are separate analytes with different toxicological significance; total arsenic is not a proxy for inorganic arsenic. Total chromium (chromium) is not interpreted as hexavalent chromium (hexavalent chromium) unless the source explicitly speciates hexavalent chromium.
 
