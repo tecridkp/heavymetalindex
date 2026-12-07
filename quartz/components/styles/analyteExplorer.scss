@@ -332,3 +332,36 @@
   background: transparent;
   border: 1px solid #d8c9c2;
 }
+
+/* Mitigation readability (quartz/util/mitigationCards.ts): one methods drawer
+   per page and a one-line headline under each control name. */
+.hmi-analyte-explorer .hmi-control-headline {
+  display: block;
+  margin: 0.25rem 0 0.15rem;
+  font-size: 0.82rem;
+  line-height: 1.4;
+  color: var(--explorer-muted);
+  font-weight: 400;
+}
+.hmi-analyte-explorer .hmi-methods-drawer {
+  margin: 0.6rem 0 0.9rem;
+  border: 1px solid var(--explorer-line);
+  border-radius: 2px;
+  padding: 0.5rem 0.75rem;
+  font-size: 0.85rem;
+  background: var(--explorer-paper);
+}
+.hmi-analyte-explorer .hmi-methods-drawer > summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--explorer-accent);
+}
+.hmi-analyte-explorer .hmi-methods-drawer .hmi-methods-body p { margin: 0.5rem 0; line-height: 1.5; }
+.hmi-analyte-explorer .hmi-methods-drawer .hmi-methods-title { font-weight: 600; margin-top: 0.8rem; }
+.hmi-analyte-explorer .hmi-methods-drawer dl { margin: 0.5rem 0; display: grid; grid-template-columns: max-content 1fr; gap: 0.3rem 0.8rem; }
+.hmi-analyte-explorer .hmi-methods-drawer dt { font-weight: 600; }
+.hmi-analyte-explorer .hmi-methods-drawer dd { margin: 0; line-height: 1.45; }
+@media (max-width: 560px) {
+  .hmi-analyte-explorer .hmi-methods-drawer dl { grid-template-columns: 1fr; }
+  .hmi-analyte-explorer .hmi-methods-drawer dd { margin-bottom: 0.4rem; }
+}
