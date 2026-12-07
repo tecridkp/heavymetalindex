@@ -299,23 +299,30 @@ Section order, the rendered Key facts answer block, and `## What remains uncerta
 
 Who this page is for names quality assurance, food safety, procurement, and regulatory readers. Source Evidence Inventory is occurrence. Levers to reduce contamination is processing, removal, and remediation, ordered sourcing, agronomic, processing, formulation, testing and QC, packaging and storage. Each lever names the magnitude with a numbered citation. It is the actionable surface of the product page. How standards math uses this page explains the literature role of the page and does not publish certification arithmetic. Historical recalls and enforcement are public-record regulatory events, framed as events, not brand rankings (CLAUDE.md Part 12). Literature Evidence Summary, Broad Product Context, Federal/Regulatory Limits vs Field Findings, and Sources are generator-managed. What remains uncertain closes the body, immediately before References.
 
-## Regulation detail and program pages
+## Regulation page (`wiki/regulations/<rule-id>.md`)
 
-Use `type: regulation` for an individual instrument or scoped action level and `type: regulation-program` for a program that organizes several instruments. Both use the shared **At a glance** panel and the ingredient FAQ accordion style. The [10 ppb rule](../wiki/regulations/fda-ctz-Pb-babyfood-10ppb.md) and [Closer to Zero program](../wiki/regulations/fda-closer-to-zero.md) are the worked examples.
+```yaml
+---
+type: regulation
+rule_id: fda-ctz-iAs-cereal-100ppb
+jurisdiction: US
+agency: FDA
+program: Closer to Zero
+metal: iAs
+matrix: infant-rice-cereal
+limit_value: 100
+limit_unit: ppb
+status: finalized                         # proposed | draft-guidance | finalized | enforced
+effective_date: 2023-08-01
+sunset_date: null
+source_refs: ["[[sources/fda2023-ctz-guidance]]"]
+updated: 2026-04-22
+---
+```
 
-1. **At a glance.** Use `indexed_summary` for a short, self-contained answer. A rule names the authority, jurisdiction, date of issuance or effect as appropriate, regulated substance, applicable scope, exact value and units if relevant, and legal effect. A program states its purpose, what it covers, and how readers identify the relevant instruments. Set `source_url` to the primary authority's document or program page and retain `source_refs` for indexed source records.
-2. **Scope and applicability.** State who or what falls within scope, the consequential exclusions, and the authoritative category definitions. On program pages, use `indexed_actions` for verified links to indexed numerical action-level records. Discuss draft or pending tracks with explicit status and their own sources. On multi-value instruments, use a scoped table with each value beside its unit, material and measurement basis.
-3. **Worked example.** Use a visible example when it helps readers apply or select an instrument. On a rule page, compare a clearly labeled hypothetical result with the action level on a matching basis. On a program page, show how product form, contaminant, or jurisdiction leads to the applicable instrument. For qualitative instruments, illustrate the actual requirement when a source supports it.
-4. **Interpretation and sources.** Explain legal effect and how the authority uses the value. Identify the role of any health benchmark, exposure estimate, or analytical method and retain its original units. Link specific claims and comparisons to the primary document, section or table. Preserve the page’s References, Sources and update history apparatus.
-5. **FAQs.** Add useful, source-backed questions after the substantive sections and before Sources. Use `## FAQs` followed by `###` question headings ending in `?`. Quartz renders these as the shared accordion. Keep the direct answer and consequential qualifications visible in the main article.
+Sections: Scope, Exact limit and units, How tested (official method), Enforcement posture, History of changes, How it compares to EU/Codex/state law, Sources.
 
-Use the optional `hero_title` for a concise masthead and breadcrumb when a regulation’s record title is long. Keep the authority, topic, and distinguishing value or instrument in the short title. Put detailed product scope in **At a glance** and the body.
-
-The hero snapshot shows jurisdiction, issuing authority, and instrument status when documented. Use `status_label` for a concise status grounded in the primary source, such as “Final guidance” or “In force.” The register’s legacy `in-force` code also covers scientific reference values, so its default display label is “Current.” For mixed, uncertain, or unavailable statuses, give the detail in the article. Dates, thresholds, and legal effect belong in **At a glance** or the body. Citation totals and document-type counts belong with the references.
-
-The sidebar uses a fixed, ordered list of short labels for each page type. Only sections present on the page appear. Use descriptive article headings and keep their anchors stable. Match headings to the roles in `quartz/content-model.ts`. The collapsed **Details** group keeps links to additional or uncommon sections.
-
-For individual thresholds, keep `limit_value`, `limit_unit`, `metal`, and `matrix` aligned with the source. Use `indexed_scope_label` for the reader-facing scope and `indexed_value_label` for the actual instrument terminology. Preserve native units and exact values, and label any conversions. Existing records without an `indexed_summary` use their recorded scope in the brief.
+Cross-link to parallel rules in other jurisdictions. Never silently substitute or round regulatory values. Preserve exact agency-source values. If a value is ambiguous in the source, note the ambiguity rather than resolving unilaterally.
 
 ## Regulator (body) page (`wiki/regulators/<body>.md`)
 

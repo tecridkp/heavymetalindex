@@ -42,7 +42,7 @@ This page is a scaffolded entry for HMTc Taxonomy v2.0 Category 17 (Pet Foods), 
 
 ## Literature scope
 
-No source is listed on this row. Pain et al. 2023 measured raw pheasant dogfood and is filed on the dry kibble row; those lead figures are in the direct answer. Dried sticks and tinned products from that paper are not this matrix. HMTc certification thresholds for products in this row are developed under the certification program, not on this public page.
+No source is listed on this row. Pain et al. 2023 measured raw pheasant dogfood and is filed on the dry kibble row; those lead figures are in the direct answer. Dried sticks and tinned products from that paper are not this matrix. HMTc certification thresholds for products in this row are developed under the certification program at [heavymetalcertified.com](https://heavymetalcertified.com), not on this public page.
 
 ## Who this page is for
 
@@ -61,13 +61,13 @@ No source is listed on this row. Pain et al. 2023 measured raw pheasant dogfood 
  </div>
  <div>
  <dt>HMT&amp;C staff (internal)</dt>
- <dd>HMT&amp;C certification thresholds for products in this row are developed under the certification program, not on this public page. The Index and HMT&amp;C operate on the same evidence base but apply different publication rules; see the <a href="/methodology">methodology</a> for the separation.</dd>
+ <dd>HMT&amp;C certification thresholds for products in this row are developed under the certification program at <a href="https://heavymetalcertified.com">heavymetalcertified.com</a>, not on this public page. The Index and HMT&amp;C operate on the same evidence base but apply different publication rules; see the <a href="/methodology">methodology</a> for the separation.</dd>
  </div>
 </dl>
 
 ## Methodology
 
-This page reports what the cited sources say about heavy-metal concentrations in raw pet foods (frozen/chilled raw diets). Speciation is non-substitutable (iAs vs tAs, MeHg vs tHg, Cr-VI vs total Cr). Basis is preserved (finished-product as sold unless the source specifies otherwise; see each row for the basis label). Non-detect handling follows each source's reporting convention. Pooling is avoided across LOD/LOQ, period, geography, and analytical-basis differences. HMT&C certification thresholds for products in this row are developed under the certification program, not on this page; this public page reports literature evidence only.
+This page reports what the cited sources say about heavy-metal concentrations in raw pet foods (frozen/chilled raw diets). Speciation is non-substitutable (iAs vs tAs, MeHg vs tHg, Cr-VI vs total Cr). Basis is preserved (finished-product as sold unless the source specifies otherwise; see each row for the basis label). Non-detect handling follows each source's reporting convention. Pooling is avoided across LOD/LOQ, period, geography, and analytical-basis differences. HMT&C certification thresholds for products in this row are developed under the certification program at heavymetalcertified.com, not on this page; this public page reports literature evidence only.
 
 The applicable regulatory jurisdictions for this row are: **FDA CVM, AAFCO, EU Directive 2002/32**.
 
@@ -106,7 +106,7 @@ Practical interventions to reduce heavy-metal load in this row, ordered by impac
 
 ## How standards math uses this page
 
-HMT&C certification thresholds for this row are developed under the certification program, not on this page. The row-standard for this row is an aggregate computed from the contributing source pool in the row's native finished-product basis; it is not a per-source decoration of any single value cited on this page. This public page reports literature evidence only.
+HMT&C certification thresholds for this row are developed under the certification program at heavymetalcertified.com, not on this page. The row-standard for this row is an aggregate computed from the contributing source pool in the row's native finished-product basis; it is not a per-source decoration of any single value cited on this page. This public page reports literature evidence only.
 
 ## Historical recalls and enforcement
 

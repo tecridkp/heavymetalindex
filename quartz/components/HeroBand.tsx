@@ -123,39 +123,18 @@ function screenFor(parts: string[]): Screen {
 
 type Row = { k: string; v: string; href?: string }
 
-// Only statuses that describe the instrument belong in the hero. Other status
-// values in the corpus describe the record, coverage, or a mix of instruments.
-const regulatoryStatuses = new Map([
-  ["active", "Active"],
-  ["adopted-not-effective", "Adopted, pending effect"],
-  ["consultation", "Consultation"],
-  ["draft-guidance", "Draft guidance"],
-  ["draft-not-for-implementation", "Draft, not for implementation"],
-  ["enforced", "Enforced"],
-  ["final guidance action level", "Final guidance"],
-  ["finalized", "Finalized"],
-  ["finalized-2025", "Finalized in 2025"],
-  ["historical-as-described-in-source", "Historical"],
-  // The register also uses these codes for scientific reference values.
-  ["in-force", "Current"],
-  ["in-force-no-threshold", "Current"],
-  ["superseded", "Superseded"],
-  ["withdrawn", "Withdrawn"],
-])
-
-function regulatorySnapshotRows(fm: Record<string, unknown>): Row[] {
-  const text = (value: unknown) => typeof value === "string" ? value.trim() : ""
-  const labels = (value: unknown) => (Array.isArray(value) ? value : [value]).map(text).filter(Boolean)
-  const jurisdictions = labels(fm.jurisdictions)
-  const status = text(fm.status_label) || regulatoryStatuses.get(text(fm.status).toLowerCase())
-  return [
-    { k: "Jurisdiction", v: [...new Set(jurisdictions.length ? jurisdictions : labels(fm.jurisdiction))].join(", ") },
-    { k: "Authority", v: labels(fm.agency).join(", ") || labels(fm.authority).join(", ") },
-    { k: "Status", v: status ?? "" },
-  ].filter((row) => row.v)
-}
-
-// Other snapshots can use frontmatter rows, source metadata, or corpus counts.
+// Snapshot rows come from frontmatter where present. A page that declares
+// `snapshot: [{k, v}]` wins; otherwise assemble from the counts the frontmatter
+// already carries. Never render an empty box — if there is nothing to say, the
+// snapshot is omitted while the author panel remains visible.
+//
+// `citedBy` is the number of wiki pages that link to this one, counted from the
+// live link graph (the same source the Backlinks component reads). It is the
+// real, build-time footprint of a source record or a regulation in the corpus —
+// not a frontmatter number — and it is what gives those two screens a snapshot
+// where before they had none (the pages carry no `sources`/`n_*` counts, so the
+// box did not render and the hero ran full width against v3, which gives both a
+// panel). `isIndex` keeps a section's directory page out of the per-page rows.
 function snapshotRows(
   fm: Record<string, unknown>,
   section: string,
@@ -192,6 +171,20 @@ function snapshotRows(
         ? { k: "Evidence tier", v: String(fm.evidence_tier).toUpperCase() }
         : null,
       num(fm.year) ? { k: "Year", v: String(fm.year) } : null,
+    ].filter((r): r is Row => r !== null)
+  }
+
+  // A REGULATION instrument: how many pages invoke it, whose law it is, which
+  // metal, and when it took effect.
+  if (!isIndex && section === "regulations") {
+    const metal =
+      str(fm.metal) ??
+      (Array.isArray(fm.metals) && fm.metals.length === 1 ? str(fm.metals[0]) : undefined)
+    return [
+      cited("Referenced by"),
+      str(fm.jurisdiction) ? { k: "Jurisdiction", v: String(fm.jurisdiction) } : null,
+      metal ? { k: "Metal", v: metal } : null,
+      str(fm.effective_date) ? { k: "Effective", v: String(fm.effective_date).slice(0, 10) } : null,
     ].filter((r): r is Row => r !== null)
   }
 
@@ -242,15 +235,11 @@ export default (() => {
     const rawTitle = (typeof fm.title === "string" && fm.title) || parts[parts.length - 1] || ""
     if (!rawTitle) return null
 
-    const heroTitle = section === "regulations" && !isIndex && typeof fm.hero_title === "string"
-      ? fm.hero_title.trim() || rawTitle
-      : rawTitle
-
     // v3 renders "Lead (Pb)" — the symbol belongs in the title, not in a glyph.
     const symbol = typeof fm.symbol === "string" ? fm.symbol : undefined
     const title =
       foodHeading(fm) ||
-      plainMetalText(symbol && /^[A-Z][a-z]?$/.test(symbol) && !heroTitle.includes("(") ? `${heroTitle} (${symbol})` : heroTitle)
+      plainMetalText(symbol && /^[A-Z][a-z]?$/.test(symbol) && !rawTitle.includes("(") ? `${rawTitle} (${symbol})` : rawTitle)
 
     const screen = section ? screenFor(parts) : { crumb: "", badge: "" }
     // Frontmatter still overrides, per the component's contract — but it now
@@ -263,7 +252,7 @@ export default (() => {
     // a "if leaf === crumb then …" fallback: that would mask the duplication
     // the gate asserts against, and a section this map has not learned yet
     // should fail loudly rather than render a repaired-looking crumb.
-    const leaf = screen.leaf ?? heroTitle
+    const leaf = screen.leaf ?? rawTitle
 
     let dek =
       (typeof fm.dek === "string" && fm.dek) ||
@@ -284,17 +273,20 @@ export default (() => {
     const doiRaw = typeof fm.wiki_doi === "string" ? fm.wiki_doi.trim() : ""
     const wikiDoi = doiRaw && doiRaw.toLowerCase() !== "null" ? doiRaw : undefined
     const layout = sectionHero(section)
-    const regulationDetail = section === "regulations" && !isIndex
-      && (fm.type === "regulation" || fm.type === "regulation-program")
-    const evidenceCounts = !regulationDetail && (layout || fm.hero_snapshot === "cited-evidence")
-      ? citedEvidenceSnapshot(tree, allFiles)
-      : undefined
+    const evidenceCounts = layout || fm.hero_snapshot === "cited-evidence" ? citedEvidenceSnapshot(tree, allFiles) : undefined
     const referenceHref = ("children" in tree && (tree.children as import("hast").Element[]).some(node => node.type === "element" && node.properties?.id === "references")) ? "#references" : undefined
     const recordRows: Row[] = layout && section === "sources" && !isIndex ? [
       ["Source type", fm.source_type], ["Record year", fm.year], ["Evidence tier", fm.evidence_tier], ["Record status", fm.status],
     ].flatMap(([k, v]) => (typeof v === "string" || typeof v === "number") && String(v).trim() ? [{ k: String(k), v: String(v) }] : []) : []
-    const rows: Row[] = regulationDetail ? regulatorySnapshotRows(fm) : evidenceCounts ? [
+    const instrumentRows: Row[] = layout && section === "regulations" && !isIndex ? [
+      ["Jurisdiction", fm.jurisdiction], ["Authority", fm.agency], ["Instrument status", fm.status], ["Effective date", fm.effective_date],
+    ].flatMap(([k, raw]) => {
+      const v = Array.isArray(raw) ? raw.join(", ") : raw;
+      return (typeof v === "string" || typeof v === "number") && String(v).trim() ? [{ k: String(k), v: String(v) }] : []
+    }) : []
+    const rows: Row[] = evidenceCounts ? [
       ...recordRows,
+      ...instrumentRows,
       { k: "Research papers referenced", v: String(evidenceCounts.research), href: referenceHref },
       { k: "Government reports", v: String(evidenceCounts.government), href: referenceHref },
       { k: "Government guidance", v: String(evidenceCounts.guidance), href: referenceHref },
