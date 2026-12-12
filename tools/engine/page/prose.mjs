@@ -342,7 +342,11 @@ function faqs(F, S) {
   else skip('ING-FAQ-09', 'No processing comparison in the ledger.');
   if (F.analytes.includes('iAs') && F.analytes.includes('tAs')) {
     const ias = F.rows.filter(r => r.analyte === 'iAs'), srcs = [...new Set(ias.map(r => r.source))];
-    add('ING-FAQ-10', `How much of the arsenic in ${t} is inorganic?`, P([`Inorganic arsenic, the more toxic form, was measured in ${plural(ias.length, 'result')} from ${plural(srcs.length, 'source')}, far fewer than total arsenic.`, srcs], ...cap([literatureSentence(F, 'iAs'), monitoringSentence(F, 'iAs', GEMS)].filter(Boolean), 1)), 'Inorganic arsenic rows');
+    // Count findings the way the evidence table header does: spread figures (min, max, range, percentiles) are folded into their mean or median row, not counted as separate findings.
+    const iasSpread = ias.filter(r => ['range', 'max', 'min'].includes(r.statistic) || /percentile/.test(String(r.statistic ?? ''))).length;
+    const iasFindings = ias.length - iasSpread;
+    const iasRows = iasSpread ? ` (${ias.length} table rows, including ${plural(iasSpread, 'spread figure')} folded into a mean)` : '';
+    add('ING-FAQ-10', `How much of the arsenic in ${t} is inorganic?`, P([`Inorganic arsenic, the more toxic form, was measured in ${plural(iasFindings, 'finding')} from ${plural(srcs.length, 'source')}${iasRows}, far fewer than total arsenic.`, srcs], ...cap([literatureSentence(F, 'iAs'), monitoringSentence(F, 'iAs', GEMS)].filter(Boolean), 1)), 'Inorganic arsenic rows');
   } else skip('ING-FAQ-10', 'Arsenic species were not both measured.');
   for (const id of ['ING-FAQ-11', 'ING-FAQ-12', 'ING-FAQ-13', 'ING-FAQ-14', 'ING-FAQ-15', 'ING-FAQ-16', 'ING-FAQ-17'])
     bank.push({ id, status: 'deferred', reason: 'Needs a direct comparison or authoritative guidance that the ledger does not contain for this food.' });
