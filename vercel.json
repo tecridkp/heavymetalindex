@@ -12,6 +12,11 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/products/olive-oil",
+      "destination": "/ingredients/olive-oil",
+      "statusCode": 301
+    },
+    {
       "source": "/metals/sources/fda-iAs-rice-cereal-2020",
       "destination": "/sources/fda2020-ias-infant-rice-cereal-guidance",
       "statusCode": 301

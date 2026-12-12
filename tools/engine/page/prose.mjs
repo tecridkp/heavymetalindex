@@ -26,6 +26,20 @@ const v = x => `${fmt(x)} µg/kg`;
 const bounds = t => !t ? null : t.exact ? v(t.lower) : t.lower === 0 ? `below ${v(t.upper)}` : `${fmt(t.lower)}-${v(t.upper)}`;
 const cap = (xs, n) => xs.slice(0, n);
 
+// The HMTc standard DOI for a food, when one is registered. Front matter lists the matching
+// standard slugs (hmtc_standard) and may override the DOI (hmtc_standard_doi); otherwise the
+// registry in data/standards/hmtc-standard-dois.json names it. HMI links to the standard and
+// never states HMTc policy.
+export function hmtcStandardDoi(slug, fm = {}) {
+  const explicit = typeof fm?.hmtc_standard_doi === 'string' ? fm.hmtc_standard_doi.trim() : '';
+  if (explicit) return explicit;
+  const slugs = Array.isArray(fm?.hmtc_standard) ? fm.hmtc_standard : [];
+  if (!slugs.includes(slug)) return null;
+  const file = path.join(root, 'data/standards/hmtc-standard-dois.json');
+  if (!fs.existsSync(file)) return null;
+  return JSON.parse(fs.readFileSync(file, 'utf8'))[slug] ?? null;
+}
+
 // ---------------------------------------------------------------- facts
 export function pageFacts(evidence, occ) {
   const { slug, family } = evidence.page;
@@ -48,7 +62,7 @@ export function pageFacts(evidence, occ) {
   const held = rows.filter(r => r.hold);
   const states = {}; for (const r of rows) states[r.comparison_state] = (states[r.comparison_state] ?? 0) + 1;
   return { slug, family, title, t, rows, sources, literature, analytes, decision, byAnalyte, forms, contrasts, refs, disp, regulatory, controls, exposure, held, states,
-    product_match: evidence.product_match ?? null, proxies: evidence.proxy_findings ?? [] };
+    product_match: evidence.product_match ?? null, proxies: evidence.proxy_findings ?? [], hmtcDoi: hmtcStandardDoi(slug, evidence?.wiki?.fm) };
 }
 
 // ---------------------------------------------------------------- evidence sentences
@@ -205,7 +219,7 @@ function sections(F, evidence, headings) {
   const site = onePerSource(F.contrasts.filter(({ c }) => c.contrast_kind === 'site' && c.direction === 'higher').sort((a, b) => (b.c.target.lower / Math.max(b.c.reference.lower, 0.001)) - (a.c.target.lower / Math.max(a.c.reference.lower, 0.001))));
   const formC = onePerSource(F.contrasts.filter(({ c }) => c.contrast_kind === 'form'));
   const sampling = F.contrasts.filter(({ c }) => c.contrast_kind === 'sampling');
-  const analyteList = listJoin(F.analytes.map(analyteWord));
+  const analyteList = listJoin([...new Set(F.analytes.filter(a => !(a === 'As' && F.analytes.includes('tAs'))).map(analyteWord))]);
   const decisionList = listJoin(F.decision.map(analyteWord)) || analyteList;
   const ratedN = F.states.rated ?? 0, directN = F.states.direct ?? 0;
 
@@ -250,7 +264,12 @@ function sections(F, evidence, headings) {
   S.testing = [P([`Results depend on the method and its reporting limit.`, []], ...cap(lods, 3)), P([`A useful lot result names the form, the basis and a quantification limit well below the limit that applies.`, F.regulatory.length ? [F.regulatory[0].source_id] : []])];
   S.procurement = F.regulatory.length
     ? [P(...cap(F.regulatory, 3).map((e, i, l) => limitSentence(e, i, l))), ...(F.regulatory.length > 3 ? [P(...cap(F.regulatory.slice(3), 3).map((e, i, l) => limitSentence(e, i, l)))] : [])]
-    : [P([`No maximum level for metals in ${t} was verified from primary text for this page; buyers should confirm the limit that applies in the destination market.`, []])];
+    : F.hmtcDoi
+      ? [P([`The Heavy Metal Index compiles evidence and does not set or certify limits.`, []],
+          [`Government maximum levels for ${t} are compiled in the HMTc standard for ${t} ([doi:${F.hmtcDoi}](https://doi.org/${F.hmtcDoi})), which names the instrument, article or table, and effective date for each.`, []],
+          [`Confirm the limit that applies in the destination market.`, []])]
+      : [P([`The Heavy Metal Index compiles evidence and does not set or certify limits.`, []],
+          [`No maximum level for metals in ${t} has been catalogued in the Index yet; confirm the limit that applies in the destination market.`, []])];
   S.product = F.exposure.length
     ? [P([`${plural(F.exposure.length, 'source')} in the library used ${t} results for dietary exposure or regulatory assessment.`, F.exposure],
          [`No verified estimate converts these concentrations into intake for a defined population on this page.`, []])]

@@ -604,13 +604,19 @@ function buildModel(fm, body, cfg) {
   // (The trailing "." APA puts after the DOI is dropped: an appended period is
   // not part of the identifier and, glued to the URL token, would ride into the
   // href.)
-  const citeAsPrefix = `Pendergrass, K. (${year || "n.d."}). ${citeTitle}. Heavy Metal Index. `
+  const citeAsPrefix = cfg.pathSeg === "ingredients"
+    ? `Institute of Contaminant Standards. (${year || "n.d."}). ${citeTitle}. Heavy Metal Index. `
+    : `Pendergrass, K. (${year || "n.d."}). ${citeTitle}. Heavy Metal Index. `
   const citeAs = `${citeAsPrefix}${citeUrl}`
   // Licence: read from frontmatter (HMI authored papers reserve all rights);
   // default to CC BY for pages that do not declare one.
   const licence = fm.license || "CC BY 4.0"
   const allRights = /©|all rights reserved/i.test(licence)
-  const licenceStatement = allRights ? licence : `Released under ${licence}.`
+  const licenceStatement = allRights
+    ? licence
+    : cfg.pathSeg === "ingredients"
+      ? `Prose released under ${licence}. Structured data: EU database rights reserved.`
+      : `Released under ${licence}.`
   const footerLicence = allRights ? "© All rights reserved" : licence
   // A founder-authored working paper must not carry the generic "operated
   // separately from any certification program" competing-interests boilerplate —
@@ -619,7 +625,7 @@ function buildModel(fm, body, cfg) {
   const competingInterests =
     fm.article_type === "systems-architecture-working-paper"
       ? "The author has founder and ownership/operator interests across HMI, TECRID, Verified Lot Exchange, and Heavy Metal Tested & Certified, and is a co-founder of the Paleo Foundation; the full statement is in the Declarations. Affiliation and ownership are not evidence of independent validation of the proposed architecture."
-      : "The Heavy Metal Index reports what the peer-reviewed and regulatory literature supports. It is operated separately from any certification program, does not evaluate or endorse brands, and does not use certification thresholds as evidence for the statements made here."
+      : "The Heavy Metal Index reports what the peer-reviewed and regulatory literature supports. It follows separate editorial processes under the Institute of Contaminant Standards from any certification program, does not evaluate or endorse brands, and does not use certification thresholds as evidence for the statements made here."
 
   return {
     // Article-type override: a systems-architecture working paper is not a
@@ -634,11 +640,20 @@ function buildModel(fm, body, cfg) {
     // The ORCID iD is shown as the official green iD glyph linked to the record
     // (the journal-byline convention), not the spelled-out number; the
     // identifier lives on the link target. Rendered as a row in ScholarlyDocument.
-    authorLine: {
-      name: "Karen Pendergrass",
-      affil: "Heavy Metal Index, Institute of Contaminant Standards",
-      orcid: "0000-0002-2348-7259",
-    },
+    // Ingredient profiles are institutional compilations: the Institute is the author and
+    // Karen Pendergrass is the ORCID linked editor, matching the web Cite box and DataCite.
+    authorLine: cfg.pathSeg === "ingredients"
+      ? {
+          name: "Institute of Contaminant Standards",
+          affil: "Heavy Metal Index",
+          editor: "Karen Pendergrass",
+          orcid: "0000-0002-2348-7259",
+        }
+      : {
+          name: "Karen Pendergrass",
+          affil: "Heavy Metal Index, Institute of Contaminant Standards",
+          orcid: "0000-0002-2348-7259",
+        },
     gradeLine: grade && GRADE_LABEL[grade] ? `Confidence grade ${grade} — ${GRADE_LABEL[grade]} (technical report)` : null,
     citeAs,
     citeAsPrefix,
@@ -906,7 +921,7 @@ function FrontMatter(m) {
 function BackMatter(m) {
   const finding = m.pathSeg === "synthesis" ? "finding" : m.pathSeg === "ingredients" ? "ingredient profile" : "reference"
   const blocks = [
-    ["Status and licence", `Editorially reviewed in-house; no external peer review has been completed on this ${finding}. Published as an institutional technical report with its review state tracked on the article page. ${m.licenceStatement}`],
+    ["Status and license", `Editorially reviewed in-house; no external peer review has been completed on this ${finding}. Published as an institutional technical report with its review state tracked on the article page. ${m.licenceStatement}`],
     ["Competing interests", m.competingInterests],
     ["Data availability", `Every source behind this ${finding} is listed with its own source record at ${m.url}#sources.`],
     ["Publication history", `${m.firstPublished ? "First published " + m.firstPublished + ". " : ""}${m.revision ? "This revision " + m.revision + ". " : ""}The full dated record is maintained at ${m.url}.`],
@@ -963,7 +978,17 @@ function ScholarlyDocument(m) {
     // under the title, which is the Scholar inclusion rule. Series masthead,
     // date, and DOI follow the byline.
     h(Text, { key: "t", style: s.title }, m.title),
-    h(View, { key: "a", style: s.authorRow }, [
+    m.authorLine.editor
+      ? h(View, { key: "a", style: s.authorRow }, [
+          h(Text, { key: "n", style: s.authorText }, `${m.authorLine.name} · ${m.authorLine.affil}`),
+        ])
+      : null,
+    m.authorLine.editor
+      ? h(View, { key: "ed", style: s.authorRow }, [
+          h(Text, { key: "n", style: s.authorText }, `Editor: ${m.authorLine.editor}`),
+          OrcidBadge(m.authorLine.orcid, "orcid"),
+        ])
+      : h(View, { key: "a", style: s.authorRow }, [
       // Byline: "Name  [ORCID iD glyph]  · Affiliation". The iD is a vector glyph
       // with no text layer, so the separators must NOT flank it — otherwise text
       // extraction (Google Scholar's PDF pass, any crawler, a human copy-paste)
@@ -1027,7 +1052,7 @@ function ScholarlyDocument(m) {
 
   return h(
     Document,
-    { title: m.title, author: "Karen Pendergrass", subject: "Heavy Metal Index", creator: "Heavy Metal Index" },
+    { title: m.title, author: m.authorLine.editor ? m.authorLine.name : "Karen Pendergrass", subject: "Heavy Metal Index", creator: "Heavy Metal Index" },
     h(Page, { size: "LETTER", style: s.page }, [
       ...children,
       // Static footer, repeated on every page. react-pdf's dynamic `render`

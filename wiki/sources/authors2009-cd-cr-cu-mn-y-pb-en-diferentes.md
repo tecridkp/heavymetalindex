@@ -2,10 +2,10 @@
 type: source
 raw_handle: RPMEHG_10-3989-gya-031909
 cite_key: authors2009-cd-cr-cu-mn-y-pb-en-diferentes
-title: "(Cd, Cr, Cu, Mn, y Pb) en diferentes tipos de aceites vegeta- high levels of lead."
-authors: ["Unknown authors"]
+title: "Determination of metal traces in vegetable oils from Spain and Morocco by graphite chamber atomic absorption spectroscopy following microwave digestion"
+authors: ["Bakkali K", "Ballesteros E", "Souhail B", "Ramos Martos N"]
 year: 2009
-publication: "Peer-reviewed article"
+publication: "Grasas y Aceites"
 doi: 10.3989/gya.031909
 source_type: peer-reviewed
 evidence_tier: B
@@ -25,7 +25,7 @@ hero_image: /static/heroes/edible-oils-olives-sunflower-seeds.webp
 hero_image_alt: "Unmarked bottles and dishes of golden and amber oils, whole olives and sunflower seeds illustrating 2009 vegetable-oil metal study research context."
 ---
 
-# authors et al. 2009 - (Cd, Cr, Cu, Mn, y Pb) en diferentes tipos de aceites vegeta- high levels of lea
+# Bakkali et al. 2009 - Determination of metal traces in vegetable oils from Spain and Morocco by graphite chamber atomic absorption spectroscopy following microwave digestion
 
 ## Overview
 

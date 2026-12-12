@@ -30,7 +30,7 @@ The firewall is enforced in three concrete ways.
 
 First, one-way linking. HMT&C documentation may cite wiki entries as the literature baseline for its threshold rationale. Wiki entries do not endorse, mention, or rank HMT&C-certified brands, do not link to the HMT&C program from page bodies, and do not present certification status as evidence of safety.
 
-Second, architectural separation. The wiki lives at heavymetalindex.com. The certification program lives at heavymetalcertified.com. The two sites are operated separately and treated as independent properties for legal and editorial purposes. Cross-linking between the two domains exists at the navigational level only.
+Second, architectural separation. The wiki lives at heavymetalindex.com. The certification program lives at heavymetalcertified.com. The two sites run separate editorial processes under the Institute of Contaminant Standards and are treated as distinct properties for legal and editorial purposes. Cross-linking between the two domains exists at the navigational level only.
 
 Third, no brand-level data. Brand-specific lab results, certificates of analysis, and internal test data do not appear in this index. Where third-party testing has produced brand-by-brand contamination data (Consumer Reports, Healthy Babies Bright Futures, and similar), this index summarizes the category-level and ingredient-level signal and links to the source for brand-specific values. Brand-by-brand tables are not reproduced.
 
