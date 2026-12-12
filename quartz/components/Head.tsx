@@ -195,7 +195,7 @@ function CitationMetadata({
     return (
       <>
         <meta name="citation_title" content={citationTitle} />
-        <meta name="citation_author" content={!ingredientScholarly && isAdoptedScientificPage(frontmatter) ? "Heavy Metal Index" : "Pendergrass, Karen"} />
+        <meta name="citation_author" content={ingredientScholarly ? "Institute of Contaminant Standards" : isAdoptedScientificPage(frontmatter) ? "Heavy Metal Index" : "Pendergrass, Karen"} />
         <meta
           name="citation_author_institution"
           content="Heavy Metal Index, Institute of Contaminant Standards"
@@ -215,6 +215,7 @@ function CitationMetadata({
             <url>.pdf (postbuild-synthesis-pdf.mjs). */}
         {hasPdf && <meta name="citation_pdf_url" content={`${socialUrl}.pdf`} />}
         {wikiDoi && <meta name="citation_doi" content={wikiDoi} />}
+        {wikiDoi && <meta name="DC.identifier" content={`doi:${wikiDoi}`} />}
       </>
     )
   }

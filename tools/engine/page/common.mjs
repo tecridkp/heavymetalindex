@@ -60,7 +60,7 @@ function surname(author) {
   if (a.includes(',')) return a.split(',')[0].trim();
   const t = a.split(/\s+/);
   if (t.length <= 1) return a;
-  return /^[A-Z](\.|[A-Z]\.?){0,2}\.?$/.test(t.at(-1)) ? t[0] : t.at(-1);
+  return /^[A-Z](\.|-?[A-Z]\.?){0,2}\.?$/.test(t.at(-1)) ? t[0] : t.at(-1);
 }
 const institutional = n => /\b(Administration|Commission|Agency|Authority|Department|Ministry|Organization|Organisation|Council|Committee|Service|Centre|Centers?|Institute|Programme|Program|Codex|EFSA|JECFA|WHO|FDA|EPA|USDA|Bureau|Office|Board|Panel|Foundation)\b/i.test(n) || /\s(for|of|and)\s/i.test(n);
 export function sourceMeta(id) {
@@ -86,7 +86,7 @@ export const capital = s => s ? s[0].toUpperCase() + s.slice(1) : s;
 export const plural = (n, one, many = one + 's') => `${n.toLocaleString('en-US')} ${n === 1 ? one : many}`;
 export const listJoin = xs => xs.length <= 1 ? xs.join('') : xs.length === 2 ? `${xs[0]} and ${xs[1]}` : `${xs.slice(0, -1).join(', ')} and ${xs.at(-1)}`;
 export const ANALYTE_ORDER = ['Pb', 'Cd', 'tAs', 'iAs', 'DMA', 'MMA', 'As_unspecified', 'tHg', 'MeHg', 'iHg', 'Hg_unspecified', 'Ni', 'Cr', 'Cr-VI', 'Al', 'Sn', 'Sb', 'U', 'Co', 'Cu', 'Fe', 'Mn', 'Zn', 'V', 'Se', 'Cs137'];
-export const ANALYTE_WORDS = { Pb: 'lead', Cd: 'cadmium', tAs: 'total arsenic', iAs: 'inorganic arsenic', DMA: 'dimethylarsinic acid', MMA: 'monomethylarsonic acid', As_unspecified: 'arsenic', tHg: 'total mercury', MeHg: 'methylmercury', iHg: 'inorganic mercury', Hg_unspecified: 'mercury', Ni: 'nickel', Cr: 'chromium', 'Cr-VI': 'chromium(VI)', Al: 'aluminum', Sn: 'tin', Sb: 'antimony', U: 'uranium' };
+export const ANALYTE_WORDS = { Pb: 'lead', Cd: 'cadmium', tAs: 'total arsenic', iAs: 'inorganic arsenic', DMA: 'dimethylarsinic acid', MMA: 'monomethylarsonic acid', As_unspecified: 'arsenic', tHg: 'total mercury', MeHg: 'methylmercury', iHg: 'inorganic mercury', Hg_unspecified: 'mercury', Ni: 'nickel', Cr: 'chromium', 'Cr-VI': 'chromium(VI)', Al: 'aluminum', Sn: 'tin', Sb: 'antimony', U: 'uranium', Co: 'cobalt', Cu: 'copper', Fe: 'iron', Mn: 'manganese', Zn: 'zinc', V: 'vanadium', Se: 'selenium', Ba: 'barium', As: 'arsenic', 'As(III)': 'arsenite' };
 export const SPECIES = { Pb: 'total lead', Cd: 'total cadmium', tAs: 'total arsenic', iAs: 'inorganic arsenic', DMA: 'dimethylarsinic acid', MMA: 'monomethylarsonic acid', tHg: 'total mercury', MeHg: 'methylmercury', iHg: 'inorganic mercury', Ni: 'total nickel', Cr: 'total chromium', 'Cr-VI': 'hexavalent chromium', Al: 'total aluminum', Sn: 'total tin', Sb: 'total antimony', U: 'total uranium' };
 export const analyteWord = a => ANALYTE_WORDS[a] ?? a;
 export const DECISION_ANALYTES = ['Pb', 'Cd', 'tAs', 'iAs', 'tHg'];

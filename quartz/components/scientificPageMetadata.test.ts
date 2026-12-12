@@ -17,6 +17,7 @@ import { AuthorPortrait, KAREN, authorProfileJsonLd } from "./authorIdentity";
 import type { FullSlug } from "../util/path";
 import {
   HMI_ORGANIZATION_ID,
+  ICS_ORGANIZATION_ID,
   KAREN_PERSON_ID,
 } from "../../tools/lib/entity-graph.mjs";
 
@@ -96,6 +97,30 @@ test("partial assessments expose editorial responsibility and a real edit date w
   for (const type of ["WebPage", "Article", "Person", "Organization"]) {
     assert.ok(graph["@graph"].some((node) => node["@type"] === type));
   }
+});
+
+test("a page with a minted DOI is a ScholarlyArticle authored by the Institute with the editor and DOI attached", () => {
+  const graph = scientificPageJsonLd({
+    fm: {
+      page_contract_version: "1.0.0",
+      type: "ingredient",
+      updated: "2026-12-12",
+      wiki_doi: "10.83376/hmi.ingredient.olive-oil",
+    },
+    url: "https://heavymetalindex.com/ingredients/olive-oil",
+    headline: "Heavy metals in Olive oil",
+    description: "Olive oil assessment.",
+  })!;
+  const article = graph["@graph"].find(
+    (node) => node["@type"] === "ScholarlyArticle",
+  ) as Record<string, any>;
+  assert.ok(article, "ScholarlyArticle node");
+  assert.deepEqual(article.author, { "@id": ICS_ORGANIZATION_ID });
+  assert.deepEqual(article.editor, { "@id": KAREN_PERSON_ID });
+  assert.equal(article.identifier.value, "10.83376/hmi.ingredient.olive-oil");
+  assert.equal(article.sameAs, "https://doi.org/10.83376/hmi.ingredient.olive-oil");
+  assert.match(String(article.license), /creativecommons\.org\/licenses\/by\/4\.0/);
+  assert.equal(article.dateModified, "2026-12-12");
 });
 
 test("unadopted pages retain their existing metadata path and script contents are safe", () => {

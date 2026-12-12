@@ -4,10 +4,12 @@ import {
   HMI_BASE,
   HMI_ORGANIZATION_ID,
   HMI_WEBSITE_ID,
+  ICS_ORGANIZATION_ID,
   KAREN_PERSON_ID,
   karenEntity,
   organizationEntity,
 } from "../../tools/lib/entity-graph.mjs";
+import { citationDoi } from "../../tools/lib/search-snippet.mjs";
 
 export const PARTIAL_ASSESSMENT_SCOPE =
   "Partial comparative assessment. Systematic searching, eligibility screening and outcome-specific certainty appraisal remain incomplete.";
@@ -108,6 +110,19 @@ export function scientificPageJsonLd({
     image: `${HMI_BASE}${KAREN.portrait}`,
   };
   const dates = modified ? { dateModified: modified } : {};
+  // A page with a minted DOI is a citable ScholarlyArticle: the Institute of Contaminant
+  // Standards is the author, Karen Pendergrass stays the ORCID linked editor, and the DOI and
+  // license travel with the record.
+  const doi = citationDoi({ wiki_doi: fm.wiki_doi });
+  const doiFields = doi
+    ? {
+        "@type": "ScholarlyArticle",
+        author: { "@id": ICS_ORGANIZATION_ID },
+        identifier: { "@type": "PropertyValue", propertyID: "DOI", value: doi, url: `https://doi.org/${doi}` },
+        sameAs: `https://doi.org/${doi}`,
+        license: "https://creativecommons.org/licenses/by/4.0/",
+      }
+    : {};
   return {
     "@context": "https://schema.org",
     "@graph": [
@@ -151,6 +166,7 @@ export function scientificPageJsonLd({
             }
           : {}),
         ...dates,
+        ...doiFields,
       },
     ],
   };
