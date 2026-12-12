@@ -32,7 +32,8 @@ import {
   renderToFile,
 } from "@react-pdf/renderer"
 import { registerFonts } from "./fonts.mjs"
-import { generateSuffix } from "../lib/doi-suffix.mjs"
+import { hmiDoiFor, hmiIdentity } from "../lib/pdf-identity.mjs"
+import { embedPdfMetadata, hmiPdfMeta } from "./pdf-metadata.mjs"
 
 registerFonts()
 
@@ -483,10 +484,9 @@ function buildModel(fm, body, cfg) {
   const updated = fm.updated || established || ""
   const year = (established || updated || "").slice(0, 4)
   const url = `${BASE}/${cfg.pathSeg}/${slug}`
-  const authoredDoi = fm.wiki_doi && fm.wiki_doi.toLowerCase() !== "null" ? fm.wiki_doi : null
-  const doi = authoredDoi || (cfg.pathSeg === "ingredients"
-    ? `10.83376/${generateSuffix(`ingredients/${slug}`)}`
-    : null)
+  // DOI comes from the shared identity helper (tools/lib/pdf-identity.mjs), the same source
+  // tools/build-pdf-headers.mjs uses for the RFC 8574 cite-as header.
+  const doi = hmiDoiFor(fm, cfg.pathSeg, slug)
   const grade = String(fm.grade || "").toUpperCase()
   const GRADE_LABEL = { A: "Established", B: "Well supported", C: "Provisional", D: "Contested" }
 
@@ -654,7 +654,7 @@ function buildModel(fm, body, cfg) {
           affil: "Heavy Metal Index, Institute of Contaminant Standards",
           orcid: "0000-0002-2348-7259",
         },
-    gradeLine: grade && GRADE_LABEL[grade] ? `Confidence grade ${grade} — ${GRADE_LABEL[grade]} (technical report)` : null,
+    gradeLine: grade && GRADE_LABEL[grade] ? `Confidence grade ${grade}: ${GRADE_LABEL[grade]} (technical report)` : null,
     citeAs,
     citeAsPrefix,
     citeUrl,
@@ -1052,7 +1052,7 @@ function ScholarlyDocument(m) {
 
   return h(
     Document,
-    { title: m.title, author: m.authorLine.editor ? m.authorLine.name : "Karen Pendergrass", subject: "Heavy Metal Index", creator: "Heavy Metal Index" },
+    { title: m.pdfMeta ? m.pdfMeta.title : m.title, author: m.pdfMeta ? m.pdfMeta.author : "Karen Pendergrass", subject: m.pdfMeta ? m.pdfMeta.subject : "Heavy Metal Index", creator: "Heavy Metal Index" },
     h(Page, { size: "LETTER", style: s.page }, [
       ...children,
       // Static footer, repeated on every page. react-pdf's dynamic `render`
@@ -1065,8 +1065,14 @@ function ScholarlyDocument(m) {
 }
 
 // ── public API ──────────────────────────────────────────────────────────────
+// Every rendered PDF gets the universal machine metadata (PDF Info plus ISO 16684-1 XMP with
+// Dublin Core, prism:doi and pdfx:doi) from the shared identity helper. Second-brain rule:
+// standards/UNIVERSAL-PDF-DOI-PUBLISHING-STANDARD.md (12 Dec 2026).
 export async function renderScholarlyPdf({ fm, body, outPath, cfg }) {
   const model = buildModel(fm, body, cfg)
+  const id = hmiIdentity(fm, cfg.pathSeg, cfg.slug)
+  model.pdfMeta = hmiPdfMeta(id, model)
   await renderToFile(h(ScholarlyDocument, model), outPath)
+  await embedPdfMetadata(outPath, model.pdfMeta)
   return model
 }

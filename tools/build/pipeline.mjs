@@ -80,6 +80,10 @@ export const steps = [
   { phase: "prebuild", audit: false, run: ["node", "tools/build-metal-evidence-pages.mjs"] },
   { phase: "prebuild", audit: false, run: ["node", "--import", "tsx", "tools/build-alias-redirects.ts"] },
   { phase: "prebuild", audit: false, run: ["node", "tools/sources/build-source-index.mjs"] },
+  // Universal PDF rule (second brain UNIVERSAL-PDF-DOI-PUBLISHING-STANDARD.md): every scholarly PDF
+  // must have its descriptive filename and cite-as header committed in vercel.json. Not an audit,
+  // so it also gates the Vercel build.
+  { phase: "prebuild", audit: false, run: ["node", "tools/build-pdf-headers.mjs", "--check"] },
 
   { phase: "postbuild", audit: false, run: ["node", "tools/release/postbuild-rice-assets.mjs"] },
   { phase: "postbuild", audit: true, needsPublic: true, run: ["node", "tools/audit-html-titles.mjs"] },

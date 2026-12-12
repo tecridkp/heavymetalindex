@@ -1,6 +1,6 @@
 {
   "name": "heavymetalindex",
-  "description": "Heavy Metal Index \u2014 curated reference on heavy metals in food, supply chain, remediation, and regulatory findings.",
+  "description": "Heavy Metal Index — curated reference on heavy metals in food, supply chain, remediation, and regulatory findings.",
   "private": true,
   "version": "0.1.0",
   "type": "module",
@@ -195,6 +195,7 @@
     "mdast-util-to-string": "^4.0.0",
     "micromorph": "^0.4.5",
     "minimatch": "^10.1.1",
+    "pdf-lib": "^1.17.1",
     "pdfkit": "^0.18.0",
     "pixi.js": "^8.15.0",
     "preact": "^10.28.2",
