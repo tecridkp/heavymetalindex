@@ -131,12 +131,23 @@ export function namedAnalytes(fm, markdown) {
   return [...named].sort()
 }
 
+// Sentence splitter for cited-measurement blocks. A period after a common
+// abbreviation ("et al.", "e.g.", "i.e.", "vs.", "approx.", "Fig.") is not a
+// sentence end, so a citation such as "Islam et al. 2022 reported ..." stays in
+// one sentence with its value.
+const ABBREVIATION_DOT = /\b(et al|e\.g|i\.e|vs|cf|ca|approx|incl|resp|Figs?|Tab|Nos?)\./gi
+export function splitSentences(text) {
+  const MASK = "\u0000"
+  const masked = String(text || "").replace(ABBREVIATION_DOT, (m) => m.slice(0, -1) + MASK)
+  return masked.split(/(?<=[.!?])\s+/).map((s) => s.split(MASK).join("."))
+}
+
 function citedAnalytesFromBlock(markdown) {
   const block = haystack(citedMeasurementsBlock(markdown))
   if (!block) return new Set()
   const covered = new Set()
   const hasSource = SOURCE_CITE.test(block)
-  const sentences = block.split(/(?<=[.!?])\s+/)
+  const sentences = splitSentences(block)
   for (const metal of CONTAMINANT_METALS) {
     const hit = sentences.some((sentence) => {
       if (!metal.pattern.test(sentence)) return false

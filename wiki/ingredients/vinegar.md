@@ -191,7 +191,7 @@ The table holds every extracted vinegar result: one row for each statistic a sou
 
 The figures below are reported by the cited sources, as printed, with the source's own unit and basis. No conversion is made, a non-detect keeps its detection limit, and no figure is combined across foods or crops.
 
-Tin in 35 retail vinegars in Turkey, reported by vinegar type and not combined (Akpinar-Bayizit and colleagues 2010, Table 2, ICP-OES, as sold, mg/l, mean ± SD): wine vinegar 0.46 ± 0.060 mg/l (n = 16), apple cider vinegar 0.48 ± 0.033 mg/l (n = 5), rice vinegar 0.34 ± 0.155 mg/l (n = 3), date vinegar 0.51 ± 0.015 mg/l (n = 3), sour-cherry vinegar 0.50 ± 0.005 mg/l (n = 3) and balsamic vinegar 1.33 ± 0.268 mg/l (n = 5). The table footnote reads nd, not determined; no tin LOD is printed. [[sources/akpinar-bayizit2010-vinegar-major-minor-elements]]
+Tin in 35 retail vinegars in Turkey, reported by vinegar type and not combined (Akpinar-Bayizit et al. 2010, Table 2, ICP-OES, as sold, mg/l, mean ± SD): wine vinegar 0.46 ± 0.060 mg/l (n = 16), apple cider vinegar 0.48 ± 0.033 mg/l (n = 5), rice vinegar 0.34 ± 0.155 mg/l (n = 3), date vinegar 0.51 ± 0.015 mg/l (n = 3), sour-cherry vinegar 0.50 ± 0.005 mg/l (n = 3) and balsamic vinegar 1.33 ± 0.268 mg/l (n = 5). The table footnote reads nd, not determined; no tin LOD is printed. [[sources/akpinar-bayizit2010-vinegar-major-minor-elements]]
 
 Evidence fitness for the vinegar figures: one retail survey in one market, with three to five samples for most types. It supports a per-type tin occurrence figure on an as-sold liquid basis (mg/l, not converted). It does not support one value for all vinegars, brand-level statements or a different market. [[sources/akpinar-bayizit2010-vinegar-major-minor-elements]]
 

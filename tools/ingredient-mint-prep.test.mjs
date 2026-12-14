@@ -14,6 +14,7 @@ import {
   summarize,
   runMintPrep,
   withOccurrenceRows,
+  splitSentences,
 } from "./ingredient-mint-prep.mjs"
 
 const liveOk = { status: 200, finalUrl: "https://heavymetalindex.com/ingredients/fixture-oil" }
@@ -279,4 +280,34 @@ test("occurrence rows moved to quartz/static/data/occurrence/<slug>.rows.json co
   } finally {
     fs.rmSync(root, { recursive: true, force: true })
   }
+})
+
+test("splitSentences keeps et al., e.g. and i.e. inside one sentence", () => {
+  const s = splitSentences("Tin in spices (Islam et al. 2022, Table 2): turmeric 0.17 mg/kg. Next sentence e.g. cumin 1.94 mg/kg and i.e. dry weight. Last one.")
+  assert.equal(s.length, 3)
+  assert.match(s[0], /Islam et al\. 2022/)
+  assert.match(s[1], /e\.g\. cumin/)
+})
+
+test("a cited measurement written with 'et al.' still covers the analyte", () => {
+  const page = `---
+title: Fixture Spice
+type: ingredient
+commodity: fixture-spice
+evidence_coverage: complete
+contamination_profile:
+  Sn: {status: cited}
+---
+# Fixture Spice
+
+${"<!-- BEGIN: hmi-cited-measurements -->"}
+
+## Reported measurements
+
+Tin (Sn) in turmeric (Islam et al. 2022, Table 2): mean 0.17 mg/kg dry weight. [[sources/islam2022-bangladesh-northern-spices-nutritional]]
+
+${"<!-- END: hmi-cited-measurements -->"}
+`
+  const fm = { title: "Fixture Spice", type: "ingredient", evidence_coverage: "complete" }
+  assert.ok(coveredAnalytes(fm, page).includes("Sn"))
 })

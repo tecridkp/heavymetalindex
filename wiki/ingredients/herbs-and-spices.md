@@ -190,7 +190,7 @@ The table holds every extracted herbs And Spices result: one row for each statis
 
 The figures below are reported by the cited sources, as printed, with the source's own unit and basis. No conversion is made, a non-detect keeps its detection limit, and no figure is combined across foods or crops. This is a group page, and each spice is reported on its own.
 
-Tin in five Bangladeshi spices, reported separately and not combined (Islam and colleagues 2022, Table 2, GFAAS, mg/kg on the dry weight of the spices): red chili 0.85 mg/kg, turmeric 0.17 mg/kg, coriander 0.41 mg/kg, black cumin 1.94 mg/kg and bay leaf 0.51 mg/kg, as means. The source does not print a tin LOD or a per-spice sample count in the table. [[sources/islam2022-bangladesh-northern-spices-nutritional]]
+Tin in five Bangladeshi spices, reported separately and not combined (Islam et al. 2022, Table 2, GFAAS, mg/kg on the dry weight of the spices): red chili 0.85 mg/kg, turmeric 0.17 mg/kg, coriander 0.41 mg/kg, black cumin 1.94 mg/kg and bay leaf 0.51 mg/kg, as means. The source does not print a tin LOD or a per-spice sample count in the table. [[sources/islam2022-bangladesh-northern-spices-nutritional]]
 
 Evidence fitness for the spice figures: one study of spices from markets in northern Bangladesh, reported on a dry-weight basis with no conversion made here. It supports a per-spice occurrence figure for that market and basis. It does not support a single value for herbs and spices as a group, and no pooled mean is given. [[sources/islam2022-bangladesh-northern-spices-nutritional]]
 

@@ -186,7 +186,7 @@ The table holds every extracted wine Vinegar result: one row for each statistic 
 
 The figures below are reported by the cited sources, as printed, with the source's own unit and basis. No conversion is made, a non-detect keeps its detection limit, and no figure is combined across foods or crops.
 
-Tin in wine vinegar sold in Turkey (Akpinar-Bayizit and colleagues 2010, Table 2, ICP-OES, as sold, mg/l): 0.46 ± 0.060 mg/l as mean ± SD (n = 16). The table footnote reads nd, not determined; no tin LOD is printed. [[sources/akpinar-bayizit2010-vinegar-major-minor-elements]]
+Tin in wine vinegar sold in Turkey (Akpinar-Bayizit et al. 2010, Table 2, ICP-OES, as sold, mg/l): 0.46 ± 0.060 mg/l as mean ± SD (n = 16). The table footnote reads nd, not determined; no tin LOD is printed. [[sources/akpinar-bayizit2010-vinegar-major-minor-elements]]
 
 Evidence fitness for the wine vinegar figure: one retail survey in one market, 16 wine vinegars, as-sold liquid basis (mg/l, not converted). It supports a tin occurrence figure for that market and does not support brand-level statements. [[sources/akpinar-bayizit2010-vinegar-major-minor-elements]]
 

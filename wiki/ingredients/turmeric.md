@@ -194,7 +194,7 @@ The table holds every extracted turmeric result: one row for each statistic a so
 
 The figures below are reported by the cited sources, as printed, with the source's own unit and basis. No conversion is made, a non-detect keeps its detection limit, and no figure is combined across foods or crops.
 
-Tin in turmeric from northern Bangladesh (Islam and colleagues 2022, Table 2, GFAAS, dry weight): 0.17 ± 0.003 mg/kg as the mean ± SD (the source attaches a significance letter b to the mean). The source does not print a tin LOD or a sample count in the table. [[sources/islam2022-bangladesh-northern-spices-nutritional]]
+Tin in turmeric from northern Bangladesh (Islam et al. 2022, Table 2, GFAAS, dry weight): 0.17 ± 0.003 mg/kg as the mean ± SD (the source attaches a significance letter b to the mean). The source does not print a tin LOD or a sample count in the table. [[sources/islam2022-bangladesh-northern-spices-nutritional]]
 
 Evidence fitness for the turmeric figure: a single study and market, dry-weight basis as printed, no conversion made here. It supports an occurrence figure for that basis and market and does not support a market-wide or as-sold estimate. [[sources/islam2022-bangladesh-northern-spices-nutritional]]
 
