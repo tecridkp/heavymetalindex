@@ -129,6 +129,7 @@ export const INGREDIENT_SCHOLARLY_PDF_SLUGS: ReadonlySet<string> = new Set([
   "vegetables-mixed",
   "vinegar",
   "walnuts",
+  "water",
   "watermelon",
   "wheat-flour",
   "wheat",
