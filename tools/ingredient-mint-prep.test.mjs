@@ -1,5 +1,8 @@
 import test from "node:test"
 import assert from "node:assert/strict"
+import fs from "node:fs"
+import os from "node:os"
+import path from "node:path"
 import {
   evaluateIngredientPage,
   namedAnalytes,
@@ -9,6 +12,8 @@ import {
   CSV_HEADER,
   toCsvRow,
   summarize,
+  runMintPrep,
+  withOccurrenceRows,
 } from "./ingredient-mint-prep.mjs"
 
 const liveOk = { status: 200, finalUrl: "https://heavymetalindex.com/ingredients/fixture-oil" }
@@ -230,4 +235,48 @@ test("a retired page fails even when the panel is complete", () => {
   })
   assert.equal(row.pass, false)
   assert.ok(row.reasons.includes("retired_page"))
+})
+
+test("occurrence rows moved to quartz/static/data/occurrence/<slug>.rows.json count like in-page rows", async () => {
+  const root = fs.mkdtempSync(path.join(os.tmpdir(), "hmi-mint-prep-sidecar-"))
+  try {
+    const shrunkPage = explorerPage
+      .replace(/<tbody data-analyte-group="Cd"[\s\S]*?<\/tbody>\n/, "")
+      .replace('data-analyte-explorer>', 'data-analyte-explorer data-rows-src="/static/data/occurrence/fixture-oil.rows.json">')
+    fs.mkdirSync(path.join(root, "wiki/ingredients"), { recursive: true })
+    fs.writeFileSync(path.join(root, "wiki/ingredients/fixture-oil.md"), shrunkPage)
+    fs.mkdirSync(path.join(root, "data/mint"), { recursive: true })
+    fs.copyFileSync(new URL("../data/mint/hmtc-standard-panels.json", import.meta.url), path.join(root, "data/mint/hmtc-standard-panels.json"))
+
+    const before = await runMintPrep(root, { live: false })
+    assert.equal(before.summary.total, 1)
+    assert.ok(before.pages[0].missing_analytes.includes("Cd"), before.pages[0].missing_analytes.join("+"))
+    assert.ok(!before.pages[0].covered_analytes.includes("Cd"))
+
+    fs.mkdirSync(path.join(root, "quartz/static/data/occurrence"), { recursive: true })
+    fs.writeFileSync(
+      path.join(root, "quartz/static/data/occurrence/fixture-oil.rows.json"),
+      JSON.stringify({
+        version: 1,
+        groups: [{
+          analyte: "Cd",
+          forms: [{
+            form: "fixture-oil: Retail oil",
+            rows_html: '<tr data-occurrence-row data-source="fda2022-tds-elements-fy2018-fy2020"><td>Retail oil mean 3.1 µg/kg</td><td><a href="../sources/fda2022-tds-elements-fy2018-fy2020">FDA TDS</a></td></tr>',
+          }],
+        }],
+      }),
+    )
+
+    const after = await runMintPrep(root, { live: false })
+    assert.ok(!after.pages[0].missing_analytes.includes("Cd"), after.pages[0].missing_analytes.join("+"))
+    assert.ok(after.pages[0].covered_analytes.includes("Cd"))
+
+    const inline = coveredAnalytes({}, explorerPage)
+    const rehydrated = coveredAnalytes({}, withOccurrenceRows(shrunkPage, root, "ingredients/fixture-oil"))
+    assert.deepEqual(rehydrated, inline)
+    assert.equal(withOccurrenceRows("no sidecar", root, "ingredients/other"), "no sidecar")
+  } finally {
+    fs.rmSync(root, { recursive: true, force: true })
+  }
 })

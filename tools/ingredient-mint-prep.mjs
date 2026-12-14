@@ -209,6 +209,46 @@ export function placeholderHits(fm, markdown) {
   return [...hits]
 }
 
+// Occurrence rows moved out of the page by tools/shrink-occurrence-tables.mjs
+// live in quartz/static/data/occurrence/<slug>.rows.json, grouped by analyte.
+// Rebuild them as <tbody data-analyte-group="..."> blocks, the same markup the
+// page carried before the shrink, so every reader below counts them exactly as
+// it counts in-page rows. Returns "" when the page has no sidecar.
+export const OCCURRENCE_ROWS_DIR = "quartz/static/data/occurrence"
+
+export function occurrenceRowsSidecarPath(repoRoot, slug) {
+  const base = String(slug || "").split("/").pop()
+  return path.join(repoRoot, OCCURRENCE_ROWS_DIR, `${base}.rows.json`)
+}
+
+export function occurrenceRowsHtml(repoRoot, slug) {
+  if (!repoRoot || !slug) return ""
+  const file = occurrenceRowsSidecarPath(repoRoot, slug)
+  if (!fs.existsSync(file)) return ""
+  let data
+  try {
+    data = JSON.parse(fs.readFileSync(file, "utf8"))
+  } catch {
+    return ""
+  }
+  const blocks = []
+  for (const group of Array.isArray(data?.groups) ? data.groups : []) {
+    const rows = (Array.isArray(group?.forms) ? group.forms : [])
+      .map((f) => String(f?.rows_html || ""))
+      .join("")
+    if (!rows) continue
+    blocks.push(`<tbody data-analyte-group="${String(group?.analyte ?? "")}">${rows}</tbody>`)
+  }
+  if (!blocks.length) return ""
+  return `\n\n<table>${blocks.join("")}</table>\n`
+}
+
+export function withOccurrenceRows(markdown, repoRoot, slug) {
+  const extra = occurrenceRowsHtml(repoRoot, slug)
+  if (!extra) return markdown
+  return String(markdown || "").replace(/\n?$/, "\n") + extra
+}
+
 export function evaluateIngredientPage({ fm, markdown, slug, live, mapping, repoRoot }) {
   const reasons = []
   const coverage = fm?.evidence_coverage == null || fm?.evidence_coverage === ""
@@ -421,7 +461,7 @@ export async function runMintPrep(repoRoot, { live = true, concurrency = 8, live
     const liveResult = live ? (statuses?.get(url) ?? { error: "missing_live_status" }) : { status: 200, finalUrl: url }
     const evaluated = evaluateIngredientPage({
       fm: p.fm,
-      markdown: p.markdown,
+      markdown: withOccurrenceRows(p.markdown, repoRoot, p.slug),
       slug: p.slug,
       live: live || liveMap ? liveResult : null,
       repoRoot,
