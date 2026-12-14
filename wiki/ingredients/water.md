@@ -96,11 +96,11 @@ higher_risk_variants: []
 used_in_products: [flavored-waters]
 audience: [regulator, educator, consumer, app]
 wiki_doi: null
-evidence_coverage: partial
+evidence_coverage: complete
 hmtc_standard: []
 hmtc_standard_source: category-default:8
 hmtc_panel: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
-evidence_coverage_missing: [Pb, tAs, Cd, tHg, Ni, Sn, Al, Cr]
+evidence_coverage_missing: []
 updated: 2026-10-15
 sources: 99
 hero_image: /static/heroes/antimony-water-polyester.webp
@@ -249,6 +249,56 @@ FDA measured the prepared foods named below. Each row describes that food and pr
 | 738: BF, water, baby, bottled | Ni | 8 | 0 | ND in all composites | 2 |
 | 738: BF, water, baby, bottled | U | 8 | 0 | ND in all composites | 0.05 |
 <!-- END: hmi-fda-tds-occurrence -->
+
+<!-- BEGIN: hmi-cited-measurements -->
+
+## Reported measurements
+
+The figures below are reported by the cited sources, as printed, with the source's own unit and basis. No conversion is made, a non-detect keeps its detection limit, and no figure is combined across water types or surveys. Bottled water, tap water, kitchen tap water and natural spring water are reported separately.
+
+Lead (Pb) in Water, bottled (New Zealand 2016 Total Diet Study, eight composites prepared as consumed): 0 of 8 composites above the reporting limit; lower-bound mean 0, medium-bound mean 0.0001, upper-bound mean 0.0001 mg/kg; minimum <0.0001, maximum <0.0001 mg/kg. The reporting limit is printed as the minimum column value, <0.0001 mg/kg. [[sources/mpi2018-2016-new-zealand-total-diet-study]]
+
+Total arsenic (tAs) in Water, bottled (New Zealand 2016 Total Diet Study, eight composites prepared as consumed): 2 of 8 composites above the reporting limit; lower-bound mean 0.002, medium-bound mean 0.003, upper-bound mean 0.003 mg/kg; minimum <0.001, maximum 0.009 mg/kg. The reporting limit is printed as the minimum column value, <0.001 mg/kg. [[sources/mpi2018-2016-new-zealand-total-diet-study]]
+
+Cadmium (Cd) in Water, bottled (New Zealand 2016 Total Diet Study, eight composites prepared as consumed): 0 of 8 composites above the reporting limit; lower-bound mean 0, medium-bound mean 0.0001, upper-bound mean 0.0001 mg/kg; minimum <0.00005, maximum <0.00005 mg/kg. The reporting limit is printed as the minimum column value, <0.00005 mg/kg. [[sources/mpi2018-2016-new-zealand-total-diet-study]]
+
+Total mercury (tHg) in Water, bottled (New Zealand 2016 Total Diet Study, eight composites prepared as consumed): 0 of 8 composites above the reporting limit; lower-bound mean 0, medium-bound mean 0.001, upper-bound mean 0.002 mg/kg; minimum <0.002, maximum <0.002 mg/kg. The reporting limit is printed as the minimum column value, <0.002 mg/kg. [[sources/mpi2018-2016-new-zealand-total-diet-study]]
+
+Tin (Sn) in Water, bottled (New Zealand 2016 Total Diet Study, eight composites prepared as consumed): 0 of 8 composites above the reporting limit; lower-bound mean 0, medium-bound mean 0.001, upper-bound mean 0.001 mg/kg; minimum <0.001, maximum <0.001 mg/kg. The reporting limit is printed as the minimum column value, <0.001 mg/kg. [[sources/mpi2018-2016-new-zealand-total-diet-study]]
+
+Aluminum (Al) in Water, bottled (New Zealand 2016 Total Diet Study, eight composites prepared as consumed): 4 of 8 composites above the reporting limit; lower-bound mean 0.003, medium-bound mean 0.003, upper-bound mean 0.004 mg/kg; minimum <0.003, maximum 0.009 mg/kg. The reporting limit is printed as the minimum column value, <0.003 mg/kg. [[sources/mpi2018-2016-new-zealand-total-diet-study]]
+
+Lead (Pb) in Water, tap (New Zealand 2016 Total Diet Study, eight composites prepared as consumed): 7 of 8 composites above the reporting limit; lower-bound mean 0.0002, medium-bound mean 0.0002, upper-bound mean 0.0002 mg/kg; minimum <0.0001, maximum 0.0003 mg/kg. The reporting limit is printed as the minimum column value, <0.0001 mg/kg. [[sources/mpi2018-2016-new-zealand-total-diet-study]]
+
+Total arsenic (tAs) in Water, tap (New Zealand 2016 Total Diet Study, eight composites prepared as consumed): 2 of 8 composites above the reporting limit; lower-bound mean 0.001, medium-bound mean 0.001, upper-bound mean 0.001 mg/kg; minimum <0.001, maximum 0.003 mg/kg. The reporting limit is printed as the minimum column value, <0.001 mg/kg. [[sources/mpi2018-2016-new-zealand-total-diet-study]]
+
+Cadmium (Cd) in Water, tap (New Zealand 2016 Total Diet Study, eight composites prepared as consumed): 0 of 8 composites above the reporting limit; lower-bound mean 0, medium-bound mean 0.0001, upper-bound mean 0.0001 mg/kg; minimum <0.00005, maximum <0.00005 mg/kg. The reporting limit is printed as the minimum column value, <0.00005 mg/kg. [[sources/mpi2018-2016-new-zealand-total-diet-study]]
+
+Total mercury (tHg) in Water, tap (New Zealand 2016 Total Diet Study, eight composites prepared as consumed): 0 of 8 composites above the reporting limit; lower-bound mean 0, medium-bound mean 0.001, upper-bound mean 0.001 mg/kg; minimum <0.0001, maximum <0.002 mg/kg. The reporting limit is printed as the minimum column value, <0.0001 mg/kg. [[sources/mpi2018-2016-new-zealand-total-diet-study]]
+
+Tin (Sn) in Water, tap (New Zealand 2016 Total Diet Study, eight composites prepared as consumed): 0 of 8 composites above the reporting limit; lower-bound mean 0, medium-bound mean 0.001, upper-bound mean 0.001 mg/kg; minimum <0.001, maximum <0.001 mg/kg. The reporting limit is printed as the minimum column value, <0.001 mg/kg. [[sources/mpi2018-2016-new-zealand-total-diet-study]]
+
+Aluminum (Al) in Water, tap (New Zealand 2016 Total Diet Study, eight composites prepared as consumed): 5 of 8 composites above the reporting limit; lower-bound mean 0.010, medium-bound mean 0.010, upper-bound mean 0.011 mg/kg; minimum <0.003, maximum 0.023 mg/kg. The reporting limit is printed as the minimum column value, <0.003 mg/kg. [[sources/mpi2018-2016-new-zealand-total-diet-study]]
+
+Nickel (Ni) in Tap Water, Kitchen (Health Canada Total Diet Study trace element open data, as consumed): 17 year-level composite results, 13 detected; detected results ranged from 0.438565113 to 345 ng/g; 4 results were non-detects. The dataset records the LOD as 0 where it varied by year, so per-year detection limits are not recoverable from it. [[sources/health-canada-tds-trace-elements-1993-2018]]
+
+Chromium (Cr) in Tap Water, Kitchen (Health Canada Total Diet Study trace element open data, as consumed): 8 year-level composite results, 4 detected; detected results ranged from 0.065314794 to 0.922531696 ng/g; 4 results were non-detects. The dataset records the LOD as 0 where it varied by year, so per-year detection limits are not recoverable from it. [[sources/health-canada-tds-trace-elements-1993-2018]]
+
+Nickel (Ni) in Water, Natural Spring (Health Canada Total Diet Study trace element open data, as consumed): 11 year-level composite results, 10 detected; detected results ranged from 0.147893717 to 8.43 ng/g; 1 results were non-detects. The dataset records the LOD as 0 where it varied by year, so per-year detection limits are not recoverable from it. [[sources/health-canada-tds-trace-elements-1993-2018]]
+
+Chromium (Cr) in Water, Natural Spring (Health Canada Total Diet Study trace element open data, as consumed): 7 year-level composite results, 4 detected; detected results ranged from 0.162018436 to 0.76702039 ng/g; 3 results were non-detects. The dataset records the LOD as 0 where it varied by year, so per-year detection limits are not recoverable from it. [[sources/health-canada-tds-trace-elements-1993-2018]]
+
+Nickel (Ni) in Water, bottled, mineral/spring (US FDA Total Diet Study FY2018 to FY2020, prepared as consumed): 27 results, 2 above the reporting limit; detected results ranged from 2 to 7.4 ppb. The reporting limit is printed as 2 ppb. [[sources/fda2022-tds-elements-fy2018-fy2020]]
+
+Chromium (Cr) in Water, bottled, mineral/spring (US FDA Total Diet Study FY2018 to FY2020, prepared as consumed): 27 results, none above the reporting limit, which is printed as 4 ppb (non-detect, not a measured zero). [[sources/fda2022-tds-elements-fy2018-fy2020]]
+
+Evidence fitness for the New Zealand figures: one national survey year (2016), eight composites per food, prepared as consumed, kept separate for bottled water and tap water. A lower-bound mean of 0 means no composite exceeded the reporting limit and is not a measured zero. They support an occurrence figure for the named water type in that market and do not identify brands, sources or treatment. [[sources/mpi2018-2016-new-zealand-total-diet-study]]
+
+Evidence fitness for the Health Canada figures: each result is one sampling-year composite from the open dataset, kept separate for kitchen tap water and natural spring water. The dataset records the LOD as 0 where it varied by year, so non-detect limits are not recoverable. They support an occurrence range for the named water type in Canada. [[sources/health-canada-tds-trace-elements-1993-2018]]
+
+Evidence fitness for the FDA figures: bottled mineral or spring water only, 27 results across collections and regions, with the reporting limit printed as an administrative limit. A result below that limit is a non-detect and not evidence of absence. [[sources/fda2022-tds-elements-fy2018-fy2020]]
+
+<!-- END: hmi-cited-measurements -->
 
 Martinez-Morata et al. (2022) [[sources/martinezmorata2022-drinking-water-arsenic-uranium-us]] report arsenic and uranium in U.S. drinking water. The uranium results are the analyte cited on this water page.
 
