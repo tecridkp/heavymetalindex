@@ -18,6 +18,7 @@ import matter from "gray-matter"
 import { generateSuffix, wikiSlug } from "./lib/doi-suffix.mjs"
 import { panelForIngredient, analyteCovered } from "./lib/hmtc-ingredient-panel.mjs"
 import { acceptedDocumentedGaps } from "./lib/documented-gap.mjs"
+import { withOccurrenceRows } from "./lib/occurrence-rows.mjs"
 
 export const CITED_BEGIN = "<!-- BEGIN: hmi-cited-measurements -->"
 export const CITED_END = "<!-- END: hmi-cited-measurements -->"
@@ -209,45 +210,13 @@ export function placeholderHits(fm, markdown) {
   return [...hits]
 }
 
-// Occurrence rows moved out of the page by tools/shrink-occurrence-tables.mjs
-// live in quartz/static/data/occurrence/<slug>.rows.json, grouped by analyte.
-// Rebuild them as <tbody data-analyte-group="..."> blocks, the same markup the
-// page carried before the shrink, so every reader below counts them exactly as
-// it counts in-page rows. Returns "" when the page has no sidecar.
-export const OCCURRENCE_ROWS_DIR = "quartz/static/data/occurrence"
-
-export function occurrenceRowsSidecarPath(repoRoot, slug) {
-  const base = String(slug || "").split("/").pop()
-  return path.join(repoRoot, OCCURRENCE_ROWS_DIR, `${base}.rows.json`)
-}
-
-export function occurrenceRowsHtml(repoRoot, slug) {
-  if (!repoRoot || !slug) return ""
-  const file = occurrenceRowsSidecarPath(repoRoot, slug)
-  if (!fs.existsSync(file)) return ""
-  let data
-  try {
-    data = JSON.parse(fs.readFileSync(file, "utf8"))
-  } catch {
-    return ""
-  }
-  const blocks = []
-  for (const group of Array.isArray(data?.groups) ? data.groups : []) {
-    const rows = (Array.isArray(group?.forms) ? group.forms : [])
-      .map((f) => String(f?.rows_html || ""))
-      .join("")
-    if (!rows) continue
-    blocks.push(`<tbody data-analyte-group="${String(group?.analyte ?? "")}">${rows}</tbody>`)
-  }
-  if (!blocks.length) return ""
-  return `\n\n<table>${blocks.join("")}</table>\n`
-}
-
-export function withOccurrenceRows(markdown, repoRoot, slug) {
-  const extra = occurrenceRowsHtml(repoRoot, slug)
-  if (!extra) return markdown
-  return String(markdown || "").replace(/\n?$/, "\n") + extra
-}
+// Occurrence row sidecars: shared loader, see tools/lib/occurrence-rows.mjs.
+export {
+  OCCURRENCE_ROWS_DIR,
+  occurrenceRowsSidecarPath,
+  occurrenceRowsHtml,
+  withOccurrenceRows,
+} from "./lib/occurrence-rows.mjs"
 
 export function evaluateIngredientPage({ fm, markdown, slug, live, mapping, repoRoot }) {
   const reasons = []

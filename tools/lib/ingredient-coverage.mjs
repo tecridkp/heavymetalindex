@@ -9,6 +9,7 @@
 // are recorded but do not block completeness.
 
 import { coveredAnalytes } from "../ingredient-mint-prep.mjs"
+import { withOccurrenceRows } from "./occurrence-rows.mjs"
 import { panelForIngredient, analyteCovered } from "./hmtc-ingredient-panel.mjs"
 import { acceptedDocumentedGaps } from "./documented-gap.mjs"
 
@@ -20,6 +21,8 @@ export function deriveIngredientCoverage({ fm, markdown, slug, repoRoot, mapping
     category: fm?.category,
     aliases: Array.isArray(fm?.aliases) ? fm.aliases : [],
   }, repoRoot)
+  // Count rows moved into quartz/static/data/occurrence/<slug>.rows.json too.
+  markdown = withOccurrenceRows(markdown, repoRoot, slug)
   const covered = coveredAnalytes(fm, markdown)
   const coveredSet = new Set(covered)
   const documentedGaps = acceptedDocumentedGaps({ fm, markdown, slug, repoRoot })
