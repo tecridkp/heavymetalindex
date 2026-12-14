@@ -12,6 +12,7 @@ import { pathToFileURL } from "node:url"
 import { loadIngredientPages } from "./ingredient-mint-prep.mjs"
 import { loadStandardPanels, mapIngredientToStandards } from "./lib/hmtc-ingredient-panel.mjs"
 import { deriveIngredientCoverage } from "./lib/ingredient-coverage.mjs"
+import { withOccurrenceRows } from "./lib/occurrence-rows.mjs"
 
 const FIELD_BLOCK = [
   "evidence_coverage",
@@ -109,7 +110,7 @@ export function applyCoverage(repoRoot, { dryRun = false } = {}) {
     }, { bySlug })
     const derived = deriveIngredientCoverage({
       fm: page.fm,
-      markdown: page.markdown,
+      markdown: withOccurrenceRows(page.markdown, repoRoot, page.slug),
       slug: page.slug,
       repoRoot,
       mapping,
