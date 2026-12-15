@@ -11,7 +11,7 @@ hero_image_alt: "Unmarked glass laboratory vessels, a closed notebook, sampling 
 
 ## Biography
 
-Karen Pendergrass is founder and scientific editor of the Heavy Metal Index and standards architect for Heavy Metal Tested and Certified. She is the architect of [TECRID](https://tecrid.com/) and of [VLE](https://vle.exchange/). She is founder of the Institute of Contaminant Standards (ICS), [The Paleo Foundation](https://paleofoundation.com/), [Microbiome Medicine](https://microbiomemedicine.com/), and [WikiBiome](https://www.wikibiome.com/). The [WikiBiome about page](https://www.wikibiome.com/about) names her founder and scientific editor.
+Karen Pendergrass is founder and scientific editor of the Heavy Metal Index and standards architect for Heavy Metal Tested and Certified. She is the architect of TECRID and of VLE. She is founder of the Institute of Contaminant Standards (ICS), [The Paleo Foundation](https://paleofoundation.com/), [Microbiome Medicine](https://microbiomemedicine.com/), and [WikiBiome](https://www.wikibiome.com/). The [WikiBiome about page](https://www.wikibiome.com/about) names her founder and scientific editor.
 
 Her public ORCID iD is [0000-0002-2348-7259](https://orcid.org/0000-0002-2348-7259). The employment, education, and website notes below follow that public record, retrieved on November 3, 2026. The record lists 319 works. This page selects ten major works. The full work list is on the ORCID record.
 
@@ -31,7 +31,7 @@ On this page she is also named founder and scientific editor of the Heavy Metal 
 
 In 2026 she is founder and scientific editor of the Heavy Metal Index, and standards architect of Heavy Metal Tested and Certified. The index reports what the literature supports. Certification decisions sit on a separate property.
 
-In 2026 she is architect of [TECRID](https://tecrid.com/) and of [VLE](https://vle.exchange/). The ORCID biography describes TECRID, Test Evidence Credential Record Identifier, as an Institute of Contaminant Standards initiative. It assigns persistent identifiers and verification records to laboratory reports and connects each record to the issuing laboratory, the record's current status, and its version history.
+In 2026 she is architect of TECRID and of VLE. The ORCID biography describes TECRID, Test Evidence Credential Record Identifier, as an Institute of Contaminant Standards initiative. It assigns persistent identifiers and verification records to laboratory reports and connects each record to the issuing laboratory, the record's current status, and its version history.
 
 In 2026 the Institute of Contaminant Standards is extending its scope from heavy metals to PFAS and microplastics.
 
@@ -72,6 +72,6 @@ Two service entries are listed. In August 2002 the role is Circulating nurse / t
 
 ### What websites and keywords does the ORCID record list?
 
-The researcher URLs are [Microbiome Medicine](https://microbiomemedicine.com), the [Paleo Foundation](https://paleofoundation.com), [karenpendergrass.com](https://karenpendergrass.com), [WikiBiome](https://www.wikibiome.com/), the [Heavy Metal Index](https://heavymetalindex.com), [Heavy Metal Tested and Certified](https://heavymetalcertified.com), the [Institute of Contaminant Standards](https://contaminantstandards.com/), and [TECRID](https://tecrid.com/). The TECRID link is labeled on the record as TECRID, Test Evidence Credential Record Identifier.
+The researcher URLs are [Microbiome Medicine](https://microbiomemedicine.com), the [Paleo Foundation](https://paleofoundation.com), [karenpendergrass.com](https://karenpendergrass.com), [WikiBiome](https://www.wikibiome.com/), the [Heavy Metal Index](https://heavymetalindex.com), Heavy Metal Tested and Certified, the [Institute of Contaminant Standards](https://contaminantstandards.com/), and TECRID. The TECRID link is labeled on the record as TECRID, Test Evidence Credential Record Identifier.
 
 The 36 keywords, in the record's display order, are Microbial Metallomics, Food Metallomics, Prebiotics, Microbiome Targeted Interventions, Microbiome Medicine, Microbiome Signatures, Endometriosis, Chronic Kidney Disease, Parkinson's Disease, Heavy Metals, Third-Party Certification, Standards Architecture, Institute of Contaminant Standards, Heavy Metal Index, Heavy Metal Tested & Certified (HMTc), Contaminant Standards, Food Safety, Regulatory Science, Evidence Synthesis, Trace Metals, Heavy-Metal Exposure, Metal Dyshomeostasis, Mismetallation, Nutritional Immunity, Host-Microbiome Interactions, Infant and Child Food Safety, Toxicokinetics, Computational Microbiome Analysis, WikiBiome, TECRID, Paleo Foundation, Test Evidence Credential Record Identifier, Laboratory Report Verification, Certificate of Analysis Authentication, Test Evidence Credentials, and Persistent Identifiers for Laboratory Reports.

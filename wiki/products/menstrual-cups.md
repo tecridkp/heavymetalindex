@@ -42,7 +42,7 @@ This page is the product row for menstrual cups in HMTc Taxonomy v2.0 Category 1
 
 ## Literature scope
 
-Marcelis et al. 2025 and Nic Corcrain 2025 are already listed here. Some sections below are still empty because they have not been filled from the listed sources. HMTc certification thresholds for products in this row continue to be developed under the certification program at [heavymetalcertified.com](https://heavymetalcertified.com), not on this public page.
+Marcelis et al. 2025 and Nic Corcrain 2025 are already listed here. Some sections below are still empty because they have not been filled from the listed sources. HMTc certification thresholds for products in this row continue to be developed under the certification program at heavymetalcertified.com, not on this public page.
 
 <!-- BEGIN: hmi-cited-measurements -->
 
@@ -81,7 +81,7 @@ No cited study sampled vaginal or gut microbiota after cup use. A content test o
  </div>
  <div>
  <dt>HMT&amp;C staff (internal)</dt>
- <dd>HMT&amp;C certification thresholds for products in this row are developed under the certification program at <a href="https://heavymetalcertified.com">heavymetalcertified.com</a>, not on this public page. The Index and HMT&amp;C operate on the same evidence base but apply different publication rules; see the <a href="/methodology">methodology</a> for the separation.</dd>
+ <dd>HMT&amp;C certification thresholds for products in this row are developed under the certification program at heavymetalcertified.com, not on this public page. The Index and HMT&amp;C operate on the same evidence base but apply different publication rules; see the <a href="/methodology">methodology</a> for the separation.</dd>
  </div>
 </dl>
 

@@ -33,7 +33,7 @@ This page is the product row for vitamin and mineral supplements in HMTc Taxonom
 
 ## Literature scope
 
-The source list on this page is already populated. Some of those rows are broader than a finished magnesium supplement, and some sections below are still empty because they have not been filled. HMTc certification thresholds for products in this row continue to be developed under the certification program at [heavymetalcertified.com](https://heavymetalcertified.com), not on this public page.
+The source list on this page is already populated. Some of those rows are broader than a finished magnesium supplement, and some sections below are still empty because they have not been filled. HMTc certification thresholds for products in this row continue to be developed under the certification program at heavymetalcertified.com, not on this public page.
 
 ## Who this page is for
 
@@ -52,7 +52,7 @@ The source list on this page is already populated. Some of those rows are broade
  </div>
  <div>
  <dt>HMT&amp;C staff (internal)</dt>
- <dd>HMT&amp;C certification thresholds for products in this row are developed under the certification program at <a href="https://heavymetalcertified.com">heavymetalcertified.com</a>, not on this public page. The Index and HMT&amp;C operate on the same evidence base but apply different publication rules; see the <a href="/methodology">methodology</a> for the separation.</dd>
+ <dd>HMT&amp;C certification thresholds for products in this row are developed under the certification program at heavymetalcertified.com, not on this public page. The Index and HMT&amp;C operate on the same evidence base but apply different publication rules; see the <a href="/methodology">methodology</a> for the separation.</dd>
  </div>
 </dl>
 

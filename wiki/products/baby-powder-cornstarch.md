@@ -43,7 +43,7 @@ This page is a Step 0 lock scaffold for Cat 2 Row 3. Literature evidence will be
 
 ## Literature scope
 
-Reported measurements from source notes are below. Sections that are still empty have not been synthesized into a population estimate. HMTc certification thresholds for products in this row continue to be developed under the certification program at [heavymetalcertified.com](https://heavymetalcertified.com), not on this public page.
+Reported measurements from source notes are below. Sections that are still empty have not been synthesized into a population estimate. HMTc certification thresholds for products in this row continue to be developed under the certification program at heavymetalcertified.com, not on this public page.
 
 <!-- BEGIN: hmi-cited-measurements -->
 

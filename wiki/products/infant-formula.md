@@ -37,7 +37,7 @@ hero_image_alt: "An unmarked formula powder container, scoop and closed bottle o
 
 ## Literature scope
 
-Reported measurements from source notes are below. Sections that are still empty have not been synthesized into a population estimate. Certification thresholds for products in this row are developed under the certification program at [heavymetalcertified.com](https://heavymetalcertified.com), not on this public page.
+Reported measurements from source notes are below. Sections that are still empty have not been synthesized into a population estimate. Certification thresholds for products in this row are developed under the certification program at heavymetalcertified.com, not on this public page.
 
 <!-- BEGIN: hmi-cited-measurements -->
 

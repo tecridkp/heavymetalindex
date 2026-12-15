@@ -46,7 +46,7 @@ This page is the product row for specialty alloy cookware in HMTc Taxonomy v2.0 
 
 ## Literature scope
 
-The Council of Europe EDQM 2024 guide is already catalogued here. It sets release limits and is not a copper or carbon-steel measurement. The direct answer also uses copper figures from Sultan et al. 2023 and Mahdi et al. 2024. Some sections below are still empty because they have not been filled. HMTc certification thresholds for products in this row continue to be developed under the certification program at [heavymetalcertified.com](https://heavymetalcertified.com), not on this public page.
+The Council of Europe EDQM 2024 guide is already catalogued here. It sets release limits and is not a copper or carbon-steel measurement. The direct answer also uses copper figures from Sultan et al. 2023 and Mahdi et al. 2024. Some sections below are still empty because they have not been filled. HMTc certification thresholds for products in this row continue to be developed under the certification program at heavymetalcertified.com, not on this public page.
 
 ## Who this page is for
 
@@ -65,7 +65,7 @@ The Council of Europe EDQM 2024 guide is already catalogued here. It sets releas
  </div>
  <div>
  <dt>HMT&amp;C staff (internal)</dt>
- <dd>HMT&amp;C certification thresholds for products in this row are developed under the certification program at <a href="https://heavymetalcertified.com">heavymetalcertified.com</a>, not on this public page. The Index and HMT&amp;C operate on the same evidence base but apply different publication rules; see the <a href="/methodology">methodology</a> for the separation.</dd>
+ <dd>HMT&amp;C certification thresholds for products in this row are developed under the certification program at heavymetalcertified.com, not on this public page. The Index and HMT&amp;C operate on the same evidence base but apply different publication rules; see the <a href="/methodology">methodology</a> for the separation.</dd>
  </div>
 </dl>
 

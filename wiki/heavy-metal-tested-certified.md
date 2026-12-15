@@ -10,7 +10,7 @@ hero_image_alt: "Unmarked glass laboratory vessels, a closed notebook, sampling 
 
 ## Overview
 
-Heavy Metal Tested & Certified (HMT&C, also written HMTc) is a voluntary consumer-product certification program operated by the Institute of Contaminant Standards (ICS), the standards organization. This reference, the Heavy Metal Index, is operated by the same organization; both are operated by the Institute of Contaminant Standards (ICS). The program tests consumer products against per-analyte thresholds for lead, cadmium, arsenic, mercury, and related elements, and is published at its own property, [heavymetalcertified.com](https://heavymetalcertified.com). This page explains what the program is and how it relates to the Index. It is maintained on the Index under the editorial firewall described at [[editorial-standards]], and it is a reference page, not a certification-claims or marketing page.
+Heavy Metal Tested & Certified (HMT&C, also written HMTc) is a voluntary consumer-product certification program operated by the Institute of Contaminant Standards (ICS), the standards organization. This reference, the Heavy Metal Index, is operated by the same organization; both are operated by the Institute of Contaminant Standards (ICS). The program tests consumer products against per-analyte thresholds for lead, cadmium, arsenic, mercury, and related elements, and is published at its own property, heavymetalcertified.com. This page explains what the program is and how it relates to the Index. It is maintained on the Index under the editorial firewall described at [[editorial-standards]], and it is a reference page, not a certification-claims or marketing page.
 
 ## What the program is
 
@@ -51,7 +51,7 @@ The gap between what the literature supports and where a certification threshold
 
 ## Finding the program
 
-The Heavy Metal Tested & Certified program is at [heavymetalcertified.com](https://heavymetalcertified.com). Synthesis work that builds on the Index corpus is published in the [Journal of Food Metallomics](https://heavymetalcertified.com/journal-of-food-metallomics). Questions about certification, eligibility, or the program's thresholds are handled by the program directly; the Index does not make certification determinations and cannot advise on them.
+The Heavy Metal Tested & Certified program is at heavymetalcertified.com. Synthesis work that builds on the Index corpus is published in the Journal of Food Metallomics. Questions about certification, eligibility, or the program's thresholds are handled by the program directly; the Index does not make certification determinations and cannot advise on them.
 
 ## Related governance pages
 

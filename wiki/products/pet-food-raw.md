@@ -42,7 +42,7 @@ This page is a scaffolded entry for HMTc Taxonomy v2.0 Category 17 (Pet Foods), 
 
 ## Literature scope
 
-No source is listed on this row. Pain et al. 2023 measured raw pheasant dogfood and is filed on the dry kibble row; those lead figures are in the direct answer. Dried sticks and tinned products from that paper are not this matrix. HMTc certification thresholds for products in this row are developed under the certification program at [heavymetalcertified.com](https://heavymetalcertified.com), not on this public page.
+No source is listed on this row. Pain et al. 2023 measured raw pheasant dogfood and is filed on the dry kibble row; those lead figures are in the direct answer. Dried sticks and tinned products from that paper are not this matrix. HMTc certification thresholds for products in this row are developed under the certification program at heavymetalcertified.com, not on this public page.
 
 ## Who this page is for
 
@@ -61,7 +61,7 @@ No source is listed on this row. Pain et al. 2023 measured raw pheasant dogfood 
  </div>
  <div>
  <dt>HMT&amp;C staff (internal)</dt>
- <dd>HMT&amp;C certification thresholds for products in this row are developed under the certification program at <a href="https://heavymetalcertified.com">heavymetalcertified.com</a>, not on this public page. The Index and HMT&amp;C operate on the same evidence base but apply different publication rules; see the <a href="/methodology">methodology</a> for the separation.</dd>
+ <dd>HMT&amp;C certification thresholds for products in this row are developed under the certification program at heavymetalcertified.com, not on this public page. The Index and HMT&amp;C operate on the same evidence base but apply different publication rules; see the <a href="/methodology">methodology</a> for the separation.</dd>
  </div>
 </dl>
 

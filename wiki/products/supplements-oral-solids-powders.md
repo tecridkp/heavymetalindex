@@ -42,7 +42,7 @@ This page is the product row for oral solid powders in HMTc Taxonomy v2.0 Catego
 
 ## Literature scope
 
-Brizio et al. 2013 is already listed here. The direct answer also uses Brzezinska-Rojek et al. 2023 and Jairoun et al. 2020, which are filed source pages. Some sections below are still empty because they have not been filled. HMTc certification thresholds for products in this row continue to be developed under the certification program at [heavymetalcertified.com](https://heavymetalcertified.com), not on this public page.
+Brizio et al. 2013 is already listed here. The direct answer also uses Brzezinska-Rojek et al. 2023 and Jairoun et al. 2020, which are filed source pages. Some sections below are still empty because they have not been filled. HMTc certification thresholds for products in this row continue to be developed under the certification program at heavymetalcertified.com, not on this public page.
 
 ## Who this page is for
 
@@ -61,7 +61,7 @@ Brizio et al. 2013 is already listed here. The direct answer also uses Brzezinsk
  </div>
  <div>
  <dt>HMT&amp;C staff (internal)</dt>
- <dd>HMT&amp;C certification thresholds for products in this row are developed under the certification program at <a href="https://heavymetalcertified.com">heavymetalcertified.com</a>, not on this public page. The Index and HMT&amp;C operate on the same evidence base but apply different publication rules; see the <a href="/methodology">methodology</a> for the separation.</dd>
+ <dd>HMT&amp;C certification thresholds for products in this row are developed under the certification program at heavymetalcertified.com, not on this public page. The Index and HMT&amp;C operate on the same evidence base but apply different publication rules; see the <a href="/methodology">methodology</a> for the separation.</dd>
  </div>
 </dl>
 
