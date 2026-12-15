@@ -8,7 +8,6 @@ label: Flavoring
 aliases:
   - natural flavor
   - fruit flavoring
-  - bouillon
   - seasoning-powder
   - condiments-sauces
   - vanilla
