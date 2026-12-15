@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
-import { formMatchesRaw, parseGemsRows, parseCsv, runCheck, rowKey } from './audit-gems-form-match.mjs';
+import { formMatchesRaw, parseGemsRows, parseCsv, runCheck, rowKey, containedClassTests, isClassFoodName } from './audit-gems-form-match.mjs';
 
 const row = (id, form, value, region = 'EURO', years = '2003', note = '') =>
   '<tr id="hmi-occurrence-' + id + '" data-occurrence-row data-source="who-gemsfood-heavy-metal-contaminants" data-form="' + form + '" data-level="low" data-value="' + value + '"><td data-label="Food form"><strong>x</strong></td><td data-label="Collection scope" data-row-scope><strong>' + region + '</strong><span>' + years + '</span>' + (note ? '<span class="hmi-row-note">' + note + '</span>' : '') + '</td></tr>';
@@ -16,7 +16,7 @@ function fixture(formLabel, extra = {}) {
   fs.writeFileSync(path.join(root, 'data', 'evidence', 'gems-form-raw-map.csv'),
     'page,row_id,analyte,region,years,basis,page_value_ug_kg,raw_food_names,raw_local_food_names,n_raw_rows,raw_serials,raw_export_files,recomputed_median_ug_kg,method\n' +
     'raspberries,hmi-occurrence-raspberries-Pb-1,Pb,EURO,2003,As is,37.5,Fruit and fruit products NES,"Jam, Raspberries (Rubus idaeus)",2,A; B,f.csv:00,37.5,m\n');
-  fs.writeFileSync(path.join(root, 'data', 'evidence', 'gems-form-match.baseline.json'), JSON.stringify({ known_open: {}, suspect: {}, unmapped: extra.unmapped || [] }));
+  fs.writeFileSync(path.join(root, 'data', 'evidence', 'gems-form-match.baseline.json'), JSON.stringify({ known_open: {}, class_contains: { 'raspberries|Fruit and fruit products NES': 'test: fruit class contains jam' }, suspect: {}, unmapped: extra.unmapped || [] }));
   return root;
 }
 
@@ -88,4 +88,29 @@ test('cumin Cd-4 end to end: dried whole seed under as sold passes when the page
   const r = runCheck({ root });
   assert.equal(r.failures.length, 0, JSON.stringify(r.failures));
   assert.equal(r.mapped, 2);
+});
+
+// Contained-class rule (Elon, 15 Dec 2026): a broad class FoodName ships only when T1 class contains the food,
+// T2 the local name is one specific food, and T3 no other raw field contradicts.
+const base = { slug: 'cornbread', rowId: 'hmi-occurrence-cornbread-Cd-2', label: 'Cornbread, cooked', basis: 'As sold, as eaten or fresh weight', rawFoodNames: ['Bread & other cooked cereal products'], rawLocalNames: ['Cornbread, homemade'] };
+const cc = { class_contains: { 'cornbread|Bread & other cooked cereal products': 'test: class contains cornbread' } };
+test('contained-class: a class FoodName is detected, a FoodName that names the food is not', () => {
+  assert.equal(isClassFoodName(['Bread & other cooked cereal products'], ['Cornbread, homemade'], ['cornbread']), true);
+  assert.equal(isClassFoodName(['Fruit juice'], ['Cranberry juice cocktail'], ['cranberry', 'juice', 'cocktail']), true);
+  assert.equal(isClassFoodName(['Tomato'], ['Tomatoes, Canned'], ['canned', 'tomatoes']), false);
+});
+test('contained-class T1: an unreviewed class FoodName fails, a reviewed one passes', () => {
+  assert.match(containedClassTests({ ...base, baseline: {} }).join(' '), /T1/);
+  assert.deepEqual(containedClassTests({ ...base, baseline: cc }), []);
+});
+test('contained-class T2: a mix or a second local name fails unless reviewed', () => {
+  assert.match(containedClassTests({ ...base, rawLocalNames: ['GUAVA JAM', 'GUAVA JELLY'], baseline: cc }).join(' '), /T2/);
+  assert.match(containedClassTests({ ...base, rawLocalNames: ['Bread and rolls'], baseline: cc }).join(' '), /T2/);
+  assert.deepEqual(containedClassTests({ ...base, rawLocalNames: ['GUAVA JAM', 'GUAVA JELLY'], baseline: { ...cc, class_one_food: { [base.rowId]: 'test' } } }), []);
+  assert.deepEqual(containedClassTests({ ...base, rawLocalNames: ['Salsa,process=Preservation with substances / ingredients'], baseline: cc }), []);
+});
+test('contained-class T3: raw state or basis that contradicts the page form fails', () => {
+  assert.match(containedClassTests({ ...base, baseline: cc, rawRows: [{ FoodStateName: 'Raw', ResultBasisName: 'As is' }] }).join(' '), /T3.*Raw/);
+  assert.match(containedClassTests({ ...base, baseline: cc, rawRows: [{ FoodStateName: 'Unknown', ResultBasisName: 'Dry weight' }] }).join(' '), /T3.*Dry weight/);
+  assert.deepEqual(containedClassTests({ ...base, baseline: cc, rawRows: [{ FoodStateName: 'Unknown', ResultBasisName: 'As consumed' }] }), []);
 });
