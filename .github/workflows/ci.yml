@@ -31,6 +31,8 @@ jobs:
       - run: npm test
         env:
           NODE_OPTIONS: --max-old-space-size=6144
+      - name: Firewall guard (no link from the Index to HMTc, VLE or TECRID)
+        run: node tools/audit-firewall-outbound-links.mjs --source
       - run: npm run lint:page-structure
       - run: npm run lint:page-openings
       - run: npm run lint:thin-with-evidence
