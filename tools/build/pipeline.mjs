@@ -59,9 +59,13 @@ export const steps = [
   { phase: "prebuild", audit: false, run: ["node", "tools/build-synthesis-contradictions.mjs"] },
   { phase: "prebuild", audit: false, run: ["node", "tools/build-peer-review-footers.mjs"] },
   { phase: "prebuild", audit: false, run: ["node", "tools/build-ingredient-contamination-tables.mjs", "--apply"] },
+  // Result, source and region counts and from-to median ranges in generated prose come from the live rows on every build.
+  { phase: "prebuild", audit: false, run: ["node", "tools/build-prose-counts.mjs", "--apply"] },
   { phase: "prebuild", audit: true, run: ["node", "tools/audit-contamination-profile-integrity.mjs"] },
   { phase: "prebuild", audit: true, run: ["node", "tools/audit-gems-form-match.mjs"] },
   { phase: "prebuild", audit: true, always: true, run: ["node", "tools/audit-firewall-outbound-links.mjs", "--source"] },
+  // Warn-only while the corpus has known orphan numbers. Drop "--warn-only" to make an orphan number fail the build.
+  { phase: "prebuild", audit: true, run: ["node", "tools/audit-prose-numbers.mjs", "--warn-only"] },
   { phase: "prebuild", audit: false, run: ["node", "tools/build-open-data.mjs"] },
   { phase: "prebuild", audit: false, run: ["node", "tools/evidence/build-consumption-tiers.mjs"] },
   { phase: "prebuild", audit: false, run: ["node", "tools/evidence/build-ingredient-scorecard.mjs"] },
