@@ -196,6 +196,7 @@
     "mdast-util-to-string": "^4.0.0",
     "micromorph": "^0.4.5",
     "minimatch": "^10.1.1",
+    "parse5": "^7.1.2",
     "pdf-lib": "^1.17.1",
     "pdfkit": "^0.18.0",
     "pixi.js": "^8.15.0",
