@@ -71,7 +71,10 @@ export const tokens = s => decode(String(s)).toLowerCase().replace(/[^a-z0-9 ]+/
 const FORM_WORDS = ['canned', 'frozen', 'cooked', 'dried', 'juice', 'jam', 'powder', 'oil', 'paste', 'sauce', 'puree', 'pickled', 'smoked'];
 
 // Decide whether a page form label is consistent with what the raw export prints.
-export function formMatchesRaw(pageLabel, rawFoodNames, rawLocalNames, commodityStems = []) {
+// opts.pageForms: every form label on the page. The dried rule only binds where the page has a dried form
+// (a whole dried spice such as cumin seed has no dried form to move to). A label that says powder or ground
+// also satisfies the dried rule, because a ground product is a dried one.
+export function formMatchesRaw(pageLabel, rawFoodNames, rawLocalNames, commodityStems = [], opts = {}) {
   const label = String(pageLabel).toLowerCase();
   const labelTok = new Set(tokens(label));
   const stems = new Set(commodityStems.flatMap(tokens));
@@ -79,8 +82,11 @@ export function formMatchesRaw(pageLabel, rawFoodNames, rawLocalNames, commodity
   const nonCommodity = t => !isCommodity(t);
   const reasons = [];
   // 1. When every LocalFoodName carries a processing word, the page form must carry it too.
+  const pageHasDriedForm = !Array.isArray(opts.pageForms) || opts.pageForms.some(f => /dried/i.test(f));
   for (const w of FORM_WORDS) {
-    if (rawLocalNames.length && rawLocalNames.every(n => n.toLowerCase().includes(w)) && !label.includes(w)) {
+    if (w === 'dried' && !pageHasDriedForm) continue;
+    const labelHas = w === 'dried' ? /dried|powder|ground/.test(label) : label.includes(w);
+    if (rawLocalNames.length && rawLocalNames.every(n => n.toLowerCase().includes(w)) && !labelHas) {
       reasons.push('raw LocalFoodName prints "' + w + '" for every row but the page form "' + pageLabel + '" does not');
     }
   }
@@ -123,6 +129,17 @@ function verifyRaw(mapRow, rawDir) {
   return problems;
 }
 
+export function pageFormLabels(md, slug) {
+  const out = new Set();
+  for (const m of md.matchAll(/<tr id="hmi-occurrence-[^"]+" data-occurrence-row[^>]*? data-form="([^"]*)"/g)) {
+    const f = decode(m[1]);
+    out.add(f.startsWith(slug + ': ') ? f.slice(slug.length + 2) : f);
+  }
+  return [...out];
+}
+
+// extra_stems (optional map column, "; " separated): FoodName class words that name the commodity's own
+// class on this page (for example SPICES on a spice page, Potato on french fries).
 export const stemsFor = (slug, label) => {
   const base = String(label).split(',')[0];
   const set = new Set([...slug.split('-'), ...base.split(/[\s\/]+/)].map(w => w.toLowerCase().replace(/[^a-z]/g, '')).filter(w => w.length >= 4));
@@ -150,6 +167,7 @@ export function runCheck({ root = ROOT, rawDir = process.env.GEMS_RAW_DIR || '',
     const slug = f.replace(/\.md$/, '');
     const md = fs.readFileSync(path.join(wikiDir, f), 'utf8');
     if (!md.includes(GEMS_SOURCE)) continue;
+    const pageForms = pageFormLabels(md, slug);
     for (const row of parseGemsRows(md, slug)) {
       total++;
       const mr = mapById.get(row.id);
@@ -158,7 +176,8 @@ export function runCheck({ root = ROOT, rawDir = process.env.GEMS_RAW_DIR || '',
         const reasons = [];
         const pv = Number(mr.page_value_ug_kg);
         if (Math.abs(row.value - pv) > Math.max(0.005 * Math.abs(pv), 0.0005)) reasons.push('page value ' + row.value + ' differs from mapped value ' + pv);
-        const m = formMatchesRaw(row.label, mr.raw_food_names.split('; '), mr.raw_local_food_names.split('; '), stemsFor(slug, row.label));
+        const extra = String(mr.extra_stems || '').split('; ').map(x => x.trim().toLowerCase()).filter(Boolean);
+        const m = formMatchesRaw(row.label, mr.raw_food_names.split('; '), mr.raw_local_food_names.split('; '), [...stemsFor(slug, row.label), ...extra], { pageForms });
         reasons.push(...m.reasons);
         if (rawDir) reasons.push(...verifyRaw(mr, rawDir));
         if (reasons.length) {
