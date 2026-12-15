@@ -18,6 +18,8 @@ test("the full pipeline still runs every generator and every audit", () => {
     "tools/postbuild-inject-jsonld.mjs",
     "tools/audit-dead-internal-hrefs.mjs",
     "tools/audit-sitemap-indexability.mjs",
+    "tools/audit-prose-numbers.mjs",
+    "tools/build-prose-counts.mjs",
   ]) {
     assert.equal(text.includes(needle), true, needle)
   }

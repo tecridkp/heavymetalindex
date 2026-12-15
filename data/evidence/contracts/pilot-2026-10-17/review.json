@@ -68,13 +68,14 @@
       "verification": "Dated primary legal text inspected",
       "limits": "Pb 0.020 mg/kg powder; Cd 0.010 mg/kg specified cow-milk powder. Applies as placed on market. Amendments beyond this consolidation and transaction-specific current applicability not verified. No worldwide strictest-limit claim.",
       "source_page_sha256": "0912e7bf39dc477ba8b86d4bf09ef0d6327d6076831b19ed8630cd5ba74b39fa",
-      "semantic_sha256": "72e0a7395a4042ad762b97157c575845d2297f6dbca03c8f01054523db6f8a77",
+      "semantic_sha256": "c9e87b4e9828841ae52d4554491fd4d708d24210c83803c7167594b506b3991b",
       "rice_extension": {
         "date": "2026-10-18",
         "record_ref": "data/evidence/contracts/pilot-2026-10-17/rice-depth/regulatory-findings.json",
         "locator": "2026-08-19 consolidation: Articles 2–3 and 10, Annex I 3.2.12.3, 3.4.1.1–3.4.1.6, 3.6.11.2–3.6.11.3; original nickel amendment 2024/1987. Article 4 chemical-treatment prohibition.",
         "scope": "Selected rice Cd/iAs/Ni requirements only. Earlier infant-formula provision checks retain their original dated scope."
-      }
+      },
+      "repin_note": "15 Dec 2026 CI-GATE-FIX-20261215: source page changed by #765 (2026-11-13, 403d87e30) in one table row only: arsenic-total Salt locator 3.4.5 -> 3.4.9 with EUR-Lex 2026-08-19 consolidation link; ML 0,50 mg/kg unchanged. Verified at EUR-Lex: CELEX:02023R0915-20250701 and the original OJ text list Salt as 3.4.5 (0,50); CELEX:02023R0915-20260819 lists Salt as 3.4.9 (0,50) after Regulation (EU) 2025/1891 (M10) inserted points 3.4.5 to 3.4.8. Reviewed provisions 3.1.24.1 (Pb 0,020 powder) and 3.2.17.1 (Cd 0,010 cow-milk powder) read identically in both consolidations. No pilot answer, limit value or page value moves; repinned. Old semantic_sha256 72e0a7395a4042ad762b97157c575845d2297f6dbca03c8f01054523db6f8a77; new c9e87b4e9828841ae52d4554491fd4d708d24210c83803c7167594b506b3991b."
     },
     {
       "source_id": "sun2023-biochar-rice-cadmium-field",

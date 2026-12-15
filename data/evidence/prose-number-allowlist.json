@@ -1,0 +1,5 @@
+{
+  "version": 1,
+  "note": "Explicit allowlist for tools/audit-prose-numbers.mjs. Only a regulatory limit that the page cites with a source may be listed. Each entry: page, value, unit, kind (regulatory-limit), source_id (a file in wiki/sources/ that the page cites) and reason. Years, percentages and counts are never extracted, so they need no entry.",
+  "entries": []
+}
