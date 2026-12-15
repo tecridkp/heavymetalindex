@@ -49,6 +49,7 @@
     "lint:page-structure": "node tools/audit-page-structure.mjs --check",
     "lint:page-openings": "node tools/build-page-openings.mjs --check",
     "lint:contamination-integrity": "node tools/audit-contamination-profile-integrity.mjs",
+    "lint:gems-form-match": "node tools/audit-gems-form-match.mjs",
     "lint:not-material-integrity": "node tools/evidence/audit-not-material-integrity.mjs",
     "evidence:category1": "tsx tools/evidence/build-category1-register.ts",
     "evidence:digest-baby-food": "tsx tools/evidence/extract-digest-baby-food-compliance.ts",

@@ -6,8 +6,7 @@ title: "Levels of Cd, Pb, and Ni in Different Types of Vinegars"
 authors: [Acosta A, Diaz C, Hardisson A, Gonzalez D]
 year: 1993
 publication: "Bulletin of Environmental Contamination and Toxicology"
-doi: null
-no_doi_assigned: true
+doi: 10.1007/BF00198281
 source_type: peer-reviewed
 evidence_tier: A
 license: "All rights reserved"

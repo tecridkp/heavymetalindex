@@ -56,6 +56,7 @@ export const steps = [
   { phase: "prebuild", audit: false, run: ["node", "tools/build-peer-review-footers.mjs"] },
   { phase: "prebuild", audit: false, run: ["node", "tools/build-ingredient-contamination-tables.mjs", "--apply"] },
   { phase: "prebuild", audit: true, run: ["node", "tools/audit-contamination-profile-integrity.mjs"] },
+  { phase: "prebuild", audit: true, run: ["node", "tools/audit-gems-form-match.mjs"] },
   { phase: "prebuild", audit: false, run: ["node", "tools/build-open-data.mjs"] },
   { phase: "prebuild", audit: false, run: ["node", "tools/evidence/build-consumption-tiers.mjs"] },
   { phase: "prebuild", audit: false, run: ["node", "tools/evidence/build-ingredient-scorecard.mjs"] },
