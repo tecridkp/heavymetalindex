@@ -103,10 +103,55 @@ export function formMatchesRaw(pageLabel, rawFoodNames, rawLocalNames, commodity
   return { ok: reasons.length === 0, reasons };
 }
 
+// Contained-class rule (Elon, 15 Dec 2026, owner Reed Holloway; mission/hmi-tooling-rules.md). A local name alone never
+// ships. A broad class FoodName (one that does not name the food, e.g. Bread & other cooked cereal products for
+// cornbread) is acceptable only when all 3 tests hold:
+//   T1  the class logically contains the food: a reviewed entry baseline.class_contains["<page>|<FoodName>"]
+//       with a reason (a person confirms containment; the tool cannot);
+//   T2  the LocalFoodName names one specific food, not a mix or a plural group: exactly one distinct local name
+//       with no and/or/mixed/assorted/various/slash, or a reviewed entry baseline.class_one_food["<row id>"];
+//   T3  no other raw field contradicts the page form: raw FoodStateName Raw under a cooked form (or Cooked under a
+//       raw form), and raw ResultBasisName Dry weight against a non dry page basis (or the reverse). Needs --raw-dir.
+// The class FoodName stays in the map row (raw_food_names), which is the source trace. A row that fails a test is a
+// FOODNAME_MISMATCH and is pulled or relabeled, or sits on known_open with a reason.
+// Words that name a product form or kind, not the food, are ignored when deciding whether the FoodName names the food
+// (FoodName "Fruit juice" does not name cranberry).
+const KIND_WORDS = new Set(['juice', 'cocktail', 'oil', 'oils', 'sauce', 'jam', 'jelly', 'bread', 'cake', 'cakes', 'pie', 'powder', 'flour', 'candy', 'crackers', 'cracker', 'nuts', 'noodles', 'dried', 'canned', 'frozen', 'cooked', 'raw', 'fresh', 'milk', 'cheese', 'cereal', 'cereals', 'snack', 'food', 'products', 'product', 'roll', 'cookies', 'cookie']);
+export function isClassFoodName(rawFoodNames, rawLocalNames, commodityStems = []) {
+  const stems = new Set(commodityStems.flatMap(tokens).filter(t => !KIND_WORDS.has(t)));
+  const isCommodity = t => stems.has(t) || [...stems].some(s => s.length >= 5 && t.length >= 5 && t.startsWith(s.slice(0, 5)));
+  const foodIsCommodity = rawFoodNames.some(n => tokens(n).some(t => isCommodity(t)));
+  const crossRef = rawLocalNames.length > 0 && rawLocalNames.every(n => /\bsee\b/i.test(n) && tokens(n).some(isCommodity));
+  return !foodIsCommodity && !crossRef;
+}
+const MIX_WORDS = /\b(and|or|mixed|mix|assorted|various|other)\b|&|\//i;
+export function containedClassTests({ slug, rowId, label, basis, rawFoodNames, rawLocalNames, baseline = {}, rawRows = null }) {
+  const reasons = [];
+  const cc = baseline.class_contains || {}, one = baseline.class_one_food || {};
+  for (const fn of rawFoodNames) if (!cc[slug + '|' + fn]) reasons.push('T1 class FoodName "' + fn + '" is not confirmed to contain the food (add baseline.class_contains["' + slug + '|' + fn + '"] with a reason after review)');
+  // Package and process metadata that the export appends to a local name (",process=...", ",packMat=...") is not part of the food name.
+  const cleanLocal = n => String(n).split(',').filter(seg => !seg.includes('=')).join(',').replace(/\s+/g, ' ').trim();
+  const locals = rawLocalNames.map(cleanLocal).filter(Boolean);
+  const distinct = [...new Set(locals.map(n => n.toLowerCase()))];
+  if ((distinct.length !== 1 || locals.some(n => MIX_WORDS.test(n))) && !one[rowId]) reasons.push('T2 LocalFoodName is not one specific food (' + distinct.length + ' distinct name(s): ' + rawLocalNames.join(' | ') + ') (add baseline.class_one_food["' + rowId + '"] with a reason after review)');
+  if (rawRows && rawRows.length) {
+    const lab = String(label).toLowerCase();
+    const states = new Set(rawRows.map(r => String(r.FoodStateName || '').trim().toLowerCase()));
+    const bases = new Set(rawRows.map(r => String(r.ResultBasisName || '').trim().toLowerCase()));
+    const cookedLabel = /\b(cooked|boiled|baked|fried|roasted|toasted|grilled|steamed)\b/.test(lab), rawLabel = /\b(raw|fresh)\b/.test(lab);
+    if (cookedLabel && states.size === 1 && states.has('raw')) reasons.push('T3 raw FoodStateName is Raw but the page form "' + label + '" is cooked');
+    if (rawLabel && states.size === 1 && states.has('cooked')) reasons.push('T3 raw FoodStateName is Cooked but the page form "' + label + '" is raw');
+    const pageDry = /dry/i.test(String(basis || ''));
+    if (pageDry && ![...bases].some(b => b.includes('dry'))) reasons.push('T3 page basis is Dry weight but raw ResultBasisName is ' + [...bases].join(' | '));
+    if (!pageDry && bases.size === 1 && [...bases][0].includes('dry')) reasons.push('T3 raw ResultBasisName is Dry weight but the page basis is not');
+  }
+  return reasons;
+}
+
 function median(a) { const s = [...a].sort((x, y) => x - y); const n = s.length; return n % 2 ? s[(n - 1) / 2] : (s[n / 2 - 1] + s[n / 2]) / 2; }
 const rawNum = x => { const t = String(x.ResultText ?? '').trim(); if (t === '' || /^nd/i.test(t)) return 0; const v = Number(t); return x.UnitName === 'mg/kg' ? v * 1000 : v; };
 
-function verifyRaw(mapRow, rawDir) {
+function verifyRaw(mapRow, rawDir, outRows = null) {
   const problems = [];
   const files = mapRow.raw_export_files.split('; ').filter(Boolean).map(s => s.split(':')[0]);
   const serials = new Set(mapRow.raw_serials.split('; ').filter(Boolean));
@@ -120,6 +165,7 @@ function verifyRaw(mapRow, rawDir) {
       if (serials.has(r.SerialNumber) && r.RegionCode === mapRow.region && foods.has(r.FoodName) && locals.has(String(r.LocalFoodName).trim()) && !found.has(r.SerialNumber)) found.set(r.SerialNumber, r);
     }
   }
+  if (outRows) outRows.push(...found.values());
   if (found.size !== serials.size) problems.push('serials matched in raw export ' + found.size + ' of ' + serials.size);
   if (found.size) {
     const med = median([...found.values()].map(rawNum));
@@ -161,7 +207,7 @@ export function runCheck({ root = ROOT, rawDir = process.env.GEMS_RAW_DIR || '',
   const suspectIds = new Map();
   if (suspectCsv) for (const r of parseCsv(fs.readFileSync(suspectCsv, 'utf8'))) suspectIds.set(r.page_row_id, r.gap_type);
   const unmapped = [], suspect = {};
-  let total = 0, mapped = 0;
+  let total = 0, mapped = 0, classRows = 0; const classFail = [];
   const seenMapped = new Set();
   for (const f of fs.readdirSync(wikiDir).filter(n => n.endsWith('.md')).sort()) {
     const slug = f.replace(/\.md$/, '');
@@ -179,7 +225,14 @@ export function runCheck({ root = ROOT, rawDir = process.env.GEMS_RAW_DIR || '',
         const extra = String(mr.extra_stems || '').split('; ').map(x => x.trim().toLowerCase()).filter(Boolean);
         const m = formMatchesRaw(row.label, mr.raw_food_names.split('; '), mr.raw_local_food_names.split('; '), [...stemsFor(slug, row.label), ...extra], { pageForms });
         reasons.push(...m.reasons);
-        if (rawDir) reasons.push(...verifyRaw(mr, rawDir));
+        const rawRows = [];
+        if (rawDir) reasons.push(...verifyRaw(mr, rawDir, rawRows));
+        const foodNames = mr.raw_food_names.split('; '), localNames = mr.raw_local_food_names.split('; ');
+        if (isClassFoodName(foodNames, localNames, [...stemsFor(slug, row.label), ...extra])) {
+          const t = containedClassTests({ slug, rowId: row.id, label: row.label, basis: mr.basis, rawFoodNames: foodNames, rawLocalNames: localNames, baseline, rawRows });
+          classRows++; if (t.length) classFail.push(row.id + ' :: ' + t.join(' | '));
+          reasons.push(...t);
+        }
         if (reasons.length) {
           const rec = { page: slug, id: row.id, form: row.label, reasons };
           if (baseline.known_open[row.id]) knownOpen.push({ ...rec, note: baseline.known_open[row.id] }); else failures.push({ ...rec, kind: 'MISMATCH' });
@@ -193,12 +246,14 @@ export function runCheck({ root = ROOT, rawDir = process.env.GEMS_RAW_DIR || '',
       if (!baseUnmapped.has(key) && !writeBaseline) failures.push({ page: slug, id: row.id, form: row.label, kind: 'NEW_UNMAPPED', reasons: ['GEMS row is in neither the raw-export mapping nor the baseline; read the raw export and map it in data/evidence/gems-form-raw-map.csv'] });
     }
   }
+  { const pre = Object.values(baseline.class_contains || {}).filter(v => /^PRE-RULE/.test(v)).length; if (pre) notes.push('contained-class T1: ' + pre + ' class FoodName entries are PRE-RULE (earlier waves, containment not re-judged by a person); see the 15 Dec 2026 retro report'); }
   for (const id of mapById.keys()) if (!seenMapped.has(id)) notes.push('mapped row not found on any page: ' + id);
   if (writeBaseline) {
     fs.writeFileSync(basePath, JSON.stringify({
       note: 'GEMS rows with no raw-export mapping, by row key page|analyte|region|years|basis|form|value. suspect = rows a screen marked as possibly under the wrong form (raw export not yet read). known_open = mapped rows known to mismatch and left for a later PR. Do not add rows here to silence the check; map them from the raw export instead.',
-      known_open: baseline.known_open, suspect, unmapped: [...new Set(unmapped)].sort() }, null, 0).replace(/,"unmapped"/, ',\n"unmapped"') + '\n');
+      known_open: baseline.known_open, class_contains: baseline.class_contains || {}, class_one_food: baseline.class_one_food || {}, suspect, unmapped: [...new Set(unmapped)].sort() }, null, 0).replace(/,"unmapped"/, ',\n"unmapped"') + '\n');
   }
+  if (process.env.CLASS_DEBUG) { console.log('class rows', classRows, 'fail', classFail.length); for (const c of classFail) console.log(c.slice(0, 400)); }
   return { total, mapped, unmapped: unmapped.length, suspect, knownOpen, failures, notes, rawChecked: Boolean(rawDir) };
 }
 
