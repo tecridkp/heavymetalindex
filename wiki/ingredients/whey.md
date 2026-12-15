@@ -328,15 +328,6 @@ The library reports lead, cadmium, total arsenic, total mercury, nickel, chromiu
 </div>
 </details>
 
-<details class="qa" data-hmi-faq="1" id="which-regions-report-the-lowest-levels-in-whey" data-anchor="which-regions-report-the-lowest-levels-in-whey" data-question="Which regions report the lowest levels in whey?">
-<summary><span class="mk" aria-hidden="true"></span>Which regions report the lowest levels in whey?</summary>
-<div class="ans" data-hmi-faq-answer="1">
-
-Among GEMS/Food reporting regions, whey, as sold had the lowest lead subgroup median in EURO (16.5 µg/kg) and the highest in EURO (16.5 µg/kg); reporting regions are markets, not growing areas.<sup class="cite">[[sources/who-gemsfood-heavy-metal-contaminants|1]]<span class="cite-card"><span class="cite-card-head"><span class="cite-card-authors">World Health Organization · 2026</span><a class="cite-card-title" href="../sources/who-gemsfood-heavy-metal-contaminants">GEMS/Food Contaminants database heavy-metal exports</a></span><span class="cite-card-body"><span class="cite-card-journal">GEMS/Food Contamination Monitoring and Assessment Programme</span><a class="cite-card-review" href="../sources/who-gemsfood-heavy-metal-contaminants">Read source →</a></span></span></sup>
-
-</div>
-</details>
-
 <!-- BEGIN: hmi-page-references -->
 ## References
 
