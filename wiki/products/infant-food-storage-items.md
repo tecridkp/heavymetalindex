@@ -30,7 +30,7 @@ This page is the HMTc Taxonomy v2.2 Category 9 (Infant and Child Contact Product
 
 ## Literature scope
 
-The Heavy Metal Index contact-product corpus reports element migration and occurrence in food-contact materials; sources routed to this row are surfaced below as they are added. Until sources land, the literature-evidence sections are deliberately empty rather than guessed. HMTc certification thresholds for products in this row are developed under the certification program at [heavymetalcertified.com](https://heavymetalcertified.com), not on this public page; this page reports literature evidence and the applicable regulatory caps only.
+The Heavy Metal Index contact-product corpus reports element migration and occurrence in food-contact materials; sources routed to this row are surfaced below as they are added. Until sources land, the literature-evidence sections are deliberately empty rather than guessed. HMTc certification thresholds for products in this row are developed under the certification program at heavymetalcertified.com, not on this public page; this page reports literature evidence and the applicable regulatory caps only.
 
 ## Methodology
 

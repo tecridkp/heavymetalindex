@@ -1,6 +1,7 @@
 import test from "node:test"
 import assert from "node:assert/strict"
-import { firewallHits, evaluate, publicToWiki } from "./audit-firewall-outbound-links.mjs"
+import fs from "node:fs"
+import { firewallHits, evaluate, publicToWiki, scanSource } from "./audit-firewall-outbound-links.mjs"
 
 test("flags firewall hosts, subdomains and markdown links, not HMI or look-alikes", () => {
   assert.deepEqual(firewallHits('<a href="https://heavymetalcertified.com/x">'), ["heavymetalcertified.com"])
@@ -20,4 +21,10 @@ test("only baselined files may link out", () => {
 test("built page paths map to wiki sources", () => {
   assert.equal(publicToWiki("products/a.html"), "wiki/products/a.md")
   assert.equal(publicToWiki("products/a/index.html"), "wiki/products/a.md")
+})
+
+test("the baseline is closed at zero and no source file links to a firewall domain", () => {
+  const baseline = JSON.parse(fs.readFileSync("data/evidence/firewall-outbound-links.baseline.json", "utf8"))
+  assert.deepEqual(baseline.files, [])
+  assert.deepEqual(scanSource(process.cwd()), {})
 })

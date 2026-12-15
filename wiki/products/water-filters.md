@@ -47,7 +47,7 @@ This page is the product row for water filters in HMTc Taxonomy v2.0 Category 23
 
 ## Literature scope
 
-Decharat and Pan-in 2020 are already listed in the source legend. The direct answer also uses the Health Canada lead, cadmium, and arsenic guideline pages and the point-of-use studies of Chigome et al. 2022, Dulshan et al. 2018, and Joshi et al. 2017 from their source pages. The generated evidence table still says no concentration data are loaded. Some sections below are still empty because they have not been filled from those sources. HMTc certification thresholds for products in this row continue to be developed under the certification program at [heavymetalcertified.com](https://heavymetalcertified.com), not on this public page.
+Decharat and Pan-in 2020 are already listed in the source legend. The direct answer also uses the Health Canada lead, cadmium, and arsenic guideline pages and the point-of-use studies of Chigome et al. 2022, Dulshan et al. 2018, and Joshi et al. 2017 from their source pages. The generated evidence table still says no concentration data are loaded. Some sections below are still empty because they have not been filled from those sources. HMTc certification thresholds for products in this row continue to be developed under the certification program at heavymetalcertified.com, not on this public page.
 
 ## Who this page is for
 
@@ -66,7 +66,7 @@ Decharat and Pan-in 2020 are already listed in the source legend. The direct ans
  </div>
  <div>
  <dt>HMT&amp;C staff (internal)</dt>
- <dd>HMT&amp;C certification thresholds for products in this row are developed under the certification program at <a href="https://heavymetalcertified.com">heavymetalcertified.com</a>, not on this public page. The Index and HMT&amp;C operate on the same evidence base but apply different publication rules; see the <a href="/methodology">methodology</a> for the separation.</dd>
+ <dd>HMT&amp;C certification thresholds for products in this row are developed under the certification program at heavymetalcertified.com, not on this public page. The Index and HMT&amp;C operate on the same evidence base but apply different publication rules; see the <a href="/methodology">methodology</a> for the separation.</dd>
  </div>
 </dl>
 

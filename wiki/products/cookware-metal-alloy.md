@@ -46,7 +46,7 @@ This page is the product row for metal and alloy cookware in HMTc Taxonomy v2.0 
 
 ## Literature scope
 
-Sultan et al. 2023, Lee et al. 2017, Hobbie et al. 2014, and the Council of Europe EDQM 2024 guide are already catalogued here. The direct answer also uses the Hariono et al. 2023 soy-milk comparison from its source page. Reported measurements from those source notes, and from Ammar et al. 2023, are below. Some sections below are still empty because they have not been synthesized into a population estimate. HMTc certification thresholds for products in this row continue to be developed under the certification program at [heavymetalcertified.com](https://heavymetalcertified.com), not on this public page.
+Sultan et al. 2023, Lee et al. 2017, Hobbie et al. 2014, and the Council of Europe EDQM 2024 guide are already catalogued here. The direct answer also uses the Hariono et al. 2023 soy-milk comparison from its source page. Reported measurements from those source notes, and from Ammar et al. 2023, are below. Some sections below are still empty because they have not been synthesized into a population estimate. HMTc certification thresholds for products in this row continue to be developed under the certification program at heavymetalcertified.com, not on this public page.
 
 <!-- BEGIN: hmi-cited-measurements -->
 
@@ -89,7 +89,7 @@ Nickel release from stainless steel is not serum nickel in an occupational cohor
  </div>
  <div>
  <dt>HMT&amp;C staff (internal)</dt>
- <dd>HMT&amp;C certification thresholds for products in this row are developed under the certification program at <a href="https://heavymetalcertified.com">heavymetalcertified.com</a>, not on this public page. The Index and HMT&amp;C operate on the same evidence base but apply different publication rules; see the <a href="/methodology">methodology</a> for the separation.</dd>
+ <dd>HMT&amp;C certification thresholds for products in this row are developed under the certification program at heavymetalcertified.com, not on this public page. The Index and HMT&amp;C operate on the same evidence base but apply different publication rules; see the <a href="/methodology">methodology</a> for the separation.</dd>
  </div>
 </dl>
 

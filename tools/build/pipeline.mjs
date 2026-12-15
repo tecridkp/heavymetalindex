@@ -5,13 +5,17 @@
 // published HTML, so the Vercel build skips them. CI runs the same steps
 // through `node tools/build/pipeline.mjs --only-audits`. Generators and the
 // postbuild writers stay on every build, which keeps the page output the same.
+// A step marked always: true is a read-only audit that is never skipped. The
+// firewall guard (tools/audit-firewall-outbound-links.mjs) is one: it runs on
+// Vercel builds as well as in CI, because a link to HMTc, VLE or TECRID must
+// not reach the published site.
 
 import { spawn } from "node:child_process"
 import fs from "node:fs"
 import path from "node:path"
 import { pathToFileURL } from "node:url"
 
-/** @typedef {{ phase: "prebuild" | "postbuild", audit: boolean, needsPublic?: boolean, run: string[] }} Step */
+/** @typedef {{ phase: "prebuild" | "postbuild", audit: boolean, always?: boolean, needsPublic?: boolean, run: string[] }} Step */
 
 /** @type {Step[]} */
 export const steps = [
@@ -59,7 +63,7 @@ export const steps = [
   { phase: "prebuild", audit: false, run: ["node", "tools/build-prose-counts.mjs", "--apply"] },
   { phase: "prebuild", audit: true, run: ["node", "tools/audit-contamination-profile-integrity.mjs"] },
   { phase: "prebuild", audit: true, run: ["node", "tools/audit-gems-form-match.mjs"] },
-  { phase: "prebuild", audit: true, run: ["node", "tools/audit-firewall-outbound-links.mjs", "--source"] },
+  { phase: "prebuild", audit: true, always: true, run: ["node", "tools/audit-firewall-outbound-links.mjs", "--source"] },
   // Warn-only while the corpus has known orphan numbers. Drop "--warn-only" to make an orphan number fail the build.
   { phase: "prebuild", audit: true, run: ["node", "tools/audit-prose-numbers.mjs", "--warn-only"] },
   { phase: "prebuild", audit: false, run: ["node", "tools/build-open-data.mjs"] },
@@ -102,7 +106,7 @@ export const steps = [
   { phase: "postbuild", audit: false, run: ["node", "tools/postbuild-llms-txt.mjs"] },
   { phase: "postbuild", audit: false, run: ["node", "tools/postbuild-synthesis-pdf.mjs"] },
   { phase: "postbuild", audit: false, run: ["node", "tools/postbuild-canonical-links.mjs"] },
-  { phase: "postbuild", audit: true, needsPublic: true, run: ["node", "tools/audit-firewall-outbound-links.mjs", "--public"] },
+  { phase: "postbuild", audit: true, always: true, needsPublic: true, run: ["node", "tools/audit-firewall-outbound-links.mjs", "--public"] },
   { phase: "postbuild", audit: true, needsPublic: true, run: ["node", "tools/audit-dead-internal-hrefs.mjs"] },
   { phase: "postbuild", audit: true, needsPublic: true, run: ["node", "tools/audit-inbound-links.mjs"] },
   { phase: "postbuild", audit: true, needsPublic: true, run: ["node", "tools/audit-page-weight.mjs"] },
@@ -122,7 +126,7 @@ export function selectSteps(env, opts = {}) {
   return steps.filter((step) => {
     if (opts.phase && step.phase !== opts.phase) return false
     if (opts.onlyAudits) return step.audit
-    if (skip && step.audit) return false
+    if (skip && step.audit && !step.always) return false
     return true
   })
 }

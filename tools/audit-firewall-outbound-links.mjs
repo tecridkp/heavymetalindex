@@ -2,14 +2,16 @@
 // One-way firewall guard: Heavy Metal Index pages must never link to the
 // certification, exchange or lab sites (HMTc, VLE, TECRID).
 //
-//   node tools/audit-firewall-outbound-links.mjs --source   (prebuild) scans wiki markdown, quartz components and the design-sync copy
+//   node tools/audit-firewall-outbound-links.mjs --source   (prebuild) scans wiki markdown, quartz components, quartz layout and config, and the design-sync copy
 //   node tools/audit-firewall-outbound-links.mjs --public   (postbuild) scans built HTML in public/
-//   node tools/audit-firewall-outbound-links.mjs --write-baseline   rewrites the baseline from the current source scan
 //
-// Exit 1 when a file that is not in data/evidence/firewall-outbound-links.baseline.json carries a link
-// to a firewall domain. The baseline lists the wiki pages that already link out when this guard landed
-// (known open debt, to be drained to zero); a baseline entry that no longer links out is reported so the
-// list can only shrink. Nothing may be added to it to silence a new finding.
+// Exit 1 when any scanned file carries a link to a firewall domain. The baseline of known offenders
+// (data/evidence/firewall-outbound-links.baseline.json) was drained to zero on 2026-12-15 and is closed:
+// the guard also fails if that file lists any file. Nothing may be added to it to silence a finding;
+// fix the link at the generator or template instead.
+//
+// This guard is not a read-only audit that Vercel may skip: tools/build/pipeline.mjs marks both steps
+// "always", so they run on Vercel builds (prebuild --source, postbuild --public) and in CI.
 
 import fs from "node:fs"
 import path from "node:path"
@@ -45,6 +47,7 @@ export function scanSource(root) {
     ...walk(path.join(root, "wiki"), [".md"]),
     ...walk(path.join(root, "quartz", "components"), [".tsx", ".ts"]),
     ...walk(path.join(root, ".design-sync", "hmi-ds", "src"), [".tsx", ".ts"]),
+    ...["quartz.layout.ts", "quartz.config.ts"].map(f => path.join(root, f)).filter(f => fs.existsSync(f)),
   ]
   const found = {}
   for (const f of files) {
@@ -80,22 +83,15 @@ function main() {
   const root = process.cwd()
   const args = process.argv.slice(2)
   const baselinePath = path.join(root, "data", "evidence", "firewall-outbound-links.baseline.json")
-  if (args.includes("--write-baseline")) {
-    const found = scanSource(root)
-    const files = Object.keys(found).filter(f => f.startsWith("wiki/")).sort()
-    fs.writeFileSync(baselinePath, JSON.stringify({
-      note: "Wiki pages that linked to a firewall domain (HMTc, VLE, TECRID) when the guard landed. Known open debt; only ever remove entries. Never add one to silence a new finding.",
-      files,
-    }, null, 1) + "\n")
-    console.log("firewall outbound links: baseline written with " + files.length + " wiki files")
-    return
-  }
   const baseline = fs.existsSync(baselinePath) ? JSON.parse(fs.readFileSync(baselinePath, "utf8")).files : []
+  if (baseline.length) {
+    console.error("FAIL " + baselinePath + " lists " + baseline.length + " file(s). The baseline is closed and must stay empty; remove the links instead.")
+    process.exit(1)
+  }
   const isPublic = args.includes("--public")
   const found = isPublic ? scanPublic(root, args.find(a => a.startsWith("--dir="))?.slice(6) || "public") : scanSource(root)
-  const { violations, stale } = evaluate(found, baseline, isPublic ? publicToWiki : k => k)
-  console.log("firewall outbound links (" + (isPublic ? "built HTML" : "source") + "): " + Object.keys(found).length + " files link out, " + baseline.length + " baselined, " + violations.length + " new")
-  if (stale.length) console.log("note: " + stale.length + " baselined files no longer link out; remove them from the baseline")
+  const { violations } = evaluate(found, baseline, isPublic ? publicToWiki : k => k)
+  console.log("firewall outbound links (" + (isPublic ? "built HTML" : "source") + "): " + Object.keys(found).length + " files link out, " + violations.length + " violations")
   if (violations.length) {
     for (const [f, h] of violations.slice(0, 50)) console.error("FAIL " + f + " links to " + h.join(", "))
     console.error("Heavy Metal Index must never link to HMTc, VLE or TECRID. Remove the link at the template or generator.")

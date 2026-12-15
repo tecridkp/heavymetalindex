@@ -28,7 +28,7 @@ test("the full pipeline still runs every generator and every audit", () => {
 test("Vercel keeps writers and drops read-only audits", () => {
   const vercel = selectSteps({ VERCEL: "1" })
   assert.ok(vercel.length < steps.length)
-  assert.ok(vercel.every((step) => step.audit === false))
+  assert.ok(vercel.every((step) => step.audit === false || step.always === true))
   assert.equal(
     vercel.some((step) => step.run.includes("tools/audit-claim-provenance.mjs")),
     false,
@@ -47,13 +47,27 @@ test("Vercel keeps writers and drops read-only audits", () => {
   )
 })
 
+test("the firewall guard runs on Vercel builds, prebuild on source and postbuild on built HTML", () => {
+  const vercel = selectSteps({ VERCEL: "1" })
+  const guard = vercel.filter((step) => step.run.includes("tools/audit-firewall-outbound-links.mjs"))
+  assert.deepEqual(
+    guard.map((step) => [step.phase, step.run[step.run.length - 1]]),
+    [
+      ["prebuild", "--source"],
+      ["postbuild", "--public"],
+    ],
+  )
+  const skipped = selectSteps({ HMI_SKIP_BUILD_AUDITS: "1" })
+  assert.equal(skipped.filter((step) => step.run.includes("tools/audit-firewall-outbound-links.mjs")).length, 2)
+})
+
 test("CI audit mode is exactly the steps Vercel skips", () => {
-  const skipped = new Set(steps.filter((step) => step.audit).map((step) => step.run.join(" ")))
+  const skipped = new Set(steps.filter((step) => step.audit && !step.always).map((step) => step.run.join(" ")))
   const audits = selectSteps({}, { onlyAudits: true })
-  assert.equal(audits.length, skipped.size)
-  for (const step of audits) assert.equal(skipped.has(step.run.join(" ")), true)
+  assert.equal(audits.length, steps.filter((step) => step.audit).length)
+  for (const step of audits) assert.equal(step.always === true || skipped.has(step.run.join(" ")), true)
   const kept = selectSteps({ VERCEL: "1" }).map((step) => step.run.join(" "))
-  for (const step of audits) assert.equal(kept.includes(step.run.join(" ")), false)
+  for (const step of audits) assert.equal(kept.includes(step.run.join(" ")), step.always === true)
 })
 
 test("local Quartz stays at 12 GB and one thread; Vercel caps the heap and stays one thread", () => {

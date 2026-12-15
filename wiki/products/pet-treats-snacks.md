@@ -43,7 +43,7 @@ This page covers HMTc Taxonomy v2.0 Category 17 (Pet Foods), Row 6: pet treats a
 
 ## Literature scope
 
-Kepinska-Pacelik et al. 2023 is listed for this row. The nondetects for cadmium, lead, cobalt, chromium, and nickel have no printed detection limit, so they are not zeroes. Dried-stick lead from Pain et al. 2023 is in the direct answer and is filed on the dry kibble row. HMTc certification thresholds for products in this row are developed under the certification program at [heavymetalcertified.com](https://heavymetalcertified.com), not on this public page.
+Kepinska-Pacelik et al. 2023 is listed for this row. The nondetects for cadmium, lead, cobalt, chromium, and nickel have no printed detection limit, so they are not zeroes. Dried-stick lead from Pain et al. 2023 is in the direct answer and is filed on the dry kibble row. HMTc certification thresholds for products in this row are developed under the certification program at heavymetalcertified.com, not on this public page.
 
 ## Who this page is for
 
@@ -62,7 +62,7 @@ Kepinska-Pacelik et al. 2023 is listed for this row. The nondetects for cadmium,
  </div>
  <div>
  <dt>HMT&amp;C staff (internal)</dt>
- <dd>HMT&amp;C certification thresholds for products in this row are developed under the certification program at <a href="https://heavymetalcertified.com">heavymetalcertified.com</a>, not on this public page. The Index and HMT&amp;C operate on the same evidence base but apply different publication rules; see the <a href="/methodology">methodology</a> for the separation.</dd>
+ <dd>HMT&amp;C certification thresholds for products in this row are developed under the certification program at heavymetalcertified.com, not on this public page. The Index and HMT&amp;C operate on the same evidence base but apply different publication rules; see the <a href="/methodology">methodology</a> for the separation.</dd>
  </div>
 </dl>
 

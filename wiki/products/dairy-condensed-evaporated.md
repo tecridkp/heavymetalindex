@@ -41,7 +41,7 @@ hero_image_alt: "An unmarked open milk can, a milk bottle, a glass of milk and a
 
 ## Literature scope
 
-Reported measurements from source notes are below. This deposit (HMI-FILL-0046) contains general bovine milk surveys and one processing study; no paper in the deposit measured condensed or evaporated milk as a finished-product category. The measurements below are from raw milk, whole milk, and flavored liquid milk and dairy products. They are recorded here as the closest available baseline from this deposit. Sections that remain empty have not been synthesized into a population estimate. HMTc certification thresholds for products in this row are developed under the certification program at [heavymetalcertified.com](https://heavymetalcertified.com), not on this public page.
+Reported measurements from source notes are below. This deposit (HMI-FILL-0046) contains general bovine milk surveys and one processing study; no paper in the deposit measured condensed or evaporated milk as a finished-product category. The measurements below are from raw milk, whole milk, and flavored liquid milk and dairy products. They are recorded here as the closest available baseline from this deposit. Sections that remain empty have not been synthesized into a population estimate. HMTc certification thresholds for products in this row are developed under the certification program at heavymetalcertified.com, not on this public page.
 
 <!-- BEGIN: hmi-cited-measurements -->
 

@@ -38,7 +38,7 @@ This page is the product row for ceramic-coated cookware in HMTc Taxonomy v2.0 C
 
 ## Literature scope
 
-The DTU National Food Institute 2024 memo and Esoyan et al. 2024 are already catalogued here. The memo states that it found no migration data for ceramic non-stick cookware. Some sections below are still empty because they have not been filled from those sources. HMTc certification thresholds for products in this row continue to be developed under the certification program at [heavymetalcertified.com](https://heavymetalcertified.com), not on this public page.
+The DTU National Food Institute 2024 memo and Esoyan et al. 2024 are already catalogued here. The memo states that it found no migration data for ceramic non-stick cookware. Some sections below are still empty because they have not been filled from those sources. HMTc certification thresholds for products in this row continue to be developed under the certification program at heavymetalcertified.com, not on this public page.
 
 ## Who this page is for
 
@@ -57,7 +57,7 @@ The DTU National Food Institute 2024 memo and Esoyan et al. 2024 are already cat
  </div>
  <div>
  <dt>HMT&amp;C staff (internal)</dt>
- <dd>HMT&amp;C certification thresholds for products in this row are developed under the certification program at <a href="https://heavymetalcertified.com">heavymetalcertified.com</a>, not on this public page. The Index and HMT&amp;C operate on the same evidence base but apply different publication rules; see the <a href="/methodology">methodology</a> for the separation.</dd>
+ <dd>HMT&amp;C certification thresholds for products in this row are developed under the certification program at heavymetalcertified.com, not on this public page. The Index and HMT&amp;C operate on the same evidence base but apply different publication rules; see the <a href="/methodology">methodology</a> for the separation.</dd>
  </div>
 </dl>
 
