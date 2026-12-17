@@ -50,7 +50,6 @@ Pb,strawberries: strawberries as sold,hmi-occurrence-strawberries-Pb-47,norton20
 Pb,strawberries: strawberries as sold,hmi-occurrence-strawberries-Pb-48,norton2015-britain-vegetables-fruit-cadmium-lead,none,no_numeric_value_or_bound,
 Pb,strawberries: strawberries as sold,hmi-occurrence-strawberries-Pb-49,norton2015-britain-vegetables-fruit-cadmium-lead,none,no_numeric_value_or_bound,hmi-occurrence-strawberries-Pb-47
 Pb,strawberries: strawberries as sold,hmi-occurrence-strawberries-Pb-50,rusin2021-vegetables-fruits-cadmium-lead-poland,moderate,,
-Pb,strawberries: strawberries as sold,hmi-occurrence-strawberries-Pb-51,rusin2021-vegetables-fruits-cadmium-lead-poland,moderate,,
 Pb,strawberries: strawberries as sold,hmi-occurrence-strawberries-Pb-52,rusin2021-vegetables-fruits-cadmium-lead-poland,moderate,,
 Pb,strawberries: strawberries as sold,hmi-occurrence-strawberries-Pb-53,sembratowicz2010-nitrates-pb-cd-lublin-fruits,moderate,,
 Pb,strawberries: strawberries as sold,hmi-occurrence-strawberries-Pb-54,sembratowicz2010-nitrates-pb-cd-lublin-fruits,moderate,,
@@ -72,6 +71,7 @@ Pb,strawberries: strawberries as sold,hmi-occurrence-strawberries-Pb-69,dabeka19
 Pb,strawberries: strawberries as sold,hmi-occurrence-strawberries-Pb-70,us-house-subcommittee2021-baby-foods-tainted-heavy-metals,none,basis_incompatible_with_all_references,
 Pb,strawberries: strawberries as sold,hmi-occurrence-strawberries-Pb-71,zhang2021-shandong-vegetables-fruits-metals,none,basis_incompatible_with_all_references,
 Pb,strawberries: frozen strawberries,hmi-occurrence-strawberries-Pb-72,fda2022-tds-elements-fy2018-fy2020,none,bounds_span_categories,
+Pb,strawberries: frozen strawberries,hmi-occurrence-strawberries-Pb-51,rusin2021-vegetables-fruits-cadmium-lead-poland,none,species_or_material_without_compatible_reference_after_full_ledger,
 Pb,strawberries: strawberries juice,hmi-occurrence-strawberries-Pb-73,who-gemsfood-heavy-metal-contaminants,none,bounded,
 Pb,strawberries: canned strawberries,hmi-occurrence-strawberries-Pb-74,othman2010-riyadh-market-foods-lead,direct,,
 Pb,strawberries: dried strawberries,hmi-occurrence-strawberries-Pb-75,who-gemsfood-heavy-metal-contaminants,direct,,
@@ -110,7 +110,6 @@ Cd,strawberries: strawberries as sold,hmi-occurrence-strawberries-Cd-31,norton20
 Cd,strawberries: strawberries as sold,hmi-occurrence-strawberries-Cd-32,norton2015-britain-vegetables-fruit-cadmium-lead,none,no_numeric_value_or_bound,
 Cd,strawberries: strawberries as sold,hmi-occurrence-strawberries-Cd-33,norton2015-britain-vegetables-fruit-cadmium-lead,none,no_numeric_value_or_bound,hmi-occurrence-strawberries-Cd-31
 Cd,strawberries: strawberries as sold,hmi-occurrence-strawberries-Cd-34,rusin2021-vegetables-fruits-cadmium-lead-poland,moderate,,
-Cd,strawberries: strawberries as sold,hmi-occurrence-strawberries-Cd-35,rusin2021-vegetables-fruits-cadmium-lead-poland,moderate,,
 Cd,strawberries: strawberries as sold,hmi-occurrence-strawberries-Cd-36,rusin2021-vegetables-fruits-cadmium-lead-poland,direct,,
 Cd,strawberries: strawberries as sold,hmi-occurrence-strawberries-Cd-37,sembratowicz2010-nitrates-pb-cd-lublin-fruits,moderate,,
 Cd,strawberries: strawberries as sold,hmi-occurrence-strawberries-Cd-38,sembratowicz2010-nitrates-pb-cd-lublin-fruits,moderate,,
@@ -128,6 +127,7 @@ Cd,strawberries: strawberries as sold,hmi-occurrence-strawberries-Cd-49,dabeka19
 Cd,strawberries: strawberries as sold,hmi-occurrence-strawberries-Cd-50,jecfa-91st-cadmium-2022,none,basis_incompatible_with_all_references,
 Cd,strawberries: strawberries as sold,hmi-occurrence-strawberries-Cd-51,fsanz2019-25th-australian-total-diet-study,none,basis_incompatible_with_all_references,
 Cd,strawberries: frozen strawberries,hmi-occurrence-strawberries-Cd-52,fda2022-tds-elements-fy2018-fy2020,moderate,,
+Cd,strawberries: frozen strawberries,hmi-occurrence-strawberries-Cd-35,rusin2021-vegetables-fruits-cadmium-lead-poland,none,species_or_material_without_compatible_reference_after_full_ledger,
 Cd,strawberries: strawberries juice,hmi-occurrence-strawberries-Cd-53,who-gemsfood-heavy-metal-contaminants,direct,,
 tAs,strawberries: strawberries as sold,hmi-occurrence-strawberries-tAs-0,who-gemsfood-heavy-metal-contaminants,none,bounds_span_categories,
 tAs,strawberries: strawberries as sold,hmi-occurrence-strawberries-tAs-1,who-gemsfood-heavy-metal-contaminants,none,bounds_span_categories,

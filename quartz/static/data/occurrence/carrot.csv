@@ -75,7 +75,6 @@ Pb,carrot: carrot as sold,hmi-occurrence-carrot-Pb-72,norton2015-britain-vegetab
 Pb,carrot: carrot as sold,hmi-occurrence-carrot-Pb-73,norton2015-britain-vegetables-fruit-cadmium-lead,none,no_numeric_value_or_bound,hmi-occurrence-carrot-Pb-71
 Pb,carrot: carrot as sold,hmi-occurrence-carrot-Pb-74,romero-crespo2023-trace-elements-crops-ecuador-mining,none,bounds_span_categories,
 Pb,carrot: carrot as sold,hmi-occurrence-carrot-Pb-75,rusin2021-vegetables-fruits-cadmium-lead-poland,moderate,,
-Pb,carrot: carrot as sold,hmi-occurrence-carrot-Pb-76,rusin2021-vegetables-fruits-cadmium-lead-poland,moderate,,
 Pb,carrot: carrot as sold,hmi-occurrence-carrot-Pb-77,rusin2021-vegetables-fruits-cadmium-lead-poland,moderate,,
 Pb,carrot: carrot as sold,hmi-occurrence-carrot-Pb-78,salehipour2015-iran-isfahan-cereals-vegetables-metals,none,value_fails_source_integrity_check,
 Pb,carrot: carrot as sold,hmi-occurrence-carrot-Pb-79,silva2025-sri-lanka-vegetables-trace-elements-intake,moderate,,
@@ -298,6 +297,7 @@ Pb,carrot: peeled or flesh carrot,hmi-occurrence-carrot-Pb-295,osmalakurpiewska2
 Pb,carrot: peeled or flesh carrot,hmi-occurrence-carrot-Pb-296,osmalakurpiewska2026-silesia-root-vegetables-cadmium-lead,none,species_or_material_without_compatible_reference_after_full_ledger,
 Pb,carrot: peeled or flesh carrot,hmi-occurrence-carrot-Pb-297,osmalakurpiewska2026-silesia-root-vegetables-cadmium-lead,none,no_numeric_value_or_bound,hmi-occurrence-carrot-Pb-295
 Pb,carrot: canned carrot,hmi-occurrence-carrot-Pb-298,othman2010-riyadh-market-foods-lead,direct,,
+Pb,carrot: frozen carrot,hmi-occurrence-carrot-Pb-76,rusin2021-vegetables-fruits-cadmium-lead-poland,none,species_or_material_without_compatible_reference_after_full_ledger,
 Cd,carrot: carrot as sold,hmi-occurrence-carrot-Cd-0,who-gemsfood-heavy-metal-contaminants,moderate,,
 Cd,carrot: carrot as sold,hmi-occurrence-carrot-Cd-1,who-gemsfood-heavy-metal-contaminants,high,,
 Cd,carrot: carrot as sold,hmi-occurrence-carrot-Cd-2,who-gemsfood-heavy-metal-contaminants,moderate,,
@@ -369,7 +369,6 @@ Cd,carrot: carrot as sold,hmi-occurrence-carrot-Cd-67,norton2015-britain-vegetab
 Cd,carrot: carrot as sold,hmi-occurrence-carrot-Cd-68,norton2015-britain-vegetables-fruit-cadmium-lead,none,no_numeric_value_or_bound,hmi-occurrence-carrot-Cd-66
 Cd,carrot: carrot as sold,hmi-occurrence-carrot-Cd-69,romero-crespo2023-trace-elements-crops-ecuador-mining,high,,
 Cd,carrot: carrot as sold,hmi-occurrence-carrot-Cd-70,rusin2021-vegetables-fruits-cadmium-lead-poland,high,,
-Cd,carrot: carrot as sold,hmi-occurrence-carrot-Cd-71,rusin2021-vegetables-fruits-cadmium-lead-poland,high,,
 Cd,carrot: carrot as sold,hmi-occurrence-carrot-Cd-72,rusin2021-vegetables-fruits-cadmium-lead-poland,moderate,,
 Cd,carrot: carrot as sold,hmi-occurrence-carrot-Cd-73,silva2025-sri-lanka-vegetables-trace-elements-intake,moderate,,
 Cd,carrot: carrot as sold,hmi-occurrence-carrot-Cd-74,silva2025-sri-lanka-vegetables-trace-elements-intake,none,no_numeric_value_or_bound,hmi-occurrence-carrot-Cd-73
@@ -564,6 +563,7 @@ Cd,carrot: peeled or flesh carrot,hmi-occurrence-carrot-Cd-262,osmalakurpiewska2
 Cd,carrot: peeled or flesh carrot,hmi-occurrence-carrot-Cd-263,osmalakurpiewska2026-silesia-root-vegetables-cadmium-lead,none,value_fails_source_integrity_check,
 Cd,carrot: peeled or flesh carrot,hmi-occurrence-carrot-Cd-264,osmalakurpiewska2026-silesia-root-vegetables-cadmium-lead,none,species_or_material_without_compatible_reference_after_full_ledger,
 Cd,carrot: peeled or flesh carrot,hmi-occurrence-carrot-Cd-265,osmalakurpiewska2026-silesia-root-vegetables-cadmium-lead,none,no_numeric_value_or_bound,hmi-occurrence-carrot-Cd-263
+Cd,carrot: frozen carrot,hmi-occurrence-carrot-Cd-71,rusin2021-vegetables-fruits-cadmium-lead-poland,none,species_or_material_without_compatible_reference_after_full_ledger,
 tAs,carrot: carrot as sold,hmi-occurrence-carrot-tAs-0,who-gemsfood-heavy-metal-contaminants,none,bounds_span_categories,
 tAs,carrot: carrot as sold,hmi-occurrence-carrot-tAs-1,who-gemsfood-heavy-metal-contaminants,none,bounds_span_categories,
 tAs,carrot: carrot as sold,hmi-occurrence-carrot-tAs-2,who-gemsfood-heavy-metal-contaminants,none,bounds_span_categories,
