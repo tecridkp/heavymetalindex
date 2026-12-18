@@ -118,9 +118,25 @@ function evidenceRun(F, analytes) {
   return { monitor, lit };
 }
 const OPENERS = ['', 'In another study, ', 'A third study found that '];
+// Contrast place: "<form label> from <sample descriptor>". When the sample descriptor opens
+// with a processing state ("frozen product, ...") that the form label already names
+// ("Raspberries, frozen", "frozen shrimp"), the state is not repeated: the leading
+// " from <state> product" is dropped, and the rest of the descriptor follows after a comma
+// when it was comma-separated ("Raspberries, frozen, Poland retail/official control").
+export const CONTRAST_STATE_WORDS = ['fresh', 'frozen', 'dried', 'dry', 'processed', 'cooked', 'canned', 'raw', 'pickled', 'smoked', 'fermented', 'roasted', 'boiled', 'fried', 'baked', 'steamed', 'powdered', 'ground', 'peeled', 'concentrated', 'dehydrated', 'juiced'];
+export function contrastPlace(food, region) {
+  const f = lower(food);
+  const m = String(region ?? '').match(new RegExp(String.raw`^(${CONTRAST_STATE_WORDS.join('|')})\s+products?\b(.*)$`, 'i'));
+  if (m && new RegExp(String.raw`\b${m[1].toLowerCase()}\b`, 'i').test(f)) {
+    const rest = m[2];
+    if (!rest.trim()) return f;
+    return `${f}${rest}`;
+  }
+  return `${f} from ${region}`;
+}
 function contrastSentence({ r, c }, i = 0) {
   const ref = r.profile.variants['::'].comparisons.contrast;
-  const where = c.contrast_kind === 'site' ? `${lower(r.food)} from ${r.region}${isExternal(r) ? ` (${SITE_LABELS[r.site_context].toLowerCase()})` : ''}` : c.contrast_kind === 'sampling' ? `targeted ${lower(r.food)} samples in ${r.primary.region ?? r.region}` : `${lower(r.food)} (${r.region})`;
+  const where = c.contrast_kind === 'site' ? `${contrastPlace(r.food, r.region)}${isExternal(r) ? ` (${SITE_LABELS[r.site_context].toLowerCase()})` : ''}` : c.contrast_kind === 'sampling' ? `targeted ${lower(r.food)} samples in ${r.primary.region ?? r.region}` : `${lower(r.food)} (${r.region})`;
   const against = c.contrast_kind === 'form' ? `the unprocessed form in the same group (${ref.reference_form.split(':')[0].toLowerCase()})` : `${ref.reference_form.split(':').slice(1).join(':').trim()} in the same study`;
   const opener = OPENERS[i] ?? '';
   return [`${opener}${opener ? where : capital(where)} had ${analyteWord(r.analyte)} ${c.direction === 'same' ? 'equal to' : c.direction} at ${v(c.target.lower)}, against ${v(c.reference.lower)} for ${against}.`, [r.source]];
