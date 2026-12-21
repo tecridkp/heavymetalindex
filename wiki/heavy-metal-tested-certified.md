@@ -60,3 +60,5 @@ The Heavy Metal Tested & Certified program is at heavymetalcertified.com. Synthe
 - [[certification/index|Certification]] for how certification-program references are treated across the Index.
 - [[about]] for the Index and its operator.
 - [[licensing]] for what may be done with Index content, and how the program's marks and threshold derivations are governed separately.
+
+**Material-connection and scope note:** Heavy Metal Tested & Certified (HMTc) is a voluntary certification program licensed for a fee; determinations tie to published subcategory standards, edition versions, numeric limits, and tested lot scope at heavymetalcertified.com. This page is general information, not legal advice.

@@ -28,3 +28,5 @@ This index groups the chemical-specific Proposition 65 reference pages available
 
 No substantive edit history is available in this build. The full commit record is available in [git](https://github.com/paleofoundation/heavymetalindex).
 <!-- END: hmi-page-history -->
+
+This page is general information, not legal advice.
