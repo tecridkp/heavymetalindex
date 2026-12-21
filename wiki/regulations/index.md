@@ -277,3 +277,5 @@ _Auto-managed by `tools/autonomy/link-orphans.mjs`. These pages exist in this di
 - [[regulations/who-herbal-medicine-metals|WHO herbal-medicine contaminant guidance (2007)]]
 - [[regulations/who2022-drinking-water-guidelines|WHO 2022 drinking-water guideline values - metals]]
 <!-- END: hmi-auto-linked-stubs -->
+
+This page is general information, not legal advice.
